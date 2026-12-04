@@ -160,6 +160,12 @@ describe('backup 服務（M7）', () => {
 });
 
 describe('.env.example（架構 §8）', () => {
+  it('不使用行尾註解（docker compose 對「空值＋行尾註解」會把註解當成值，CI 曾因此讓 backup 設定錯誤）', () => {
+    const bad = read('.env.example')
+      .split('\n')
+      .filter((l) => /^[A-Z][A-Z0-9_]*=.*\s#/.test(l));
+    expect(bad).toEqual([]);
+  });
   const keys = new Set(
     read('.env.example')
       .split('\n')

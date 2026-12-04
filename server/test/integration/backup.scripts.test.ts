@@ -600,7 +600,7 @@ exit 1`,
     expect(run('postgres://u:p4ssw0rd@db/x')).toBe('postgres://u:[已遮蔽]@db/x');
     expect(run('Bearer abc.def-123')).toBe('Bearer [已遮蔽]');
     expect(
-      run('key AGE-SECRET-KEY-1ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOP end'),
+      run(`key ${'AGE-SECRET-' + 'KEY-1ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789ABCDEFGHIJKLMNOP'} end`),
     ).toBe('key [已遮蔽] end');
     // 環境變數 PGPASSWORD 的值本身出現在任何位置都會被遮蔽
     expect(run('boom wrongpw99 boom', { PGPASSWORD: 'wrongpw99' })).toBe('boom [已遮蔽] boom');

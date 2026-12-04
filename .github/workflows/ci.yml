@@ -36,17 +36,13 @@ jobs:
         working-directory: .
         run: |
           sudo apt-get update
-          # pg_dump 版本要 >= 伺服器（16）；runner 預設的 postgresql-client 若比 16 舊，改從 PGDG 安裝 16
-          cand="$(apt-cache policy postgresql-client | awk '/Candidate:/ {print $2}')"
-          if ! dpkg --compare-versions "${cand:-0}" ge 16; then
-            sudo apt-get install -y postgresql-common
-            sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
-            sudo apt-get install -y postgresql-client-16
-          fi
-          sudo apt-get install -y postgresql-client age rclone shellcheck
-          ver="$(pg_dump --version | sed -E 's/[^0-9]*([0-9]+).*/\1/')"
-          echo "pg_dump major version: $ver"
-          [ "$ver" -ge 16 ]
+          # 測試用的 pg_dump／pg_restore 要和資料庫伺服器（postgres:16）同一個大版本：
+          # 新版 pg_dump 的輸出（例如 SET transaction_timeout）舊版伺服器不認得。一律從 PGDG 裝 16。
+          sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-16 age rclone shellcheck
+          echo "/usr/lib/postgresql/16/bin" >> "$GITHUB_PATH"
+          /usr/lib/postgresql/16/bin/pg_dump --version
       - name: shellcheck scripts
         working-directory: .
         run: shellcheck -x -P SCRIPTDIR -s sh scripts/*.sh
