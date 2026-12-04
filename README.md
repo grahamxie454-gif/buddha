@@ -22,6 +22,16 @@ python tools/build_segments.py
 
 文本取自[大慈恩月光藏](https://amec.amrtf.org/)，依其[智慧財產權聲明](https://amec.amrtf.org/copyright)作非營利使用，內容未經增刪。
 
+## 安裝、維運與備份（第 7 里程碑）
+
+站主在自己的電腦（Windows + Docker Desktop 為主，也支援 Linux／macOS）架站、對外開放、每日自動備份：
+
+- [`docs/INSTALL.md`](docs/INSTALL.md)：從零安裝（Docker、Tailscale Funnel、Google 登入、`.env`、備份設定、匯入廣論、開機自動啟動）。
+- [`docs/OPERATIONS.md`](docs/OPERATIONS.md)：更新、重新匯入書本、新增同學、備份與**還原演練**、災難還原、更換網址、age 私鑰遺失、故障排除。
+- [`docs/DEPLOY-CHECKLIST.md`](docs/DEPLOY-CHECKLIST.md)：每次部署逐項勾選的檢查清單。
+- 備份是 compose 的 `backup` 服務（`backup/Dockerfile`、`scripts/*.sh`）：`docker compose run --rm backup now|check|status|restore …`。age 私鑰絕不放在伺服器上，只設定公鑰 `AGE_PUBLIC_KEY`。
+- `sh scripts/secret-scan.sh`：檢查 repo 沒有夾帶祕密；`sh scripts/deploy-check.sh`：檢查 `.env` 與上線狀態（Windows 版指令見 DEPLOY-CHECKLIST）。
+
 ## 開發與測試指令（server/）
 
 伺服器版（Node.js 22 + PostgreSQL 16，見 `docs/ARCHITECTURE.md`）放在 `server/`。
@@ -37,7 +47,8 @@ npm run migrate     # 套用 migrations/
 
 - 測試資料庫：若設定 `TEST_DATABASE_URL` 就用它；否則測試會用本機的 PostgreSQL 16 程式（`initdb`）建立暫存叢集，結束後刪除。
 - 本機以 Docker 啟動：`cp .env.example .env`，填入 `POSTGRES_PASSWORD`、`SESSION_SECRET` 等，再 `docker compose up -d --build`；網站綁在 `127.0.0.1:3000`，`/healthz` 可檢查狀態。
-- GitHub Actions（`.github/workflows/ci.yml`）在每次推送執行 lint、build、test。
+- GitHub Actions（`.github/workflows/ci.yml`）在每次推送執行 lint、build、test、`shellcheck scripts/*.sh`、`docker compose config`，並在 Docker 內實際跑一次「備份→加密→（本機模擬）雲端→還原」。
+- 備份腳本的整合測試（`server/test/integration/backup.scripts.test.ts`）需要 `pg_dump`、`pg_restore`、`age`、`rclone`（缺少時自動略過；`REQUIRE_BACKUP_TOOLS=1` 則改為失敗）。Debian／Ubuntu：`sudo apt-get install -y postgresql-client age rclone shellcheck`。
 
 ## 匯入廣論資料（第 2 里程碑）
 

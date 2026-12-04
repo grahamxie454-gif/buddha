@@ -28,8 +28,28 @@ jobs:
     env:
       # 整合測試連 service container；測試會為每個檔案建立獨立資料庫
       TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+      # 備份腳本整合測試需要這些工具；缺少時要讓 CI 失敗，而不是悄悄略過
+      REQUIRE_BACKUP_TOOLS: '1'
     steps:
       - uses: actions/checkout@v4
+      - name: 安裝備份測試工具與 shellcheck
+        working-directory: .
+        run: |
+          sudo apt-get update
+          # pg_dump 版本要 >= 伺服器（16）；runner 預設的 postgresql-client 若比 16 舊，改從 PGDG 安裝 16
+          cand="$(apt-cache policy postgresql-client | awk '/Candidate:/ {print $2}')"
+          if ! dpkg --compare-versions "${cand:-0}" ge 16; then
+            sudo apt-get install -y postgresql-common
+            sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+            sudo apt-get install -y postgresql-client-16
+          fi
+          sudo apt-get install -y postgresql-client age rclone shellcheck
+          ver="$(pg_dump --version | sed -E 's/[^0-9]*([0-9]+).*/\1/')"
+          echo "pg_dump major version: $ver"
+          [ "$ver" -ge 16 ]
+      - name: shellcheck scripts
+        working-directory: .
+        run: shellcheck -x -P SCRIPTDIR -s sh scripts/*.sh
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -52,8 +72,57 @@ jobs:
       - name: 建置映像並啟動
         run: |
           sed -i 's/^SESSION_SECRET=.*/SESSION_SECRET=ci-session-secret-0123456789abcdef0123456789/' .env
+          mkdir -p backups rclone
+          sed -i "s/^BACKUP_UID=.*/BACKUP_UID=$(id -u)/; s/^BACKUP_GID=.*/BACKUP_GID=$(id -g)/" .env
           docker compose up -d --build --wait
           curl -fsS http://127.0.0.1:3000/healthz
+      - name: app 不以 root 執行；backup 不對主機開連接埠
+        run: |
+          uid="$(docker compose exec -T app id -u)"
+          echo "app uid: $uid"
+          [ "$uid" != 0 ]
+          ports="$(docker compose ps backup --format '{{.Ports}}')"
+          echo "backup ports: '$ports'"
+          ! echo "$ports" | grep -q -- '->'
+      - name: 備份→加密→（本機模擬雲端）→還原，端到端
+        run: |
+          set -eu
+          mkdir -p cloud keys
+          # 產生兩組 age 金鑰：正確的與錯誤的
+          docker compose run --rm -T --no-deps --entrypoint age-keygen -v "$PWD/keys:/keys" backup -o /keys/age.key 2>&1 | tee keygen.txt
+          docker compose run --rm -T --no-deps --entrypoint age-keygen -v "$PWD/keys:/keys" backup -o /keys/wrong.key
+          pub="$(sed -n 's/^Public key: //p' keygen.txt)"
+          sed -i "s|^AGE_PUBLIC_KEY=.*|AGE_PUBLIC_KEY=$pub|; s|^RCLONE_REMOTE=.*|RCLONE_REMOTE=:local:/cloud|" .env
+          run="docker compose run --rm -T -v $PWD/cloud:/cloud -v $PWD/keys:/keys:ro backup"
+          $run check
+          # 常駐的 backup 服務到了排程時間（BACKUP_HOUR 之後）第一輪就會自己備份一次；
+          # 先停掉它並清掉紀錄，確保接下來的 now 是這次測試唯一的一次備份
+          docker compose stop backup
+          rm -f backups/buddha-*.dump backups/.last_success backups/.last_success_day backups/.attempts backups/status.json
+          rm -rf backups/.lock backups/.cloud-pending cloud/*
+          $run now
+          ls -l backups cloud
+          # 以 status.json 記載的檔名為準，不用萬用字元
+          dump="$(sed -n 's/^ *"dump_file": "\(.*\)",$/\1/p' backups/status.json)"
+          enc="$(sed -n 's/^ *"encrypted_file": "\(.*\)",$/\1/p' backups/status.json)"
+          echo "dump=$dump enc=$enc"
+          test -n "$dump" && test -n "$enc"
+          test -s "backups/$dump"
+          test -s "cloud/$enc"
+          grep -q '"status": "ok"' backups/status.json
+          # 錯誤的金鑰解不開：結束代碼必須剛好是 3（解密失敗），不能是別的錯誤
+          rc=0
+          $run restore --latest-remote --age-identity /keys/wrong.key --target-db ci_wrong || rc=$?
+          echo "wrong-key restore exit code: $rc"
+          [ "$rc" = 3 ]
+          # 正確的金鑰可還原，並通過健康檢查
+          $run restore --latest-remote --age-identity /keys/age.key --target-db ci_restore --compare-live
+      - name: 備份失敗會被記錄（錯誤的資料庫密碼）
+        run: |
+          set -eu
+          if docker compose run --rm -T -e PGPASSWORD=wrong-password backup now; then echo "應該要失敗" >&2; exit 1; fi
+          grep -q '"status": "failed"' backups/status.json
+          grep -q '"stage": "pg_dump"' backups/status.json
       - name: db 不對主機開連接埠
         run: |
           ports="$(docker compose ps db --format '{{.Ports}}')"

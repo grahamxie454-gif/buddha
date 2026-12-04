@@ -17,3 +17,14 @@ null
 server/test
 server/playwright-report
 server/test-results
+# 備份、金鑰、rclone 設定不可進入建置情境（M7）
+backups
+rclone
+*.dump
+*.dump.age
+*.age
+age.key
+age-key*.txt
+*.age.key
+key.txt
+rclone.conf

@@ -495,12 +495,19 @@ TEST_LOGIN_ENABLED=0
 DATA_DIR=/data                      # 容器內掛載 repo 的 data/（唯讀）
 
 # --- 備份（第 7 里程碑）---
-BACKUP_DIR=/backups
+BACKUP_DIR=./backups                # 主機上的本機備份資料夾（掛載到 backup 容器的 /backups）
+BACKUP_HOUR=3                       # 每天幾點備份（依 TZ）
 BACKUP_RETENTION_DAYS=30
-BACKUP_AGE_RECIPIENT=               # 加密公鑰（age）；私鑰由站主離線保管
-BACKUP_RCLONE_REMOTE=gdrive:buddha-backups
-BACKUP_NOTIFY_EMAIL=                # 備份失敗通知（方式待 M7 定案，見 §11）
+AGE_PUBLIC_KEY=                     # 加密公鑰（age1…，可多把）；私鑰由站主離線保管，絕不放在伺服器
+RCLONE_REMOTE=gdrive:buddha-backups # rclone 遠端:資料夾；設定檔在 RCLONE_CONFIG_DIR（預設 ./rclone）
+RCLONE_CONFIG_DIR=./rclone
+TZ=Asia/Taipei
+BACKUP_UID=1000                     # Linux：備份容器的使用者／群組（id -u／id -g）
+BACKUP_GID=1000
+# 備份失敗通知：依 §11.2-2 預設，寫日誌與 status.json（並同步到雲端資料夾）；無 Email
 ```
+
+備份實作為 compose 的 `backup` 服務（ADR 0042）：`scripts/backup.sh`（匯出→加密→上傳→清理）、`scripts/restore.sh`（還原到新資料庫＋健康檢查）、`scripts/backup-entrypoint.sh`（每日排程迴圈、`now`／`check`／`restore`／`status`／`health`）。
 
 `config.ts` 以 zod 解析；缺必要值或格式錯誤（如 `BASE_URL` 非 https 且 `NODE_ENV=production`）→ 啟動失敗並說明哪個變數。`.env` 不入版控。
 
@@ -578,8 +585,8 @@ BACKUP_NOTIFY_EMAIL=                # 備份失敗通知（方式待 M7 定案�
 
 ### 11.2 真正需要站主決定
 1. **Google 登入設定**：需要站主在 Google Cloud 建立 OAuth 用戶端（網站類型），登記 `BASE_URL/auth/callback`。Funnel 網址（`*.ts.net`）是否可登記為授權網域，需站主實測；若 Google 拒絕，則需改用自有網域（影響 M4 時程）。
-2. **備份失敗通知方式**（ADR 0026 只說「通知站主」）：Email（需 SMTP 帳號）、或只寫本機日誌與雲端硬碟資料夾內的狀態檔？預設假設：階段一寫日誌與狀態檔，Email 待站主提供 SMTP。
-3. **站主電腦的作業系統**（Windows＋Docker Desktop／macOS／Linux）：影響開機自動啟動與排程備份的寫法（M7）。
+2. **備份失敗通知方式**（ADR 0026 只說「通知站主」）：Email（需 SMTP 帳號）、或只寫本機日誌與雲端硬碟資料夾內的狀態檔？預設假設：階段一寫日誌與狀態檔，Email 待站主提供 SMTP。**M7 已依預設實作**：`status.json`＋`backup.log`、狀態檔同步到雲端資料夾、`backup` 容器 healthcheck 轉 unhealthy；站主提供 SMTP 後再加 Email。
+3. **站主電腦的作業系統**（Windows＋Docker Desktop／macOS／Linux）：影響開機自動啟動與排程備份的寫法（M7）。**M7 採 Windows＋Docker Desktop 為主**（Linux／macOS 並列）；備份排程做在 `backup` 容器內，不依賴作業系統排程器。
 4. **心經頁**：第一階段是否維持原樣由伺服器提供 `/heartsutra/`（假設是），轉入統一資料格式留到日後。
 5. **月光藏授權告知信**（`docs/PLAN.md` 第 4 項）是否已寄出：不阻擋開發，但公開 Funnel 網址前建議先寄。
 6. **同學名單的初始來源**：站主給 email 清單由站主於後台逐筆輸入，或提供 CSV 讓匯入程式一次建立？（假設逐筆輸入。）

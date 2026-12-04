@@ -4,3 +4,17 @@ dist/
 .env
 playwright-report/
 test-results/
+.env.*
+!.env.example
+# 備份與金鑰（M7）：絕不入版控
+/backups/
+/rclone/
+rclone.conf
+*.dump
+*.dump.age
+*.age
+age.key
+age-key*.txt
+*.age.key
+key.txt
+*.pem
