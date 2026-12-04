@@ -1,0 +1,126 @@
+{
+ "id": "volume-3f7c47e6-7f61-49e1-b7c1-f01ce026bb04",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.2",
+ "timestamp": "2022-10-13T02:54:18Z",
+ "volume": 461,
+ "work": "B000035",
+ "title": "0461　以四方道攝持一切聖教",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-66154929-74ca-44a0-966e-5b35f2cc4984",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L10 ~ P11-L11 善知識敦巴……可觀察處。"
+  },
+  {
+   "id": "volume-front-68a70e39-358d-4597-a441-9d3610d3c777",
+   "type": "front",
+   "title": "音檔",
+   "value": "( 南普陀版 7B 01:28 ~ 7B 03:47 )　( 鳳山寺版 06 38:36 ~ 06 41:56 )"
+  },
+  {
+   "id": "volume-front-fe18fcd0-fb7a-475c-909d-db098f384b98",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "( 2015 南普陀版：第1冊 P213-LL1 ~ P214-LL1 )　( 2016 南普陀版：第1冊 P213-LL1 ~ P215-L1 )　( 鳳山寺版：第1冊 P179-L7 ~ P181-L4 )"
+  },
+  {
+   "id": "volume-front-8f6d6ac7-f6cf-4c8b-bfcd-86e66bb904dd",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "( 南普陀版：下面說：……修學目標的。 )　( 鳳山寺版：「能知以……就這個。 )"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b",
+   "type": "media",
+   "title": "廣海明月0461音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/461/03a250c9-403c-4516-b7b0-07b813287d03",
+   "keywords": [],
+   "duration": 640,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-c99f19d2-4dd9-4097-a9dc-73244680e659",
+  "duration_start": "2022-10-13",
+  "duration_end": "2022-10-19"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"461\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"461\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-15743a9b-b1d8-4861-aa4a-b44d63316eec\" data-toc-ids=\"[&quot;toc-eaaaa1c7-13c7-4d0e-8bd8-1a27def2cb9e&quot;,&quot;toc-ca4c27b3-99d3-4850-acd4-7c5166b315c7&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-e1dceb37-e096-4871-b292-1f153d5a8db7\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">下面說：</span></p><p><span class=\"scripture-kai\">善知識敦巴仁波卿亦云：「能知以四方道，攝持一切聖教者，謂我師長。」此語即是極大可觀察處。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼這個敦巴尊者，就是前面阿底峽尊者的一個最主要的弟子。阿底峽尊者在印度、西藏做了這麼多了不起的事情，但是他所有的弟子當中，能夠圓滿全部受持、傳承尊者事業的就是他，就是他。所以他現在引證下面這個話，下面這個話，他們都是用印度當年的這個話來說的口語。就像我們禪宗的祖師，這個禪宗祖師的語錄，是沒有人跟你解釋你往往不曉得，往往不曉得，因為有的是方言，有的是他們的習慣語。所以對我來說，我也並沒有得到圓滿的這個老師的說明，只是說一個綱要，所以裡邊很多關於這一方面的話，我就不能細細地說，但是呢這個大意，我可以在這個地方說明。</span><span class=\"seek-to\" id=\"seek-to-919269c2-d465-4cde-8267-fc50897caf39\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"01:19\" data-time=\"79\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">我們平常呀總有所偏執，因為沒有把握得住這個圓滿的這個道體，理論上面既不知道，修持的驗證更談不到。現在阿底峽尊者不但理論完全圓滿，而且修持一一驗證，所以他能夠把所有各方各面的任何一點而能夠把握起來，一點沒有餘遺──那就是我的老師。所以我的老師所以能夠成為西藏、印度的頂嚴，這麼多大善知識當中，他能夠被眾所公認，乃至於說，阿底峽尊者一走這印度佛法就完了，原因就在這裡，這是我們要了解的。所以這句話就是我們應該了解的思惟觀察，作為我們修學目標的。</span><span class=\"seek-to\" id=\"seek-to-6891992f-e00f-48ff-81a3-b8c6eea1a5d5\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"02:21\" data-time=\"141\"></span></p></blockquote><p>我先問一個問題：宗大師說：「<span class=\"scripture-kai\">此語即是極大可觀察處</span>」，這個「此語」是哪一位善知識說的呢？是敦巴仁波切說的。敦巴仁波切又是誰呢？他就是「<span class=\"scripture-fangsong\">阿底峽尊者的一個最主要的弟子</span>」。阿底峽尊者在印度和西藏做了那麼多了不起的事情，但是他所有的弟子之中──注意！這是阿底峽尊者什麼樣的一個弟子？在「<span class=\"scripture-fangsong\">他所有的弟子當中，能夠圓滿全部受持、傳承尊者事業的就是他</span>」，然後師父說：「<span class=\"scripture-fangsong\">就是他</span>」！所以宗大師引用了敦巴仁波切的這句話。圓滿地受持、全部受持，大家都知道作為一個弟子來說是不容易的，還要全部傳承下去，這都是非常非常困難的一件事情。但是敦巴仁波切做到這一點，他了解阿底峽尊者整個修行全部的扼要和全圓的次第。<span class=\"seek-to\" id=\"seek-to-b5397e20-5d0d-4cb6-9e48-54626433e321\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"03:28\" data-time=\"208\"></span></p><p>師父說，他沒有得到圓滿的這個老師的說明的時候，他就只能說一個綱要。其實在跟師父學法的過程中會發現：善知識就這樣──他有清淨圓滿傳承他就說他有，但是他沒有得到傳承的時候他就說他沒有，絕不蒙混過去。都是在這點非常忠實的，得到老師傳承就有，沒有就沒有。<span class=\"seek-to\" id=\"seek-to-c5ac0f66-1979-4a27-aa62-dca93eaf9d72\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"03:56\" data-time=\"236\"></span></p><p>比如說我們作為一個弟子去求法的時候，那法本都有，善知識唸一下就可以了嘛！但是善知識都說：「這個傳承我有、這個傳承我沒有。」他不會說有法本我給你唸一遍就可以了，沒有善知識這樣做的，他們都非常忠誠地延續著傳承這件事。<span class=\"seek-to\" id=\"seek-to-2173d95b-f3c9-4d42-a883-9aebb5dc7cf0\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"04:16\" data-time=\"256\"></span></p><p>所以這句話可以看到師父對於傳承的這種嚴謹的態度，就是「四方道」這一句話，他說：我好像沒有得到，所以我只能講個大概。其實他不用說我沒有得到圓滿的傳承，就直接說我大概說一下就可以了，但是他特別交代一下。四方道的意思，其實在新版的《廣論》裡師父就講了，我建議大家再把新版《廣論》聽一遍。<span class=\"seek-to\" id=\"seek-to-e3dc03ca-f40d-44a6-a117-2b85fa778f37\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"04:39\" data-time=\"279\"></span></p><blockquote><p><span class=\"scripture-kai\">「能知以四方道，攝持一切聖教者，謂我師長。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那是舉一個譬喻，什麼叫「四方道」呢？這個四方道，在藏系裡邊有各種不同的說法，它原則就是這樣，譬如說一個四方的一個桌子，那你隨便哪一個地方一動，那個統統跟它相關。那我聽說的還有一種說法，就像一個四方的一個巾哪，一個四塊方巾，那個東西你隨便哪一個一拉，譬如說我們這個桌子，說一拉，那豈不是所有的東西統統動？也就是說，隨便你舉一個，三個全部動起來；也就是說，真正最主要的，任何一個法，實際上這個法是緣起之法，它彼此間都相關的，任何一個法都是相關的，所以它一定是其他的地方互為主副的。</span><span class=\"seek-to\" id=\"seek-to-e0353123-afe7-4060-b395-645b24dde904\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"05:40\" data-time=\"340\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">譬如說我們現在隨便地簡單來說，我們用筷子，請問這兩枝筷子，是哪一枝是主、哪一枝副啊？是不是要用筷子必須要兩枝的啊？這個兩枝筷子當中有沒有主副之分啊？實際上沒有主副，兩個幫助的。以前曾經跟大家開過玩笑，那一枝筷子能不能用啊？實際上一枝筷子也可以用喔，你們試試看喔！那這個話怎麼講呢？當然，這一枝筷子曾經考倒過很多人，現在一枝筷子的用法有兩種用法：譬如說這是個餅，你要去拿，這一枝筷子的話，你必須把那個一枝筷子，在那個碗的邊上把它撥出來，是不是這樣？撥出來，是不是另外是靠著這個碗哪？所以它還有一樣東西互相依靠的。還有一個辦法，我把那個筷子插在那個餅裡邊，把它拿出來，是不是可以？所以，因為那個餅，自然而然有這個力量，所以你插進去，那個餅本身是不是相當於另外支持你這個筷子的功效？它有這樣的互相相關的這個特點在裡頭，所以我們必須要了解這樣的一個特點。</span><span class=\"seek-to\" id=\"seek-to-904fc86e-9a6b-49a1-93a7-e381759e74f0\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"07:02\" data-time=\"422\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">因此，前面這地方主要的說，那個法都是互相相關的，那這一點呢，阿底峽尊者真正了不起的地方就在這裡。別的很多人，由於了解得不夠透徹，或者執著，學了這個法會毀謗別的；阿底峽尊者不是，他能夠融會貫通所有的法。所以能「以四方道」，所有的佛法，都能夠以一個──這個四方道就是他的這種方法能夠攝持所有的法，那就是他的老師。所以</span></p><p><span class=\"scripture-kai\">此語即是極大可觀察處。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">因為這樣的關係，所以阿底峽尊者成就是最高。倒不是因為他是一切大班智達頂嚴，因為他成就最高，既然你要成就最高，請問要不要照著他來學？對！就這個。</span><span class=\"seek-to\" id=\"seek-to-dcc3be9a-62d1-44da-9625-3a91e4321cb0\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"08:00\" data-time=\"480\"></span></p></blockquote><p>在新版《廣論》裡師父就解釋了「四方道」，主要是說隨便拉哪一個都會動；最主要的是：「<span class=\"scripture-fangsong\">任何一個法，實際上這個法是緣起之法，它彼此間都相關的，任何一個法都是相關的，所以它一定是其他的地方互為主副的。</span>」就是當你以這個為主修行的時候，其他的都是為副的，這樣是可以攝持的。<span class=\"seek-to\" id=\"seek-to-426c8b09-b33c-4e3a-a28d-9539495f0c3e\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"08:25\" data-time=\"505\"></span></p><p>在這裡面師父講了一個有趣的問題，就是舉了一個筷子，然後說：「<span class=\"scripture-fangsong\">一枝筷子能不能用？</span>」一枝筷子怎麼用？我不知道是不是師父實驗了？一枝筷子可以到那個碗邊上把東西拿出來的，對不對？還有什麼？一枝筷子可不可以吃餅呢？扎進去就可以吃餅，比如還可以扎進去吃玉米什麼的，我們小時候都這樣。在這裡邊就說：一枝筷子是可以用，但是它還是借助一個東西，不是一個！所以師父說還是相互關聯的，一枝筷子它還是依靠其他東西，還要有相互關聯的一個作用。<span class=\"seek-to\" id=\"seek-to-15eab6f5-1d53-488e-9628-a1633b6c4549\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"09:00\" data-time=\"540\"></span></p><p>這是沿用我們漢地的一個習慣，對不對？因為像印度那邊，應該他們是不用筷子的，對不對？<span class=\"seek-to\" id=\"seek-to-d2e759c6-fe2c-4dd6-8e49-0b12412378b9\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"09:09\" data-time=\"549\"></span></p><p>所以從這點上，師父最後還是說阿底峽尊者「<span class=\"scripture-fangsong\">能夠融會貫通所有的法。所以能『以四方道』，所有的佛法，都能夠以一個──這個四方道就是他的這種方法能夠攝持所有的法</span>」。這是敦巴仁波切的意思。<span class=\"seek-to\" id=\"seek-to-54cbc9c3-4598-4692-a8d4-c1eaa4672b05\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"09:27\" data-time=\"567\"></span></p><p>在《四家合註》裡邊，我們要反覆地了解一下這個「四方道」。這個四方道也是解釋「一切顯密圓滿之道」，如果圓具了這一切，就比如一個四方形，無論你從哪個方面看，不管怎麼樣擺都是四方形，它就是什麼？圓具四方。它之所以叫四方形就是它有四個邊，它是圓具四方的；如果有一個邊不具足、有一個角缺了，四方就不圓滿。所以「可以知道用四方道圓滿地攝持一切聖教、一切顯密之道的，就是我的上師！」這是對阿底峽尊者的一個盛讚。宗大師引用敦巴仁波切的這句話來讚美阿底峽尊者。<span class=\"seek-to\" id=\"seek-to-d1019cbc-d08d-4c1d-ab1a-49592fe29494\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"10:09\" data-time=\"609\"></span></p><p>那麼這個「四方」到底是哪四方呢？就有很多解釋了。有的論典說是「出離心、菩提心、空性見及密法」，還有說是「三乘及密咒道」等等。無論哪一種，都是說一切聖教、圓滿經咒之道。就是它有圓滿的意思。<span class=\"seek-to\" id=\"seek-to-e28c8d50-fa94-4360-b23b-21a572da928a\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"10:29\" data-time=\"629\"></span></p><p>然後師父在這裡邊已強烈地解釋了它的關聯性，所謂的關聯性就它和它是依存的，這一點對這個「四方道」還是解釋得比較清楚的。<span class=\"seek-to\" id=\"seek-to-8ca49258-9f05-4f55-b68f-e7ccf249db34\" data-media-id=\"volume-media-4ee5fb38-28ba-40ed-af42-5d1c77b9a48b\" data-label=\"10:40\" data-time=\"640\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-4a65bc72-a4e0-433f-bbc2-f1ee01fbace8",
+   "value": "2022-10-13",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-98e2e899-326f-4ad0-9947-dae492c5f3dc",
+   "value": "2022-10-19",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/461",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "32f0001d-42e9-483e-be6a-39b8618959c6",
+   "type": "revisionDesc",
+   "when": "2022-10-12T15:45:53Z",
+   "version": "1.0",
+   "who": "guopinhon77",
+   "text": "初版"
+  },
+  {
+   "id": "65271e0d-53a7-4809-8db9-1f64a236ab6b",
+   "type": "revisionDesc",
+   "when": "2022-10-12T15:56:53Z",
+   "version": "1.0.1",
+   "who": "guopinhon77",
+   "text": "修正格式。"
+  },
+  {
+   "id": "a37bc5ec-dfd9-4c5c-8249-0990f38a19af",
+   "type": "revisionDesc",
+   "when": "2022-10-12T15:56:53Z",
+   "version": "1.0.1",
+   "who": "guopinhon77",
+   "text": "修正格式。"
+  },
+  {
+   "id": "04edaab1-4762-45ac-a362-a3c031a5b9e6",
+   "type": "revisionDesc",
+   "when": "2022-10-13T02:54:18Z",
+   "version": "1.0.2",
+   "who": "anson8283",
+   "text": "修正格式。"
+  }
+ ]
+}

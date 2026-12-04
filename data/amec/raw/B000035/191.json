@@ -1,0 +1,120 @@
+{
+ "id": "volume-3efbcb57-3b2e-4153-9e72-3233f5b592eb",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1.1",
+ "timestamp": "2021-09-24T16:46:55Z",
+ "volume": 191,
+ "work": "B000035",
+ "title": "0191　辨識論名涵義及所說的法（四家註）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-f4a9c345-8d74-403c-90ce-35f0ac45ecce",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P2-L3 ~ P2-L5 此中總攝一切佛語扼要......是謂此中所詮諸法。"
+  },
+  {
+   "id": "volume-front-4850bf98-654d-49f9-83ca-ae2c881ea3b7",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P79-L1 ~ P80-L9 第三科已經結束了……就是二位大車的道軌。"
+  },
+  {
+   "id": "volume-front-d370d1b3-6f6b-468f-96e5-0fc62010ca34",
+   "type": "front",
+   "title": "備註",
+   "value": "四家合註《白話校註集》 第1冊 P92-LL4 ~ P93-註釋②完 第四、辨識名義及所說法者……是一切種智的性相。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af",
+   "type": "media",
+   "title": "廣海明月0191音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/191/7cc367c1-3307-474c-b880-143debba325b",
+   "keywords": [],
+   "duration": 520,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-c657ad78-e884-4dc2-be66-78e70306df50",
+  "duration_start": "2020-01-27",
+  "duration_end": "2020-01-29"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"191\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"191\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-22a0eef1-ee6c-4ab5-a93e-b2dc3362a5e7\" data-toc-ids=\"[&quot;toc-e37a314d-9800-4592-a310-e3933a2ae669&quot;,&quot;toc-41349605-8428-4e14-9e8e-8fa5f7011ea0&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-6ab0b49b-d0f4-46e7-88f6-5c023e105328\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們研討《廣論》的時間了。每天都很期待這樣的時光，我們的生命也因聽聞《菩提道次第廣論》而具有非凡的意義，在聞思修中實現自我的生命價值，體驗我們自心對於經論的探索，也可以說心靈旅程的一次冒險，因為對我們內心來說，永遠都有新的、不一樣的發現。<span class=\"seek-to\" id=\"seek-to-f07aeb1d-8665-48ad-adbf-4917a9c3a68c\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"00:33\" data-time=\"33\"></span></p><p>今天我們要學《四家合註》第一冊，大家有書的話就翻到 92 頁，「<span class=\"scripture-kai super-supannotation-ba\">&nbsp;</span><span class=\"scripture-kai super-supannotation-miao\"> </span><span class=\"scripture-supannotation-ba\">第四、</span><span class=\"scripture-supannotation-ba super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">辨識名義及所說法者</span>」，然後下面就是《廣論》原文。「<span class=\"scripture-kai\">此中總攝一切佛語扼要，遍攝龍猛無著二大車之道軌，往趣一切種智地位勝士法範，三種士夫一切行持所有次第無所缺少。依菩提道次第門中，導具善者趣佛地理，是謂此中所詮諸法。</span>」在 93 頁的語譯，說：「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">辨識《廣論》的論名涵義以及所說的法：</span>本論當中統攝了一切佛語的精髓扼要，並且完整地包含龍猛、無著二大車軌師所宣說的道軌，前往一切種智地位的殊勝士夫的法則，三種士夫一切行持的次第，沒有任何遺漏缺少。透過菩提道次第，引導具足善根因緣者修行邁向佛地的道理，這就是本論所詮說的法要。」<span class=\"seek-to\" id=\"seek-to-aa75c863-5763-4a89-ab03-faf24285b2f7\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"01:55\" data-time=\"115\"></span></p><p>在這裡邊，註釋的部分大家可以看一下第二則，解釋了一下「一切種智地位」，看第２則裡邊的第４行。前面說了一下佛三智──一切智、道相智和一切種智。然後到第２個註釋的上數第４行，有妙音笑大師在《八事七十義》中的一句解釋。「一切種智」是什麼呢？就是「於一剎那頃無餘現前證知如所有、盡所有相之究竟智，是一切種智的性相。」<span class=\"seek-to\" id=\"seek-to-6b8a6e3b-0a7d-4b93-9667-3de36675f57c\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"02:35\" data-time=\"155\"></span></p><p>這個以後我們在講說趣向於一切種智地位，那一切種智地位它的定義，還有那三智的差別，在《現觀》裡都有廣泛的論述。我們再看一下，「於一剎那頃」，一剎那頃喔！接下來是「無餘」，就是用極短的時間，「現前證知如所有、盡所有性之究竟智」，他現前證知不是透過比量、不是透過推理，就是像眼前看到東西一樣。所以他是一下子會證得如所有性和盡所有性的究竟智，就是一切種智的性相。<span class=\"seek-to\" id=\"seek-to-28a5a150-72ee-474d-9a13-b5783055fa7d\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"03:16\" data-time=\"196\"></span></p><p>佛陀不是有那樣的功德嗎？就是他在剎那頃可以了知一切眾生的心行，所有的一切都知道。一切所知在佛陀的面前是現量的，不是透過比量或者任何推理，完全是現量的。而且他現量了解是不需要利用任何儀器，完全是透過心！時間用多長呢？就是剎那頃而已。而且看得有多清楚呢？就像看手掌中的菴摩羅果一樣，全部是透明的，沒有什麼看不清楚的！所以對於一切所知全部都了解。<span class=\"seek-to\" id=\"seek-to-e0d07746-6948-4391-9085-0b570eeca848\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"03:58\" data-time=\"238\"></span></p><p>現在再換到下一本，大家可以看《四家合註入門》的 79 頁。仁波切說：「第三科已經結束了，現在是第四科。這一段裡仍有不同的段落，可以細分，但此處沒有再各別分段。本論到底依循何種講說傳規，下面還有說明。就是辨識所說法後，用哪一種解釋、講說的方式，有吉祥那蘭陀寺和止迦摩囉寺兩種傳規，本論將要依循哪一派的作法。從『<span class=\"scripture-kai\">此中</span>』至『<span class=\"scripture-kai\">所詮諸法</span>』中間沒有箋註。『<span class=\"scripture-kai\">此中總攝一切佛語扼要</span>』」，在這裡仁波切有解釋「佛語」，所謂「佛語」是指什麼呢？是「指勝者言教，佛薄伽梵所說的法，全部即八萬四千法蘊。以有情的三毒煩惱為本的九品八萬四千煩惱，佛薄伽梵針對這些煩惱宣說了各自的對治法，就是八萬四千法蘊，也就是『佛語』。」<span class=\"seek-to\" id=\"seek-to-b0358a3c-20ed-4815-b303-0bfa9d7effd4\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"05:11\" data-time=\"311\"></span></p><p>為什麼會有這麼多法呢？因為我們有這麼多煩惱，每一個煩惱都要有一個法來對治，所以有這麼多法蘊。這些佛語「將這其中一切的扼要攝集在一起，就是總攝扼要。」《廣論》文上不是說：「<span class=\"scripture-kai\">此中總攝一切佛語扼要</span>」嗎？就是把一切的扼要攝集在一起。然後「如果將八萬四千法蘊收攝在一起，可以歸納成甚深及廣行二種道，這就是收攝扼要的方式。」<span class=\"seek-to\" id=\"seek-to-bc9a54f6-457d-4022-bc80-5b5ef38da09b\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"05:46\" data-time=\"346\"></span></p><p>「『<span class=\"scripture-kai\">遍攝龍猛無著二大車之道軌</span>』，所謂的『大車』，比如說，本來只有窄小的道路，後來整治成大路，使所有的車輛都能行駛，能這樣去拓寬道路的人，就被稱為『大車』。」在龍猛菩薩及無著菩薩之前，有沒有佛陀的教法？有的，不是沒有佛陀的教法，「但是大乘教法非常地式微，傳持的人很稀少，而小乘部派則廣泛地弘傳。由於龍猛、無著二位菩薩廣開大乘之門，令大乘的教法長久流傳、光顯弘揚，所以被尊稱為『大車』。」<span class=\"seek-to\" id=\"seek-to-6709d01b-251b-4df2-a1d8-9dec15cf118f\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"06:36\" data-time=\"396\"></span></p><p>那麼大乘教法中最主要的是哪兩派的傳承呀？還知道吧？深見、廣行二派傳承，這是龍猛、無著菩薩得到文殊和慈氏二位菩薩的傳承。而龍猛、無著二位菩薩，大家可以想一想：那是不是龍猛菩薩的法，無著菩薩不知道？無著菩薩會的法，龍樹菩薩不知道，所以他們分兩派呢？仁波切說：「龍猛、無著二位菩薩並非在各自的教法中沒有對方的教法。以具德怙主聖者龍猛來說，無論深見、廣行的教法都全部了然；聖者無著菩薩也是一樣，並非不了解對方的教法」，那為什麼叫這兩派呢？「只是各自開啟事業大門的方式不同。」為什麼會有開啟事業的方式不同呢？「因為各自所化機不同，而形成不同的事業門，不是只有自己的教法而沒有對方的教法」，或者說龍樹菩薩不了解無著菩薩的法，不是這樣的。<span class=\"seek-to\" id=\"seek-to-66bad7e9-670c-4636-8c17-b7f7e0f50eb2\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"07:46\" data-time=\"466\"></span></p><p>舉個非常簡單的例子，比如說大家進入學習《廣論》的方法就是不一樣的，有的人可能從園區的那方面得到了《廣論》的消息，開始進《廣論》班的；還有的人去聽讚頌，聽到了《廣論》的消息；還有的人種有機；還有的人從教師營啊、校長營啊，很多不同的門徑了解到了這一個。我剛才講的是入門方式。<span class=\"seek-to\" id=\"seek-to-bd042cf7-7f6c-4f66-9a0a-290e2487d366\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"08:14\" data-time=\"494\"></span></p><p>所以，「在以前佛薄伽梵就已經授記龍猛、無著二位菩薩將光顯大乘之門。本論將要闡述的就是二位大車的道軌。」這兩位菩薩因為他們事業不同所以就分為兩大道軌，是佛陀在經典中有明顯授記，是有經論依據的、佛金口宣說的。<span class=\"seek-to\" id=\"seek-to-49e0f984-5bda-450b-88a6-1560af1c546f\" data-media-id=\"volume-media-b1f505cc-3e8a-43ce-bd65-1077b4ce86af\" data-label=\"08:39\" data-time=\"519\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-b689859d-002b-4ae1-a0a1-354fcfb71d3d",
+   "value": "2020-01-27",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-bf158ef6-0097-4525-bfd2-003fa058b248",
+   "value": "2020-01-29",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/191",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "fd67f5f2-c71a-4672-bc14-fbcc5dd27b97",
+   "type": "revisionDesc",
+   "when": "2021-05-21T05:20:05Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "0249a5b9-cd8c-49c4-a878-602f72f2b752",
+   "type": "revisionDesc",
+   "when": "2021-07-01T14:11:52Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正本文：05:11「什麼會有」改為「為什麼會有」。"
+  },
+  {
+   "id": "0b1ecf37-68d6-4044-9a12-f99cc855e25b",
+   "type": "revisionDesc",
+   "when": "2021-09-13T22:55:08Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正標題：【辨識論名涵義及所說的法】改【辨識論名涵義及所說的法（四家註）】。\n修正本文：【哦】改【喔】、【宏揚】改【弘揚】、【知道吧】改【還知道吧】、【瞭解】改【了解】、【第二】改【第2】、【第四】改【第4】。\n修正音檔：音檔版本更新。\n修正格式。"
+  },
+  {
+   "id": "43e9364a-1fd8-4cf4-ab35-5015d05d3899",
+   "type": "revisionDesc",
+   "when": "2021-09-24T16:46:55Z",
+   "version": "1.1.1",
+   "who": "guopinhon77",
+   "text": "修正格式。"
+  }
+ ]
+}

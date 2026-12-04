@@ -1,0 +1,118 @@
+{
+ "id": "volume-e2e24c51-b878-4dc1-aaf7-e7e81a4f2516",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T02:40:42Z",
+ "volume": 45,
+ "work": "B000036",
+ "title": "0045　善巧所緣",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-ad4e304e-89f0-461d-b4a4-37bc0a099f4f",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P43-L8 ~ P44-L7善巧所緣……一門而轉。"
+  },
+  {
+   "id": "volume-front-38650213-4d43-498c-9a26-3ad5082ce40f",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P351-LL1 ~ P352-L6善巧所緣……一門而轉。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0045影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/vInDyFU3KY8",
+   "keywords": [],
+   "duration": 780,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-70a35367-64db-494e-a815-bf2a94cf98de",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0045音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/45/31aafad0-aa0c-4bea-bc7d-08b7e5d5c68c",
+   "keywords": [],
+   "duration": 779,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0045影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/45/c5e84f72-01cc-4d28-84fc-86666aafae01",
+   "keywords": [],
+   "duration": 779,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-260d7006-12eb-4d3e-a008-56994b0e074e",
+  "duration_end": "2021-08-27",
+  "duration_start": "2021-08-21"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"45\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"45\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-cce73587-a80a-4772-844a-06f9a20f011b\" data-toc-ids=\"[&quot;toc-96db545b-58fc-47f4-a70d-cb600ba1e256&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-a657e389-cf34-4d0c-9207-09747e8a1e64\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7f79a42d-0a39-47c9-bfaa-e57c3bbbaaf8\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-3320eb98-ec0e-4da6-8305-2048e437a761\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們學習《廣論》的時間了。這一週你們還好吧？上一講我們學完了「淨行所緣」，今天我們往下學習「善巧所緣」。你們有沒有預習呀？請大家把《廣論》書打開到351頁，看最後1行，看原文：<span class=\"seek-to\" id=\"seek-to-0760e829-861c-49f3-94a8-9027556cba11\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-4f2be502-8dc9-4867-8947-85fa1de663d9\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-6fefa608-ddb8-4398-bed2-921d8cbc9566\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"00:45\" data-time=\"45\"></span></p><blockquote><p><span class=\"scripture-kai\">善巧所緣亦有五種，謂善巧蘊、界、處、緣起及處非處。</span><span class=\"seek-to\" id=\"seek-to-b706ecf6-f2de-4c28-bf61-d594fb31b820\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"00:58\" data-time=\"58\"></span><span class=\"seek-to\" id=\"seek-to-2a9b910c-bacf-47da-b3ef-9ab574d008b5\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"00:58\" data-time=\"58\"></span><span class=\"seek-to\" id=\"seek-to-5e4d4d30-2b3d-470b-91b0-53661dd82814\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"00:58\" data-time=\"58\"></span></p></blockquote><p>解釋一下，「<span class=\"scripture-kai\">善巧所緣</span>」有五種，哪五種呢？就是「<span class=\"scripture-kai\">善巧蘊、界、處、緣起</span>」，以及「<span class=\"scripture-kai\">處</span>」與「<span class=\"scripture-kai\">非處</span>」。仁波切在奢摩他的章節裡邊，有講到關於業果的道理尤其是要注意的：前面在下士道的段落中有講了許多業果的道理，但是如果很仔細地抉擇蘊、界、處、十二緣起等等這些內涵的話，就要學習《俱舍論》──我們需要學習《俱舍論》──透過學習《俱舍論》，它會詳細地抉擇蘊、界、處等。然後在這之上還抉擇什麼呢？在這之上會抉擇四諦，這個才是根本了解業果。<span class=\"seek-to\" id=\"seek-to-8803ad9d-3b4c-4141-9666-d54a8cd387df\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"01:53\" data-time=\"113\"></span><span class=\"seek-to\" id=\"seek-to-fdcc8ace-54cc-4cea-9297-48e202532735\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"01:53\" data-time=\"113\"></span><span class=\"seek-to\" id=\"seek-to-88e8140e-49ae-4944-9eff-ad94f621cca0\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"01:53\" data-time=\"113\"></span></p><p>在這裡講到業果，是因為這是一切的根本，一切的根本就在於對業果是否信解。如果信解業果的心越來越增長、越來越深，那麼煩惱自然而然地就會被削弱。大家可以想一想：為什麼了解業果，深信業果的心越來越深、越來越增長，煩惱自然而然地就會被削弱呢？你們可以想一想。<span class=\"seek-to\" id=\"seek-to-d29ba49f-12ce-4e9d-8437-96e81cd91335\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"02:26\" data-time=\"146\"></span><span class=\"seek-to\" id=\"seek-to-ff693b16-52db-445c-a68c-97baad2c6b30\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"02:26\" data-time=\"146\"></span><span class=\"seek-to\" id=\"seek-to-7e8d1c17-9512-46b3-83e9-be9a433832cf\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"02:26\" data-time=\"146\"></span></p><p>我們再往下看，看原文：<span class=\"seek-to\" id=\"seek-to-b4dc9f96-1bd2-45e5-902a-dc8fe159164d\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"02:31\" data-time=\"151\"></span><span class=\"seek-to\" id=\"seek-to-26adab87-48c9-4651-a7c3-c17e323342f1\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"02:31\" data-time=\"151\"></span><span class=\"seek-to\" id=\"seek-to-c5301eb9-c5bb-45b4-b323-59f31cb21b74\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"02:31\" data-time=\"151\"></span></p><blockquote><p><span class=\"scripture-kai\">其中蘊謂色等五蘊，蘊善巧者，謂能了知除蘊更無我及我所。界謂眼等十八界，界善巧者，謂知諸界從自種生，即知因緣。處謂眼等十二處，處善巧者，謂知內六處為六識增上緣，知外六處為所緣緣，知無間滅意為無間緣。</span><span class=\"seek-to\" id=\"seek-to-1859f7b2-3733-4998-9bb9-7bec580bf195\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"03:11\" data-time=\"191\"></span><span class=\"seek-to\" id=\"seek-to-8cad0888-a53c-44c9-84a8-1df181532eee\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"03:11\" data-time=\"191\"></span><span class=\"seek-to\" id=\"seek-to-53f78b1f-2019-4160-a680-aa36f79119f0\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"03:11\" data-time=\"191\"></span></p></blockquote><p>這一段稍稍地有點複雜，大家可以耐心地聽一下。其中的「<span class=\"scripture-kai\">蘊</span>」就是指「<span class=\"scripture-kai\">色等五蘊</span>」，色等五蘊是哪五蘊呀？色、受、想、行、識五蘊。答對了吧？善巧五蘊，注意喔！善巧五蘊是指了知沒有不屬於五蘊的我與我所。也就是說我與我所是建立在五蘊之上的，離開五蘊無法安立我與我所。<span class=\"seek-to\" id=\"seek-to-6c032d85-f0d1-49cd-bbd6-74c751fe3cf1\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"03:47\" data-time=\"227\"></span><span class=\"seek-to\" id=\"seek-to-9551aad6-9242-45c0-a4a2-91b8053f5742\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"03:47\" data-time=\"227\"></span><span class=\"seek-to\" id=\"seek-to-431d5697-bee0-47a7-b591-89cb759f5e47\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"03:47\" data-time=\"227\"></span></p><p>那麼所謂「<span class=\"scripture-kai\">界</span>」是指什麼呢？讀過經典的人有沒有了解？是指「<span class=\"scripture-kai\">眼等十八界</span>」。十八界之前我們有學過吧？是哪個十八界呢？就是所取境是幾個？六界；所依根幾個？六界；能依識六界。加起來三六一十八，就十八界。那麼「<span class=\"scripture-kai\">善巧界</span>」，就是指了知諸界都是從各自的種子出生的這個因緣。<span class=\"seek-to\" id=\"seek-to-88f835c4-a4c7-4656-b836-0f86ae2d531f\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"04:23\" data-time=\"263\"></span><span class=\"seek-to\" id=\"seek-to-c9f3d368-5756-4dc5-b51e-34c3a2ea08ba\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"04:23\" data-time=\"263\"></span><span class=\"seek-to\" id=\"seek-to-9a6e5fd3-25a1-4ef9-955f-f13581c503e0\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"04:23\" data-time=\"263\"></span></p><p>那麼所謂「<span class=\"scripture-kai\">處</span>」，就是指「<span class=\"scripture-kai\">眼等十二處</span>」。十二處之前也學過吧？是哪十二處啊？所取六處及能取六根，對不對？那麼「善巧處」，就是指了知內六處是六種識的「<span class=\"scripture-kai\">增上緣</span>」，外六處是「<span class=\"scripture-kai\">所緣緣</span>」，當下壞滅的意就是什麼？就是「<span class=\"scripture-kai\">無間緣</span>」。<span class=\"seek-to\" id=\"seek-to-787270b0-df3b-4bd7-b3f0-19defb789af4\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"04:57\" data-time=\"297\"></span><span class=\"seek-to\" id=\"seek-to-b4a80969-c864-459c-8ae5-89d3c7c1299f\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"04:57\" data-time=\"297\"></span><span class=\"seek-to\" id=\"seek-to-e476c0bd-9103-4fed-a76a-430b044a230a\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"04:57\" data-time=\"297\"></span></p><p>如果舉個例子的話，例如眼處或者眼根的話，就是眼識的增上緣；那麼色處是眼識的什麼緣啊？所緣緣；眼識的前一剎那剛壞滅的這個意，就是眼識的無間緣。<span class=\"seek-to\" id=\"seek-to-47fc6487-b0df-4d7a-86f1-f741e22ec488\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"05:22\" data-time=\"322\"></span><span class=\"seek-to\" id=\"seek-to-d8770adb-756a-413c-ba96-85d49d44165e\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"05:22\" data-time=\"322\"></span><span class=\"seek-to\" id=\"seek-to-a1d3d5c7-3c3f-4f41-bd75-5cabf9aebcbc\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"05:22\" data-time=\"322\"></span></p><p>這裡邊提到「所緣緣、增上緣、無間緣」，這就是三緣。學過《心類學》的同學就會知道，心識必須觀待三緣才能夠出生，對不對？那麼令心識具有自己對境行相的緣，就是心識的所緣緣，例如色處令眼識顯現色處、具有色處的行相。眼識最主要的對境是什麼？眼識最主要的對境就是色處，所以色處就是眼識的所緣緣。<span class=\"seek-to\" id=\"seek-to-b923b98b-6783-4110-878e-e05a38172556\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-e82614d1-25e7-4910-9d04-c79a2493f513\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-6631f95e-db12-4364-8e0d-fcfb05536753\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"05:57\" data-time=\"357\"></span></p><p>那麼自主地出生心識的緣，就是心識的增上緣。這裡的「增上」是什麼意思？就是主要的意思，由於是自主出生心識的緣，所以又稱為增上緣。例如眼根是自主出生眼識的緣，眼識之所以命名為眼識主要是由於依靠眼根的緣故，所以眼根是眼識的什麼緣啊？增上緣。<span class=\"seek-to\" id=\"seek-to-7cce7520-320c-4397-b85f-b4e8f20f49a6\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"06:28\" data-time=\"388\"></span><span class=\"seek-to\" id=\"seek-to-e73f0153-278b-4440-bf08-c55dc0cc46b3\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"06:28\" data-time=\"388\"></span><span class=\"seek-to\" id=\"seek-to-19217d30-7299-4843-8b22-0c77817b02e2\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"06:28\" data-time=\"388\"></span></p><p>它令心識生為清晰且明了的緣，換句話說，清晰且明了是誰的特性啊？是心識的特性，那麼令心識具有心識特性的緣，就是什麼？心識的無間緣。再舉一個例子的話，例如眼識前一剎那的心識，就是眼識的無間緣，對不對？<span class=\"seek-to\" id=\"seek-to-efc463d0-5957-43d2-9fb6-3445c4b5cc9c\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-11e0d99b-e184-41d3-92c8-e801b881f9f5\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-a43401cb-ba5c-44f5-b21c-115a1ef6f1e7\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"06:54\" data-time=\"414\"></span></p><p>好！那我們接著再往下看：<span class=\"seek-to\" id=\"seek-to-ffb93a56-6648-4f3f-b632-cb36b6db8fd0\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"06:58\" data-time=\"418\"></span><span class=\"seek-to\" id=\"seek-to-a256ecf2-af36-4d7e-8802-7dd4da34db9e\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"06:58\" data-time=\"418\"></span><span class=\"seek-to\" id=\"seek-to-1eb3084d-b3fd-4fb0-b228-3d2d7e7b503b\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"06:58\" data-time=\"418\"></span></p><blockquote><p><span class=\"scripture-kai\">緣起謂十二有支，緣起善巧者，謂知緣起是無常性、苦性、無我性。處非處者，謂從善生可愛異熟是名為處，從不善生可愛異熟是非處等；處非處善巧者，即如是知。此即善巧緣起別相，其中差別，由此能知各別之因。</span><span class=\"seek-to\" id=\"seek-to-644b6097-8ac9-4f0b-ad45-311b60dc59df\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"07:32\" data-time=\"452\"></span><span class=\"seek-to\" id=\"seek-to-a9c6937b-2331-4c4f-a2c3-09ca9e4e9cbf\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"07:32\" data-time=\"452\"></span><span class=\"seek-to\" id=\"seek-to-2e266f72-77ba-4281-b000-6f6019e79cf4\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"07:32\" data-time=\"452\"></span></p></blockquote><p>那麼這一段在講什麼呢？說「<span class=\"scripture-kai\">緣起</span>」就是指十二支分，「善巧緣起」就是指了知緣起是無常、苦、無我。「<span class=\"scripture-kai\">處</span>」與「<span class=\"scripture-kai\">非處</span>」是從因果的角度，從善業出生悅意的異熟，是「處」──是合理的；那從不善出生悅意的異熟，是「非處」──是不合理的。「善巧處非處」是指如此地了知，了知什麼？了知從善業出生悅意的異熟，是「處」；從不善出生悅意的異熟，是「非處」。這是善巧緣起的別相，差別在於善巧處非處能了知不同的因。「善巧處非處」是善巧緣起的一部分，「善巧緣起」是總體地了知緣起是無常、苦、無我；善巧處、非處能了知不同的因，例如善因出生樂果是什麼？是「處」，善因出生苦果是「非處」。<span class=\"seek-to\" id=\"seek-to-6fdeaf3c-0247-4aae-bc82-70620029334f\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"08:53\" data-time=\"533\"></span><span class=\"seek-to\" id=\"seek-to-596c7848-7828-4c6b-be37-95fdec3cb56a\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"08:53\" data-time=\"533\"></span><span class=\"seek-to\" id=\"seek-to-e51729b0-ab8e-4a6e-a73f-9d33a123bdda\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"08:53\" data-time=\"533\"></span></p><p>在《四家合註》裡語王大師也解釋說：「善巧緣起」，就是指善巧總體的業感果的這樣的道理；「善巧處非處」，是指從這樣的業的差別會出生這樣的果的差別，就是從因到果的一個差別相。因此善巧處非處是善巧緣起的別相，或者說是善巧緣起的一部分。<span class=\"seek-to\" id=\"seek-to-d588ed71-fb0e-4c8e-a73f-49e70d103738\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-ae56eb8e-7cab-440d-a5ae-b914ca61e77d\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-bf9ee7ee-92f8-4af1-8c32-f3e71fcff31b\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"09:22\" data-time=\"562\"></span></p><p>我們接著再往下看，有找到書吧？<span class=\"seek-to\" id=\"seek-to-51a0304a-9d09-4f27-9986-b0ae4704f4ef\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"09:30\" data-time=\"570\"></span><span class=\"seek-to\" id=\"seek-to-693ce1d2-0242-416f-a717-a7aac509ba2f\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"09:30\" data-time=\"570\"></span><span class=\"seek-to\" id=\"seek-to-a425a3c2-9291-4849-a7ca-6622f14271a0\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"09:30\" data-time=\"570\"></span></p><blockquote><p><span class=\"scripture-kai\">又以此等作奢摩他所緣之時，謂於蘊等所決定執取相，任持其心一門而轉。</span><span class=\"seek-to\" id=\"seek-to-b617b2f4-99a2-4390-abbe-02f0dd8bdf95\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"09:43\" data-time=\"583\"></span><span class=\"seek-to\" id=\"seek-to-a27e048c-19f6-4f13-ae15-099b38ea3d29\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"09:43\" data-time=\"583\"></span><span class=\"seek-to\" id=\"seek-to-49a624bb-ea80-4f9e-9263-06b85302ff7c\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"09:43\" data-time=\"583\"></span></p></blockquote><p>以這些作為奢摩他的所緣的時候，是對於蘊等，從所定解的一個執取相的角度而執持內心。那麼「<span class=\"scripture-kai\">執取相</span>」是什麼呀？就是指執取的方式。這裡的意思就是以蘊等作為奢摩他的所緣的時候，奢摩他是以一種執取的方式而執持內心的。<span class=\"seek-to\" id=\"seek-to-8606905f-2c6a-4b36-8f77-c0c80751bda9\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"10:10\" data-time=\"610\"></span><span class=\"seek-to\" id=\"seek-to-d1fd9c1c-de97-4a0e-9b03-e112dfb0a406\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"10:10\" data-time=\"610\"></span><span class=\"seek-to\" id=\"seek-to-c0931dad-31e2-40fc-a68e-d0f6a6230f64\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"10:10\" data-time=\"610\"></span></p><p>在《四家合註》裡語王大師也解釋說：在五種善巧所緣當中，善巧蘊就能排除──注意、注意喔！善巧蘊能排除在五蘊之上有一個不屬於五蘊的我。有人可能會想：雖然在五蘊中沒有這樣的我，但是在十八界的因當中，是否有自主的我的時候呢？了知了眼等諸界只是從各自的種子出生，除此之外沒有其他內涵的我。<span class=\"seek-to\" id=\"seek-to-11cda8eb-c7c6-4253-b065-21149b4eb939\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"10:51\" data-time=\"651\"></span><span class=\"seek-to\" id=\"seek-to-ea24e1b2-3991-4a5d-9a54-7383d809919d\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"10:51\" data-time=\"651\"></span><span class=\"seek-to\" id=\"seek-to-82f0183b-fef8-417c-b8c2-67130218f0f0\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"10:51\" data-time=\"651\"></span></p><p>有人可能還會想：雖然在十八界的因當中沒有這樣的我，但是在眾緣當中是否有自主的我呢？萬一這樣想了呢？這個時候透過眼等十二處而了知三緣，進一步了知除此之外也沒有其他內涵的我。那麼再同樣地，了知在十二緣起中是無常、是苦、沒有補特伽羅我──自性的我，注意！從善業和惡業出生樂果和苦果，除此之外也沒有其他內涵上的補特伽羅我了。了知這些內涵之後，要對於這些內涵，注意！要對於這些內涵執持內心，令我們的心安住在上面。<span class=\"seek-to\" id=\"seek-to-8682de15-28f3-447e-a7ce-b0c216203e81\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"11:46\" data-time=\"706\"></span><span class=\"seek-to\" id=\"seek-to-cb0674c5-1f4c-4399-b9f7-6b70b5f4ac33\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"11:46\" data-time=\"706\"></span><span class=\"seek-to\" id=\"seek-to-7cc52ff7-fd01-41b9-82a3-39fc7fa38d18\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"11:46\" data-time=\"706\"></span></p><p>到現在為止，我們又學完了「善巧所緣」。這一講你們會不會覺得有點複雜、很多名詞？但是多了解一下，等到熟悉了之後就會輕鬆。說這是一個從不熟悉到熟悉，從不了解的很多、很多，慢慢地不了解的都變成了解的，就變得輕鬆了。所以大家不要怖畏教理難學，因為不學教理我們不知道從哪裡修定，如果不知道從什麼所緣去修定的話，我們又怎樣走向解脫呢？沒有一個執持無自性這樣堅實有力的定的功夫，怎麼樣去斬斷輪迴呢？所以用這樣學習的方式、思考的方式就能夠去對付死主，這是不是還是很輕鬆的方式呢？<span class=\"seek-to\" id=\"seek-to-4818c0f6-2799-48db-bee9-94a20b032cc0\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"12:45\" data-time=\"765\"></span><span class=\"seek-to\" id=\"seek-to-d1712dec-6b74-4773-ae12-362deca56c1f\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"12:45\" data-time=\"765\"></span><span class=\"seek-to\" id=\"seek-to-586f89ce-57a1-4e5d-aa22-be794810900e\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"12:45\" data-time=\"765\"></span></p><p>謝謝！今天就講到這裡，下週見！<span class=\"seek-to\" id=\"seek-to-6528d178-f307-45ba-bf3a-507909a5e944\" data-media-id=\"volume-media-8b345738-7a5f-4f14-aef9-16d1ebf533f1\" data-label=\"12:48\" data-time=\"768\"></span><span class=\"seek-to\" id=\"seek-to-662d611f-70cf-4227-82b2-617a184284fe\" data-media-id=\"volume-media-70a35367-64db-494e-a815-bf2a94cf98de\" data-label=\"12:48\" data-time=\"768\"></span><span class=\"seek-to\" id=\"seek-to-795cb5a1-9627-4d9f-8c7a-f91ff59dd7fe\" data-media-id=\"volume-media-53e49eab-a6e1-490c-b1a4-87e8d4defcf4\" data-label=\"12:48\" data-time=\"768\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">351</td><td style=\"text-align:center;\">13</td><td>蘊</td><td>其中蘊</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">2</td><td>等無間緣</td><td>無間緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">3</td><td>謂從善業生可愛果</td><td>謂從善生可愛異熟</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">4</td><td>從不善業生可愛果是名非處</td><td>從不善生可愛異熟是非處等</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">4</td><td>緣起</td><td>緣起別相</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">5</td><td>此是了知</td><td>由此能知</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">352</td><td style=\"text-align:center;\">5</td><td>相</td><td>執取相</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-55d81481-5ee7-4656-8685-aefa07522d67",
+   "value": "2021-08-27",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-a7204d02-466c-450f-84e5-fa9ba2a7d4fc",
+   "value": "2021-08-21",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/45",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "d50ce8b8-4f62-4417-b173-5d118e25b6f0",
+   "type": "revisionDesc",
+   "when": "2021-08-21T03:50:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "c35c27fa-87f9-438d-aee7-e00c299b6429",
+   "type": "revisionDesc",
+   "when": "2023-10-06T02:40:42Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n新增時間碼：04:57、05:57、06:28。\n修正時間碼：00:57 改 00:58、03:09 改 03:11。\n修正影片：影片版本更新。"
+  }
+ ]
+}

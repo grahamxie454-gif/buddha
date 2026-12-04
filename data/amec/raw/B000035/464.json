@@ -1,0 +1,150 @@
+{
+ "id": "volume-0a1962fd-2937-4c4f-919a-363151271c92",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.6",
+ "timestamp": "2026-03-04T16:51:03Z",
+ "volume": 464,
+ "work": "B000035",
+ "title": "0464　妙音笑大師科判（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-134f1bc3-927e-4922-b327-c04d21bb17cb",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L11 ~ P11-L12 由是因緣……無違殊勝。"
+  },
+  {
+   "id": "volume-front-e9069c51-436b-4d93-b278-1fb15f025ed4",
+   "type": "front",
+   "title": "音檔",
+   "value": "7B 03:48 ~ 7B 05:45"
+  },
+  {
+   "id": "volume-front-a8580f60-1a87-44ad-8651-8e2b382b82f1",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P215-L1 ~ P215-LL3　( 2016 南普陀版：P215-L2 ~ P215-LL2 )"
+  },
+  {
+   "id": "volume-front-5ceda27a-7457-49f7-9a3b-1f546e71eab8",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "由是因緣……想像得到。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6",
+   "type": "media",
+   "title": "廣海明月0464音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/464/85eee608-fa4e-4b3d-88b2-a6d3f0edfe82",
+   "keywords": [],
+   "duration": 569,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-8e3a8015-edbd-4400-8082-ee291a3626d3",
+  "duration_start": "2023-11-02",
+  "duration_end": "2023-11-08"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"464\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"464\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-fa10f9b3-c861-4bc8-b19b-a059144e2b63\" data-toc-ids=\"[&quot;toc-62eb5c89-7159-4dc4-b6fb-a6a1c2a14b0d&quot;,&quot;toc-3c8ed71a-428f-4d29-994b-7746b9285497&quot;]\"></span><p><span class=\"seek-to\" id=\"seek-to-c6974f9a-def6-47b9-b3f2-1fdb4a8b95b1\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！全廣已經快一年沒有續講了，最近一直收到很多消息、很多信，說希望能不能快點再一起學呀！最近我也忙著在給大家講《攝頌》。今天是2023年10月30日，真的是美好的一天，迎來了P島的第一場雪！早晨向外一看的時候，嚇了一跳！因為完全沒有風，樹都靜靜地站著，雪也靜靜地飄著，仔細看的話，真的想起來為什麼雪叫雪花，當得起「花」這個字。窗邊的大橡樹還是青枝綠葉的，草地也都是翠綠的，但上面就是蒙了一些薄薄的雪，真是很奇特的美，生命力與聖潔的和諧。那個時刻，我就祈願我們大家能夠廣造善業，在自己的相續中遍滿潔白的善，然後用這樣的潔白的善供養上師與佛菩薩。希望你們能夠收到我的祈求！<span class=\"seek-to\" id=\"seek-to-437b354a-e8d9-41e9-a298-a7304380ddd1\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"01:17\" data-time=\"77\" data-is-hide=\"false\"></span></p><p>好！那我們就接著一起學。在聽聞之前，先端正好自己的聽聞意樂：我為了一切如母有情，願當成佛，為成佛故，現見應須修學它的因；因一定要先知道；要知道就要先聽法，是故應當斷器三過，依六種想聽聞正法。如果你們忘了，就把這個斷器三過和六種想複習一下。<span class=\"seek-to\" id=\"seek-to-08601dd8-fe1a-4838-bdaf-8983a7e555c2\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"01:50\" data-time=\"110\" data-is-hide=\"false\"></span></p><p>還記不記得今天我們該學哪一頁了？《廣論》11頁倒數第3行，就是「由是因緣」那個部分。好！我們先一起聽師父的開示：<span class=\"seek-to\" id=\"seek-to-f2e1c690-3a4a-45e8-91f4-2322f3f3733f\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"02:03\" data-time=\"123\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">由是因緣，以此教授能攝經咒一切扼要，於一補特伽羅成佛道中而正引導。故此具足通達一切聖教無違殊勝。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">由於這樣的原因，所以我們曉得現在我們這個「教授」，換句話說本論──也就是本論所依的阿底峽尊者的所造的《道炬論》。那個是把所有的顯密、大小、性相各宗的宗要統統──宗要是大綱──統統含攝在裡頭，說明了這是什麼？這是任何一個人──補特伽羅就是有情──他那個成佛所有的方法，最正確的引導，所以這個教授能夠通達一切聖教，沒有一點點違背，沒有一點點違背。這一點對我們非常重要、非常重要！因為我們一向的習慣，那是宗派林立、各爭是非，大小、性相，顯密，向來說「性相角立」，好像兩隻角一樣各使各的，這個非常糟糕。當年玄奘大師到印度去求學的時候，他有一個老師曾經以性宗來排斥相宗，所以他後來寫了一本《會宗記》、《會宗記》。各宗各派，是！它的特質、它的特徵是有差別的，但是究竟的話倒是一體互相相輔相成的。這個非常精采的，內容我是沒看過，可是我們可以想像得到。</span><span class=\"seek-to\" id=\"seek-to-27fd3df1-9dfe-4e53-8d12-74eba067e215\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"04:02\" data-time=\"242\" data-is-hide=\"false\"></span></p></blockquote><p>好！這一段聽完了，我想提一個問題。第一個問題就是：「<span class=\"scripture-kai\">以此教授</span>」的教授是指什麼呢？是不是阿底峽尊者所造的《道炬論》，對吧？這個是把顯密、大小、性相各宗的宗要大綱攝在裡邊。攝在裡邊說是什麼？就是一個補特伽羅成佛道必須的最正確的引導和方法。有了這個正確的引導和方法，所以我們這個教授，也就是本論，才能夠通達一切聖教什麼啊？無違。在這一點，一會兒我們再詳細地講一下。<span class=\"seek-to\" id=\"seek-to-e981d239-d0bf-44df-a83b-9de4b8669d83\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"04:54\" data-time=\"294\" data-is-hide=\"false\"></span></p><p>師父討論到我們的現行說：我們一向的習慣，就是我們的思路現行。現行是什麼呢？就是「性相角立」等等都是矛盾的，各爭是非。就好像一個人有兩隻腳，這個兩隻腳不往一起走，各走各的，師父說這非常糟糕！所以這個「通達一切聖教無違殊勝」，一定要透過本論這個教授在我們的相續中建立起來，成為定解。<span class=\"seek-to\" id=\"seek-to-be50a01b-f15b-4e0c-9552-8ced8287ca0d\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"05:23\" data-time=\"323\" data-is-hide=\"false\"></span></p><p>那麼接著，「<span class=\"scripture-kai\">由是因緣</span>」的「因緣」是指什麼呢？在《四家合註》裡邊，妙音笑大師把「通達一切聖教無違殊勝」分為八個科判：一、辨識聖教，第二、通達一切聖教無違之理，三、以教理顯示不如是許是相違──就是不如是承許就是相違，第四、成立聖教無違之因，第五、斷諍，第六、開示彼為應理，第七、通達一切聖教無違方便，第八、此論開示一切聖教無違，故具此種殊勝。我們可以一個一個地複習每個科判相對應的《廣論》原文的重點。複習一下，怕你們都忘了。<span class=\"seek-to\" id=\"seek-to-fa3b67ab-18d0-41e7-a4f3-c0153e48b8a2\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"06:15\" data-time=\"375\" data-is-hide=\"false\"></span></p><p>第一、辨識聖教。問大家：誰辨識聖教？是不是學的我們要辨識？那辨識的話，這個人得有一雙慧眼去辨識，他得有欲樂去辨識，所以要學會認識什麼是聖教。那什麼是聖教呢？在《般若燈論廣釋》中說：所謂聖教，是指無誤開示想要證得無死涅槃甘露勝位，或者想要獲得解脫，堪為修行佛法的所依身，或者人、或者天──條件這麼高，他有欲樂要涅槃或者解脫，而且他所依身要人、要天──而且他要完整了解苦諦、斷除集諦、現證滅諦、修行道諦的法。這個法誰講的？也就是佛陀所宣說的至言。以此為代表的佛陀所有的善說，就叫做什麼呀？那兩個字──「<span class=\"scripture-kai\">聖教</span>」。<span class=\"seek-to\" id=\"seek-to-e055fff2-9721-48b5-bb8a-f1d61d3c4fb2\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"07:17\" data-time=\"437\" data-is-hide=\"false\"></span></p><p>第二點，通達一切聖教無違之理。是指了知所有的教法都是一個補特伽羅成佛之道，而這些教法隨宜成為道的主體或道的支分。注意喔！是了知所有教法。<span class=\"seek-to\" id=\"seek-to-b685dc0e-5019-4da4-8b2c-a6cefccd6520\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"07:35\" data-time=\"455\" data-is-hide=\"false\"></span></p><p>第三、以教理顯示不如是承許的話就是相違的。它用教典和正理來說明，如果你不這樣承許的話，就會產生矛盾。關於這一點，在《四家合註白話校註集》裡面第164頁有說：「菩薩們所追求的目標」是什麼？「就是要成辦世間眾生的利樂，而且也要攝受三種種姓的所化機，為此必須學習這些所化機的修行之道。」你不學，你幫不了他！「像《釋菩提心論》中說的：『想要讓他如同自己確認那般而生起確定的認知，為此智者們應當恆常不斷地、無誤地理解而善妙地趣行。』《釋量論》也說到：『對於方便所產生的結果的因，如果闇昧不明，那就很難宣說了。』這是因為自己如果不能夠如實確切地理解的話，怎麼能為他人宣說開示呢？是不可能的！」因為你不知道，不了解。<span class=\"seek-to\" id=\"seek-to-e9c3c9af-c7c8-4ed5-bcaa-05e7b440a11a\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"08:47\" data-time=\"527\" data-is-hide=\"false\"></span></p><p>所以「了解三乘道，就是成辦菩薩所求心願的方便。關於這一點，不敗尊彌勒曾說過：『想要利益眾生的諸位大士，應當透過道種智，成辦世間的利益。』《般若經》中也說：『菩薩們應當生起一切道，應當了知一切道。』那一切道是什麼？『也就是聲聞道、獨覺道和佛陀道。也應當圓滿諸道，還要成辦諸道的作用。所以如果有人說：『因為是大乘行者，所以不應學習小乘的法藏。』那絕對是一個相違的因。」他不會成佛，利他也不會圓滿。<span class=\"seek-to\" id=\"seek-to-4a93d237-b55b-47c5-9d72-fd05194219c6\" data-media-id=\"volume-media-cf5f19a9-5402-490d-b978-a7e0b7b41cf6\" data-label=\"09:28\" data-time=\"568\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-321a4fed-30ad-49a9-8178-0ab9fc105750",
+   "value": "2023-11-02",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-5c68c827-b6ad-4bf4-b434-435e52005a2d",
+   "value": "2023-11-08",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/464",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "7af578e8-73c8-4ff9-a744-6753da263908",
+   "type": "revisionDesc",
+   "when": "2023-11-01T15:18:06Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "deaf746f-f23e-4d79-b033-7e90f7ea9580",
+   "type": "revisionDesc",
+   "when": "2023-11-01T16:26:12Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "更正標題。"
+  },
+  {
+   "id": "fb65b03c-ccf6-49d3-b274-13984cce7b40",
+   "type": "revisionDesc",
+   "when": "2023-11-01T19:07:20Z",
+   "version": "1.0.2",
+   "who": "xingyou",
+   "text": "更正標題"
+  },
+  {
+   "id": "e08541df-32dc-4d1d-9ae1-857e90d3e517",
+   "type": "revisionDesc",
+   "when": "2023-11-02T01:16:19Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正本文：【性相角立（力）】改【性相角立】。"
+  },
+  {
+   "id": "b97f6412-9fc7-4637-8c8e-bd26e74fdc5e",
+   "type": "revisionDesc",
+   "when": "2023-11-02T01:35:47Z",
+   "version": "1.0.4",
+   "who": "wayneljw",
+   "text": "修正音檔：音檔版本更新。"
+  },
+  {
+   "id": "b988befc-9ad5-4026-a67b-3d18f1db6071",
+   "type": "revisionDesc",
+   "when": "2023-11-02T22:54:33Z",
+   "version": "1.0.5",
+   "who": "wayneljw",
+   "text": "修正本文：【復習】改【複習】。"
+  },
+  {
+   "id": "13c4f604-59f6-46e4-b44f-3f172da27bb9",
+   "type": "revisionDesc",
+   "when": "2026-03-04T16:51:03Z",
+   "version": "1.0.6",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

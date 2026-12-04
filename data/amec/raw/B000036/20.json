@@ -1,0 +1,134 @@
+{
+ "id": "volume-d7b3f921-d468-4fee-b695-38f6c63151db",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2021-12-10T01:25:24Z",
+ "volume": 20,
+ "work": "B000036",
+ "title": "0020　由止力無動，由觀故如山",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-71d4c8ab-03bd-4af1-b85e-54a2f0dd61f4",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P23-L2 ~ P23-L8由此《大般涅槃經》亦云……應各分別。"
+  },
+  {
+   "id": "volume-front-3b9cddba-03f4-4219-83d8-b81c9658bd0d",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P341-L10 ~ P342-L2《大般涅槃經》云……應知差別。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0020影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/zZJdrYd_4U4",
+   "keywords": [],
+   "duration": 836,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-beb85694-984e-4eea-900e-0be332e155cc",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0020音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/20/767fdc6c-281f-4673-b6e8-ad9f58eb9b61",
+   "keywords": [],
+   "duration": 835,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0020影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/20/f0a50a49-8a11-43b3-9c22-af8a13d02e2b",
+   "keywords": [],
+   "duration": 835,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-4f21370b-1e2e-4c6d-9c2d-6b30f9a736e2",
+  "duration_end": "2021-03-05",
+  "duration_start": "2021-02-27"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"20\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"20\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-8aea2371-fd9a-4292-845a-d03822dc9186\" data-toc-ids=\"[&quot;toc-fffe6461-078b-4d70-806a-6e5ae5df304f&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-ce45ec4a-3220-4eb1-86f0-eef89f25e753\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-ef612122-58e5-4eaf-9bbd-a6ac07ff9988\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-00067860-d65c-473c-88f7-64fa6f703a80\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很開心又到了我們一起學習《廣論》的時間了！今天我們繼續學習《菩提道次第廣論》止觀章中的止，學習「止觀必須雙修的因相」。請大家把《廣論》翻開341頁倒數第4行。有找到嗎？請看原文。說：<span class=\"seek-to\" id=\"seek-to-09f74a14-36b0-404b-84b6-bc1170311352\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"00:47\" data-time=\"47\"></span><span class=\"seek-to\" id=\"seek-to-e7aa6e2a-7247-4d42-9a2a-0914d9f057eb\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"00:47\" data-time=\"47\"></span><span class=\"seek-to\" id=\"seek-to-eb2c90b5-c762-4a6b-adfe-1ca3915d1953\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"00:47\" data-time=\"47\"></span></p><h3 class=\"title3\">引據《大般涅槃經》說明聲聞定力強而慧力劣</h3><blockquote><p><span class=\"scripture-kai\">由此《大般涅槃經》亦云：『聲聞不見如來種性，以定力強故，慧力劣故。菩薩雖見而不明顯，慧力強故，定力劣故。唯有如來遍見一切，止觀等故。』</span><span class=\"seek-to\" id=\"seek-to-2af9ee38-23bf-427a-b4f9-6da429ea00ab\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"01:11\" data-time=\"71\"></span><span class=\"seek-to\" id=\"seek-to-9e6a8a68-f254-4abc-8d6a-83e8d608d42a\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"01:11\" data-time=\"71\"></span><span class=\"seek-to\" id=\"seek-to-2382dc1f-a2c7-4b98-af7d-595e0c34a283\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"01:11\" data-time=\"71\"></span></p></blockquote><p>關於這段《大般涅槃經》的經文，在《四家合註》中有這樣的解釋，說：在《大般涅槃經》中也說，聲聞沒有詳盡地看見如來種姓，這裡邊的「如來種姓」就是指真如實性。真如實性是什麼？空性。<span class=\"seek-to\" id=\"seek-to-08b7912c-9724-47cc-a124-e12e5bab1ef4\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"01:35\" data-time=\"95\"></span><span class=\"seek-to\" id=\"seek-to-12473aa5-b82c-41a5-a519-b0f1108e5080\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"01:35\" data-time=\"95\"></span><span class=\"seek-to\" id=\"seek-to-1f12fc99-b7e9-473c-a755-89ed25f9cd03\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"01:35\" data-time=\"95\"></span></p><p>為什麼聲聞沒有詳盡地看見如來種姓呢？因為「<span class=\"scripture-kai\">定力強故</span>」，偏重於定的緣故。那麼相對於什麼偏重於定呢？相對於智慧而言，聲聞從無邊不同的正理的角度觀擇實性的這個智慧微劣。巴梭尊者解釋這裡邊的「微劣」，是不存在的意思，也就是說聲聞的心中沒有「從無邊不同的正理的角度來觀擇實性的這樣的智慧」──那聲聞也會觀察抉擇空性，但是不會從無邊的不同的正理的角度去觀察。<span class=\"seek-to\" id=\"seek-to-adb987aa-8422-4590-9975-44d331a106b4\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"02:35\" data-time=\"155\"></span><span class=\"seek-to\" id=\"seek-to-e613e99b-29c4-4b79-a412-7bd2517a4fb3\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"02:35\" data-time=\"155\"></span><span class=\"seek-to\" id=\"seek-to-79709398-cbcb-441e-9729-440ae72829f6\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"02:35\" data-time=\"155\"></span></p><p>關於這一段，這個「微劣」的「劣」字，「微劣」的「劣」字好像看到表面上的意思是說：是不是也有，但是很少？但是一看《四家合註》裡巴梭尊者的解釋是這樣的。然後我又看一下宗大師所著的這個《入中論善顯密意疏》中，也有這樣一段，說：因此，大乘行者如同《中論》中所說，對於成立一個事物是無諦實的，也會用無邊不同的這樣一個能立的正理來成立，所以對於真實義而言，智慧是極為廣博的；小乘行者用簡略的、簡略的正理，以量成立真實義，他不會像大乘的行者那樣修持，所以對真實義而言，智慧並不廣博。因此，才會提到廣、略修持無我圓不圓滿。之所以會有這樣的差別，是因為聲聞、獨覺只是為了斷除煩惱而精進，那只要證得真實義簡略的意涵就可以了，就只要證得空性簡略的意涵就可以了，就夠了！對不對？那麼大乘行者是為了斷除所知障，所以就必須對真實義──就是對空性增廣智慧，而令智慧，注意！而令智慧極為廣博。<span class=\"seek-to\" id=\"seek-to-08ed780f-4b2b-4849-a5b9-ccd57810d999\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"04:20\" data-time=\"260\"></span><span class=\"seek-to\" id=\"seek-to-8c3bfdec-a04d-4717-89f0-8bd4629e9c96\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"04:20\" data-time=\"260\"></span><span class=\"seek-to\" id=\"seek-to-53602cdd-4197-4142-a78b-a97aee3d0d0c\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"04:20\" data-time=\"260\"></span></p><h3 class=\"title3\">菩薩慧力強而定力劣</h3><p>菩薩雖然詳盡地看見真如實性，卻不清晰。為什麼不清晰呢？因為菩薩有的時候他安住於等引中，有的時候安住於後得中。等引是什麼呀？就是入定的狀態。那麼他在入定的狀態中，對於所緣的內涵專注一心，內心完全不受其他任何一點干擾，即使有人在你耳邊敲鼓也不會動搖，其實這就是等引的狀態。<span class=\"seek-to\" id=\"seek-to-bd553d0b-638e-4048-b30e-f1a90d19753c\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"04:57\" data-time=\"297\"></span><span class=\"seek-to\" id=\"seek-to-d9ebc48c-edf9-4bd9-ac2c-9fea2cb9c667\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"04:57\" data-time=\"297\"></span><span class=\"seek-to\" id=\"seek-to-8156fcfd-b983-4b27-98cb-5e1f20109975\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"04:57\" data-time=\"297\"></span></p><p>菩薩有的時候入定，有的時候出定，無法同時安住等引與後得，就是無法在入定的時候出定、出定的時候入定，無法做到。他無法做到什麼？無法做到等引與後得沒有交替、沒有交替地恆常地看見實性──就是看見空性，所以他就無法清晰地看見。按照巴梭尊者的解釋的話，這裡邊的清晰看見，不只是現證，而是指「等引、後得沒有交替地、恆常地看見」，注意！等引與後得沒有交替地、沒有交替地、恆常地看見。<span class=\"seek-to\" id=\"seek-to-ee09140c-3077-487a-bcf0-7097d6a140b8\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"05:44\" data-time=\"344\"></span><span class=\"seek-to\" id=\"seek-to-35eedb30-adc6-40b7-b57b-9051de48d761\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"05:44\" data-time=\"344\"></span><span class=\"seek-to\" id=\"seek-to-a7545eae-c3bd-4deb-89ce-ef44eb811d02\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"05:44\" data-time=\"344\"></span></p><p>那麼「等引、後得沒有交替地、恆常地看見」，唯有佛陀才能做到等引、後得沒有交替地、恆常地看到空性、看到實性。所以菩薩、獨覺、聲聞都是等引、後得要交替出現，交替──有的時候入定、有的時候等引，有的時候出定。安住於等引的時候，就不是安住後得的時候；安住後得的時候，就不是安住於等引的時候，所以他不會同時安住在等引與後得中。<span class=\"seek-to\" id=\"seek-to-2c23e11a-421e-4a44-8045-2f9c900c92a6\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"06:26\" data-time=\"386\"></span><span class=\"seek-to\" id=\"seek-to-d2d91836-363a-4bb7-9e3a-89628e5e3ffb\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"06:26\" data-time=\"386\"></span><span class=\"seek-to\" id=\"seek-to-670cb8ef-47d8-431b-8317-4d8de4159f4d\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"06:26\" data-time=\"386\"></span></p><p>那麼，為什麼菩薩詳盡地看見實性而不清晰呢？因為「<span class=\"scripture-kai\">慧力強故，定力劣故</span>」，對吧？因為偏重於智慧，偏重於什麼樣的智慧呢？就是從無邊不同的正理的角度觀擇的智慧，這個他是與智慧相比，定比較微弱的緣故。所以在這裡巴梭尊者特別補充了一下，說：菩薩從無邊不同的正理的角度觀擇空性，這是過失嗎？這不是過失。但是一切等引最終都必須要出定，就是入定要出定，因此他等引、後得沒有成為同一個體性。菩薩入定之後還要再出定，然後入定再出定，所以無法像佛陀一樣達到等引和後得完全地成為同一體性這樣的一個不可思議的境界。<span class=\"seek-to\" id=\"seek-to-31b33438-f65e-4e3b-967d-d51142e086c5\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"07:37\" data-time=\"457\"></span><span class=\"seek-to\" id=\"seek-to-48705095-9996-49cf-8c22-bb005832a1de\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"07:37\" data-time=\"457\"></span><span class=\"seek-to\" id=\"seek-to-d491c1f4-ea90-4448-8a81-ec6eedc7b902\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"07:37\" data-time=\"457\"></span></p><h3 class=\"title3\">唯有佛陀止觀平等具足</h3><p>上面講了聲聞、菩薩看見如來種姓的境界。那麼接下來，佛陀的境界是怎樣的呢？「<span class=\"scripture-kai\">唯有如來遍見一切，止觀等故。</span>」如來觀見一切，因為等引和後得它成為了同一體性，而使止觀平等具足。成佛的時候，等引、後得是成為了同一體性，而且止觀是平等具足的，所以能夠遍見一切。<span class=\"seek-to\" id=\"seek-to-e8f42d29-670a-473d-b8ef-2983212f40dd\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-264a0c54-208a-4ab5-9b02-1e83e854dd07\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-94b30609-fa6d-4cf2-8070-bf4d1a6c6d6e\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"08:19\" data-time=\"499\"></span></p><h3 class=\"title3\">由止力無動，由觀故如山</h3><p>我們再往下看。有找到行嗎？說：<span class=\"seek-to\" id=\"seek-to-40cec4d2-23e9-4451-9a46-3616c7307bda\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-ebbe538b-ad20-4376-b3ad-ef3b754be7f7\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-4d73412c-570e-4f76-b77c-8da5e6276b33\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"08:30\" data-time=\"510\"></span></p><blockquote><p><span class=\"scripture-kai\">由止力故如無風燭，諸分別風不能動心；由觀力故，永斷一切諸惡見網，不為他破。</span><span class=\"seek-to\" id=\"seek-to-20fb022e-e477-453b-b426-eab6a3ce2a5f\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"08:47\" data-time=\"527\"></span><span class=\"seek-to\" id=\"seek-to-99a61bf1-632b-4b04-a709-fe9539d7fb55\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"08:47\" data-time=\"527\"></span><span class=\"seek-to\" id=\"seek-to-ba5bb3d1-e2ec-4121-8334-55a6e57e8b20\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"08:47\" data-time=\"527\"></span></p></blockquote><p>那麼解釋一下。透過「寂止」的力量，就像安置於沒有風的地方的燭火一樣，內心不會受到分別的風所動搖。那麼勝觀能斷除一切惡見之網、惡見之網，斷除一切惡見之網，因而不會被他方破壞。「<span class=\"scripture-kai\">不為他破</span>」，就是指什麼？指心不會改變，不會受他人牽引、不會被分離。在妙音笑大師所造的《色無色廣論》中有提到：由於奢摩他令心不動搖，而容易出現明分。在此之上，以毗缽舍那抉擇的力量破壞惡見的耽著境，使三摩地更加地堅固，惡見也不能擾動我們，就像山一樣。<span class=\"seek-to\" id=\"seek-to-9daeeeec-9fd1-4b00-88ed-3d2776d1c840\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"09:48\" data-time=\"588\"></span><span class=\"seek-to\" id=\"seek-to-f52bdaa8-6861-48e8-82d3-fcde9d4db279\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"09:48\" data-time=\"588\"></span><span class=\"seek-to\" id=\"seek-to-d6411bb0-af75-44e7-a0a5-9ea44585edef\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"09:48\" data-time=\"588\"></span></p><p>那麼接下來，再往下看。說：<span class=\"seek-to\" id=\"seek-to-13ec4033-ba67-4105-b267-b5657e6dc0cf\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"09:52\" data-time=\"592\"></span><span class=\"seek-to\" id=\"seek-to-f73d793d-21fb-4937-b249-4c125d2d6fdc\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"09:52\" data-time=\"592\"></span><span class=\"seek-to\" id=\"seek-to-1da5d868-50ff-4822-b488-c49a79f920b2\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"09:52\" data-time=\"592\"></span></p><blockquote><p><span class=\"scripture-kai\">《月燈經》云：『由止力無動，由觀故如山。』」</span><span class=\"seek-to\" id=\"seek-to-3ce76ba9-6644-4ef0-b58c-5b0a07115bb5\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"09:58\" data-time=\"598\"></span><span class=\"seek-to\" id=\"seek-to-555883e1-b461-41f2-b465-c34c5e75e7a6\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"09:58\" data-time=\"598\"></span><span class=\"seek-to\" id=\"seek-to-b4e023c5-599d-4b53-b850-c466a8e9139b\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"09:58\" data-time=\"598\"></span></p></blockquote><p>巴梭尊者在《四家合註》裡有解釋《月燈經》的這段經文。《月燈經》說：「由於寂止的力量，令內心在所緣上毫無動搖；由於勝觀分別觀擇，所以在後得的時候，也能夠引發決定識，不會被顛倒的心引到其他的地方，所以像山一樣。」<span class=\"seek-to\" id=\"seek-to-ad1b2f7a-1fba-46a6-81b2-50b82582e496\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"10:25\" data-time=\"625\"></span><span class=\"seek-to\" id=\"seek-to-49db2eb2-45c0-4458-b025-0ff9c70f862e\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"10:25\" data-time=\"625\"></span><span class=\"seek-to\" id=\"seek-to-3f8122f4-26f7-4ddc-b842-6c77f5b3b66e\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"10:25\" data-time=\"625\"></span></p><p>「決定識」是什麼呢？就是定解一個法的心識，當我們定解一個法之後，對於這個法，就不會被顛倒的心引到其他的地方，就是它不受動搖了，它已經確定好了。比如說我們定解我們的善知識是具有功德的，一旦我們心中生起了這樣的定解，我們就不會被認為「善知識沒有功德」這樣顛倒的心引到其他的地方。如果說在菩提心的部分，修知母、念恩的時候，如果我們定解「無量如母有情對我們的恩德」的時候，我們就不會被「沒有恩德」這個牽引，因為已經得定解了。<span class=\"seek-to\" id=\"seek-to-8b773f0a-0977-4d07-ac1f-08c1c044a9ff\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"11:14\" data-time=\"674\"></span><span class=\"seek-to\" id=\"seek-to-1726af0a-856b-4f74-90bc-a908c25291fb\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"11:14\" data-time=\"674\"></span><span class=\"seek-to\" id=\"seek-to-bb4b6e58-e930-44b9-bee3-ea1a3fb16d33\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"11:14\" data-time=\"674\"></span></p><h3 class=\"title3\">區分止觀各別的功效</h3><p>我們再往下看，看宗大師在解釋經典。有找到行吧？<span class=\"seek-to\" id=\"seek-to-e2269236-95a4-49d3-8cb7-771abf5f3e6c\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"11:20\" data-time=\"680\"></span><span class=\"seek-to\" id=\"seek-to-0fc45530-3b1d-4bcb-b126-0558c0c271c6\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"11:20\" data-time=\"680\"></span><span class=\"seek-to\" id=\"seek-to-a6eab05a-be01-4b33-881d-43dc79a60676\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"11:20\" data-time=\"680\"></span></p><blockquote><p><span class=\"scripture-kai\">心無散亂，自然安住所緣，是修止迹；由證無我之真實性，斷我見等一切惡見，敵不能動，猶如山嶽，是修觀迹。故於此二應各分別。</span><span class=\"seek-to\" id=\"seek-to-be3a0bbe-c742-4886-a45e-bc982e2609f4\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"11:43\" data-time=\"703\"></span><span class=\"seek-to\" id=\"seek-to-75b87e9b-a1a2-404f-b6f1-54ea585f1ef7\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"11:43\" data-time=\"703\"></span><span class=\"seek-to\" id=\"seek-to-e4bb8419-07f5-4677-820f-9d2fa9e85c16\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"11:43\" data-time=\"703\"></span></p></blockquote><p>因此，內心能沒有絲毫散亂而安住在所想要緣的這個所緣上，能夠自然而然地安住，這就是寂止的功效啊！這裡的「<span class=\"scripture-kai\">迹</span>」，注意喔！這個足迹的「迹」，這裡的「迹」就是功效、效用的意思。證達無我真實性而斷除我見等眾多的惡見，就算敵方的諍論者也無法動搖，像山嶽一般，這是什麼的功效？這是勝觀的功效。所以這些應當別別地區分，要區分止的功效還有觀的功效。<span class=\"seek-to\" id=\"seek-to-a7f1e4c5-c8ce-4c28-b277-b2021f0201c0\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"12:35\" data-time=\"755\"></span><span class=\"seek-to\" id=\"seek-to-baa49868-9eaa-4424-87ce-66c1fc3f1fef\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"12:35\" data-time=\"755\"></span><span class=\"seek-to\" id=\"seek-to-95652ee9-2b19-4d51-abcf-6de021de10f2\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"12:35\" data-time=\"755\"></span></p><p>也有善知識解釋說：這個「<span class=\"scripture-kai\">觀迹</span>」，止迹、觀迹，是說透過修學毗缽舍那獲得了成績，就是成就。如同經由足迹，我們可以知道某一個人走過一般，看著他的腳印：欸，這個人從這裡邊走過！像這邊前幾天下大雪了，我們就會在雪地上看到有一個出家人走過去會有清晰的一個足迹。所以經由足迹我們可以知道：啊！他走過了。那麼透過修學毗缽舍那所感得的善果，就像毗缽舍那走過留下的足迹一般，所以叫作「觀迹」。<span class=\"seek-to\" id=\"seek-to-035fdc26-acc3-426e-bca1-ba4f57a5b404\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"13:23\" data-time=\"803\"></span><span class=\"seek-to\" id=\"seek-to-645b6f4e-ec1c-41c9-a861-c9ffde3e977e\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"13:23\" data-time=\"803\"></span><span class=\"seek-to\" id=\"seek-to-78fab149-0ebd-4e6e-b9a7-95419c6c17fd\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"13:23\" data-time=\"803\"></span></p><p>有聽清楚嗎？今天就講到這裡了，會不會有點多？希望大家安忍地、努力地學下去！謝謝！<span class=\"seek-to\" id=\"seek-to-f6d4d972-1b04-4142-a070-39afe73183cc\" data-media-id=\"volume-media-d787b3c5-c135-4e2c-8546-475a2b324c37\" data-label=\"13:44\" data-time=\"824\"></span><span class=\"seek-to\" id=\"seek-to-4191c28d-0f88-4972-a22c-2f7440cfacf7\" data-media-id=\"volume-media-e0531007-a1a4-4ce1-aabf-18c3d55fab67\" data-label=\"13:44\" data-time=\"824\"></span><span class=\"seek-to\" id=\"seek-to-358407eb-7768-4ae4-9b87-734c94a648b1\" data-media-id=\"volume-media-beb85694-984e-4eea-900e-0be332e155cc\" data-label=\"13:44\" data-time=\"824\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">341</td><td style=\"text-align:center;\">10</td><td>《大般涅槃經》云</td><td>由此《大般涅槃經》亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">341</td><td style=\"text-align:center;\">12</td><td>不動心故</td><td>不能動心</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">341</td><td style=\"text-align:center;\">13</td><td>安住所緣</td><td>自然安住所緣</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">342</td><td style=\"text-align:center;\">1</td><td>證無我義</td><td>由證無我之真實性</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">342</td><td style=\"text-align:center;\">1</td><td>山王</td><td>山嶽</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">342</td><td style=\"text-align:center;\">1</td><td>應知差別</td><td>應各分別</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-4c8e29e4-4758-419c-a9ce-f329bdd5468d",
+   "value": "2021-03-05",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-92e6c680-245a-4483-afeb-c32a5c93190c",
+   "value": "2021-02-27",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/20",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "f9bc8a06-a777-458c-bcbd-d7d23aabe98a",
+   "type": "revisionDesc",
+   "when": "2021-06-01T21:15:24Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "b9760b31-5e65-4845-9b9e-b131e47b1a84",
+   "type": "revisionDesc",
+   "when": "2021-06-21T02:43:35Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "e60b5462-94a2-48af-b791-10c4ee0f16c5",
+   "type": "revisionDesc",
+   "when": "2021-06-29T10:34:59Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "6debd1e6-f3c7-47ce-a70d-0d3c66088c57",
+   "type": "revisionDesc",
+   "when": "2021-12-10T01:25:24Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正標題：【區分止觀個別的功效】改【區分止觀各別的功效】。\n修正本文：【毘缽舍那】改【毗缽舍那】、【毘鉢舍那】改【毗缽舍那】。\n修正時間碼：08:31 改 08:30。\n修正影片：影片檔版本更新。\n修正音檔：音檔版本更新。\n修正格式。"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "volume-134a9e12-daf8-44ff-8828-de0642dca8bf",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2025-05-19T15:13:25Z",
+ "volume": 126,
+ "work": "B000036",
+ "title": "0126　成就寂止的標準（七）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-4361c1e2-c816-4fa4-a63d-3b60c706ab67",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P106-L5 ~ P106-LL1如《聲聞地》……身輕安』故。」"
+  },
+  {
+   "id": "volume-front-58f80c24-e02a-4804-9cf5-9e2711200bef",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P384-L1 ~ P384-L4如聲聞地……身輕安故。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0126影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/zAV_yDkjW68",
+   "keywords": [],
+   "duration": 758,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0126音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/126/1e9adc15-eb2c-4d7c-9f30-159e51a8d809.",
+   "keywords": [],
+   "duration": 757,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0126影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/126/abac28a8-6326-4b89-a651-d0afe7c8d391",
+   "keywords": [],
+   "duration": 757,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-b2f089df-a3c2-44f8-9787-0658a4178bfa",
+  "duration_start": "2023-04-08",
+  "duration_end": "2023-04-14"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"126\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"126\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-c5ba092d-79a6-4ff1-82e7-082da0519d90\" data-toc-ids=\"[&quot;toc-2bd358ae-9744-4534-8491-f60c53f18aa6&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-0813a2b0-39b8-4172-9a19-bad396552fcd\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-6a8a46ea-0156-4728-8d16-9705ad6afc99\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b1c94da4-ccfd-492f-ada5-e226dacf5dea\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很開心又到了我們一起學習《廣論》的時間了。我每次都說很開心，這不是一個一定要重複的套話，而是說要真的生起很開心的心。因為現在是線上的課程，沒有比如說你從家裡或者從你的住處趕往說法的法堂這樣一個過程。如果從住處開始出發，然後一路上──像我在五台山開始聽法的時候，從住處開始有一個很長的下坡路，再走一段上坡路才能到寺院，到了寺院的山門，然後再到法堂還有一段長的路。這麼長的路，全部都可以思惟聞法勝利，做一個相當長時間的前行，等到你自己坐在法堂裡開始準備聽講的時候，其實心已經很專注、很靜了。<span class=\"seek-to\" id=\"seek-to-36bb33d9-e99f-4d98-a823-3ead2944c7bf\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"01:18\" data-time=\"78\"></span><span class=\"seek-to\" id=\"seek-to-7ea3c2e6-1952-4b6c-9ded-35102ca26708\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"01:18\" data-time=\"78\"></span><span class=\"seek-to\" id=\"seek-to-ffe7dcbc-b718-423b-9397-d670bb567d08\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"01:18\" data-time=\"78\"></span></p><p>但是如果比如說電腦一打開，你可能沒有做前行、前行不夠，甚至發心都很敷衍的話，這個久了之後會養成一個不好的習慣。所以我還是期待大家，即使是非常方便地能夠聽到，但還是做一下聽聞的前行。我們聽聞的前行要隨著聞法慢慢地進步，甚至快快地進步，因為這樣你聽一座法，它能斷除的煩惱、產生的勝利就是空前的，就像〈聞法勝利〉所說的。<span class=\"seek-to\" id=\"seek-to-18c56652-2a51-4233-bd37-02d9badd6ed2\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"01:56\" data-time=\"116\"></span><span class=\"seek-to\" id=\"seek-to-e0fabd19-9266-4498-9195-768f42f1ce44\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"01:56\" data-time=\"116\"></span><span class=\"seek-to\" id=\"seek-to-99e237c8-7bd2-46c5-99c9-b11018952363\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"01:56\" data-time=\"116\"></span></p><p>好！請大家翻開《廣論》，我們要開始囉！翻開《廣論》384頁第1行，校訂本是在106頁第5行，我們一起來看原文。哪本書？「<span class=\"scripture-kai\">如《聲聞地》云</span>」，對！<span class=\"seek-to\" id=\"seek-to-89f56de0-9d69-4eff-af48-021319acd6f5\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"02:25\" data-time=\"145\"></span><span class=\"seek-to\" id=\"seek-to-d590886b-01d3-4623-bc3a-f72bae935ac7\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"02:25\" data-time=\"145\"></span><span class=\"seek-to\" id=\"seek-to-bab34ab7-570f-4586-ac5b-cc18ea0a734c\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"02:25\" data-time=\"145\"></span></p><blockquote><p><span class=\"scripture-kai\">如《聲聞地》云：「由此生故，有能隨順起身輕安，諸風大種來入身中。由此大種於身轉時，能障樂斷、諸煩惱品身粗重性皆得遣除；能對治彼身輕安性，遍滿身中，狀如滿溢。」</span><span class=\"seek-to\" id=\"seek-to-3e6fbd54-d60d-45ec-8e69-2c1c58b8c787\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"02:55\" data-time=\"175\"></span><span class=\"seek-to\" id=\"seek-to-c4ac3eb2-9ace-48e8-8e15-aa1027c3f342\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"02:55\" data-time=\"175\"></span><span class=\"seek-to\" id=\"seek-to-e61fee8a-242d-4f05-8fc8-acebfa0a548b\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"02:55\" data-time=\"175\"></span></p></blockquote><p>因為《聲聞地》中說：「由於其生起，因此與生起身輕安相符順的大種風息就會在體內運行。」就是風在體內運行。當這種風息運行的時候產生一種狀況，就會遠離了一種東西，這種東西是什麼呢？就是阻礙樂於斷除、屬於染汙方面的身粗重。並且它的對治品身輕安，注意！它的身輕安會充實全身，感到彷彿充盈全身一般。<span class=\"seek-to\" id=\"seek-to-770115c1-8730-480b-9c40-e3a73e7f9679\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"03:33\" data-time=\"213\"></span><span class=\"seek-to\" id=\"seek-to-fd4019d2-488e-4dde-980b-db80f013b7c4\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"03:33\" data-time=\"213\"></span><span class=\"seek-to\" id=\"seek-to-b8a2b6e7-88e1-4603-a533-de91f5b42b93\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"03:33\" data-time=\"213\"></span></p><p>「由心輕安引發的身輕安」，生起心輕安後，心會怎麼樣啊？心會變得非常地柔和、易於掌控。易於掌控的意思，大家知道，比如說有的人不想生瞋恨他就控制不了，所以就不是易於掌握，是非常難以掌控的心。但是生起心輕安之後，心就變得非常地柔和、易於掌控，同時會帶動什麼？藉此能使身體中的氣也變得格外地柔順。聽到氣用柔順來形容嗎？像一個絲綢一般非常地柔順，而這個柔順的氣正是引發身輕安的主因。當這股氣遍布全身的時候──就是風息──便能夠排除身體原本不堪修善的這個粗重性，產生了身輕安。這個時候行者也能清楚感受到這股氣均勻地、流暢地流向身體的每個部位，頓時感到：哇！身體前所未有的輕盈和自在。<span class=\"seek-to\" id=\"seek-to-38b819be-37aa-4a70-8e41-d38bf87a229f\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"04:58\" data-time=\"298\"></span><span class=\"seek-to\" id=\"seek-to-bb022846-81ad-4987-9ac7-915fb9e7bc17\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"04:58\" data-time=\"298\"></span><span class=\"seek-to\" id=\"seek-to-ac927540-b23f-4cec-bba0-b68590d81a54\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"04:58\" data-time=\"298\"></span></p><p>在經典中也時常提到「風心同轉」的概念，也就是心的運轉必須借助風──或者稱這個風叫氣也可以，借助這個風或氣的力量。如果舉個譬喻的話，就像一個騎士和他所騎乘的馬，這兩者的關係是非常密切的。馬比喻什麼？就是比喻風息或者氣，那騎士就比喻心、比喻我們的心。<span class=\"seek-to\" id=\"seek-to-773452ed-6b1a-4108-9f1c-8ed6444051d8\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"05:36\" data-time=\"336\"></span><span class=\"seek-to\" id=\"seek-to-6895dfed-2872-41ad-a9e8-d128d9077352\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"05:36\" data-time=\"336\"></span><span class=\"seek-to\" id=\"seek-to-e044ef99-e052-4b6d-9804-fd2985dcfac5\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"05:36\" data-time=\"336\"></span></p><p>當心情平靜、波瀾不興的時候，氣會怎樣？就那句話：欸！變得非常柔順；相反地，心情暴躁的時候、脾氣暴躁的時候，這個氣或者風息也會變得異常地粗暴。其實大家可以自己觀察一下自己，瞋心生起的時候、正在發脾氣的時候，自己的呼吸狀態、自己的心跳，會發現呼吸急促、大力，心跳加快，而且那時候你認真地體會頭還有胸悶等等諸多的不舒服，這就是瞋心影響了氣或者風息。那反過來，當我們感到壓力、恐怖，覺得自己快生氣了，刻意去調息的時候，注意！刻意去調息的時候，首先是注意到自己的呼吸，然後再去一點點地調息的時候，隨著呼吸慢慢地變深，情緒會變得平穩，有體會過吧！情緒會變得平穩。所以騎士和馬的關係真的會很親密，而且相互影響。<span class=\"seek-to\" id=\"seek-to-81ebecff-1abe-49dc-be1c-3d9a829d707d\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-5e71f5d6-8488-4586-905d-29c9ba10f9ec\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-d556ebdc-8acc-4d30-8368-935958414409\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"06:54\" data-time=\"414\"></span></p><p>我們也了解到一些科學工作者，他們透過實驗證明心念對身體會造成直接的影響，但是到底影響到什麼程度呢？精確地能夠分析出心與氣之間的關聯性還是很困難的。有些人甚至還不了解心情的起伏會影響身體氣的流動，氣又會導致身體的各種症狀──就生病。然後不了解的狀態下，就會把這個生病的根源完全歸咎於器官，或者神經系統、血管的組織上。我們去檢查的時候，透過儀器無法檢查出那個問題，然後可能就會說沒什麼問題，但是這個病人還是很不舒服。這個狀態就是體內的東西可能無法用儀器全部檢測出來，他還是有病因，這個病因當中，可能就包括情緒的不穩定性與這個氣流動的這個問題。<span class=\"seek-to\" id=\"seek-to-e67d0a24-3e22-4f71-b039-4fdc00afd8a4\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-ce3366f6-5b09-482e-84e6-4685d02e75ec\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-d1e3a4ae-cfce-4d9b-909e-6335505028e8\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"08:19\" data-time=\"499\"></span></p><p>我們連續兩年，全球都在疫情的狀態下艱難地走過去，這個時候如果能懷著慈悲的心，或者一個勇於面對它的很積極的心態，大家想想，那這種心會不會影響我們體內的氣？然後影響我們體內的氣，我們就不會產生由於負面作意，帶動了很暴躁的氣所產生那種症狀。所以心還是那個騎士，它還是可以拉著它的那個坐騎。從這樣的一個角度觀察的話，有人說積極的心態就是一種免疫力，因為它可以讓我們的身體也出現積極發展的這樣一個狀態。<span class=\"seek-to\" id=\"seek-to-9ed78af5-adee-4567-8ddf-b60eee2ebffe\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"09:13\" data-time=\"553\"></span><span class=\"seek-to\" id=\"seek-to-4df2fbea-84ee-4bd0-b54e-d1b8f6fa9f53\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"09:13\" data-time=\"553\"></span><span class=\"seek-to\" id=\"seek-to-19bfecdc-659c-4897-9201-49c6e927d25c\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"09:13\" data-time=\"553\"></span></p><p>好！我們接著往下看，看原文：<span class=\"seek-to\" id=\"seek-to-9c844dd3-b85f-47a9-9e92-221a29099885\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-10755058-4dd2-40a6-8dec-f9dce8383162\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-d9ab3836-9d0f-4a5d-a49f-07093cf5379c\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"09:22\" data-time=\"562\"></span></p><blockquote><p><span class=\"scripture-kai\">此身輕安，謂極悅意內身觸塵，非心所法。如安慧論師云：「歡喜攝持身內妙觸，應當了知是身輕安。契經中說：『意歡喜時身輕安』故。」</span><span class=\"seek-to\" id=\"seek-to-eca628c3-6fee-4876-8712-802df565d368\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"09:47\" data-time=\"587\"></span><span class=\"seek-to\" id=\"seek-to-aac87042-c289-4da3-a38e-39bad7fa99cd\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"09:47\" data-time=\"587\"></span><span class=\"seek-to\" id=\"seek-to-b0b1778c-81c8-4920-9fa1-df64a417d6cd\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"09:47\" data-time=\"587\"></span></p></blockquote><p>誰說了？安慧論師，是吧？說其中身輕安是身體內在的一種非常悅意的觸，而不是心所。為什麼？因為安慧論師也曾經說過：「應當了知如果是被歡喜攝持的殊妙身觸，就是身輕安。因為經典中提到：『如果內心歡喜，身體就會輕安。』」有沒有發現，內心的歡喜會帶動身體？所以要常常修歡喜心。歡喜心沒有怎麼辦？要把它修出來。怎麼修呢？想各種辦法。<span class=\"seek-to\" id=\"seek-to-7ec5803c-af3e-4ba6-bdaa-e77d5eb62948\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"10:33\" data-time=\"633\"></span><span class=\"seek-to\" id=\"seek-to-a633c6e0-4bdd-4db5-8f7b-2cebdc0aae67\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"10:33\" data-time=\"633\"></span><span class=\"seek-to\" id=\"seek-to-df56360c-0cc7-4730-bc16-437922746a3c\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"10:33\" data-time=\"633\"></span></p><p>「這個身輕安，就是極悅意的內身觸塵，非心所法」，這句話什麼意思？身輕安是身體的一種觸，它不是心法；心輕安才是心所法。<span class=\"seek-to\" id=\"seek-to-0b423963-02a7-4f2b-9936-970d55043cf0\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"10:51\" data-time=\"651\"></span><span class=\"seek-to\" id=\"seek-to-2e642032-a7f8-4842-b2e7-a47d67094a03\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"10:51\" data-time=\"651\"></span><span class=\"seek-to\" id=\"seek-to-4eff1df8-4968-4484-a75d-48fd9a97aa2c\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"10:51\" data-time=\"651\"></span></p><p>那我們要不要分析一下身、心輕安的法相？你們會不會想要學習了解一下呢？<span class=\"seek-to\" id=\"seek-to-e97b637b-ae6f-40e0-a170-afe2214bc83f\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"10:58\" data-time=\"658\"></span><span class=\"seek-to\" id=\"seek-to-4d726369-dc3d-44e2-a5d4-f7d0beb78c72\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"10:58\" data-time=\"658\"></span><span class=\"seek-to\" id=\"seek-to-bf79fa45-40cf-425d-9aab-bc5d7556df5f\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"10:58\" data-time=\"658\"></span></p><p>好！我提問題：身、心兩種輕安的差別是什麼？<span class=\"seek-to\" id=\"seek-to-01c0e7cf-759d-4282-b099-10e23cdb9662\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"11:07\" data-time=\"667\"></span><span class=\"seek-to\" id=\"seek-to-9e48dbeb-42ae-4748-b091-7365e7fab732\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"11:07\" data-time=\"667\"></span><span class=\"seek-to\" id=\"seek-to-4bd6b6ce-c5fa-4a63-af3d-a000b51b3b71\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"11:07\" data-time=\"667\"></span></p><p>身、心兩種輕安的差別在於：「心輕安」是心法，而且是心法中的心所法；「身輕安」則是什麼？色法。是屬於色、聲、香、味、觸中的什麼？觸。所以兩者的本質是相違的，就是一個是心法，一個是什麼法？一個是色法。<span class=\"seek-to\" id=\"seek-to-9fb391bc-517f-4243-88ae-28838e712320\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"11:35\" data-time=\"695\"></span><span class=\"seek-to\" id=\"seek-to-8e5322f7-8874-458b-b7a0-9ef9c47bfbd5\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"11:35\" data-time=\"695\"></span><span class=\"seek-to\" id=\"seek-to-667d14ab-2c60-45a6-b985-6bfdafccb37d\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"11:35\" data-time=\"695\"></span></p><p>那麼身輕安是色法中的內觸還是外觸呢？<span class=\"seek-to\" id=\"seek-to-12f98e7b-3df6-47a6-92fb-221554d79003\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"11:41\" data-time=\"701\"></span><span class=\"seek-to\" id=\"seek-to-9aef7141-9443-4591-8e4e-2b671ebd20cc\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"11:41\" data-time=\"701\"></span><span class=\"seek-to\" id=\"seek-to-477f8601-3838-4db8-b210-dd6256076194\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"11:41\" data-time=\"701\"></span></p><p>是內觸喔！<span class=\"seek-to\" id=\"seek-to-024048b5-b364-4d0d-b963-501a31ea8707\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"11:43\" data-time=\"703\"></span><span class=\"seek-to\" id=\"seek-to-ebdbab98-183e-4ac8-9063-7accd8e177b6\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"11:43\" data-time=\"703\"></span><span class=\"seek-to\" id=\"seek-to-b98114da-4fad-4bb1-ac10-e8dbafd155b9\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"11:43\" data-time=\"703\"></span></p><p>內觸，並非平常我們用手所去觸及的這個對境，就是它不是外觸，而是身體的內觸。身輕安屬於什麼？悅意境，它不是心所。安慧論師也說：「透過心輕安所引發的體內悅意的觸是身輕安。」<span class=\"seek-to\" id=\"seek-to-b0329e40-5297-487d-885d-518ef64cd4bb\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"12:09\" data-time=\"729\"></span><span class=\"seek-to\" id=\"seek-to-7386bc6e-655c-4759-976d-edc2306f5e77\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"12:09\" data-time=\"729\"></span><span class=\"seek-to\" id=\"seek-to-2962c9d0-f275-4059-a22f-8b8853703c14\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"12:09\" data-time=\"729\"></span></p><p>所以經典上說什麼？「若意歡喜，身則輕安。」我再說一遍：「若意歡喜，身則輕安。」把這句話送給大家。謝謝！<span class=\"seek-to\" id=\"seek-to-207dde86-17ee-406d-a7c3-d34f499eafff\" data-media-id=\"volume-media-f22a772d-1cea-4ca2-ad18-381f91830cfe\" data-label=\"12:27\" data-time=\"747\"></span><span class=\"seek-to\" id=\"seek-to-e1760818-c872-4bf5-8f1c-d4b4e755f538\" data-media-id=\"volume-media-f77b00e1-fd10-47bd-b872-5b7517574a08\" data-label=\"12:27\" data-time=\"747\"></span><span class=\"seek-to\" id=\"seek-to-0c0775fb-7112-42f7-a40c-a12f4b279d71\" data-media-id=\"volume-media-e7516ec7-d466-4dc4-b5cf-e78f31f6c3e5\" data-label=\"12:27\" data-time=\"747\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-8bf73a1f-92a1-4ab2-b484-400c834fc92b",
+   "value": "2023-04-08",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-06d2bb20-17c2-45e7-ac69-4b092d6d5a7a",
+   "value": "2023-04-14",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/126",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "2198596b-645d-44e6-8943-936398d09992",
+   "type": "revisionDesc",
+   "when": "2023-04-08T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "8834df88-6f0a-4f93-8fce-4c7102b11fd1",
+   "type": "revisionDesc",
+   "when": "2025-05-19T15:13:25Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【大家可以想像當心情平靜】改【當心情平靜】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

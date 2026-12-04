@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>廣論逐段對讀</title>
+<style>
+:root{
+  --kon:#0a0f2e;--ink:#11173a;--kin:#d9b66e;--kin-hi:#f4e0b0;--gin:#c9cfe3;--mist:#8d96ba;--shu:#e3573c;
+  --bg:#f6f4ee;--paper:#fffdf8;--fg:#1d2340;--soft:#5d658c;--rule:rgba(17,23,58,.14);--accent:#7c5e17;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU","Source Han Serif TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --ba:#8a3b12;--yu:#1f5f7a;--miao:#5b3a8c;--zha:#2f6b3a;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a0f2e;--paper:#11173a;--fg:#e4e7f2;--soft:#8d96ba;--rule:rgba(201,207,227,.16);--accent:#d9b66e;
+    --ba:#f0a27a;--yu:#8fd0ea;--miao:#c9aef0;--zha:#9fd8a8;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.7}
+header{background:var(--kon);color:var(--gin);padding:.8rem 1.2rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header h1{margin:0;font-family:var(--serif);font-weight:600;font-size:1.25rem;color:var(--kin-hi);letter-spacing:.08em}
+header .sub{color:var(--mist);font-size:.85rem}
+header a{color:var(--kin)}
+.layout{display:grid;grid-template-columns:minmax(16rem,22rem) 1fr;min-height:calc(100vh - 3.4rem)}
+nav{border-right:1px solid var(--rule);padding:.8rem .6rem 2rem;overflow:auto;max-height:calc(100vh - 3.4rem);position:sticky;top:0;font-size:.92rem}
+nav input{width:100%;padding:.4rem .6rem;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--fg);margin-bottom:.6rem}
+nav ul{list-style:none;margin:0;padding-left:.9rem}
+nav>ul{padding-left:0}
+nav li{margin:.1rem 0}
+nav .n{display:block;padding:.1rem .35rem;border-radius:4px;color:var(--fg);text-decoration:none}
+nav .n .id{color:var(--soft);font-size:.75em;margin-right:.35em;font-family:ui-monospace,monospace}
+nav .n .pg{color:var(--soft);font-size:.75em;margin-left:.3em}
+nav .n.seg{cursor:pointer}
+nav .n.seg:hover{background:var(--rule)}
+nav .n.cur{background:var(--accent);color:var(--paper)}
+nav .n.cur .id,nav .n.cur .pg{color:inherit}
+nav .n.grp{font-weight:600}
+nav .n.out{color:var(--soft);opacity:.7}
+nav .sec{font-family:var(--serif);color:var(--accent);font-size:1.05rem;margin:.8rem 0 .2rem;padding-left:.35rem;letter-spacing:.06em}
+nav .sec:first-child{margin-top:0}
+nav .note-dot::after{content:"●";color:var(--shu);font-size:.6em;margin-left:.3em;vertical-align:middle}
+main{padding:1.2rem clamp(1rem,4vw,3rem) 4rem;max-width:58rem}
+.crumbs{color:var(--soft);font-size:.85rem}
+.crumbs span+span::before{content:" › "}
+h2.seg-title{font-family:var(--serif);font-size:1.6rem;margin:.3rem 0 .2rem}
+.meta{color:var(--soft);font-size:.85rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.meta button{font:inherit;border:1px solid var(--rule);background:var(--paper);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer}
+details{background:var(--paper);border:1px solid var(--rule);border-radius:10px;margin:1rem 0;padding:.2rem 1rem}
+details>summary{cursor:pointer;font-weight:600;padding:.5rem 0;list-style:none;display:flex;align-items:baseline}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"＋";color:var(--soft);margin-left:auto}
+details[open]>summary::after{content:"－"}
+details .count{color:var(--soft);font-weight:400;font-size:.85rem;margin-left:.5rem}
+.text{font-family:var(--serif);font-size:1.08rem;line-height:2}
+.yuanwen .text{font-size:1.18rem}
+.text p{margin:.5rem 0}
+.text blockquote{margin:.6rem 0;padding-left:1rem;border-left:3px solid var(--kin)}
+.scripture-outline{color:var(--accent);font-weight:600}
+.super_,.sub_{font-size:.75em}
+.text .pg{color:var(--soft);font-family:var(--sans);font-size:.72em;margin:0 .2em}
+.supannotation-ba{color:var(--ba)} .supannotation-yu{color:var(--yu)} .supannotation-miao{color:var(--miao)}
+.legend{font-size:.8rem;color:var(--soft);margin:.2rem 0 .6rem}
+.legend b{font-weight:600;margin-right:.8rem}
+.lect{border-top:1px dashed var(--rule);padding-top:.6rem;margin-top:.6rem}
+.lect h4{margin:.2rem 0;font-size:.95rem}
+.lect .range{color:var(--soft);font-size:.82rem}
+.lect audio{width:100%;margin:.3rem 0}
+.empty{color:var(--soft);font-style:italic}
+textarea{width:100%;min-height:8rem;font:inherit;padding:.6rem;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg)}
+.hint{color:var(--soft);font-size:.8rem}
+.pager{display:flex;justify-content:space-between;margin-top:1.5rem}
+.pager a{color:var(--accent)}
+footer{font-size:.78rem;color:var(--soft);border-top:1px solid var(--rule);margin-top:2rem;padding-top:.8rem}
+footer a{color:var(--accent)}
+.toggle-nav{display:none}
+@media (max-width:760px){
+  .layout{grid-template-columns:1fr}
+  nav{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--rule);display:none}
+  nav.open{display:block}
+  .toggle-nav{display:inline-block;font:inherit;background:none;border:1px solid var(--kin);color:var(--kin);border-radius:6px;padding:.1rem .6rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>廣論逐段對讀</h1>
+  <span class="sub">道前基礎・止觀（奢摩他・毗缽舍那上）</span>
+  <button class="toggle-nav" type="button" onclick="document.querySelector('nav').classList.toggle('open')">科判目錄</button>
+</header>
+<div class="layout">
+  <nav aria-label="科判目錄">
+    <input id="q" type="search" placeholder="搜尋科判…" aria-label="搜尋科判">
+    <div id="tree">載入中…</div>
+  </nav>
+  <main id="main"><p class="empty">請從左側科判選一段。</p></main>
+</div>
+<script>
+const DATA = '../data/lamrim/';
+const NOTE_KEY = id => 'lamrim-note:' + id;
+let K, order = [], byId = {}, segs = [];
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function index(nodes, parents, sec) {
+  for (const n of nodes) {
+    n.parents = parents; n.sec = sec; byId[n.id] = n; order.push(n);
+    if (n.segment) segs.push(n);
+    if (n.children) index(n.children, parents.concat(n), sec);
+  }
+}
+
+function renderTree(filter) {
+  const f = (filter || '').trim();
+  const show = n => !f || n.title.includes(f) || (n.children || []).some(show);
+  const li = n => {
+    if (!show(n)) return '';
+    const note = localStorage.getItem(NOTE_KEY(n.id)) ? ' note-dot' : '';
+    const pg = n.startPage ? `<span class="pg">P.${n.startPage}</span>` : '';
+    const label = `<span class="id">${n.id}</span>${esc(n.title)}${n.outOfScope ? '<span class="pg">（月光藏尚未出版）</span>' : pg}`;
+    const head = n.segment
+      ? `<a class="n seg${note}" href="#/${n.id}" data-id="${n.id}">${label}</a>`
+      : `<span class="n ${n.outOfScope ? 'out' : 'grp'}">${label}</span>`;
+    return `<li>${head}${n.children ? '<ul>' + n.children.map(li).join('') + '</ul>' : ''}</li>`;
+  };
+  document.getElementById('tree').innerHTML = K.sections.map(sec => {
+    const items = sec.tree.map(li).join('');
+    return items ? `<div class="sec">${esc(sec.title)}</div><ul>${items}</ul>` : '';
+  }).join('');
+  markCurrent();
+}
+
+function markCurrent() {
+  const id = location.hash.replace(/^#\//, '');
+  document.querySelectorAll('nav .n.seg').forEach(a => a.classList.toggle('cur', a.dataset.id === id));
+}
+
+function sourceLine(src) {
+  if (!src) return '';
+  const parts = [src.title, src.work, src.volume != null ? '第' + src.volume + '卷' : '', src.version ? 'v' + src.version : '', src.timestamp ? src.timestamp.slice(0, 10) : ''];
+  return `<div class="hint">出處：${parts.filter(Boolean).map(esc).join('・')}${src.url ? `　<a href="${esc(src.url)}" target="_blank" rel="noopener">月光藏原頁</a>` : ''}</div>`;
+}
+
+function lectures(list, label) {
+  if (!list || !list.length) return `<details><summary>${label}<span class="count">（無）</span></summary><p class="empty">此系列沒有講到本段，或尚未對齊。</p></details>`;
+  const body = list.map(l => `<div class="lect">
+      <h4>${esc(l.title)}</h4>
+      ${l.range ? `<div class="range">${esc(l.range)}</div>` : ''}
+      ${l.audio ? `<audio controls preload="none" src="${esc(l.audio)}"></audio>` : ''}
+      <div class="text">${l.html}</div>
+      ${sourceLine(l.source)}
+    </div>`).join('');
+  return `<details><summary>${label}<span class="count">${list.length} 則</span></summary>${body}</details>`;
+}
+
+async function show(id) {
+  const n = byId[id];
+  const main = document.getElementById('main');
+  if (!n || !n.segment) { main.innerHTML = '<p class="empty">請從左側科判選一段。</p>'; return; }
+  markCurrent();
+  let d = null;
+  try { const r = await fetch(DATA + 'segments/' + id + '.json'); if (r.ok) d = await r.json(); } catch (e) {}
+  const i = segs.indexOf(n), prev = segs[i - 1], next = segs[i + 1];
+  const crumbs = [`<span>${esc(n.sec.title)}</span>`].concat(n.parents.map(p => `<span>${esc(p.title)}</span>`)).join('');
+  const jd = n.sec.key === 'zhiguan';
+  const sp = (d && d.startPage) || n.startPage, ep = d && d.endPage;
+  const yp = d && d.yuanwen && d.yuanwen.startPage;
+  const note = localStorage.getItem(NOTE_KEY(id)) || '';
+  main.innerHTML = `
+    <div class="crumbs">${crumbs}</div>
+    <h2 class="seg-title">${esc(n.title)}</h2>
+    <div class="meta"><span>科判 ${n.id}</span><span>福智版 P.${sp}${ep && ep !== sp ? '–' + ep : ''}</span>${yp ? `<span>校訂本 P.${yp}${d.yuanwen.endPage !== yp ? '–' + d.yuanwen.endPage : ''}</span>` : ''}
+      <button type="button" id="copy">複製本段連結</button></div>
+    <details class="yuanwen" open><summary>${jd ? '廣論原文（月光藏校訂本）' : '廣論原文'}</summary>
+      ${d && d.yuanwen ? `<div class="text">${d.yuanwen.html}</div>${sourceLine(d.yuanwen.source)}` : '<p class="empty">資料準備中。</p>'}
+    </details>
+    ${jd ? `<details><summary>法尊法師原譯（福智版廣論）</summary>
+      ${d && d.fazun ? `<div class="text">${d.fazun.html}</div>${sourceLine(d.fazun.source)}` : '<p class="empty">尚未對齊到本段。</p>'}
+    </details>` : ''}
+    <details><summary>四家合註</summary>
+      ${d && d.hezhu ? `<div class="legend"><b style="color:var(--ba)">巴梭法王</b><b style="color:var(--yu)">語王堅穩尊者</b><b style="color:var(--miao)">妙音笑大師</b>黑字為廣論原文</div><div class="text">${d.hezhu.html}</div>${sourceLine(d.hezhu.source)}` : `<p class="empty">${jd ? '月光藏目前只出版到奢摩他章的合註，毗缽舍那章尚未出版。' : '資料準備中。'}</p>`}
+    </details>
+    ${lectures(d && d.jiangji, '日常老和尚講記（手抄稿）')}
+    ${jd ? lectures(d && d.zhenru, '真如老師講記（廣論止觀初探）') : lectures(d && d.ghmy, '廣海明月')}
+    <details open><summary>我的筆記</summary>
+      <textarea id="note" placeholder="寫下本段的心得、疑問、研討重點…">${esc(note)}</textarea>
+      <div class="hint">筆記只存在這個瀏覽器，不會上傳。</div>
+    </details>
+    <div class="pager">${prev ? `<a href="#/${prev.id}">‹ ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#/${next.id}">${esc(next.title)} ›</a>` : ''}</div>
+    <footer>
+      本站為非營利自修與研討之用。原文（含奢摩他、毗缽舍那校訂本）、四家合註、講記、廣海明月、廣論止觀初探取自
+      <a href="https://amec.amrtf.org/" target="_blank" rel="noopener">大慈恩月光藏</a>，內容未經增刪，著作權屬大慈恩譯經基金會或其授權人，依其
+      <a href="https://amec.amrtf.org/copyright" target="_blank" rel="noopener">智慧財產權聲明</a>使用；各文本版本資訊見其出處行。
+      科判依《菩提道次第引導科判》（月光藏 B000158 v${esc(K.source.version)}）。
+    </footer>`;
+  document.getElementById('note').addEventListener('input', e => {
+    const v = e.target.value;
+    if (v.trim()) localStorage.setItem(NOTE_KEY(id), v); else localStorage.removeItem(NOTE_KEY(id));
+    const a = document.querySelector(`nav a[data-id="${id}"]`); if (a) a.classList.toggle('note-dot', !!v.trim());
+  });
+  document.getElementById('copy').addEventListener('click', async e => {
+    try { await navigator.clipboard.writeText(location.href); e.target.textContent = '已複製'; } catch (_) { e.target.textContent = location.href; }
+  });
+  window.scrollTo(0, 0);
+  document.querySelector('nav').classList.remove('open');
+}
+
+(async () => {
+  K = await (await fetch(DATA + 'kepan.json')).json();
+  for (const sec of K.sections) index(sec.tree, [], sec);
+  renderTree();
+  document.getElementById('q').addEventListener('input', e => renderTree(e.target.value));
+  const route = () => show(location.hash.replace(/^#\//, '') || segs[0].id);
+  addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>

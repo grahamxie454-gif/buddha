@@ -1,0 +1,110 @@
+{
+ "id": "volume-e41a9404-523b-45f8-bb66-f4d00d4267d8",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-10-02T13:22:10Z",
+ "volume": 568,
+ "work": "B000035",
+ "title": "0568　道次第自始至終都靠聽聞",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-22d3636a-7ce4-4d98-96b4-8f479d5c2dd1",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P15-LL5 ~ P15-LL5 聽聞集……由聞得涅槃。」"
+  },
+  {
+   "id": "volume-front-60a27647-1f89-4972-889a-87f430f9a72a",
+   "type": "front",
+   "title": "音檔",
+   "value": "9B 01:22 ~ 9B 04:20"
+  },
+  {
+   "id": "volume-front-14c5c499-d8ee-4cda-a51e-23660ec4c1bd",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第2冊 P19-LL1 ~ P21-L4　( 2016 南普陀版：P19-LL3 ~ P21-L3 )"
+  },
+  {
+   "id": "volume-front-a07a020a-78fa-40a3-a355-8b5929eedc39",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "下面分三個……靠聽聞！"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2",
+   "type": "media",
+   "title": "廣海明月0568音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/568/f9161760-057e-4eb0-bc0a-7e15c2b66c6f",
+   "keywords": [],
+   "duration": 501,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-2d6ff267-9a52-4b95-b0d9-28a1f0ad759e",
+  "duration_start": "2026-10-01",
+  "duration_end": "2026-10-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"568\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"568\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b7332fbe-0793-44b5-91ff-70f1b14297c9\" data-toc-ids=\"[&quot;toc-f38ec619-9353-4248-98f9-97e5b02c50d2&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-ed4e7274-1607-4ad4-95f5-c5f61a84978c\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！今天我們開始聽「<span class=\"scripture-fangsong\">下面分三個步驟</span>」，師父的講解。<span class=\"seek-to\" id=\"seek-to-6a4f4a0f-a269-4016-9df8-1026a3c2738e\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"00:06\" data-time=\"6\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">下面分三個步驟：「由聞遮諸惡，由聞斷無義，由聞得涅槃。」對普通一般事情，因為我們並不了解，所以我們忙得很起勁，忙了半天，結果呢都是戲論，生死輪迴當中輾轉不斷，這個沒有意義。所以佛法裡面告訴我們非常正確，你必定要了解這個關鍵所在，然後應取，取、棄之間，所以對我們有害的去掉，對我們有好的努力去做。因為你能夠這樣的話，懂得了以後，所以啊對於不應該做的事情不做──遮止了，該做的事情去做，然後你就增長了。這樣的話我們才能夠斷除惡業，斷除惡業實際上另外一方面的是善業增加。這一點呢特別指什麼？戒而言。尤其是我們平常啊一天到晚為惑業所綁住，那麼這個剛開始入手的地方，就是以這個為主，指戒──從惡業當中透脫出來，透脫出來。</span><span class=\"seek-to\" id=\"seek-to-2b6be2da-a5a7-4a23-b469-921df76f8ca9\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"01:27\" data-time=\"87\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">進一步，雖然透脫出來了以後，但是這個只是說初初的一步，進一步要把這個煩惱的現行降伏，煩惱的現行降伏，所以「由聞斷無義」。惡是偏向於惡那方面，雖然我們不造惡了，可是我們做的事情，對於真正地徹底解決這個問題，還不一定有特別的意義。很多情況之下，或者無記，或者戲論當中，所以進一步斷無義，這個特別是指「定」，所以使煩惱的現行降伏。降伏了，最後一步的話呢，把種子斷盡，所以「得涅槃」，這個次第。這個佛法真正重要的地方，關鍵在這裡！</span><span class=\"seek-to\" id=\"seek-to-bf42c04f-cb33-4a47-a59d-59b57b0ddfe2\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"02:21\" data-time=\"141\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所以諸位，大家這個概念非常清楚、非常清楚，非常明白。不要說：哎呀，我現在在修行啦！那你看看你修行了半天，你的煩惱在減少，還是煩惱在增長？假定說你煩惱在增長的話，你怎麼做都是錯的。不要說：「我這個對，他這個不對！」啊，你根本不曉得錯到那裡去了！不管你懂多少道理，不管你那個法器敲得多好，不管你那個腿盤得多實，乃至於得了定，這個還是沒有用！佛法的特質我們要把握得住，這一點一定要靠什麼？靠聽聞，靠聽聞！</span><span class=\"seek-to\" id=\"seek-to-1f44bcd7-f71c-4e85-a0de-4e3147e155fa\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"03:07\" data-time=\"187\" data-is-hide=\"false\"></span></p></blockquote><p>好！這一段我還是問大家問題。師父說：某一種忙得起勁，沒有意義，是指什麼沒有意義呢？師父說：「<span class=\"scripture-fangsong\">對普通一般事情，因為我們並不了解，所以我們忙得很起勁，忙了半天，結果呢都是戲論，生死輪迴當中輾轉不斷，這個沒有意義。</span>」非常非常忙碌、非常非常辛苦、非常非常用力，如果沒有正見的話，就在生死中空忙，還造一堆惡業，這確實是沒有意義！<span class=\"seek-to\" id=\"seek-to-f2099ddd-601f-4f18-9c9e-7e153ef9d893\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"03:59\" data-time=\"239\" data-is-hide=\"false\"></span></p><p>正因為這個，那你說這一段我們怎麼來修呢？<span class=\"seek-to\" id=\"seek-to-c8f64433-7613-44fa-bd7b-cabef7648d89\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"04:04\" data-time=\"244\" data-is-hide=\"false\"></span></p><p>就是忙之前是不是要念生死啊？一念生死，我們的志向就會立足於出離生死輪迴。出離生死輪迴，那敵人就是無明啊！就不會是別人給一點點臉色、說幾句不中聽的話，就放在心上一直要跟別人理論；我們要理論的對手就是無明！怎麼理論呢？就是要去理解什麼是隨順無明的、什麼是反向操作的──出離輪迴的。師父就說：應該取和棄──就是捨。所以懂了之後，我們遮止的東西就對了，我們增長的東西也是對的，然後能夠斷除惡業，斷除惡業實際上另外一方面善業還增長。這一點指什麼？就是戒，對吧？師父說：平常我們一天到晚為惑業所綁住，那麼入手的地方一定就是要戒，就要從惡業中透脫出來。<span class=\"seek-to\" id=\"seek-to-e38c556a-794e-47aa-83e7-7dc87dd60d14\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"05:14\" data-time=\"314\" data-is-hide=\"false\"></span></p><p>這個透脫的最主要的方式還是要透過聽聞，就是「<span class=\"scripture-kai\">由聞遮諸惡</span>」，對不對？「由聞遮諸惡」。<span class=\"seek-to\" id=\"seek-to-ea5b6d18-8cf9-4984-8d62-f62648f6d64e\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"05:24\" data-time=\"324\" data-is-hide=\"false\"></span></p><p>接下來一段：透脫出來之後，還要什麼？要真正地、徹底地解決這個問題，所以要「<span class=\"scripture-kai\">斷無義</span>」，然後還要再「<span class=\"scripture-kai\">得涅槃</span>」。這個「定」，師父說是指把煩惱的現行降伏；然後最後一步種子斷盡，叫「<span class=\"scripture-kai\">得涅槃</span>」，這是一個次第，揭示一個聞思修的次第。<span class=\"seek-to\" id=\"seek-to-cf7cfd25-7c7e-40f2-b8d7-e56d2e655a80\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"05:51\" data-time=\"351\" data-is-hide=\"false\"></span></p><p>那麼下一段就幾乎是告訴我們一個口訣的教授！師父說：「<span class=\"scripture-fangsong\">這個概念非常清楚、非常清楚，非常明白。</span>」明白什麼呀？我問你們明白什麼，你們會怎麼答呢？<span class=\"seek-to\" id=\"seek-to-920a0739-2271-472d-8d75-a220eefb5bd7\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"06:09\" data-time=\"369\" data-is-hide=\"false\"></span></p><p>說：我現在修行啦！那你看看修了半天，怎麼看你修行有沒有進步啊？煩惱有沒有在減少呀？是煩惱在增長嗎？還是在減少？假定說你煩惱在增長的話，那怎麼做都是錯的，怎麼用功都是錯的！然後師父說不要在用功上說：我這個對，他那個不對！根本不曉得錯到哪裡去了！因為不管懂多少道理，這裡邊列舉了敲法器的、盤腿的，乃至都得到定了，師父說：這還沒有用！為什麼呀？得定了為什麼還沒有用？得定了很神仙啊！因為要出離生死啊！對吧？不要輪轉生死！<span class=\"seek-to\" id=\"seek-to-7e58c7dc-d705-459d-a3a6-ffc27888e362\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"06:56\" data-time=\"416\" data-is-hide=\"false\"></span></p><p>所以「<span class=\"scripture-fangsong\">佛法的特質我們要把握得住</span>」，怎麼把握啊？就是你要想修行的話，要減少煩惱，甚至要究竟地斷滅煩惱的種子。<span class=\"seek-to\" id=\"seek-to-19f4841e-788b-436b-a18e-29c9af28c6a1\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"07:10\" data-time=\"430\" data-is-hide=\"false\"></span></p><p>後面最重要的一句話：「<span class=\"scripture-fangsong\">這一點一定要靠什麼？</span>」你們可以一起答！「<span class=\"scripture-fangsong\">靠聽聞，靠聽聞！</span>」我們可以像海潮音一樣一直唸：「靠聽聞，靠聽聞，靠聽聞……！」從一開始持戒、有持戒這個心思開始，要軌成出離之道、出離生死這個心開始，甚至要發起共下士的心，甚至要發起親近善知識的心，都要靠聽聞，靠聽聞！整個道次第從成佛的第一步到最後一步，是不是都要靠聽聞？<span class=\"seek-to\" id=\"seek-to-10119a18-ec1b-4a20-ab33-f9b257077294\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"07:45\" data-time=\"465\" data-is-hide=\"false\"></span></p><p>靠聽聞，靠誰呀？親近善知識，聽聞正法！<span class=\"seek-to\" id=\"seek-to-2db95d7c-1ede-4be2-8e1f-d1e2507aedd7\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"07:51\" data-time=\"471\" data-is-hide=\"false\"></span></p><p>有沒有發現，師父希望我們聽聞正法的一開始就要立足於什麼？知道這是生死輪迴，要覺悟，要從迷到悟。從迷到悟的過程是怎麼發生的？是從聽聞、聽聞！而且是「靠」，沒有聽聞是無法發生的！<span class=\"seek-to\" id=\"seek-to-dffa147e-25b7-40ff-8e5c-c859a9dd4a87\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"08:13\" data-time=\"493\" data-is-hide=\"false\"></span></p><p>這件事很重要、很重要！非常重要──聽聞佛法！<span class=\"seek-to\" id=\"seek-to-45a50a74-8bc3-4e40-ba7a-c48e4e41637f\" data-media-id=\"volume-media-10dc3f5d-c548-441d-8faa-8cab20a121f2\" data-label=\"08:22\" data-time=\"502\" data-is-hide=\"false\"></span></p><p>&nbsp;</p><p>&nbsp;</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-02859b7f-23b3-458d-9977-b4eadd2ecb51",
+   "value": "2026-10-01",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-dcd4d715-22f8-45c9-ae0d-c2f97ff46722",
+   "value": "2026-10-07",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/568",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "77c5b471-90aa-4454-a7d9-ddb32dcab1f1",
+   "type": "revisionDesc",
+   "when": "2026-09-30T16:00:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "52daf982-ca28-4c6c-a6fe-22b84caee1e0",
+   "type": "revisionDesc",
+   "when": "2026-10-02T13:22:10Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正音檔：音檔版本更新。"
+  }
+ ]
+}

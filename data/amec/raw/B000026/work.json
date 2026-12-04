@@ -1,0 +1,104 @@
+{
+ "id": "work-59c9ebf7-b4b6-4e8a-bf78-19db856e514f",
+ "type": "work",
+ "timestamp": "2023-11-01T04:36:51Z",
+ "work": "B000026",
+ "title": "菩提道次第廣論",
+ "fullTitle": "菩提道次第廣論",
+ "lang": "zh-hant",
+ "version": 91,
+ "description": "《菩提道次第廣論》，為藏傳佛教格魯派開派祖師宗喀巴大師所造。是一部將佛法三藏十二部的扼要攝集為一，依循深見、廣行二大車軌的宗規，編為學者修習成佛次第的鉅作。內容詳述了從凡夫到成佛之間，完整、無缺的修行次第，是一切學者行持的指南，被譽為藏傳佛教最重要的論典之一。近年來，因由日常老和尚等諸大善知識不遺餘力地弘揚，漢地學習此論者已蔚然成風。",
+ "translationCommittee": "民國二十三年（公元1934年）古歷冬月十五日譯於重慶縉雲山世界佛學苑漢藏教理院。又本文前六卷係在藏地隨學隨譯，次後五卷是在仰光及船上譯，其後十三卷在本院譯，二十四年（公元1935年）六月并校改一次。",
+ "originalList": [
+  "台北：福智之聲出版社，2010（漢文）"
+ ],
+ "referenceList": [],
+ "respStmt": [
+  {
+   "id": "work-author-2eddbb40-6afb-41ae-a517-fbc30924b354",
+   "resp": "造",
+   "name": "宗喀巴・善慧名稱",
+   "name_zh": "宗喀巴・善慧名稱",
+   "name_bo": "ཙོང་ཁ་པ་བློ་བཟང་གྲགས་པ།",
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1357,
+   "deathYear": 1419,
+   "title": "大師",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-edf07614-9db1-4e21-a008-35a5e5f71f25",
+   "resp": "譯",
+   "name": "法尊",
+   "name_zh": "法尊",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1902,
+   "deathYear": 1980,
+   "title": "法師",
+   "type": "Translator"
+  }
+ ],
+ "volume": 25,
+ "volumeList": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "volumeStart": 1,
+ "secret": 0,
+ "permission": "PUBLIC",
+ "catalogs": [
+  "修心道次/道次第"
+ ],
+ "catalogs2": [
+  "道次第修心",
+  "祖師文集"
+ ],
+ "coverList": [],
+ "meta_data": [],
+ "_style_sheet": [
+  {
+   "id": "work-theme-0b1ff74a-6e7c-4608-8008-cd30d151f762",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000026/css/main.css"
+  },
+  {
+   "id": "work-theme-ed393473-bfbf-44e4-9d0b-4222a56f6dfb",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000026/css/dark.css"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "volume-ba00d487-5d9c-4412-9cbb-d38951eb434d",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2021-12-10T01:46:28Z",
+ "volume": 25,
+ "work": "B000036",
+ "title": "0025　總攝須雙修之因相",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-4e6a46fe-560d-455d-b205-baca42cd2d7b",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P27-L5 ~ P27-L8《寶積經》亦云……能生大乘。』」"
+  },
+  {
+   "id": "volume-front-063b8e42-bc39-44d1-99be-7cc1f4132e4b",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P343-L12 ~ P344-L1《寶積經》云……能生大乘。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0025影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/_aGu5Zy9yHk",
+   "keywords": [],
+   "duration": 930,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0025音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/25/0cd388c7-d735-4df4-b326-9e31b6ec6998",
+   "keywords": [],
+   "duration": 929,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0025影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/25/0966db11-0995-4fd6-971d-0f78df20ec9d",
+   "keywords": [],
+   "duration": 929,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-66d44c62-e905-4944-937a-ecb6ad3899c0",
+  "duration_start": "2021-04-03",
+  "duration_end": "2021-04-09"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"25\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"25\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-43e8a654-1c5a-4a66-b811-6f961684d021\" data-toc-ids=\"[&quot;toc-65f27ba5-6e4f-49a1-9e53-3fd789e94ad1&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-ce62d118-1065-4424-b769-41b74cd6d7ee\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-6b3f08c2-6b0c-4059-a888-0946e67e3be9\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-f7e3e763-4799-4293-be7c-08db4dac8465\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了，請大家把書翻到《廣論》343頁倒數第2行。請看，有找到行吧？《寶積經》。我要等你們一下嗎？你們有找到吧？<span class=\"seek-to\" id=\"seek-to-25b5a9a0-9c63-49b8-9d61-6d9ca2e3210a\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"00:41\" data-time=\"41\"></span><span class=\"seek-to\" id=\"seek-to-5e1e3c08-60d6-4162-a640-45aaaf273411\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"00:41\" data-time=\"41\"></span><span class=\"seek-to\" id=\"seek-to-b3b6ce10-ed34-4098-a7e3-7d50bd0463bc\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"00:41\" data-time=\"41\"></span></p><h3 class=\"title3\">引據《寶積經》說明透過清淨智慧而使戒律圓滿</h3><blockquote><p><span class=\"scripture-kai\">《寶積經》亦云：『住戒能得定，得定能修慧，由慧得淨智，智淨戒圓滿。』</span><span class=\"seek-to\" id=\"seek-to-003e85f5-4d6b-4da9-9063-c56763846f27\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"00:52\" data-time=\"52\"></span><span class=\"seek-to\" id=\"seek-to-d65f05a6-46bf-40c9-8834-c9028ca5f051\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"00:52\" data-time=\"52\"></span><span class=\"seek-to\" id=\"seek-to-c7a92a87-4556-4b12-ab74-fcf4a73adc31\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"00:52\" data-time=\"52\"></span></p></blockquote><p>《大寶積經》中也有開示說：安住於戒律而獲得定，獲得定之後能夠修持智慧，透過智慧能獲得清淨的智慧，由於清淨的智慧而使戒律更加地清淨，乃至圓滿。透過世間的智慧能獲得出世間的智慧，透過出世間的智慧，我們得到遠離煩惱種子的清淨的戒律，所以宗大師說：「<span class=\"scripture-kai\">智淨戒圓滿</span>」。<span class=\"seek-to\" id=\"seek-to-e522cd06-b259-481b-98af-0cee370b8a89\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"01:32\" data-time=\"92\"></span><span class=\"seek-to\" id=\"seek-to-ffabd233-235f-4c76-bbc2-a0555578f999\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"01:32\" data-time=\"92\"></span><span class=\"seek-to\" id=\"seek-to-c6825d86-5c1e-409e-9449-cbc16854bee7\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"01:32\" data-time=\"92\"></span></p><p>這裡邊提到一個──注意──「清淨智」，有沒有注意到？有個智慧，還有個清淨智。那麼什麼是清淨智啊？清淨智可以指分辨諸法的智慧，其中最為殊勝的是什麼呀？就是現證空性的甚深智慧。那麼「智淨戒圓滿」，是說由於清淨智而使戒律圓滿。按照這一段文來看，問大家一個問題：戒律為什麼會圓滿呢？之所以圓滿是由於什麼呢？它的因居然是清淨智！這是什麼意思呢？在《俱舍論》中曾說過，說：「<span class=\"scripture-kai\">見三得法戒。</span>」就是現見苦諦、集諦，還有什麼？滅諦的時候，就獲得了無漏的戒。什麼是見諦呀？就是現見四諦、現證四諦。當我們獲得了見道的時候，我們就能夠現證四諦，超凡入聖──從一個凡夫轉變成為一個聖者了。<span class=\"seek-to\" id=\"seek-to-1fadcb9d-a13f-400c-81e0-eae99c554a80\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"03:02\" data-time=\"182\"></span><span class=\"seek-to\" id=\"seek-to-7e00ab0e-a4e4-4f9b-a9e2-5a69036c847a\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"03:02\" data-time=\"182\"></span><span class=\"seek-to\" id=\"seek-to-f7204cb7-c857-4613-9186-37b4862e4186\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"03:02\" data-time=\"182\"></span></p><p>那麼見道的時候，請問我們的心續裡的戒律會變成什麼樣呢？就是戒律圓滿。關於戒律圓滿，有許多不同的解釋，但這裡邊講的主要是什麼呀？就是「聖所愛戒」，聖者所愛的戒。玄奘大師是這麼翻的。「聖所愛戒」是獲得了見道的時候才能獲得的，聽起來很美吧！到見道的時候，戒律就變成了「聖所愛戒」，聖者都會歡喜、歡喜我們。那麼戒律圓滿就是指這個了，指「聖所愛戒」。要想得到「聖所愛戒」的話，剛才講需要什麼了？需要清淨智，所以才說：「智淨戒圓滿」。有沒有了解到？<span class=\"seek-to\" id=\"seek-to-9f18f29f-8425-4996-aa4c-e3781855fe4f\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-012fd517-b56d-4435-bb6e-c4bfafc18e68\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-1dda2fdf-6284-46f9-a783-8cbdd029a413\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"04:04\" data-time=\"244\"></span></p><p>如果我們不知道「智淨戒圓滿」該怎麼解釋，為什麼會能夠達到戒圓滿？智慧在戒圓滿中，扮演了一個什麼樣的位置？我們就會認為三學的根本就是戒學呀！但是戒圓滿的因怎麼會是智慧呢？就好好持戒就可以啦！由戒生定、由定生慧，怎麼會戒學圓滿的因變成了智慧呢？我們無法了解為什麼是「智淨戒圓滿」，對不對？今天聽了之後，我們就會知道為什麼經典要這麼說。所以這裡邊的戒圓滿是指什麼戒呀？是指「聖所愛戒」。有聽清楚嗎？<span class=\"seek-to\" id=\"seek-to-316eb78f-a728-4356-a8c8-16b5601d0a4c\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"05:07\" data-time=\"307\"></span><span class=\"seek-to\" id=\"seek-to-bfb2d0ff-2d3d-424b-9749-51dacbd4dd69\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"05:07\" data-time=\"307\"></span><span class=\"seek-to\" id=\"seek-to-44511d87-d40d-4996-a31b-a36f62536c7d\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"05:07\" data-time=\"307\"></span></p><h3 class=\"title3\">引據《修信大乘經》說明不安住智慧無法圓滿大乘道</h3><p>那麼接下來我們再往下看，看到《修信大乘經》，有找到行吧？<span class=\"seek-to\" id=\"seek-to-79908118-d073-4c26-a1f7-63942968ba8d\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"05:15\" data-time=\"315\"></span><span class=\"seek-to\" id=\"seek-to-3c8a0e52-3c71-4dbb-9ad9-2b4df84effa7\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"05:15\" data-time=\"315\"></span><span class=\"seek-to\" id=\"seek-to-67883d51-2241-47b4-9a0c-31e94a18d985\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"05:15\" data-time=\"315\"></span></p><blockquote><p><span class=\"scripture-kai\">《修信大乘經》亦云：『善男子，若諸菩薩不住於慧，我不說彼能信大乘，能生大乘。』」</span><span class=\"seek-to\" id=\"seek-to-8377084f-f844-4499-81d8-9582d4793019\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"05:27\" data-time=\"327\"></span><span class=\"seek-to\" id=\"seek-to-2d4bfbff-9d83-4559-956d-d1ddc4509c3a\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"05:27\" data-time=\"327\"></span><span class=\"seek-to\" id=\"seek-to-abb45729-4e07-44a3-b60b-bad76fdcc58e\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"05:27\" data-time=\"327\"></span></p></blockquote><p>所以在《修信大乘經》中也說：善男子，如果不安住於智慧的話，我不會說這個菩薩能夠信解大乘、從大乘所出生。信解大乘前面有講過，是什麼呀？意樂圓滿。大乘所生就是加行圓滿。如果沒有安住智慧的話，是無法獲得意樂圓滿與加行圓滿的。<span class=\"seek-to\" id=\"seek-to-77f4bb5d-4f44-47a3-9b8e-ae9dd2ace211\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-5a842aa1-94a1-47bc-acc4-3c48020d3dd9\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-8c2b1db3-aacc-4fb8-bb87-12ef5a151dea\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"05:57\" data-time=\"357\"></span></p><h3 class=\"title3\">複習「須雙修之因相」的要點</h3><p>提一個問題：我們上面所講的是在哪一個科判？有誰記得嗎？你們答對了嗎？是第四個科判「須雙修之因相」，對吧？在須雙修這個因相的科判裡，宗大師主要強調不能只修止或者只修觀，必須要怎樣？要修持止觀二者。具足止觀二者的話，我們才能夠清晰地看到無我的內涵。<span class=\"seek-to\" id=\"seek-to-6b5e20f4-1ffc-4806-9d7c-12b61de909a0\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"06:37\" data-time=\"397\"></span><span class=\"seek-to\" id=\"seek-to-e0f30a2c-e59f-4a05-b4c4-e2de304c8e8d\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"06:37\" data-time=\"397\"></span><span class=\"seek-to\" id=\"seek-to-5ea2f77d-2804-425d-8d67-b4a53a8c897c\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"06:37\" data-time=\"397\"></span></p><p>在提到清晰地看到無我這個內涵的時候，大家有沒有回憶一個畫面？是黑夜對吧？黑夜，然後我們去看什麼呀？看壁畫。看壁畫的時候，黑夜中看壁畫，那手中一定要有燈燭，所以我們要點亮燈燭。如果燈不夠亮，或者外面風太大的話，我們是無法看清楚的。同樣地，我們必須具備止觀二者，然後才能夠清晰地、清晰地看到無我的內涵。因為無我的內涵就像那幅最壯麗的壁畫，看到那幅壁畫我們就贏了，就是人生的贏家！<span class=\"seek-to\" id=\"seek-to-0d19fe20-10d1-4d00-84f6-5cc441e158e3\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"07:33\" data-time=\"453\"></span><span class=\"seek-to\" id=\"seek-to-4d32ab02-bbc5-4158-85d3-fe528c357690\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"07:33\" data-time=\"453\"></span><span class=\"seek-to\" id=\"seek-to-90fde191-5985-4839-8cf3-5769e07f9444\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"07:33\" data-time=\"453\"></span></p><p>在這裡邊有一個需要辨別清楚的地方，就是通達空性的毗缽舍那，要具足不散動和通達實性兩個部分。請問不散動的部分是從哪裡出生的呀？對！就是從無分別的奢摩他出生的。那麼通達實性的、通達空性的那一部分，是從哪兒出生的呢？這個也是從奢摩他出生的嗎？當然不是！<span class=\"seek-to\" id=\"seek-to-b1921b60-31e2-4ed3-88b1-25467aa8b511\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"08:10\" data-time=\"490\"></span><span class=\"seek-to\" id=\"seek-to-1ffac8b0-78e0-4272-a551-c7d4a7cf0e48\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"08:10\" data-time=\"490\"></span><span class=\"seek-to\" id=\"seek-to-c1f3cd61-5665-4f00-92e1-805f14df7348\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"08:10\" data-time=\"490\"></span></p><p>成就了奢摩他之後，不僅僅在觀察無我的時候能夠遮止動搖的過失，在修無常、業果、生死過患、慈心、悲心、菩提心等等，也能夠遮止散亂的過失，能夠趣入各自的──注意──任何所緣，都不會散到其他的地方，無論做任何善行，力量都極其地強大。<span class=\"seek-to\" id=\"seek-to-b050c138-0275-4cf8-8125-983a6d2ba1a5\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"08:37\" data-time=\"517\"></span><span class=\"seek-to\" id=\"seek-to-899b134e-b644-4db3-9c0c-46310fcab786\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"08:37\" data-time=\"517\"></span><span class=\"seek-to\" id=\"seek-to-a7a22864-62c2-4c2c-8179-e1185fa36373\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"08:37\" data-time=\"517\"></span></p><p>在還沒有獲得奢摩他之前，我們的心力是不能發揮到很大的一個效用，因為就像一個特別寶貴的資源，都隨著散亂心浪費掉了。所以那時候雖然修很多善行，但是因為隨著散亂心而修的善行，力量評估一下，力量非常地微劣。所以這個不散動的心，對於能夠集中火力、集中我們內心的力量，然後徹底地轟炸我們那個自性執，它是有著決定性的一個勝利的作用。<span class=\"seek-to\" id=\"seek-to-5d2f0dd7-5680-450c-87c6-5bca8f210fd5\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-20658807-650a-472f-a434-5c8ebbb3c2e8\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-ec66344b-b31c-48b7-897f-b012b0132fe2\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"09:27\" data-time=\"567\"></span></p><p>也有善知識說如果具有堅固的禪定，再加上菩提心和空正見的這個攝持，我們就能夠更加快速地成辦生起次第和圓滿次第，所以禪定對於生起次第和圓滿次第也有極大的幫助。<span class=\"seek-to\" id=\"seek-to-dbb5b872-675d-47c8-aa54-76ba8764854f\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"09:46\" data-time=\"586\"></span><span class=\"seek-to\" id=\"seek-to-7002ca7c-737d-436e-8e9b-1294c8cef3dd\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"09:46\" data-time=\"586\"></span><span class=\"seek-to\" id=\"seek-to-91edc158-3d8c-4db8-87ad-eae82b8c9a3f\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"09:46\" data-time=\"586\"></span></p><p>所以現在我們總結了這一段，我們會發現：喔！原來我的心透過修習禪定之後，就變成一個火力非常強的、非常大的一個力量。我們用這樣的力量去衝擊老病死的這個根源的話，是絕對火力夠猛的，是可以衝破它！剛才我說到通達實性的那個是從什麼地方來的？不是從止，對吧？你們有答案吧？是從聞思空性得來的。<span class=\"seek-to\" id=\"seek-to-bbb0a000-174c-4bbf-a243-165495199736\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"10:19\" data-time=\"619\"></span><span class=\"seek-to\" id=\"seek-to-6bec8e1b-1b75-46b9-b65a-b45e132ca6c3\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"10:19\" data-time=\"619\"></span><span class=\"seek-to\" id=\"seek-to-35894607-a24d-447c-b148-f33187c26f86\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"10:19\" data-time=\"619\"></span></p><h3 class=\"title3\">修成寂止後，一定要修勝觀</h3><p>那麼我們再思考下一個問題。修成奢摩他之後，是不是就只要從始至終地把心安置在一個所緣上就夠了呢？是不是就已足夠呢？如果我們認為這樣就足夠的話，宗大師說這種見解是什麼呀？是不了解修止的目的的。因為修止的目的不是讓我們的心修成了止之後，還放在這一個所緣上。<span class=\"seek-to\" id=\"seek-to-f7eb0e4d-aaef-4045-91f2-25f238b2e699\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"11:01\" data-time=\"661\"></span><span class=\"seek-to\" id=\"seek-to-5d174e90-7a21-4425-bebb-7d8c996b0975\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"11:01\" data-time=\"661\"></span><span class=\"seek-to\" id=\"seek-to-0b2960ec-16aa-4da0-bbcc-177b0ce2cca6\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"11:01\" data-time=\"661\"></span></p><p>修成了奢摩他之後，注意！還要將護攝集無邊的善法，還要遮止無邊的過失的所緣行相。這裡邊清晰地提到了無邊的善行和無邊的過失，從無量劫來我們生命的相續，無始劫來到未來的、沒有盡頭的這個相續。所以用這麼強烈的內心的力量，如果能夠攝集無邊的善行的話，那我們修行的速度會變得非常快。如果修成了這個禪定的話，還是老老實實地把這麼大的火力集中在一個善所緣上，宗大師說那你根本不知道為什麼要修奢摩他。奢摩他就是要把所有的那個善行都用這種強的力量把它攝集回來，讓我們擁有強大的心力。<span class=\"seek-to\" id=\"seek-to-d1665ee9-852b-43f1-a0d7-31d305fb9c91\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"11:58\" data-time=\"718\"></span><span class=\"seek-to\" id=\"seek-to-51ac5caf-2727-44f7-943a-785493f9e258\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"11:58\" data-time=\"718\"></span><span class=\"seek-to\" id=\"seek-to-4525008f-1fbd-4c58-b644-768841652fba\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"11:58\" data-time=\"718\"></span></p><p>如果沒有證得空性的毗缽舍那，無論我們花再久的時間一心專注，注意！這麼強的火力也只能壓伏煩惱的現行，無法連根斷除煩惱的種子，無法出離三界，無法出離輪迴，無法脫離死主的牙齒縫。並不能對我們的生命的痛楚產生根本性的截斷──就苦楚都沒有了，因為死亡並沒有消滅。所以解脫生老病死的願望，如果不去觀修空性的話，只修止是沒辦法成辦的。<span class=\"seek-to\" id=\"seek-to-690869e9-79d3-4197-85d0-2419bda8d13a\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"12:45\" data-time=\"765\"></span><span class=\"seek-to\" id=\"seek-to-d9140a41-2aa5-443f-8a91-d906a59d7982\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"12:45\" data-time=\"765\"></span><span class=\"seek-to\" id=\"seek-to-0c037586-ef76-49c6-b8f7-1f3da5e5201d\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"12:45\" data-time=\"765\"></span></p><p>談到這裡的話，再次地回到我們最初為什麼要修行？為什麼要修行？為什麼要修止？因為就是為了要解決苦、解決輪迴，一定要擺脫這個苦蘊的束縛。那麼擺脫這個苦蘊的束縛，只有禪定力絕對是不可以的，一定要有空性的力量。因為禪定、就算再高的禪定，也只能壓伏煩惱的現行。壓伏煩惱的現行，一旦遇到強烈的所緣境，我們這個煩惱的根沒有斷，它還是再能夠發作出非常痛苦的這個作用。所以煩惱這件事要想它徹底消除，必須把它連根斬斷，而那把利器就一定是空性！<span class=\"seek-to\" id=\"seek-to-f1f23314-07de-48ae-b5c4-d4fd84f8a35d\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"13:43\" data-time=\"823\"></span><span class=\"seek-to\" id=\"seek-to-b5c635b4-f379-435e-8a85-8689e01b7e96\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"13:43\" data-time=\"823\"></span><span class=\"seek-to\" id=\"seek-to-e2edd055-fdb7-4c36-896f-324395866288\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"13:43\" data-time=\"823\"></span></p><p>所以我們修奢摩他只是一個手法，就是你修了奢摩他之後，才能使這個空性更加有力，就像我們說的燈火要穩定，不要被那個風所吹散，對吧？然後我們才能夠看到無自性的那個，我們生生世世都想要看到的那個無自性的圖畫。<span class=\"seek-to\" id=\"seek-to-95150d00-c106-4b7e-b57f-53668eca15b7\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"14:10\" data-time=\"850\"></span><span class=\"seek-to\" id=\"seek-to-58527a47-47bb-4967-98ab-6d9cd7dd4af2\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"14:10\" data-time=\"850\"></span><span class=\"seek-to\" id=\"seek-to-5e755cb2-e6f4-4f81-ad0c-cb9a04ae5df1\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"14:10\" data-time=\"850\"></span></p><p>所以在「理須雙修」，就是一定要雙修止觀的這一個篇章中，宗大師舉了超多的經論，希望說服我們的心能夠信受佛語、信受祖師的語錄。然後沿著傳承祖師的這個清淨的傳承成辦我們的心願──就是令自己能夠解脫生老病死，也能令一切的如母有情都能夠解脫生老病死，這美好的願望一定要靠修止、又修觀，才能夠成辦的！<span class=\"seek-to\" id=\"seek-to-4cc6ceb2-cf2d-46ee-a158-12729d334c52\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"14:53\" data-time=\"893\"></span><span class=\"seek-to\" id=\"seek-to-10db1408-be4c-4424-ad22-f61d1122c585\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"14:53\" data-time=\"893\"></span><span class=\"seek-to\" id=\"seek-to-05707278-75e2-4411-8925-8cf8545f25cd\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"14:53\" data-time=\"893\"></span></p><p>所以我們要想解脫老死，絕對不能夠只修止，或者修止之後就停在那兒了，一定要修觀！必須要修持證得無我的這個毗缽舍那，我們才能夠徹底地脫離老死，獲得寂靜涅槃的果位。<span class=\"seek-to\" id=\"seek-to-fe19206d-5727-4bb2-b1b6-ccdf74a32329\" data-media-id=\"volume-media-ca190c2a-c8de-4217-aa9e-8aa971f4b7ca\" data-label=\"15:17\" data-time=\"917\"></span><span class=\"seek-to\" id=\"seek-to-b83e4afa-b690-4dd5-b116-e88642bcfef6\" data-media-id=\"volume-media-9ed312b8-0e10-4b46-bd52-c80257d5d6df\" data-label=\"15:17\" data-time=\"917\"></span><span class=\"seek-to\" id=\"seek-to-a78dd5ae-4e45-4fe1-b500-7e587920f93d\" data-media-id=\"volume-media-e1f2662b-22b2-482c-9755-99def7e7fb77\" data-label=\"15:17\" data-time=\"917\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">343</td><td style=\"text-align:center;\">12</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">343</td><td style=\"text-align:center;\">13</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3d17ddff-8229-4995-985f-e1327a20fda1",
+   "value": "2021-04-03",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-adce0744-b6d5-4005-bd8e-4414c0c64c08",
+   "value": "2021-04-09",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/25",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "ca78e7ec-ccee-4f36-8cce-374e4dd4a5a0",
+   "type": "revisionDesc",
+   "when": "2021-06-02T23:51:09Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "3b7fa52b-f4a6-46c2-bdea-a4c72038012f",
+   "type": "revisionDesc",
+   "when": "2021-06-21T02:58:00Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "110f3c52-c881-44fd-829e-eeaa78c71083",
+   "type": "revisionDesc",
+   "when": "2021-06-29T13:44:54Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "447e9aac-b307-454b-8888-073ba2db4847",
+   "type": "revisionDesc",
+   "when": "2021-12-10T01:46:28Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正時間碼：09:28 改 09:27。\n修正影片：影片檔版本更新。\n修正音檔：音檔版本更新。"
+  }
+ ]
+}

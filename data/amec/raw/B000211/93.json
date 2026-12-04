@@ -1,0 +1,155 @@
+{
+ "id": "volume-ca134164-52ae-4519-a4ff-66355805e664",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2026-11-14T00:35:00Z",
+ "volume": 93,
+ "work": "B000211",
+ "title": "0093　複習：諸中觀師如何答覆（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-3d6aed15-7917-4724-a010-880cd2163bb1",
+   "type": "front",
+   "title": "《廣論・毗缽舍那（上）校訂本》段落",
+   "value": "P53-L2 ~ P57-L1第三、諸中……而起勝解。"
+  },
+  {
+   "id": "volume-front-c9bb1ad2-63a5-4601-87c7-30831bf05772",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P420-L2 ~ P421-LL3第三諸中……而起勝解。"
+  },
+  {
+   "id": "volume-front-3c941ed3-95b6-4ec8-bb1a-3052737720df",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-d5154981-5a3f-40d7-a345-47feeebfb322",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0093影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/qOvFV7xBfOQ",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0093音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/93/9b519901-0c62-4611-8e6f-b391f016f275",
+   "keywords": [],
+   "duration": 750,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0093影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/93/d2fc5bb8-7348-4de8-bd90-57face7eeeb7",
+   "keywords": [],
+   "duration": 750,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-823b2a6e-dca0-4926-9fba-a88bdf766fde",
+  "duration_start": "2026-11-14",
+  "duration_end": "2026-11-20"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"93\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"93\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-263fa9c2-2f81-4482-bd2f-d28571a1d195\" data-toc-ids=\"[&quot;toc-4259d094-f7e7-4e2c-85b8-e3bf4b4bdd7c&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-396f4d40-f592-4df7-a2cf-2bbfcdfb90c3\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-4cc9b5c9-c82f-424e-bdc9-a2ac9dba669a\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0e353552-d9b4-46ad-8e55-ed2548f0fab2\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>今天我們繼續複習，打起精神！<span class=\"seek-to\" id=\"seek-to-2b10904a-da99-4236-a868-ab9560187b5a\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"00:19\" data-time=\"19\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ba7bc724-b264-4ca7-b9e1-fceca3fc3a92\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"00:19\" data-time=\"19\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7a52b34d-a080-4476-94d6-da1b84520b8d\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"00:19\" data-time=\"19\" data-is-hide=\"false\"></span></p><p>第幾科了？第三科。前面提到藏人破斥中觀師的勝法──聽不懂就會輪到漢人破斥，對不對？所以我們要好好學！那麼中觀師對於這一點是如何答覆的呢？說：如果事物都是自性空，就無法安立輪迴、涅槃的因果──這是對中觀師的問難，對吧？那麼對於這個問難，龍樹菩薩承許說：這是中觀師應該向對方提出的過失，卻被他宗反過來向中觀師提問，所以應該要反轉過來，中觀師對說實事師提出過失才是對的。就是反了，本來是你沒道理，你還說我沒道理！<span class=\"seek-to\" id=\"seek-to-cc1d8d70-7749-4502-a8c1-f8b67286cf86\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1edf36d5-1b67-4974-a329-9f2e66b7e1c3\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7f60baa1-81a5-4a36-b0dd-4b8e07cf8b00\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span></p><p>《中論‧第二十四品》中說：「說實事師啊！你是將自己的過失翻轉成我中觀師的過失，就好像明明是正騎在馬上，卻忘了自己騎在馬上這件事，認為沒有馬而尋找馬。」就像有人戴眼鏡四處找眼鏡，有過吧？「如果說實事師你將各種事物視為自性有，你就是將所有的事物都視為不是緣起，沒有因緣也能出生了。」就是變成什麼？沒有因緣也能出生，對吧？《中論》又說：「如果說實事師承許這一切法都不是自性空，就變成無生也無滅，那對你而言，四聖諦應當不存在。」<span class=\"seek-to\" id=\"seek-to-01efba28-e1b2-446d-b228-8a99b88acf23\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3f26aeb3-2ac3-42cd-858b-f2fdde7d5662\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1ebe104d-5de6-47a6-9d43-a15bfa80ac6e\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span></p><p>所以「如果沒有自體成立的自性的話，那其他還會有什麼法呢？」這種說法很顯然有一個問題，就是他無法區分「苗芽無自性」與什麼呀？與「沒有苗芽」──「這個東西沒有自性」和「完全沒有這個東西」這兩者的差異。所以他無法區分「苗芽存在」與「苗芽自性有、自體成立」這兩者──有和自性有的差別。所以顯然只要承許是有、是存在的，那它就一定是自性有、自體有；如果沒有自體成立，就是無、就是不存在的。如果不是這樣的話，怎麼會說出「破除自性成立的正理，能破除單純的有與單純的生滅」呢？想一下！<span class=\"seek-to\" id=\"seek-to-e3cabe99-3ad1-43da-9e69-0427b2ab2572\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"02:58\" data-time=\"178\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0e2e31bd-dadc-4677-ad82-789f572132ff\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"02:58\" data-time=\"178\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-911f8d8e-dbfb-43aa-9acc-e5f208cb67de\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"02:58\" data-time=\"178\" data-is-hide=\"false\"></span></p><p>只要何時承許苗芽等是存在的，那個時候就要說苗芽是自體、自性成立而有的；如果說只要完全沒有自體成立、自性成立、完全是無自性的，那就是絕對了！什麼？畢竟無了，就是完全不存在。這麼說的人──注意喔──這麼說的人一定會墮入二邊，所以與說實事師的理解方式完全是沒有任何差別的。<span class=\"seek-to\" id=\"seek-to-f72cf673-e374-4551-b1a5-7e6a094545b8\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"03:35\" data-time=\"215\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-bb8e097e-37cd-4db6-8415-6b8b6b46337c\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"03:35\" data-time=\"215\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-88489c1f-4604-4973-aa3a-f142c4521c7f\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"03:35\" data-time=\"215\" data-is-hide=\"false\"></span></p><p>因為《四百論釋》中也明確提到──說實事有師也就是承許實事有自性的人──：「按照實事有師的這個想法而言，只要何時事物是存在的，」那個時候就是什麼存在啊？「就是自體成立、自性成立；一旦何時遠離了自性成立、自體成立，那時候對他而言，這個事物在任何情況下就都不能存在了。」什麼東西不能存在？兔子角啊！反正不能存在的東西就是不存在。「所以沒有超出」──注意──「沒有超出常斷二邊的這個說法」，要麼落入常邊的說法，要麼落入斷邊的這個說法，「因此說實事師的這一切承許都難以成立。」<span class=\"seek-to\" id=\"seek-to-20402d65-f5a5-40df-a6c4-9859803555d8\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-11f867ab-d0b8-4412-af32-95c2e6355320\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0897442d-9e88-4dd9-8377-3411e2a8bbf2\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span></p><p>只要還沒有證達月稱論師所區分的「有自性」、「無自性」、「有」和「無」這四者，就一定會墮入常斷二邊。大家想想是不是這樣的？所以就無法證達遠離常斷二邊的中觀甚深內涵。何時歸於自性成立畢竟無──意思就是完全沒有自體成立、自性成立──那個時候那個法就成為了畢竟無、完全不存在。既然如此，在自性空的空當中就沒有因果的立足之處了。墮哪兒去了？墮入了斷邊了。只要承許某一個法存在，就會成為必須承許那個法是自性成立的、自體成立的。既然如此，便無處安立「因果無自性，卻顯現為有自性的如幻」。我再說一遍：沒法安立什麼呀？沒有地方安立一個什麼東西呢？因果是沒有自性的，但是顯現為什麼？顯現為有自性的如幻。他安立不出來，於是就墮在了哪裡？常邊。<span class=\"seek-to\" id=\"seek-to-83298129-a317-4233-af5e-1bf292811b78\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"05:49\" data-time=\"349\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-bae5d6ff-3e10-493d-a1c2-8794879ac44f\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"05:49\" data-time=\"349\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-38229253-03d2-4da2-98b9-fcf4b5e10946\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"05:49\" data-time=\"349\" data-is-hide=\"false\"></span></p><p>你們在集中心力聽嗎？深呼吸！<span class=\"seek-to\" id=\"seek-to-af43c746-4642-483f-849f-05b5f4f8c4a7\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-192ca898-bab6-47dc-9b35-1fe298bdee65\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6bd5279b-d2f8-4e98-a642-8ba66c19a26e\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span></p><p>所以證達了一切法本來就沒有微塵許的自性成立、自體成立，這就是不墮入有邊。雖然沒有微塵許的自體成立、自性成立，但苗芽等事物也不會變成能作用空的無實事。就是苗芽不會因為無自性，而變成完全沒有作用了。如果能對這一點引發定解的決定識，就是斷捨了無邊，不會再墮入無邊了。<span class=\"seek-to\" id=\"seek-to-e3452dec-9564-4b86-af36-049db09b743e\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c90e972a-7dd8-435e-bdb6-35df8a5bb9fe\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-cc1ab336-0601-449f-8e49-0a170ac06050\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span></p><p>在《明顯句論》當中也清晰地區分了什麼呀？無自性與無二者。其中提到：「說實事師問難道：如果中觀師你是如此論述所有事物都沒有自性的話，那麼佛世尊說：『自己所造的業異熟，將是由造業的人自己來承受』，佛陀所宣說的這一切內涵，都會被中觀師說的一切法都沒有自性的這個道理所破壞；由於中觀師誹謗了業果，因此中觀師你就成為了無見者或斷見者之主。」<span class=\"seek-to\" id=\"seek-to-e7208112-41cf-433b-9d33-65e1173bad8f\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"07:09\" data-time=\"429\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-59cecf46-e824-4374-b139-2d6870e4dbb3\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"07:09\" data-time=\"429\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-63bf0434-89ee-4838-ad6f-105fae09b8ab\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"07:09\" data-time=\"429\" data-is-hide=\"false\"></span></p><p>看！他把中觀師的論宗理解錯了，就成這樣了！<span class=\"seek-to\" id=\"seek-to-fa09662a-b2b6-4da6-8467-f1bea8766277\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"07:16\" data-time=\"436\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a5ef769e-6cfc-4f98-b0f3-7f6c857a12e7\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"07:16\" data-time=\"436\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7d6d0d41-fcb1-4b2d-be00-e577ab97684b\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"07:16\" data-time=\"436\" data-is-hide=\"false\"></span></p><p>月稱論師就回答說：「我們中觀師並不是無見者或斷見者，我們是破除有自性的有邊，以及在名言當中也不存在的無邊，所以是破除有無二邊，而清晰地指出了趣向涅槃城的無二中觀之道！我們中觀師也不是宣稱『業、造業的人與業的果報等等都不存在』。那麼中觀師是說什麼樣的內涵呢？中觀師是安立『業果等等這些法都是無自性的』。」「如果心想：『由於在無自性當中，因果生滅等能作所作都不合理，因此還是有前面所說的過失。』」月稱論師又回答：「其實並沒有這樣的過失，因為只有在有自性中才見不到作用，而只有在無自性當中才能得到作用的緣故啊！」<span class=\"seek-to\" id=\"seek-to-d7b0ef8d-9029-4c97-bffa-12c48466494e\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"08:30\" data-time=\"510\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6c6654fc-ece3-4408-a173-609f790b0eff\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"08:30\" data-time=\"510\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ac988e75-87b4-43d7-b130-342c7e4b6210\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"08:30\" data-time=\"510\" data-is-hide=\"false\"></span></p><p>看看中觀師多有耐心，一遍一遍地誤解，一遍一遍地解說──慈悲心啊！所以不用嫌我們笨，我們就一直問、一直學，上師們就一直教、一直回答，陪伴我們。<span class=\"seek-to\" id=\"seek-to-46dd634e-f10e-4584-9f0a-e3d20d89c041\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6169de28-a846-4391-bf94-7433af1e1a40\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-648349cf-6bf0-41ca-8efe-35c810cf8962\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span></p><p>說實事師說：「如果一切法都是無自性的話，那透過破除自性的正理就會破除從業感果的異熟果。」說實事師的這種說法，與藏地許多自許為中觀師的人認為「破除自性的正理會破除因果」的這個觀點完全是沒有差別的。<span class=\"seek-to\" id=\"seek-to-c6857bb4-71f8-4fbd-afda-2875ee634064\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"09:09\" data-time=\"549\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5275af43-bf50-4dad-9ede-8837869e951a\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"09:09\" data-time=\"549\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-63451640-f995-4070-a955-157286f6b89c\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"09:09\" data-time=\"549\" data-is-hide=\"false\"></span></p><p>常常說「藏地」，要考慮、考慮我們自己是不是這樣理解的喔！<span class=\"seek-to\" id=\"seek-to-b8a338ee-ed66-4e88-b342-f1154702c5c6\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-2c770e45-e76b-4f17-943d-c1d86bd3e28a\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-d5bc6827-218d-4a1e-8f0d-768558c06246\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span></p><p>雖然中觀師與說實事師雙方都共同承許什麼呀？破除因果就會成為斷見者之主。但是中觀師不承許破除因果，只是承許破除自性成立；而說實事師他卻認為：一旦破除自性成立的話，就一定也會把因果破掉了。因為說實事師這樣的看法，所以對中觀師說：「你是『無見者』或者是『斷見者』。」<span class=\"seek-to\" id=\"seek-to-6618d873-dc7e-4254-a2bc-dc9b596487f1\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"09:49\" data-time=\"589\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a1224ad4-32f1-4a5d-bd28-5daacae59cce\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"09:49\" data-time=\"589\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9359a7f7-447d-490e-8693-8ec7082a95a8\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"09:49\" data-time=\"589\" data-is-hide=\"false\"></span></p><p>大師看見藏地自許為中觀師的人大多數都承許一旦破除自性的話，那麼破除自性的正理也必須破除因果，這樣的說法與說實事師的想法是相同的。藏地自許為中觀師的人又認為「以正理破除因果是中觀宗」──連自許為中觀宗的人也這樣看法──並且對「破除因果的空」發起了勝解。<span class=\"seek-to\" id=\"seek-to-f8474ed2-b9f5-4d38-8163-6876302b2f8b\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"10:14\" data-time=\"614\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c12eaa4d-3875-4c27-baa4-fb8aebf17710\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"10:14\" data-time=\"614\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f47fda83-e8b2-439a-82e4-8b2d1a45647b\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"10:14\" data-time=\"614\" data-is-hide=\"false\"></span></p><p>注意喔！自己說自己是中觀師，卻對這樣的見解發起了勝解，這都是錯的！<span class=\"seek-to\" id=\"seek-to-82080857-b86c-45f5-b113-a414e9d9d8ad\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"10:24\" data-time=\"624\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6d0148ec-db0c-4784-97c7-b5efe2239a04\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"10:24\" data-time=\"624\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fbd7cf2a-d494-465b-9168-d20d37b54316\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"10:24\" data-time=\"624\" data-is-hide=\"false\"></span></p><p>實際上中觀師的觀點到底是什麼呢？中觀師承許破除因果就會成為斷見者之主，但是中觀師並不承許破除因果，只是承許──注意喔──只是承許破除自性成立。<span class=\"seek-to\" id=\"seek-to-f447ba21-2667-428a-af30-30c2bdc634c3\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"10:41\" data-time=\"641\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-94716251-8f08-459f-bd74-e7e54fed35d7\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"10:41\" data-time=\"641\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7bc9e457-e795-46c6-9e26-0a1d161fcd16\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"10:41\" data-time=\"641\" data-is-hide=\"false\"></span></p><p>我問大家：中觀師承許破除因果嗎？不承許破除因果。中觀師承許破除自性嗎？中觀師承許破除自性。中觀師承許破除自性，但破除因果嗎？不破除因果。所以中觀師是不是斷見者？不會成為斷見者，斷見者就沒有因果了，什麼都沒了。所以中觀師不會成為斷見者。<span class=\"seek-to\" id=\"seek-to-0e3f40e2-4a80-474d-aa52-04ba99569484\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"11:10\" data-time=\"670\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5f2cd635-b3c2-4d48-9c99-7a37834efc50\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"11:10\" data-time=\"670\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-cd0a1fb2-3e83-48b0-93b6-491b73c665e1\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"11:10\" data-time=\"670\" data-is-hide=\"false\"></span></p><p>我們在學空性的這一段的時候，也可以自己觀察，如果在學習的過程中，發現我們對因果越來越什麼？內心越來越篤定，而且在眾多的緣起中，對戒律──所受持的戒律越來越重視，這就證明在學習緣起性空的這個見解中，是不是得從業果入啊？要重視緣起啊！正因為自性空，所以緣起的作用是絕對存在的呀！會在自己的相續中去觀察，然後就不會學習中觀宗的這個自性空的道理，而不重視戒律、不重視因果，不會出現這種問題。大家可以一邊學、一邊自我觀察。<span class=\"seek-to\" id=\"seek-to-7a47fdd8-0df5-4989-9af5-04e623d1a8b0\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c55b8ce6-c70d-4796-99ce-1da0d3a87b96\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-021a46b5-b0bc-4c6f-9811-6bee530c8414\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span></p><p>所以要堅持下去好好學啊！不要因為前面一段時間幾個月沒有上課，現在就沒有希求心了，或者精進的意志也沒了，要把精神頭提起來，好好學！有聽到吧？加油！<span class=\"seek-to\" id=\"seek-to-6c55a1d6-d1a4-4b38-9b2b-fee75a31e893\" data-media-id=\"volume-media-d5154981-5a3f-40d7-a345-47feeebfb322\" data-label=\"12:21\" data-time=\"741\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e8193e51-58a7-4a52-8467-b9c372bb3f81\" data-media-id=\"volume-media-4b3c6bfa-19d9-4baa-9cea-bedc125a0bfc\" data-label=\"12:21\" data-time=\"741\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a9e87799-54c6-4a4c-b6ca-78d34a54e829\" data-media-id=\"volume-media-bb3c33e3-5604-4a6e-b043-f4e7c3d56455\" data-label=\"12:21\" data-time=\"741\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/93/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/93/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/93/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/93/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/93/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-c9c18959-6faa-45e8-9b98-099d0858ccfb",
+   "value": "2026-11-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-15e931ba-9886-4c06-befc-9899ec4e995a",
+   "value": "2026-11-20",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/93",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "9f3678f3-89ca-4888-a3d7-e52ee03deaa8",
+   "type": "revisionDesc",
+   "when": "2026-11-13T15:48:26Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "1f238809-2461-49ee-a62e-f478594ab1cf",
+   "type": "revisionDesc",
+   "when": "2026-11-14T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

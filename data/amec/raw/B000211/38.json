@@ -1,0 +1,141 @@
+{
+ "id": "volume-03f86565-5993-44e7-9cb8-5c9a339a5057",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2025-03-29T00:35:00Z",
+ "volume": 38,
+ "work": "B000211",
+ "title": "0038　說實事師是否證達無自性",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-d2a60938-e8c1-4d85-871c-a729aaa13347",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P409-L2 ~ P409-L6若爾自部……應無駁難。"
+  },
+  {
+   "id": "volume-front-d2c9b31c-4677-4100-b78f-b71753e9f5c3",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0038影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/ZNDoLTgGSeI",
+   "keywords": [],
+   "duration": 926,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0038音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/38/1089d5bf-fef1-4ab7-8e33-280d61b9db74",
+   "keywords": [],
+   "duration": 925,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0038影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/38/b1da863c-0429-4976-a9a4-d44263dadbca",
+   "keywords": [],
+   "duration": 925,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-6e6353c9-c132-4d26-a50d-4d8e48691960",
+  "duration_start": "2025-03-29",
+  "duration_end": "2025-04-04"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"38\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"38\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-76ebf57c-fede-4212-b247-bcb25ebd4230\" data-toc-ids=\"[&quot;toc-02a7e0e9-e926-4588-83c7-2f0a7da08f85&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-f8004d40-3a74-46c3-8325-5480a4185dd6\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-443da7d1-fa1c-4898-9862-e2b9d58baf10\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7a99d736-93c4-4f93-b9db-c9d17c68dd05\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"00:00\" data-time=\"0\"></span></p><p>今天會繼續學習毗缽舍那。最近很榮幸地我們寺院在頒獎，就是背書、辯論，還有學業、德育獎。我們寺院背書第一名的同學，大家可以聽了好好地隨喜！就是一天天連著背喔，一次背完，每天、每天加起來，到這次考試完他背了（大約）四十萬字，而且整個狀態還是滿輕鬆的，應該說還有餘力。要隨喜、發願！<span class=\"seek-to\" id=\"seek-to-d3dd666a-efbd-41e4-aa68-205e889b5d93\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-0cf9da7c-f6db-4045-9820-0d51f23d333f\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-6e249bc0-e675-490b-944f-aab6009801a8\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"00:51\" data-time=\"51\"></span></p><p>今天我們學習《廣論》的409頁第2行，有翻到吧？跟我一起看原文：<span class=\"seek-to\" id=\"seek-to-a9ac4f6f-01f8-44fd-a1f8-36f893512a52\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"01:00\" data-time=\"60\"></span><span class=\"seek-to\" id=\"seek-to-fe5e2c89-4a90-42f1-ba6b-8ab8788ec71a\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"01:00\" data-time=\"60\"></span><span class=\"seek-to\" id=\"seek-to-89a3076d-3190-43c2-a214-248fc13d17e8\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"01:00\" data-time=\"60\"></span></p><blockquote><p class=\"quoting-treatise\">若爾，自部說實事師，許補特伽羅為假有者，亦皆不許補特伽羅為勝義成立，則彼諸師亦當通達眼等諸法皆無自性。<span class=\"seek-to\" id=\"seek-to-d369e0fa-9113-41b0-afa8-6dd6948b2a4a\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"01:14\" data-time=\"74\"></span><span class=\"seek-to\" id=\"seek-to-5f238c4c-ab94-4d5d-a94e-bb5c31ae5318\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"01:14\" data-time=\"74\"></span><span class=\"seek-to\" id=\"seek-to-e72707ac-bf57-444e-91bf-ce9cdf6e2189\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"01:14\" data-time=\"74\"></span></p></blockquote><p>如果說：「那麼自部承許補特伽羅為假有的說實事師，也不承許補特伽羅為勝義成立，所以說實事師他們也會證達眼等為無自性？」<span class=\"seek-to\" id=\"seek-to-a24a76ca-eb13-4dab-9b3b-62a40e68364c\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"01:30\" data-time=\"90\"></span><span class=\"seek-to\" id=\"seek-to-330275e3-b300-4b47-ad53-becf09cbe56b\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"01:30\" data-time=\"90\"></span><span class=\"seek-to\" id=\"seek-to-4e40dd1b-de75-499e-9193-5593579cbbd0\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"01:30\" data-time=\"90\"></span></p><p>「<span class=\"quoting-treatise\">自部</span>」就是內道的宗義師，內道的宗義師分為多少個宗義師？大家可以答上嗎？有部師、經部師、唯識師，還有什麼？中觀師。總共是幾個？四部宗義師。四部宗義師還可以再細分為不同的派別。說實事師，一般而言，是指承許有諦實成立的實事的宗義師。在內道宗義師當中，唯識師、經部師、有部師都承許有諦實成立的實事，所以稱之為「說實事師」。<span class=\"seek-to\" id=\"seek-to-61aaf26e-8028-4a84-8cba-da7a9e6ef5cd\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"02:14\" data-time=\"134\"></span><span class=\"seek-to\" id=\"seek-to-30f14d7f-a4f0-479a-9fc2-9cd635d2c8b1\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"02:14\" data-time=\"134\"></span><span class=\"seek-to\" id=\"seek-to-d6f12162-b2f1-45cf-944a-51b302d9a3ae\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"02:14\" data-time=\"134\"></span></p><p>大部分的內道說實事師都承許補特伽羅是在蘊體之上假立而有，並不是實質存在的，既然他們承許補特伽羅為假有，也不承許補特伽羅為勝義成立，那麼那些說實事師應該也證達眼等諸法是無自性了？<span class=\"seek-to\" id=\"seek-to-ad7e07f8-f2eb-4037-b399-0c7a2c9fb5df\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"02:37\" data-time=\"157\"></span><span class=\"seek-to\" id=\"seek-to-2b3530f5-478e-466e-88b9-6f0f82f40506\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"02:37\" data-time=\"157\"></span><span class=\"seek-to\" id=\"seek-to-c87f7c54-c645-432c-a899-e180dc683a61\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"02:37\" data-time=\"157\"></span></p><p>他宗之所以會有這個疑問，是因為宗大師在前面引經據典，成立如果定解「我」並非真實存在，就能夠遮除執取「我的眼等」為真實存在，就是把這個也對治掉。那既然大部分的內道說實事師都承許補特伽羅是假有，它不是勝義成立的，就代表他們認為補特伽羅並非真實存在，對吧？那麼就應該可以遮除執取我的眼等為真實存在，也就是證得眼等諸法無諦實、無自性了吧？<span class=\"seek-to\" id=\"seek-to-562eaa61-154d-4137-bb56-80eeb1104c35\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"03:13\" data-time=\"193\"></span><span class=\"seek-to\" id=\"seek-to-7894960f-61e0-48bd-a32e-7656c4c9e2d4\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"03:13\" data-time=\"193\"></span><span class=\"seek-to\" id=\"seek-to-eeff120b-d0d7-47b5-b613-407695a678b8\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"03:13\" data-time=\"193\"></span></p><p>我們看看大師是怎麼回應？<span class=\"seek-to\" id=\"seek-to-35f96f23-20f1-42ed-8f7e-c0c98b1a18ba\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"03:19\" data-time=\"199\"></span><span class=\"seek-to\" id=\"seek-to-6c30b7d1-6934-44e8-9f33-f7b029ee0516\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"03:19\" data-time=\"199\"></span><span class=\"seek-to\" id=\"seek-to-aee9acfe-b897-494d-8e1e-9d4005cc78cf\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"03:19\" data-time=\"199\"></span></p><blockquote><p class=\"quoting-treatise\">若如是者，眼及苗等諸粗顯法，彼等亦皆許為假有，亦應通達皆無自性。<span class=\"seek-to\" id=\"seek-to-8f8c0de1-3f82-4a3e-8d77-761a3715643a\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"03:33\" data-time=\"213\"></span><span class=\"seek-to\" id=\"seek-to-37221f28-2bb7-4c58-b4fe-6d51c4f9a4c4\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"03:33\" data-time=\"213\"></span><span class=\"seek-to\" id=\"seek-to-28337912-b377-447c-bb7a-a556c3808597\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"03:33\" data-time=\"213\"></span></p></blockquote><p>大師說：如果按照你所提出的理路如此推論的話，那些說實事師也承許眼睛、苗芽這些粗分的法也是為假有的嗎？所以應該不只是證達眼等諸根是無自性，而且也要證達了苗芽等粗分之法也是無自性的了。這是大師依照他宗的理路反推的。<span class=\"seek-to\" id=\"seek-to-73459f63-79ed-42ee-a81f-4919dd1a6092\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-5d0dcf88-d4cc-485c-a0b2-cc4d197fb667\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-ec449b60-3cd9-490f-af70-b5ed46b8ab61\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"04:04\" data-time=\"244\"></span></p><p>那我們接著再看：<span class=\"seek-to\" id=\"seek-to-85d1b8be-dc84-4cbe-8c9a-956a1b3bef8a\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"04:09\" data-time=\"249\"></span><span class=\"seek-to\" id=\"seek-to-dd0642cd-1d78-4979-8220-0214c653e79d\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"04:09\" data-time=\"249\"></span><span class=\"seek-to\" id=\"seek-to-af386fcc-89cb-45c2-9605-1ef17f1f0249\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"04:09\" data-time=\"249\"></span></p><blockquote><p class=\"quoting-treatise\">若謂實爾。如是許者，違汝自許，應不更成苗等無實。圓滿善惡業道亦應建立於相續上，應許相續亦無自性。如《顯義論》云：「若同夢者，無十不善及布施等，則未睡時豈非亦同已睡之時？」則中觀師說彼如夢無實之時應無駁難。<span class=\"seek-to\" id=\"seek-to-0aee524f-d9af-4d48-9d82-63e1c062200a\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"04:47\" data-time=\"287\"></span><span class=\"seek-to\" id=\"seek-to-30accdb2-56ce-4cdb-ac77-7841c692fa67\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"04:47\" data-time=\"287\"></span><span class=\"seek-to\" id=\"seek-to-a89b0bc5-6f45-41e7-8958-43c564485e60\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"04:47\" data-time=\"287\"></span></p></blockquote><p>如果他宗心想：「啊，確實如此！」也就是他認同了大師的反推。如果承許說實事師也證達了苗芽等粗分之法為無自性的話，那會有什麼問題？就是「<span class=\"quoting-treatise\">違汝自許</span>」。這個「自」是指誰呢？不是自宗，而是他宗，他宗如果承認的話，那就會與他宗自己的承許是違背的，說了反話。那這到底是怎麼產生違背的呢？大家可以想一想。<span class=\"seek-to\" id=\"seek-to-2b875669-a7e1-43df-9855-c47856eb4a67\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"05:29\" data-time=\"329\"></span><span class=\"seek-to\" id=\"seek-to-1fae376f-51bd-4dcf-94ab-dcd7d6f87c89\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"05:29\" data-time=\"329\"></span><span class=\"seek-to\" id=\"seek-to-5754f1aa-4a96-4b99-bf08-1aee3c8aba65\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"05:29\" data-time=\"329\"></span></p><p>他宗前面問難自宗的時候，提出問題對吧？還記得吧？說按照自宗的承許會推出一個不合理的結論，那個結論是什麼呢？那個結論說：「<span class=\"quoting-treatise\">則彼諸師亦當通達眼等諸法皆無自性</span>」，說實事師也應該證達眼等諸法是沒有自性的。既然他宗認為這是一個不合理的結論，就代表他不能承許，此時如果他宗承許「說實事師可以證達眼根還有苗芽等粗分的法是沒有自性」的話，那前面就不應該那樣問了。他就不應該問我們自宗，對吧？問難自宗。所以大師才會說：「<span class=\"quoting-treatise\">如是許者，違汝自許。</span>」你要這樣承許就跟你自己的自宗，是反的。<span class=\"seek-to\" id=\"seek-to-9b9ccdf7-4af7-49b7-bdbd-fbb5d71886be\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"06:20\" data-time=\"380\"></span><span class=\"seek-to\" id=\"seek-to-390a7d9c-b73d-4afb-849b-0c481cd0f655\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"06:20\" data-time=\"380\"></span><span class=\"seek-to\" id=\"seek-to-58e4f0bc-8c68-4fa7-ae93-db9509d781d6\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"06:20\" data-time=\"380\"></span></p><p>除了與他宗自己的承許相違之外，還會有一個過失，就是：「<span class=\"quoting-treatise\">應不更成苗等無實</span>」。這句話是什麼意思呢？我們讀毗缽舍那就發現每一句都會有一個：「欸，這是什麼意思？要回頭想。」不會像前面讀《廣論》好像可以順一下。<span class=\"seek-to\" id=\"seek-to-227febce-7484-4655-bc44-1b6e850c02bb\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"06:43\" data-time=\"403\"></span><span class=\"seek-to\" id=\"seek-to-666a3494-3ec1-40c6-b5f2-bd1114e236d5\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"06:43\" data-time=\"403\"></span><span class=\"seek-to\" id=\"seek-to-62e63edc-5b5a-44ca-b0c4-3cc5ea2fa414\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"06:43\" data-time=\"403\"></span></p><p>既然說實事師已經證達了眼等諸法無自性，那麼中觀師就不需要對說實事師成立苗芽等諸法無諦實了，對吧？因為一般而言，這個人還沒有證達這個法，才需要對他成立這個法。例如面對一個還沒有證達聲音是無常的人，就需要對他成立聲音是無常的；但是面對一個已經證達了聲音是無常的人，你就不需要、也不用再對他成立聲音是無常的，對吧？那中觀師之所以要對說實事師成立苗芽等無諦實，就是因為說實事師承許苗芽有諦實，還沒有證達苗芽無諦實，中觀師為了幫助說實事師了解空性的內涵，所以才對說實事師成立苗芽無諦實。按照他宗的承許，既然說實事師已經證達了苗芽無諦實了，那麼中觀師也就不用對說實事師成立苗芽無諦實了。就是人家就已經自己成立，也不用再說了。<span class=\"seek-to\" id=\"seek-to-dede7fcf-885e-4633-a14e-6e5df6bbf7c5\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"07:54\" data-time=\"474\"></span><span class=\"seek-to\" id=\"seek-to-81da3bfe-3051-4277-84ba-dd9330125cc2\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"07:54\" data-time=\"474\"></span><span class=\"seek-to\" id=\"seek-to-605f899e-4f5c-4697-a306-96573a10bda6\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"07:54\" data-time=\"474\"></span></p><p>他宗還有第三個過失：圓滿的善不善業道建立在哪裡呀？建立在剎那剎那延續的續流之上，在這上面建立起來，對吧？要安立一個圓滿的業道，無論是善的業道還是不善的業道，都不可能安立在一剎那中。一定要經過很多剎那，就是剎那、剎那、剎那、很多剎那，從前行到正行、到結行，才能圓滿一個業道，所以業道一定是建立在續流之上的。你們在想嗎？對不對？業道一定是建立在續流之上的。而說實事師必須承許續流是由許多剎那組成的，就像粗分的色法是由許多微塵所組成的一樣。既然許多微塵組成的粗分色法是無自性的，許多剎那組成的續流也會是無自性的，而善不善業道又是建立在續流之上，那麼說實事師就應該承許善不善的業道是什麼呀？是無自性的！<span class=\"seek-to\" id=\"seek-to-f07a85f9-0270-4fec-84c3-e87fed8bc531\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"09:17\" data-time=\"557\"></span><span class=\"seek-to\" id=\"seek-to-e45af593-4ecd-49a5-9c9a-67268ddb0d72\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"09:17\" data-time=\"557\"></span><span class=\"seek-to\" id=\"seek-to-26731251-379d-4e99-abed-844173dfdec5\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"09:17\" data-time=\"557\"></span></p><p>還行嗎？你們？深呼吸。<span class=\"seek-to\" id=\"seek-to-25823658-74aa-40ff-9eaa-93b128567022\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"09:21\" data-time=\"561\"></span><span class=\"seek-to\" id=\"seek-to-7a284341-ff34-4dfe-8abd-b8485009d55f\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"09:21\" data-time=\"561\"></span><span class=\"seek-to\" id=\"seek-to-b3cb1fed-9334-4406-9eff-365ac442249b\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"09:21\" data-time=\"561\"></span></p><p>再往下推。如果說實事師承許善不善的業道是無自性，那麼在獅子賢論師所說的《顯明義釋》中，提到中觀師承許善不善等一切法都是如同夢境一般無諦實，這個時候說實事師就問難中觀師：「一切法如果純粹都等同夢境，那麼就像夢中顯現出大象的時候，事實上大象並不存在，只是做夢的人感覺有大象而已；一切法既然等同夢境，就代表在名言中也沒有十不善與布施等，十不善與布施等就像做夢的人所夢到的大象一樣，事實上並不存在。所以在沒有入睡的階段，難道不是也會像入睡的階段一樣，不會有錯亂與否的這個區分了嗎？」<span class=\"seek-to\" id=\"seek-to-2327d7da-1e32-40f8-933b-445be819926c\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"10:26\" data-time=\"626\"></span><span class=\"seek-to\" id=\"seek-to-9455a29d-4c7d-4acb-8452-73af67dca58e\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"10:26\" data-time=\"626\"></span><span class=\"seek-to\" id=\"seek-to-2ab1ea3f-51f5-4183-a7c8-9dd353aaa6cb\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"10:26\" data-time=\"626\"></span></p><p>他這是在說什麼呢？他的意思就是：如果一切法都像夢境一樣，就會變成一切法都無法存在，那麼就無法區分沒有入睡的時候看見的大象是正確的，入睡的時候做夢夢到的大象就是錯亂的，他無法區分錯亂與不錯亂這個非常嚴格的差別了。<span class=\"seek-to\" id=\"seek-to-dc83b53d-d8f9-4c16-9ebc-24c0f15ea484\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"10:49\" data-time=\"649\"></span><span class=\"seek-to\" id=\"seek-to-663c2c69-ddd4-418a-b405-bfb9906be15b\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"10:49\" data-time=\"649\"></span><span class=\"seek-to\" id=\"seek-to-7eeea197-8f4b-4127-84f1-c508b8e3a094\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"10:49\" data-time=\"649\"></span></p><p>這是誰問誰的？說實事師對中觀師的問難，對不對？我們看毗缽舍那，看看就會看到別人家去了，就是你會把他宗當成自宗、自宗當成他宗。這熟悉一下就好了，可能會一開始有點混亂，不知道誰是自宗，你熟悉就好了。像我小的時候不知道家門，一出門就走到鄰居家，然後就以為回家了。結果進門一看，「欸，我爸爸媽媽怎麼變成這樣子了？」就會發現那不是自己家裡，然後再出來再找。等到慢慢長大了之後，天天回家、天天回家，出來再回、出來再回，你閉著眼都能走回家，對不對？你就不會認錯了。<span class=\"seek-to\" id=\"seek-to-169729d5-a7a2-477e-af2c-f4d75f08fddb\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-93cca92a-84ff-489d-8b21-0eab74bff5f8\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-fddf6aa0-56af-47ee-ad19-489ae99ac131\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"11:31\" data-time=\"691\"></span></p><p>那獅子賢論師等中觀師回答說實事師的問難的時候，他是怎麼回答的，你們會不會很有興趣？「宣說不善與布施等一切法，就如同夢境一般是無諦實的。」我再說一遍：「宣說不善與布施等一切法，就如同夢境一般是無諦實的。」<span class=\"seek-to\" id=\"seek-to-51e60fd7-568c-4e12-ab32-3989a30d4fa6\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"11:55\" data-time=\"715\"></span><span class=\"seek-to\" id=\"seek-to-8110d84f-30be-4eea-9494-6ccf1ef1a42b\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"11:55\" data-time=\"715\"></span><span class=\"seek-to\" id=\"seek-to-e41c113d-c23d-45db-918a-e35c6cc8d5a6\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"11:55\" data-time=\"715\"></span></p><p>說實事師之所以會問難中觀師承許一切法如夢那般無諦實，正是因為說實事師不承許一切法無諦實，尤其是不承許業果無諦實，所以才會認為中觀師承許一切法如同夢境那般無諦實的話，就無法區分清醒的時候與睡著的時候有無錯亂的這個差別。<span class=\"seek-to\" id=\"seek-to-b914d2f7-98c7-45db-a081-8b850b548569\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"12:22\" data-time=\"742\"></span><span class=\"seek-to\" id=\"seek-to-7df8cf46-596f-45f2-beac-5ae74795ac75\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"12:22\" data-time=\"742\"></span><span class=\"seek-to\" id=\"seek-to-2a0dd320-e830-4a42-af54-2bb5878967be\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"12:22\" data-time=\"742\"></span></p><p>如果依照他宗的說法，說實事師也證達眼根與苗芽無諦實的話，當說實事師聽到中觀師承許一切法如同夢一般無諦實的時候，應該會覺得見解相同，而不會問難中觀師。會不會？那反過來說，既然說實事師問難中觀師承許一切法如夢般無諦實，就代表說實事師不承許一切法無諦實，尤其是不承許業果無諦實。否則的話，中觀師與說實事師彼此辯論業果等諸法是否有諦實，就沒有意義了。因為他倆都一樣，不需要辯論，對不對？有沒有聽清？<span class=\"seek-to\" id=\"seek-to-03dd1095-27b1-48b0-a71a-9ab9d64e2fa3\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"13:10\" data-time=\"790\"></span><span class=\"seek-to\" id=\"seek-to-851936ac-4d0a-4f92-a8a9-613abb777a37\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"13:10\" data-time=\"790\"></span><span class=\"seek-to\" id=\"seek-to-48423b00-a9d2-4781-bd2a-f07b5a3d4ca6\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"13:10\" data-time=\"790\"></span></p><p>今天就講到這裡，如果今天這一段大家覺得特別複雜，就記著那個「重複、重複、重複」。還記得我以前跟仁波切請求給我一個會增長智慧的加持，傳給我一個不忘陀羅尼，然後仁波切就說：「重複、重複、重複！」那麼我們對於空性的這些文字、對毗缽舍那的這些文字，如果覺得非常非常地生疏，怎麼讓它變熟呢？就是不停地看、不停地看！對這些解釋湧現大量在過去可能你不熟悉的這些文詞，那麼也慢慢地熟了之後，就像我們原來連出離心、菩提心、空正見都不了解，對不對？什麼業果呀、十二因緣都不知道，現在學了《廣論》之後，這些可能很多班長隨口就能講出來，會覺得這是非常熟練的。<span class=\"seek-to\" id=\"seek-to-38b86ef7-956e-4764-83fa-f3de4a35561f\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"14:10\" data-time=\"850\"></span><span class=\"seek-to\" id=\"seek-to-41149dd7-be3d-4bd3-bc07-af33e7b9bedc\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"14:10\" data-time=\"850\"></span><span class=\"seek-to\" id=\"seek-to-61d71bae-be40-4bb8-a2c2-8dfb0a2d26d4\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"14:10\" data-time=\"850\"></span></p><p>那麼對毗缽舍那的一些文字或這些詞，比如說幾個宗派，慢慢地幾個宗派的承許、他們中間的差別，透過一輪一輪地反覆地學習，也希望大家慢慢地能夠熟練。所以，說聽到兩眼發黑是正常的，如果你一下子就聽懂了，我會覺得你是不是有點不太正常？那麼這個正常的怎麼辦呢？就接受這個起點，在這個起點上好好地學，不要看到難點就跑，去學習就能夠獲得。為什麼？因為不懂也是一個無自性的，透過在緣起上諸多的努力，那個不懂的結果就會改變。你們覺得呢？<span class=\"seek-to\" id=\"seek-to-01c5d64d-df01-4d92-a264-c1070264d6cf\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"14:57\" data-time=\"897\"></span><span class=\"seek-to\" id=\"seek-to-523fe307-a68c-4c75-a462-02bf3fe2c325\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"14:57\" data-time=\"897\"></span><span class=\"seek-to\" id=\"seek-to-5da1f44e-c629-4658-85bc-285140810311\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"14:57\" data-time=\"897\"></span></p><p>能聽聞空性，尤其是這麼清淨的傳承的宗大師的解釋，實在是千載難逢！所以別再因為聽不懂而落荒而逃，要好好地堅持，慢慢、慢慢地跟著學。你們要好好加油！<span class=\"seek-to\" id=\"seek-to-02e29649-4785-451c-928c-f4c6296471d7\" data-media-id=\"volume-media-b9a341ff-b3f8-4ce1-abbb-58c86da817db\" data-label=\"15:16\" data-time=\"916\"></span><span class=\"seek-to\" id=\"seek-to-61959835-23e4-4d7f-9a30-436b8d254eb5\" data-media-id=\"volume-media-b51a9a5b-e6f1-4cd2-9133-80b8a831afa3\" data-label=\"15:16\" data-time=\"916\"></span><span class=\"seek-to\" id=\"seek-to-912710ec-d6b9-425c-b6a9-43e2597309af\" data-media-id=\"volume-media-8e5c40cd-5056-4981-a863-37da6cdc874c\" data-label=\"15:16\" data-time=\"916\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">2</td><td>說實事宗</td><td>說實事師</td><td style=\"width:25%;\">據體例改譯。</td></tr><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">2</td><td>勝義有</td><td>勝義成立</td><td style=\"width:25%;\">據體例改譯。</td></tr><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">4</td><td>違汝</td><td>如是許者，違汝</td><td style=\"width:25%;\">據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">4</td><td>善惡業道</td><td>圓滿善惡業道</td><td style=\"width:25%;\">據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">5</td><td>是無自性</td><td>亦無自性</td><td style=\"width:25%;\">據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">409</td><td style=\"text-align:center;\">5</td><td>同於</td><td>亦同</td><td style=\"width:25%;\">據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/38/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/38/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/38/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/38/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/38/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-9c164704-6313-4af9-9a63-6dc3b892e4be",
+   "value": "2025-03-29",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-b795e1a0-276c-49fa-a7a9-fd047716ca42",
+   "value": "2025-04-04",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/38",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "1ea4921d-c744-4928-b4ce-0b95a57af5bd",
+   "type": "revisionDesc",
+   "when": "2025-03-29T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

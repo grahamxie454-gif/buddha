@@ -1,0 +1,114 @@
+{
+ "id": "volume-6baf0d00-9048-4790-b5b1-bcfc8cdec34f",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.3",
+ "timestamp": "2026-08-20T14:18:53Z",
+ "volume": 527,
+ "work": "B000035",
+ "title": "0527　一切至言皆是教授",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-aa6c1ede-eeb7-4ab3-bebf-c0ab403ec632",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P12-LL1 ~ P13-LL5 大瑜伽師……而應隨跑。」"
+  },
+  {
+   "id": "volume-front-e74959fa-4add-45a7-a14f-c2f442fea127",
+   "type": "front",
+   "title": "四家合註入門段落",
+   "value": "第1冊 P217-L1 ~ P219-L9第五、一切……皆是教授。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70",
+   "type": "media",
+   "title": "廣海明月0527音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/527/da763bf9-878f-493d-92e9-2daaea754d84",
+   "keywords": [],
+   "duration": 485,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-c8b4bad7-3eaa-4de5-bb98-f2ccf1cc86c7",
+  "duration_start": "2025-10-30",
+  "duration_end": "2025-11-05"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"527\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"527\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-e1137579-4b09-4c90-b56b-7302fe29f704\" data-toc-ids=\"[&quot;toc-bf80b93e-ceae-4ac5-a18b-42867db1561c&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-61b41cff-1b8d-4e84-8560-84f86b2b2acd\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>我們繼續學《四家合註入門》，請大家把書翻到217頁。看這一段：</p><blockquote><p><span class=\"scripture-kai super-supannotation-miao scripture-supannotation-miao\">&nbsp;</span><span class=\"scripture-kai scripture-supannotation-miao\">第五、一切聖言現為教授之理者：</span><span class=\"scripture-kai\">大瑜伽師菩提寶云：「</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">言</span><span class=\"scripture-kai\">悟入教授者，非說僅於量如掌許一小函卷而得定解，是說了解一切至言皆是教授。」又如大依怙之弟子修寶喇嘛云：「阿底峽之教授，於一座上，</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">以聞思修三，發起令</span><span class=\"scripture-kai\">身語意三碎為微塵</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">之精進，其效則</span><span class=\"scripture-kai\">今乃了解一切</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">經論</span><span class=\"scripture-kai\">教典皆是教授。」須如是知。</span><span class=\"scripture-kai super-supannotation-yu\"> </span><span class=\"scripture-kai scripture-supannotation-yu\">座上座間，皆以十法行等而度時日，是故熱振諸瑜伽士咸謂今晝晝短，今夜夜短，其義即此。</span><span class=\"scripture-kai\">如敦巴仁波卿云：「若曾學得眾多法已，更須別求修法軌者，是為錯謬。」雖經長時學眾多法，然於修軌全未能知，若欲修法，諸更須從餘求者，亦是未解如前說義而成過失。</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">如傑仁波切所著《三寶譚》云：「多聞猶仍匱正法，至言不現教授過。」</span><span class=\"scripture-kai\">此中</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">佛陀</span><span class=\"scripture-kai\">聖教，如《俱舍》云：「佛正法</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">或教法</span><span class=\"scripture-kai\">有二</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">種</span><span class=\"scripture-kai\">，</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">其二為何？</span><span class=\"scripture-kai\">以教</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">正法、</span><span class=\"scripture-kai\">證</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">正法、</span><span class=\"scripture-kai\">為體。」除其教證二聖教外，別無聖教。教正法者，謂是決擇受持道理修行正軌；證正法者，謂是如其前決擇時，所決擇已而起修行。故彼二種，成為因果。如跑馬時，先示其馬所應跑地，既示定已，應向彼跑。若所示地是此跑處而向餘跑者，定成笑事，豈可聞思決擇此事，若修行時修行所餘。如是亦如《修次第後編》云：「復次聞及思慧之所通達，即是修慧之所應修，非應修餘；如示跑地，而應隨跑。</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">此復初由聞思所決擇義，即當由修而行持之，如示馬跑處應向彼跑。</span><span class=\"scripture-kai\">」</span><span class=\"seek-to\" id=\"seek-to-d8be7426-30cc-4d8f-8dcc-aaf761013005\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span></p></blockquote><p>這一段我們看一下。這是第幾科呢？第五科，「<span class=\"scripture-supannotation-miao\">一切聖言現為教授之理者</span>」。在這裡邊講的悟解──領悟的「悟」，領悟、解了一切聖言為教授的殊勝。舉一個祖師，「<span class=\"scripture-kai\">大瑜伽師菩提寶云</span>」，大瑜伽師是一個噶當派的祖師。他說：「<span class=\"scripture-supannotation-ba\">言</span><span class=\"scripture-kai\">悟入教授者</span>」，是說他已經證得了一切的教授，或者說已經全面地通達或熟練。這裡邊的「悟入」就是通達和熟練的意思，這兩個詞大概是同義的。<span class=\"seek-to\" id=\"seek-to-0d277c39-9c35-4788-92d8-6e88c491031a\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"04:07\" data-time=\"247\" data-is-hide=\"false\"></span></p><p>那「悟入教授」有沒有一個量則、一個標準？是什麼樣呢？說：「<span class=\"scripture-kai\">非說僅於量如掌許一小函卷而得定解</span>」，藏文的這個「白烏逋」（<span class=\"font-tibetan\">བེའུ་བུམ</span>），它是指小函經典，僅對量如掌許、一點點的內容證得、了解，是不能說已經對一切教授內容都證得的。「量如掌許」，就是可能就手掌那麼大，應該不是說手能捧的經典，手能捧的經典可以捧很多。你了解多少經典的量算了解呢？他說：「<span class=\"scripture-kai\">是說了解一切至言皆是教授</span>」，是對──注意喔──一切至言。「一切至言」是什麼？是不是一切佛陀的言教啊？都必須了解是教授。就是你不能知道這一本經論是教授，其他的就不了解，他說：「一切佛陀的至言」！<span class=\"seek-to\" id=\"seek-to-6294b81c-ab28-4b66-b427-76ad4e780b5d\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"05:05\" data-time=\"305\" data-is-hide=\"false\"></span></p><p>舉例說有人說某一本小冊子中知道有稀有的教授，然後已經證得了這個小冊子其中的內涵，這樣是不行的！要能夠對一切至言都了解是教授，必須這樣悟入教授。這一點，注意喔！如果你對一切的至言、一切佛陀的言教都要了解是教授的話，請問是不是得把那至言都看過啊？對不對？那看過的話，不是量如掌許，那叫大量經論啊！以前都是用那個犛牛隊馱著經典，浩浩蕩蕩都馱不完。要研閱、了解大量經論，只看一點點是不行的。簡單了解的話就是這樣。所以他經典的閱讀量、思惟和辯論的量是很大的！<span class=\"seek-to\" id=\"seek-to-ed3e4b9f-918e-40cd-90df-5c82f276d240\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"06:03\" data-time=\"363\" data-is-hide=\"false\"></span></p><p>接著又有一位，「<span class=\"scripture-kai\">又如大依怙之弟子修寶喇嘛</span>」，剛才是誰說？是大瑜伽師菩提寶，對吧？接下來是修寶喇嘛，他也是噶當派的大祖師。他說：「<span class=\"scripture-kai\">阿底峽之教授</span>」，這個主要是指《道炬論》，「<span class=\"scripture-kai\">於一座上，</span><span class=\"scripture-supannotation-ba\">以聞思修三</span>」，在一座中，他集中精力針對一個境界作聞思修，對一切教典「<span class=\"scripture-supannotation-ba\">發起令</span><span class=\"scripture-kai\">身語意三碎為微塵</span><span class=\"scripture-supannotation-ba\">之精進</span>」。「身語意三碎為微塵」就是精進的意思，是說身語意三全然消失了，異常地精進；或者說全然不顧惜身語意，縱使身語意都碎如微塵，也在所不惜地精進──做什麼呀？趣入教典。那這樣的一個精進法，會獲得什麼樣的結果呢？有什麼作用？結果就是「<span class=\"scripture-kai\">今乃了解一切</span><span class=\"scripture-supannotation-ba\">經論</span><span class=\"scripture-kai\">教典皆是教授</span>」，了解了一切佛語皆是教授。這是阿底峽的弟子修寶喇嘛所說的。<span class=\"seek-to\" id=\"seek-to-7ca79825-cadb-4eda-8b42-36a6599f7074\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"07:16\" data-time=\"436\" data-is-hide=\"false\"></span></p><p>「於一座上」，是指在一座中，全心不散亂地、內心完全專注於他的善所緣，對不對？不散亂於其他事物。用身語意三碎為粉末也毫不顧惜的精進來學習，這樣的結果，才能了解經典、論典都是什麼呀？你們答對了嗎？都是教授。「<span class=\"scripture-kai\">須如是知</span>」，我們必須要如修寶喇嘛所了解的、所宣說的那樣，知道一切佛語及解釋的論典皆是教授。<span class=\"seek-to\" id=\"seek-to-61bbbb5d-d82c-4750-a2d1-edc7d09d1924\" data-media-id=\"volume-media-296066d4-e8ff-43a4-a369-22bee02f7a70\" data-label=\"08:04\" data-time=\"484\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-654a11d2-dce7-49eb-b075-5eb544a699e0",
+   "value": "2025-10-30",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-e347ac47-316e-44ae-9dd9-5854738be01b",
+   "value": "2025-11-05",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/527",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "e21fbdbe-5feb-4560-8578-97cfc31ba061",
+   "type": "revisionDesc",
+   "when": "2025-10-29T18:50:24Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "229dddf2-4a65-4d29-a184-17ce67f48c63",
+   "type": "revisionDesc",
+   "when": "2025-10-29T18:58:43Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "a03ce118-d5ec-4aec-8c54-9e0afd200d04",
+   "type": "revisionDesc",
+   "when": "2025-10-30T04:15:42Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "16851595-bb2e-407d-892a-a5eb190ae381",
+   "type": "revisionDesc",
+   "when": "2026-08-20T14:18:53Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

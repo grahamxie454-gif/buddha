@@ -1,0 +1,118 @@
+{
+ "id": "volume-f81353f7-df76-4d5f-b304-b16e5a7c426e",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-03-21T00:54:16Z",
+ "volume": 105,
+ "work": "B000036",
+ "title": "0105　善來阿羅漢的故事（四）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-2eab7b81-11f5-47cf-98cf-92eb57e2af1c",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P89-LL1 ~ P90-L5前說正定……彼二而修。"
+  },
+  {
+   "id": "volume-front-33ed287f-63b2-4c7f-b20b-4659fbdd3533",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P375-L2 ~ P375-L6前說正定……二邊而修。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-d956984d-ea1c-4952-953c-ee8db920fe99",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0105影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/Bh3lfaN4KUY",
+   "keywords": [],
+   "duration": 760,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0105音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/105/068fefc6-e053-4075-86f3-232b674faca9",
+   "keywords": [],
+   "duration": 758,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0105影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/105/949948a6-825c-4ed4-a3a2-70508bd9647a",
+   "keywords": [],
+   "duration": 760,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-98a313c8-c725-41bc-b715-0d61c97512be",
+  "duration_end": "2022-10-21",
+  "duration_start": "2022-10-15"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"105\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"105\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-d24b7752-63c4-478e-9299-10875a89cdea\" data-toc-ids=\"[&quot;toc-a3f0f07d-f699-4933-8e53-e6a4de9b8217&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-4e3b9bab-b8a9-4848-8bfe-a2fb1356cdaf\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-32cdbedd-8b24-446d-ba49-33930fe9624b\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b8f427cb-ad50-4688-8306-a56af3298718\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"00:00\" data-time=\"0\"></span></p><p>世尊做了祝願之後，就從座位起身而去。<span class=\"seek-to\" id=\"seek-to-39c91643-9838-4348-a089-a23606e12451\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"00:20\" data-time=\"20\"></span><span class=\"seek-to\" id=\"seek-to-c921b0da-0881-4e5d-a6bd-e6f2c2857cc7\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"00:20\" data-time=\"20\"></span><span class=\"seek-to\" id=\"seek-to-b5f7c269-2f3a-4fa5-ac78-e04e6b298061\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"00:20\" data-time=\"20\"></span></p><p>善來就跟隨著世尊，然後世尊到了經堂，在比丘僧眾前面坐在鋪設好的座位上，善來也頂禮世尊的雙足，就坐在一邊。<span class=\"seek-to\" id=\"seek-to-10341f8c-2a6f-42ca-9992-d79cf97f132a\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"00:38\" data-time=\"38\"></span><span class=\"seek-to\" id=\"seek-to-cfa2d85e-bbd2-46c0-85e6-ce534cf8e2f5\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"00:38\" data-time=\"38\"></span><span class=\"seek-to\" id=\"seek-to-ad6041d3-1904-4d16-9b5a-f1e5d74a6803\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"00:38\" data-time=\"38\"></span></p><p>世尊就心想：「應該要淨化他的業。」於是世尊就告訴善來說：「善來，你有些錢幣嗎？」善來說：「世尊，沒有。」世尊說：「孩子啊，看看你的衣角吧！」然後善來就解開自己的衣角，結果就看到了一枚錢幣，啟白佛陀說：「唉呀！這枚錢幣是我父親的老朋友看我實在是太窮，拿來送給我的，但我真的是福薄，居然忘得一乾二淨！」世尊就告訴他說：「你可以拿這枚錢幣買青蓮花回來。」<span class=\"seek-to\" id=\"seek-to-45318995-e70d-4416-a4d8-c99367610c5c\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-3c877a5e-9023-44df-aff6-c278ab2a7cb4\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-544d3a3a-697f-4db4-ae7a-95da65c7fbe9\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"01:27\" data-time=\"87\"></span></p><p>這個時候善來就奉持了佛陀的教誨，到了賣花人那兒去了。<span class=\"seek-to\" id=\"seek-to-ed685d2a-f080-4313-b42d-5f5216a8dd8d\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"01:40\" data-time=\"100\"></span><span class=\"seek-to\" id=\"seek-to-4eec0568-6d4a-4c17-a4cf-858d4cb6a8e5\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"01:40\" data-time=\"100\"></span><span class=\"seek-to\" id=\"seek-to-2c9bad8f-9932-4557-9ac7-2100d3c42818\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"01:40\" data-time=\"100\"></span></p><p>那位賣花的人叫作藍婆，善來就進到了園子裡，那個園主藍婆一看見，就馬上對他吼，說：「惡來你快走！不許進我的園子！不要因為你的緣故，讓我的樹都枯乾了、池塘也都乾了！」是滿兇的。善來就對她說：「是世尊派我來買青蓮花的。」然後善來又說了一個偈頌：「<span class=\"scripture-kai\">我於青蓮花，其實無所用，大師一切智，遣我買將來。</span>」意思就是：「青蓮花對我有什麼用呢？是一切智的導師世尊派我來把它買回去的啊！」<span class=\"seek-to\" id=\"seek-to-06554fd9-24c0-4007-8004-5d1dbb15c7d1\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"02:27\" data-time=\"147\"></span><span class=\"seek-to\" id=\"seek-to-81a2cf88-0f3d-40cd-a6c8-8cd8a6e5e78a\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"02:27\" data-time=\"147\"></span><span class=\"seek-to\" id=\"seek-to-96a3a685-c3a3-4061-87d2-b112982814a9\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"02:27\" data-time=\"147\"></span></p><p>這個藍婆一聽：喔，是佛陀派來的！立刻就改變了心意，心生敬仰，也說了一個偈頌：「<span class=\"scripture-kai\">牟尼大寂靜，天人咸供養，汝為佛使者，須花任意將。</span>」就是說：「釋迦牟尼佛具有寂靜的體性，無論人和天人都會供養他！既然你是佛陀派來的使者，你要多少花就隨意拿去吧！」這個時候善來就把錢幣給了賣花的藍婆，拿了很多青蓮花，就回到了佛陀的住處。<span class=\"seek-to\" id=\"seek-to-b56a252d-077b-46ef-b7f8-a8d52c976087\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"03:15\" data-time=\"195\"></span><span class=\"seek-to\" id=\"seek-to-66aecd80-e5f8-4c04-a6bd-51caab94655d\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"03:15\" data-time=\"195\"></span><span class=\"seek-to\" id=\"seek-to-807aee97-51d8-456d-b82a-c30d8b35d570\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"03:15\" data-time=\"195\"></span></p><p>世尊看了之後就對他說：「善來！你可以拿這些蓮花依次地去供養僧眾。」然後善來就拿著花，按照次第，對佛陀及僧眾作了恭敬地供養。那個時候比丘都不敢拿，佛陀就說：「對於這位施主生憐憫心，為了淨化他的業，應該接受！這些有香味的東西，都是對眼睛有益處的，拿起來聞花香不會有過失。」所以比丘們就接受了善來的花，這個時候蓮花就都開了，就綻開了！<span class=\"seek-to\" id=\"seek-to-5c30de85-7b55-4be2-bca8-07499a2b3110\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-ab51aa47-0d16-4458-9338-9d4a5e3813e2\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"04:04\" data-time=\"244\"></span><span class=\"seek-to\" id=\"seek-to-939a8482-64a2-4262-a718-c1070a914b32\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"04:04\" data-time=\"244\"></span></p><p>注意喔、注意！高光時刻來到了！結果善來就看到了這個青蓮花綻放，開花了！他過去生曾經在諸佛的座下修習「青遍處三摩地」的那個影像──注意喔──是瞬間現起，如在目前，開始顯露真相！開始出現他過去生修熟練的「青遍處三摩地」的影像。接著世尊就為他演說法要，開示教誨，並且讚歎功德，令他心生歡喜，結果善來便現證了空性。<span class=\"seek-to\" id=\"seek-to-e702214e-864e-4153-8789-c261bcc8957c\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"05:00\" data-time=\"300\"></span><span class=\"seek-to\" id=\"seek-to-4a671f4b-1cf9-4b7f-b775-01b129211601\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"05:00\" data-time=\"300\"></span><span class=\"seek-to\" id=\"seek-to-d2437c1d-75fc-4f94-8814-395e890deda3\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"05:00\" data-time=\"300\"></span></p><p>善來現證了空性！<span class=\"seek-to\" id=\"seek-to-dcee21c7-cf5f-4868-8e82-ecc32fff2e96\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"05:00\" data-time=\"300\"></span><span class=\"seek-to\" id=\"seek-to-45dc5ab7-1352-42b4-97ee-9e0b6e611033\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"05:00\" data-time=\"300\"></span><span class=\"seek-to\" id=\"seek-to-8e1c0a9a-7b1a-4c49-8f45-b13383fe1790\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"05:00\" data-time=\"300\"></span></p><p>這個時候善來獲得了初果，就說了偈頌慶賀及讚歎：<span class=\"seek-to\" id=\"seek-to-e3916332-3e18-40d7-999d-1c254ad1b0fb\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"05:07\" data-time=\"307\"></span><span class=\"seek-to\" id=\"seek-to-2010373f-a102-44e5-935d-ba8fe2ff8863\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"05:07\" data-time=\"307\"></span><span class=\"seek-to\" id=\"seek-to-49b5af8e-baa0-4fa8-a40f-f1da9d584519\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"05:07\" data-time=\"307\"></span></p><p class=\"margin-indent-quoted\">「<span class=\"scripture-kai\">佛以方便勝罥索，牽我令住於見諦，</span><br><span class=\"scripture-kai\">於惡趣中興愍念，如拔老象出深泥。</span><br><span class=\"scripture-kai\">我於昔時名善來，後時人號惡來者，</span><br><span class=\"scripture-kai\">今是善來名不謬，由住牟尼聖教中。</span>」<span class=\"seek-to\" id=\"seek-to-affcd3dd-bc30-434d-a2fc-f0aacc57284e\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"05:34\" data-time=\"334\"></span><span class=\"seek-to\" id=\"seek-to-1696dbf3-7f3f-4b42-9ec2-923dd9ed8f89\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"05:34\" data-time=\"334\"></span><span class=\"seek-to\" id=\"seek-to-7835c1e3-ee02-468e-ac5f-1b0528de9c39\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"05:34\" data-time=\"334\"></span></p><p>那麼這個偈頌在說什麼呢？說：「佛陀以方便的殊勝繩索牽引著我，讓我安住在現證真諦的果位中，對於身處險處的眾生心生悲憫，如同把老邁的大象拉出了深深的泥潭。我本來名字叫善來，後來人們又叫我惡來，現在又叫回善來了，這是名副其實啊，因為我安住在能仁的聖教中！」<span class=\"seek-to\" id=\"seek-to-5f025fd0-cf96-4357-807d-62f0fdd3eca4\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"06:08\" data-time=\"368\"></span><span class=\"seek-to\" id=\"seek-to-caac40f1-2647-43eb-835c-45d2d5837208\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"06:08\" data-time=\"368\"></span><span class=\"seek-to\" id=\"seek-to-0512e4a3-4524-4544-916f-8bb794bb497e\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"06:08\" data-time=\"368\"></span></p><p>善來尊者過去曾經生起過「青遍處定」，而當他站在年長者的那一側，能夠看到比丘們手中那些青蓮花；當看到的那一瞬間青蓮花在綻放的時候，他就瞬間現起了他過去生修過的青遍處的定。很神奇吧！瞬間，這麼快！<span class=\"seek-to\" id=\"seek-to-0c1791bb-b343-4a35-afa3-0008a4bb0aad\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"06:38\" data-time=\"398\"></span><span class=\"seek-to\" id=\"seek-to-25b0a6b0-6b37-4645-a41d-5da0d7d81f23\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"06:38\" data-time=\"398\"></span><span class=\"seek-to\" id=\"seek-to-178a3341-21aa-4adb-a5dc-0f63e67e64c8\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"06:38\" data-time=\"398\"></span></p><p>然後世尊說：「善來，你為什麼不出家呢？」善來說：「世尊，我要出家！我出家！」於是世尊就度他出家了，受了近圓戒，也就是比丘戒，世尊也賜予他教授。<span class=\"seek-to\" id=\"seek-to-a1511762-5b88-4b04-956a-f15fa6d24ab8\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-1e50922a-8bb4-40eb-b42b-89dd4a6749ef\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-e148e822-01d6-46c4-83d4-c68f0706dece\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"06:57\" data-time=\"417\"></span></p><p>善來出家之後，非常地努力，單獨在幽靜處，具足了不放逸和精進。在他拋卻了自我、一心努力的時候，思考：善男子們是為了什麼而剃除鬚髮、被袈裟衣，只信仰著真理、從家出家的呢？那無上的梵行邊際，善來已經在此生用自己的神通現證而成就，並且通告其他人說：<span class=\"seek-to\" id=\"seek-to-2510bdfe-7640-4e98-96ab-e3d000068a37\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"07:39\" data-time=\"459\"></span><span class=\"seek-to\" id=\"seek-to-4de94055-92a8-41f6-a591-a55afbcd2a21\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"07:39\" data-time=\"459\"></span><span class=\"seek-to\" id=\"seek-to-4f9575ad-d40d-4de7-9ab8-2af5fb3e8388\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"07:39\" data-time=\"459\"></span></p><p class=\"margin-indent-quoted\">「<span class=\"scripture-kai\">我生已盡，梵行已立，</span><br><span class=\"scripture-kai\">所作已辦，不受後有。</span>」<span class=\"seek-to\" id=\"seek-to-4a6042ab-c6d7-41c1-929f-0fda60a2d0f5\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"07:48\" data-time=\"468\"></span><span class=\"seek-to\" id=\"seek-to-75322f6c-0fe2-4f79-854c-1d875c62a396\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"07:48\" data-time=\"468\"></span><span class=\"seek-to\" id=\"seek-to-62a45fb1-8bb4-4f29-8c15-a4777327f2df\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"07:48\" data-time=\"468\"></span></p><p>有沒有聽到這幾句非常熟悉，在《般若經》上常常出現的呢？<span class=\"seek-to\" id=\"seek-to-f1bd1ede-c592-435a-a625-61595799c8c8\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-743562b3-c0d1-4a8c-bd63-80f582277339\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-73c4a7c1-deee-45f6-98b8-74ca487bc076\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"07:53\" data-time=\"473\"></span></p><p>善來尊者他成為了阿羅漢，遠離了三界貪欲，心對於土塊和金子他是平等的，虛空與手掌也是相等的，就像安置了栴檀般地清涼；用智慧撕裂了無明的卵殼，獲得明了、神通和無礙解；背棄了三有和貪欲的利養和恭敬，帝釋和遍入天等的天神都應該供養、尊崇、恭敬地跟他說話。<span class=\"seek-to\" id=\"seek-to-02343163-5755-43d5-871f-51013f9188d8\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"08:38\" data-time=\"518\"></span><span class=\"seek-to\" id=\"seek-to-4c171d28-b5e2-4e89-abf1-6db75d03b867\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"08:38\" data-time=\"518\"></span><span class=\"seek-to\" id=\"seek-to-ac5c9d88-a7e6-4c11-b69d-201d898ecb1f\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"08:38\" data-time=\"518\"></span></p><p>接下來我講這個不是從律藏上出的，因為我想從教理的依據上，跟大家稍稍解釋一下：<span class=\"seek-to\" id=\"seek-to-bbcfecb0-0dfb-4739-ab12-fdcb5fb08dc8\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"08:51\" data-time=\"531\"></span><span class=\"seek-to\" id=\"seek-to-6aa8b4c6-7e7e-44d3-b25b-a21d4739cb64\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"08:51\" data-time=\"531\"></span><span class=\"seek-to\" id=\"seek-to-528db861-e27b-44cc-b166-a35c83f449ae\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"08:51\" data-time=\"531\"></span></p><p>阿羅漢到底證得了什麼呢？<span class=\"seek-to\" id=\"seek-to-9c2c9d7a-eddb-4267-ad13-1353c0abd17b\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-1b120884-0e37-4977-b94d-95cd1f8ecf31\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-96afbbe3-fd15-455b-9061-8e34a83fa39d\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"08:55\" data-time=\"535\"></span></p><p>比如說獲得了阿羅漢果，他必須要斷除三界一切煩惱。最初獲得見道解脫道的時候，就要能斷除一切見道所斷的遍計煩惱；之後他要進入修道，透過修道漸次地斷除三界九地八十一品煩惱；在最後斷除有頂第九品最細微的煩惱的時候，才能獲得阿羅漢的果位，所以是非常、非常不容易的！<span class=\"seek-to\" id=\"seek-to-3814fd91-71cf-4c04-9c52-f6098f7cff3b\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"09:32\" data-time=\"572\"></span><span class=\"seek-to\" id=\"seek-to-b6b43e72-4e29-4ffd-80c8-fecf20f5468b\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"09:32\" data-time=\"572\"></span><span class=\"seek-to\" id=\"seek-to-74d9bea3-e04a-42ca-b4e1-0fbce1a1a476\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"09:32\" data-time=\"572\"></span></p><p>通常一位小乘行者獲得見道解脫道的時候，就能獲得初果，就是須陀洹果；當他對欲界第六品煩惱離欲，或者說透過無漏道斷除欲界第六品煩惱的時候，才能夠獲得二果，也就是斯陀含果；當他對欲界第九品煩惱離欲，或者透過無漏道斷除欲界第九品煩惱的時候，就能獲得三果，也就是阿那含果；當他透過無漏道，注意，當他透過無漏道斷除有頂第九品煩惱的時候，也就是斷盡三界一切煩惱的時候，就獲得了四果，也就是阿羅漢果。<span class=\"seek-to\" id=\"seek-to-81cd155a-f5bf-44d0-b9d0-c4c65be7e8bd\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-9c3ff05f-3741-4f61-992e-962dff50fd7b\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-aac82d13-68ab-4e3a-a9e6-71dfeb3b39e2\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"10:21\" data-time=\"621\"></span></p><p>接著說，當具壽善來證得了阿羅漢，感受到解脫的歡喜和快樂，那個時候他又說偈頌：<span class=\"seek-to\" id=\"seek-to-bb31c3af-8466-4aa5-8d8b-fe52c8b98f90\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"10:35\" data-time=\"635\"></span><span class=\"seek-to\" id=\"seek-to-df4414e0-c073-4ff2-bf8c-950f00137b67\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"10:35\" data-time=\"635\"></span><span class=\"seek-to\" id=\"seek-to-8de097d5-30e7-4274-acb4-8b5f6edad16b\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"10:35\" data-time=\"635\"></span></p><p class=\"margin-indent-quoted\">「<span class=\"scripture-kai\">勇士見真性，方便羂繫我，</span><br><span class=\"scripture-kai\">悲令出苦淖，如老象出泥。</span><br><span class=\"scripture-kai\">我昔為善來，其後是惡來，</span><br><span class=\"scripture-kai\">今由能王語，明晰成善來。</span><br><span class=\"scripture-kai\">如鐵我由聞，遍智汝勝語，</span><br><span class=\"scripture-kai\">今亦得無漏，猶如黃金身。</span><br><span class=\"scripture-kai\">若欲珍寶等，及善趣解脫，</span><br><span class=\"scripture-kai\">親恆欲饒益，善知識善哉。</span>」<span class=\"seek-to\" id=\"seek-to-08f8072a-abf6-4a14-94b5-a5720d10f1b3\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"11:10\" data-time=\"670\"></span><span class=\"seek-to\" id=\"seek-to-e06aa005-115e-40db-bd1d-cd421de43301\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"11:10\" data-time=\"670\"></span><span class=\"seek-to\" id=\"seek-to-d8bea42b-7823-4435-9954-04d9724c093f\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"11:10\" data-time=\"670\"></span></p><p>翻譯一下：「觀見了真性的勇士，用方便的繩索綁住我」，這讚美誰？讚美佛陀是吧！說：「觀見了真性的勇士，用方便的繩索綁住了我，而以悲心令我出離痛苦的泥沼，就像把老邁的大象拉出泥濘一般。我過去成為了善來，在那之後卻是惡來，如今由於佛陀您的尊語，清晰地成為了善來。遍智啊！有如鐵一般的我，聽聞了您殊勝的尊語之後，如今也獲得了猶如黃金的無漏之身。如果想獲得珍寶等等，以及想要得到善趣及解脫，應該親近恆常想要饒益的善知識，這簡直是太美好了！」這是善來尊者他從內心深處對佛陀發出的讚歎。<span class=\"seek-to\" id=\"seek-to-3119304a-f71e-4ad0-96d8-ea7f2086cbde\" data-media-id=\"volume-media-d956984d-ea1c-4952-953c-ee8db920fe99\" data-label=\"12:28\" data-time=\"748\"></span><span class=\"seek-to\" id=\"seek-to-e9dbe14c-7404-4f79-8385-fb089fa09be0\" data-media-id=\"volume-media-2f86a582-9324-4d0d-bf5e-06eb8faf75f7\" data-label=\"12:28\" data-time=\"748\"></span><span class=\"seek-to\" id=\"seek-to-0e30d079-669d-4568-9bd2-1b100a17249f\" data-media-id=\"volume-media-9c5fe8b5-4f1d-4779-aaff-1c0e5b77f8c8\" data-label=\"12:28\" data-time=\"748\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-6c2131ab-885b-402f-bec1-acbb6d5d88e5",
+   "value": "2022-10-21",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-b9624796-fda1-4294-91d5-7b2b5f08884c",
+   "value": "2022-10-15",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/105",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "8bd7e61c-cb46-4ce9-a977-e0a8f29d3f79",
+   "type": "revisionDesc",
+   "when": "2022-10-15T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "e5ffdc0a-46c2-4a7c-81c8-539bd3f7ee9e",
+   "type": "revisionDesc",
+   "when": "2023-03-21T00:54:16Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "更新格式。\n新增時間碼：00:20、05:00、05:07、05:34、06:57、07:39、07:53、08:51、08:55、10:35。\n修正時間碼：09:31 改 09:32。\n修正本文：【這個時候善來就跟隨著世尊】改【善來就跟隨著世尊】、【這個時候善來就奉持】改【善來就奉持】、【就說了偈頌用來慶賀及讚歎：】改【就說了偈頌慶賀及讚歎：】、【善來這樣出家之後，就非常地努力，單獨地在幽靜處】改【善來出家之後，非常地努力，單獨在幽靜處】、【在《般若經》上常常出現的呢？】改【在《般若經》上常常出現！】、【就是善來尊者他成為了阿羅漢】改【善來尊者他成為了阿羅漢】。\n新增段落：【善來現證了空性！】。"
+  }
+ ]
+}

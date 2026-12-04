@@ -1,0 +1,110 @@
+{
+ "id": "volume-3abd73d0-5f2f-4cea-9c2e-8ff63bad38c1",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2022-11-19T00:35:00Z",
+ "volume": 109,
+ "work": "B000036",
+ "title": "0109　九住心（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-16a72549-5145-4a55-9a84-6493b4a3c8f4",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P90-LL5 ~ P91-L3第二、依彼……安住所緣。」"
+  },
+  {
+   "id": "volume-front-db91b74a-7c11-4456-9b4d-2b867211714e",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P376-L2 ~ P376-L6第二依彼……安住所緣。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-7073a360-65d5-4343-9d43-1369bdf5928b",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0109影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/xakEqrxwabs",
+   "keywords": [],
+   "duration": 687,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0109音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/109/e0a1e24e-7cad-4ae1-9e5c-e2686a0071a4",
+   "keywords": [],
+   "duration": 685,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0109影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/109/ff51de57-aa3e-47a2-8486-a29fd18024d4",
+   "keywords": [],
+   "duration": 686,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-2ed51a31-7693-40ef-9646-d9ef5e866481",
+  "duration_start": "2022-11-19",
+  "duration_end": "2022-11-25"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"109\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"109\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-86c68713-5c17-401b-a9c0-ed6162c71aff\" data-toc-ids=\"[&quot;toc-a5f80502-413a-4456-a4de-3dff4e3e8b07&quot;,&quot;toc-e7819011-e4b0-4fcb-9039-83f050bc72e1&quot;,&quot;toc-a4d7d684-5686-4b6a-90c4-3e465cfea440&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-06f71769-ed81-4be7-8c86-3bc5e3b01004\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-a5fe6341-ba38-4898-93b5-d439444a9009\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-751e749a-c41c-4b19-aee5-b738d2fd1b49\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了。今天我們還要繼續學習善來尊者的故事──你們覺得有可能嗎？對不起，已經沒有續集囉！今天我們要繼續學習止觀了，你們有沒有準備好？準備好我們就開始上課囉！前面我們學完了《廣論》的第十五卷，接著要往下學了。請大家打開《廣論》376頁第2行，《廣論》校訂本是第90頁第6行。跟我一起看原文，科判：<span class=\"seek-to\" id=\"seek-to-adf7ef7c-e0bc-4a22-b459-8809b8a3e1ab\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"00:57\" data-time=\"57\"></span><span class=\"seek-to\" id=\"seek-to-bb1e5958-476e-4d17-a10a-a1c043154db3\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"00:57\" data-time=\"57\"></span><span class=\"seek-to\" id=\"seek-to-99eed477-cab1-4897-ace6-d77db2475014\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"00:57\" data-time=\"57\"></span></p><blockquote><p><span class=\"scripture-outline\">第二、依彼引生住心次第，分三：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">正明引生住心次第；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">由六力成彼之法；</span><span class=\"scripture-outline super_\">三、</span><span class=\"scripture-outline\">彼具四作意之理。</span><span class=\"seek-to\" id=\"seek-to-c94a133b-9285-4eb5-bfc7-d13fcf1aec83\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"01:16\" data-time=\"76\"></span><span class=\"seek-to\" id=\"seek-to-2d357b5c-5863-49cf-a6bf-36f0d2175592\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"01:16\" data-time=\"76\"></span><span class=\"seek-to\" id=\"seek-to-22862da2-5790-4cb8-8a02-1e3d03263735\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"01:16\" data-time=\"76\"></span></p></blockquote><p>這個第二科，第二科是依彼生起住心的次第，就要修定了，正式修定了。這裡的「<span class=\"scripture-outline\">彼</span>」，按照科判的關聯來說，就是指「<span class=\"scripture-outline\">引生無過三摩地法</span>」。這裡邊分三科：第一是正說生起住心的次第；第二是以六力──這個住心是用什麼樣的力量成辦的呢？是以六力修成住心的方式；三是其中有四種作意的這個道理。我們往下看，「<span class=\"scripture-outline\">初中九心</span>」，看書：<span class=\"seek-to\" id=\"seek-to-39d19ef9-4e81-421a-bf39-3cc1566e6b7a\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"01:59\" data-time=\"119\"></span><span class=\"seek-to\" id=\"seek-to-fabdd0de-743b-4bd4-8fe2-cc908f5de85d\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"01:59\" data-time=\"119\"></span><span class=\"seek-to\" id=\"seek-to-86c57959-f1f0-4acc-ad02-9767449a6642\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"01:59\" data-time=\"119\"></span></p><blockquote><p><span class=\"scripture-outline\">初中九心：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">於彼彼內住者，</span><span class=\"scripture-kai\">謂從一切外所緣境正攝其心，令其內注所緣。《莊嚴經論》云：「心注所緣已。」</span><span class=\"seek-to\" id=\"seek-to-b5dfb9c2-1402-4813-a5ef-dc9261d031f2\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-753dc8a0-0bb6-4b4a-bc4a-54b5fa9ca0b7\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-d08ed932-0ed9-4258-b05a-6487ad11630c\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"02:17\" data-time=\"137\"></span></p></blockquote><p>第一科就是其中有九住心，就到了修定的九個次第──九住心、九種心。一是「<span class=\"scripture-outline\">內住</span>」，內住於各自所緣。這個內住是指什麼呢？就是指從一切外在的所緣正確地收攝內心，而向內投注於所緣。因為什麼？因為《經莊嚴論》中說：「內心要投注於所緣。」現在我們到了九住心中的第一住心──內住，就是我們都是緣很多很多的所緣，把原本流散在外的心向內收攝，讓內心短暫地安住在善所緣上，這是一般修學寂止的人都能夠做到的。關於九住心的內涵，宗大師主要是依據《經莊嚴論》而宣說的。<span class=\"seek-to\" id=\"seek-to-b42af566-93e6-4702-9fc9-c7c89dd6a76b\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"03:20\" data-time=\"200\"></span><span class=\"seek-to\" id=\"seek-to-cfb9d9a4-d241-4bc6-9ee1-8e23b8b11c58\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"03:20\" data-time=\"200\"></span><span class=\"seek-to\" id=\"seek-to-0572db57-a23a-4d8e-b6ca-9c2e3708b1e6\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"03:20\" data-time=\"200\"></span></p><p>我們一開始修定都是屬於內住的狀態。內住的象徵就是我們會有一種發現，發現什麼呢？一開始修的時候發現：哇！自己怎麼有很多、很多的妄念，非常多！一般情況下，如果我們沒有刻意去注意的話，我們不會發現自己的妄念有多少、有多麼恐怖。可是一旦我們想要去修寂止，去緣所緣境的時候，就會有個察覺。因為你要把心專注在一個所緣境上，你會察覺：「哇！自己的心很容易隨著掉舉和散亂而轉移焦點，根本就無法安住在所緣境上。」正是因為我們修習內住的緣故，內心的掉舉和散亂才能夠被我們察覺到。<span class=\"seek-to\" id=\"seek-to-8fa748c9-7198-415e-9ea6-c661d66fd765\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-585b84e7-4640-432a-88c2-bb79560273ab\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-9e03c110-a6bc-43a8-b026-c1b47f5bd327\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"04:18\" data-time=\"258\"></span></p><p>所以這個一開始察覺的狀態，可能是讓我們有點苦惱，說：「我心亂何至於此啊！」但是，這就是平常生命的一個寫照，平常我們多半都處在於散亂的狀態中，可是自己知道嗎？自己是不知道的，甚至已經習慣、非常習慣地待在這種狀態裡了。可是等到我們一旦開始修習九住心的時候，從第一住心開始修的時候，那個時候我們想要把心靜下來聞法、思惟法義，或者修行的時候，由於向內觀察的力量進步了，我們才會發現：哇！內心中雜念紛飛，不斷湧現、連綿不絕的這樣一個狀態。其實那就是我們平常內心的一個相狀，只是大多數人平常沒有覺察。為什麼沒有覺察？因為從來不提起一個善所緣向內去收攝觀察。<span class=\"seek-to\" id=\"seek-to-be4eca25-d7df-4ae8-b0f8-caeac29d51df\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"05:20\" data-time=\"320\"></span><span class=\"seek-to\" id=\"seek-to-503453f7-471e-4616-8426-354b7045c068\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"05:20\" data-time=\"320\"></span><span class=\"seek-to\" id=\"seek-to-75e6418f-fd6c-4b82-a110-f6169d7bcbe5\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"05:20\" data-time=\"320\"></span></p><p>雖然大多數人都沒有覺察，但並不代表平常自己的心中就沒有這些雜念，而是我們一向、一向因為不樂於修定，太少向內觀察，所以導致我們平常會有一種感覺：「啊，好像我還沒什麼事啊！我的心好像妄念也不是很多。」甚至有時候還覺得：「我很平靜啊！」其實是一種錯覺。總之，在修學三摩地的初期的時候，多半會有自己的雜念好像反而變多了，而且有的人會覺得怎麼愈修愈多、愈修愈多，會有這種感覺。但這種感覺是不是進步啊？是進步。因為原本是不認識自己的心，現在剛剛開始認識了，這是一個開始，所以是不是一種好現象呢？是你進步的一個好現象。<span class=\"seek-to\" id=\"seek-to-b167c235-a096-44d2-ab44-2a13bccddeef\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"06:17\" data-time=\"377\"></span><span class=\"seek-to\" id=\"seek-to-3b13568c-d11a-4eba-b5e6-a7dc4accc8f8\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"06:17\" data-time=\"377\"></span><span class=\"seek-to\" id=\"seek-to-243b34ba-49b0-4380-97a4-7877ef092b7c\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"06:17\" data-time=\"377\"></span></p><p>我們往下看：「<span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">續住者</span>」，看書。<span class=\"seek-to\" id=\"seek-to-7287f55f-77ab-4038-b6eb-f6ab71c31e6d\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"06:26\" data-time=\"386\"></span><span class=\"seek-to\" id=\"seek-to-017b1710-0fb7-4429-ade7-60dc1fabdda9\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"06:26\" data-time=\"386\"></span><span class=\"seek-to\" id=\"seek-to-9f2f5413-9b7c-41cc-9184-2325dd48c835\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"06:26\" data-time=\"386\"></span></p><blockquote><p><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">續住者，</span><span class=\"scripture-kai\">謂初所注心令不餘散，即於所緣相續而住。如云：「其流令不散。」</span><span class=\"seek-to\" id=\"seek-to-8d2bf818-4732-46d2-9c2d-fd903cdca0db\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-8ee3f4d5-cea9-432c-800a-50eeb61e4b02\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-4153c8a9-b883-4196-af1a-29bebc2ad0a3\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"06:39\" data-time=\"399\"></span></p></blockquote><p>就到了第二住「續住心」了。這是指最初投注在內心不散逸到其他地方之後──開始不是很短暫嗎？到第二住續住的時候，稍稍能持續地安住在所緣上。《經莊嚴論》中說：「要使其續流不散亂。」所以這個第二住心叫「續住」，要設法讓之前安住的心持續不要散掉，也就是要把心安住在所緣境上的時間怎麼樣？延長，把它拉長。之前在內住的時候，有的人可能是住幾秒鐘就散掉了，但是到續住心的時候就要把這個幾秒鐘延長，比如說你可以延長到多幾秒，甚至到一分鐘或者幾分鐘。這個應該不是很困難，因為我們稍加練習的話，一般修學三摩地的人，稍微練習一下其實就可以做到了。因為你就是多延長一些，比第一住心。<span class=\"seek-to\" id=\"seek-to-af44592f-9f52-41a9-92c1-3c085a96959b\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"07:54\" data-time=\"474\"></span><span class=\"seek-to\" id=\"seek-to-2014bfa6-4130-4e18-9884-c14b31434727\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"07:54\" data-time=\"474\"></span><span class=\"seek-to\" id=\"seek-to-86255567-be77-4022-ae3c-52c392c78bbf\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"07:54\" data-time=\"474\"></span></p><p>有沒有記得第二住心叫什麼？續住。那第一住心叫什麼？內住。內住的時候我們就會發覺掉舉和散亂真是非常地強烈，所以就會想辦法，把隨著掉舉和散亂而流散的心收回來、再收回來、再收回來，讓心專注在原來我們定好的善所緣上。一直反覆地這樣練習之後，慢慢、慢慢地，心安住在所緣境上的時間就變得有點長了，然後就會越來越長，不會馬上就散掉了。這個時候的這個心的狀態就叫「續住」。<span class=\"seek-to\" id=\"seek-to-ed08ac84-fa8e-4104-9dc5-cb2d7e91a70d\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"08:42\" data-time=\"522\"></span><span class=\"seek-to\" id=\"seek-to-e1923213-cce9-467d-a84d-aa2a4b196596\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"08:42\" data-time=\"522\"></span><span class=\"seek-to\" id=\"seek-to-f5996f38-7153-4e8a-867a-93ecccb85d24\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"08:42\" data-time=\"522\"></span></p><p>續住的象徵就是會有一種像休息一下、歇息一下的感受。好像：喔！終於完成了一個階段，喘一口氣！休息一下的感覺。因為你不用像第一住心那麼忙，它一刻都不讓你安靜，必須得要不停地戰鬥。這就是第二住心。<span class=\"seek-to\" id=\"seek-to-e5141bfc-f6a5-4b89-9a9b-9d5c9ce30e51\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"09:05\" data-time=\"545\"></span><span class=\"seek-to\" id=\"seek-to-4925ad12-e6b6-4e0e-94dc-51abfbfb25ae\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"09:05\" data-time=\"545\"></span><span class=\"seek-to\" id=\"seek-to-29873c67-ac41-4718-a682-570971381539\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"09:05\" data-time=\"545\"></span></p><p>那麼接下來我們再看第三個。<span class=\"seek-to\" id=\"seek-to-767d4277-4a9c-4391-a3de-68f0e6d38ddd\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"09:09\" data-time=\"549\"></span><span class=\"seek-to\" id=\"seek-to-2326039c-db45-4e48-8159-a8457f815f92\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"09:09\" data-time=\"549\"></span><span class=\"seek-to\" id=\"seek-to-835b6b25-e7e4-4167-af5d-c252399d112c\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"09:09\" data-time=\"549\"></span></p><blockquote><p><span class=\"scripture-outline super_\">三、</span><span class=\"scripture-outline\">安住者，</span><span class=\"scripture-kai\">謂若忘念散於外境，知已還復安置前所緣境。如云：「散亂速覺了，還安住所緣。」</span><span class=\"seek-to\" id=\"seek-to-313ac47a-9d72-4c05-ae52-eb73184e831b\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-9f497104-ead0-4bbc-a774-28f46c58d769\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-0c70b046-6c00-4fd5-a02e-544697865488\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"09:27\" data-time=\"567\"></span></p></blockquote><p>第三就是「安住」。是指如果由於遺忘而散逸，也就是又開始向外散亂了、散逸了，但是這時候的心它會了知，而再度地把這個心安置在所緣上。《經莊嚴論》中說：「迅速地察覺散亂，接著再度地安住於所緣。」所以這個第三住心叫「安住」。當心安住於所緣境上的時候，不時地還會因為忘念等等而導致心向外散亂，在這個時候──注意──能夠立刻、立刻察覺到：欸，內心已經散亂了！並且把它拉回到所緣境上。所以這個第三住心叫「安住」。<span class=\"seek-to\" id=\"seek-to-c3d1451e-2d23-44da-bc57-b67e3458e164\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"10:16\" data-time=\"616\"></span><span class=\"seek-to\" id=\"seek-to-59e046a5-ecf7-4811-b02c-3a5ad665cb3f\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"10:16\" data-time=\"616\"></span><span class=\"seek-to\" id=\"seek-to-3ab1f419-52fb-4eb3-bc8b-f5570ea3c351\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"10:16\" data-time=\"616\"></span></p><p>在續住心的時候，心在所緣境安住的時間已經要比內住的時候怎麼樣啊？要變長了，對吧！但是散亂發生的時候，還是沒有辦法馬上察覺，它速度沒有那麼快。但是到了安住心的時候就能夠──注意──馬上察覺到：出現散亂了！基本上，在安住心的階段，心都能夠緣在所緣境上，只是偶爾會隨著散亂突然流散出去，這個時候要以正念正知把心立刻拉回來。<span class=\"seek-to\" id=\"seek-to-eb18f944-547e-488b-9616-e0577580f9a8\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"10:46\" data-time=\"646\"></span><span class=\"seek-to\" id=\"seek-to-8183ea22-8784-4b1a-a0c7-a65393ce9591\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"10:46\" data-time=\"646\"></span><span class=\"seek-to\" id=\"seek-to-6993d3f5-f367-460f-ac1f-31325234e9e1\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"10:46\" data-time=\"646\"></span></p><p>有的善知識在這裡邊還舉了一個有趣的譬喻，說：就好像一大群羊在走著，突然有兩三隻羊開始跑到往樹林那邊了，樹林很危險，萬一有狼怎麼辦？這個時候，這個牧羊人就會馬上把跑散的羊抓回來──那麼一兩隻要離隊，就像我們的忘念一樣。<span class=\"seek-to\" id=\"seek-to-7a1c30a2-c58c-4b53-8d41-37bb9c36b7c4\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"11:12\" data-time=\"672\"></span><span class=\"seek-to\" id=\"seek-to-8795e000-adfc-491d-963a-a63b7b4da3ce\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"11:12\" data-time=\"672\"></span><span class=\"seek-to\" id=\"seek-to-23ca4698-fb7a-47c6-a9a5-87ab76ea8945\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"11:12\" data-time=\"672\"></span></p><p>今天就講到這裡。謝謝！<span class=\"seek-to\" id=\"seek-to-1c241504-5418-43a2-99d3-6d8af112e0ff\" data-media-id=\"volume-media-7073a360-65d5-4343-9d43-1369bdf5928b\" data-label=\"11:15\" data-time=\"675\"></span><span class=\"seek-to\" id=\"seek-to-a3509956-0126-480a-81a3-4382a5c6515e\" data-media-id=\"volume-media-7ae880d8-4a0e-449b-8fb2-6f78edb261ae\" data-label=\"11:15\" data-time=\"675\"></span><span class=\"seek-to\" id=\"seek-to-294d2c91-46f2-403b-9ae1-1a1ff5a80197\" data-media-id=\"volume-media-9e9f8234-ed8b-4286-b2c5-6654b3802c40\" data-label=\"11:15\" data-time=\"675\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">2</td><td><span class=\"super_\">二、</span>由六力成辦；<span class=\"super_\">三、</span>具四種作意。　今初</td><td><span class=\"super_\">二、</span>由六力成彼之法；<span class=\"super_\">三、</span>彼具四作意之理。</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">3</td><td>內住者</td><td>於彼彼內住者</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">3</td><td>攝錄</td><td>正攝</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">3</td><td>攀緣內所緣境</td><td>內注所緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">4</td><td>心住內所緣</td><td>心注所緣已</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">4</td><td>初所繫心令不散亂</td><td>初所注心令不餘散</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">376</td><td style=\"text-align:center;\">5</td><td>謂由忘念向外散時，速知散已</td><td>謂若忘念散於外境，知已</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-0f2244bb-4a03-4570-813d-e061a88ecdb8",
+   "value": "2022-11-19",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-b760fbef-aaca-484d-b39e-e95556ae55e9",
+   "value": "2022-11-25",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/109",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "f740867a-b1fb-49b4-a9ce-fd3043b4ddce",
+   "type": "revisionDesc",
+   "when": "2022-11-19T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  }
+ ]
+}

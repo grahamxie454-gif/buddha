@@ -1,0 +1,112 @@
+{
+ "id": "volume-c8646a9a-6182-4523-95d4-b90e72e69183",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.2",
+ "timestamp": "2026-02-18T22:06:09Z",
+ "volume": 321,
+ "work": "B000035",
+ "title": "0321　殊勝弟子之功德（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-9b4fdeb1-18af-4121-ab6b-8f780c51a9f8",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P7-LL1 ~ P8-L6 此阿闍黎於五印度……廣則應知出廣傳文。"
+  },
+  {
+   "id": "volume-front-49bb28cd-add7-43ad-b16c-5d29303b3b4c",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P150-L1 ~ P151-LL4 第五、殊勝弟子……「種」是種敦巴勝者生源。"
+  },
+  {
+   "id": "volume-front-890d065f-bf6d-4574-9000-e58318b84630",
+   "type": "front",
+   "title": "備註",
+   "value": "四家合註《白話校註集》第1冊 P153-L6註釋① ~ P153-LL1註釋⑤完 迦溼彌羅 北印度古國名……拜見金洲大師學法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31",
+   "type": "media",
+   "title": "廣海明月0321音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/321/ad249f87-ef4d-43ed-8f1d-9098f9ac98a9",
+   "keywords": [],
+   "duration": 376,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-949a2a5b-2778-4876-a2d4-2e94abafec96",
+  "duration_start": "2021-04-26",
+  "duration_end": "2021-04-28"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"321\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"321\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-cd27344b-0be9-4714-a17b-c5c09dc27128\" data-toc-ids=\"[&quot;toc-8e66ce25-de86-4f33-912d-d98ea9aa634e&quot;,&quot;toc-5ba4f955-a305-4579-bd6b-050cca81f36d&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-883741a2-0aba-4fd2-929e-d880c7b0e5b6\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>請大家翻開《四家合註入門》150頁，我們繼續學習阿底峽尊者的功德。請看150頁第一段藍字的部分。<span class=\"seek-to\" id=\"seek-to-760308a5-b24c-4d2d-8b79-6c9405775b2f\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"00:15\" data-time=\"15\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"super-supannotation-miao scripture-supannotation-miao\">&nbsp;</span><span class=\"scripture-supannotation-miao\">第五、殊勝弟子，分二：印度、阿里、西藏三地弟子者：</span><span class=\"scripture-kai\">此阿闍黎於五印度、迦溼彌羅、</span>〔<span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">鄔智</span><span class=\"scripture-supannotation-ba sub_\">依</span><span class=\"scripture-supannotation-ba\">雅那音變為</span><span class=\"scripture-kai\">鄔僅</span>，<span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">飛行國。〕</span><span class=\"scripture-kai\">、尼泊爾、藏中諸地，所有弟子不可思數。然主要者印度有四，謂與依怙智慧平等大</span><span class=\"scripture-supannotation-ba\">〔</span><span class=\"scripture-kai\">班智達</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">義譯通五明者。〕，</span><span class=\"scripture-kai\">號毘柁跋，及達摩阿嘎惹瑪帝</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">法生慧</span><span class=\"scripture-kai\">、中獅、地藏，或復加入友密為五。阿里則有寶賢</span><span class=\"scripture-kai scripture-supannotation-ba\">〔</span><span class=\"scripture-kai\">譯師</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">羅嘎紮克</span><span class=\"scripture-supannotation-ba sub_\">有</span><span class=\"scripture-kai scripture-supannotation-ba\">，意為世間眼，略作羅紮瓦。〕</span><span class=\"scripture-kai\">、那措譯師、天尊重菩提光；後藏則有迦格瓦及廓枯巴天生；羅札則有卡巴勝位及善護；康地則有大瑜伽師、阿蘭若師、智慧金剛、卡達敦巴；中藏則有枯、俄、種三。</span><span class=\"scripture-kai super-supannotation-miao\"> </span><span class=\"scripture-kai scripture-supannotation-miao\">第二、最勝弟子：</span><span class=\"scripture-kai\">是等之中，能廣師尊所有法業大持承者，厥為度母親授記莂，種敦巴勝生是也。造者殊勝略說如是，廣則應知出《廣傳》文。</span><span class=\"seek-to\" id=\"seek-to-c5b1185d-ace3-4345-a891-8cc94f8d49b2\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"01:54\" data-time=\"114\" data-is-hide=\"false\"></span></p></blockquote><p>我們接下來看仁波切的講記，妙音笑大師箋註的第五科，「<span class=\"scripture-supannotation-miao\">第五、殊勝弟子</span>」，阿底峽尊者他殊勝的弟子有多少呢？按地域分為：「<span class=\"scripture-supannotation-miao\">印度、阿里、西藏三地弟子者</span>」，西藏就是指拉薩衛藏等地。有沒有注意到阿里和西藏是分開的？所以這個西藏就是指拉薩衛藏等地。「<span class=\"scripture-kai\">此阿闍黎於五印度、迦溼彌羅、鄔僅</span>」，藏文中並沒有這個「五」字。「<span class=\"scripture-supannotation-ba\">鄔智</span><span class=\"scripture-supannotation-ba sub_\">依</span><span class=\"scripture-supannotation-ba\">雅那音變為</span><span class=\"scripture-kai\">鄔僅</span>」，也叫作「<span class=\"scripture-kai\">飛行國</span>」。「<span class=\"scripture-kai\">尼泊爾、藏中諸地，所有弟子不可思數</span>」，有很多數量不可思議、功德不可思議的弟子。<span class=\"seek-to\" id=\"seek-to-fbd27f0b-2158-40d1-a594-ff23cd93d9ab\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"02:46\" data-time=\"166\" data-is-hide=\"false\"></span></p><p>在聽的時候，我問了一個問題說：「師父，『不可思數』要解釋成『不可思議』嗎？還是『不可思議的數目』？」然後仁波切說：「藏文中並沒有『數』這個字，但此處可以理解為『數量不可思議。』」<span class=\"seek-to\" id=\"seek-to-7ff5752c-998a-49f6-9fc6-e9e96aca8c0e\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"03:02\" data-time=\"182\" data-is-hide=\"false\"></span></p><p>仁波切接著講：這邊有個「然」字，「<span class=\"scripture-kai\">然主要者印度有四，謂與依怙智慧平等大</span><span class=\"scripture-kai scripture-supannotation-ba\">〔</span><span class=\"scripture-kai\">班智達</span><span class=\"scripture-kai scripture-supannotation-ba\">義譯通五明者。〕</span>」「大班智達」義譯為通五明者，即是大班智達「<span class=\"scripture-kai\">毘柁跋</span>」。「<span class=\"scripture-kai\">達摩阿嘎惹瑪帝</span>」，義為「<span class=\"scripture-supannotation-ba\">法生慧</span>」。再加上「<span class=\"scripture-kai\">中獅、地藏</span>」共四位，這些是在印度的主要弟子，「<span class=\"scripture-kai\">或復加</span>入」弟子「<span class=\"scripture-kai\">友密</span>」為五位。「<span class=\"scripture-kai\">阿里則有寶賢</span><span class=\"scripture-kai scripture-supannotation-ba\">〔</span><span class=\"scripture-kai\">譯師</span><span class=\"scripture-kai scripture-supannotation-ba\">，羅嘎紮克</span><span class=\"scripture-supannotation-ba sub_\">有</span><span class=\"scripture-kai scripture-supannotation-ba\">，意為世間眼，略作羅紮瓦。〕</span>」「羅嘎」是世間，「紮克<sub>有</sub>」是眼睛的意思。「<span class=\"scripture-kai\">那措譯師，還有天尊重菩提光；後藏則有迦格瓦及廓枯巴天生</span>」；「<span class=\"scripture-kai\">羅札</span>」，也是地名，在羅札這個地方，「<span class=\"scripture-kai\">則有卡巴勝位及善護；康地則有大瑜伽師、阿蘭若師、智慧金剛、卡達敦巴；中藏則有枯、俄、種三</span>」，「枯」就是枯精進堅固，「俄」就是善慧譯師，「種」就是種敦巴勝者生源。現在就是按照地域，說印度、阿里、西藏三地都有阿底峽尊者的弟子。<span class=\"seek-to\" id=\"seek-to-43440630-2200-42f9-bbb5-352e5aef45ce\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"04:24\" data-time=\"264\" data-is-hide=\"false\"></span></p><p>「迦溼彌羅」就是北印度的古國，現今的喀什米爾，古時候的毗婆沙宗大興此地，後來因為回教徒入侵，佛教逐漸衰微，現今盛行伊斯蘭教，就是在這個地方。<span class=\"seek-to\" id=\"seek-to-a62a8a48-d26d-4765-8f87-e0e0c664483f\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"04:43\" data-time=\"283\" data-is-hide=\"false\"></span></p><p>然後這裡邊出現了「毘柁跋」，他是阿底峽尊者在印度的大弟子之一，約11世紀。依慧海大師的解釋，這個梵語義為「五明者」，因這位善知識他通曉五明而得名。尊者在印度的大弟子有什麼樣的功德呢？可能要再去看一看，今天就不廣講。<span class=\"seek-to\" id=\"seek-to-e2534e95-89e9-4b8a-baf6-57c1173fb6ed\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"05:09\" data-time=\"309\" data-is-hide=\"false\"></span></p><p>接著是「達摩阿嘎惹瑪帝」，這位也是阿底峽尊者在印度的大弟子之一，約11世紀，他叫「法生慧」。還有「地藏」，也是阿底峽尊者門徒中的大班智達，都是在約11世紀。他沒有遇到尊者之前通學內外道教義，通學完了之後，認為內外道一樣的，所以有時候入外道，有時候又自稱自己為內道徒，就是他示現為通學；直到尊者為他善巧地分辨內外道的差別，遂對尊者生起了信心，並拜尊者為師，成為印度能辨別內外道四大師之一。之後曾追隨尊者赴金洲，就是去金洲那個地方，拜見金洲大師學法。大家可能會覺得我已經皈依佛門了，我當然是內道弟子。但是能辨別內外道不是一個小的本事，大家可以慢慢好好去了解一下。<span class=\"seek-to\" id=\"seek-to-030aa7ce-c86e-4180-8196-66dfe87ae853\" data-media-id=\"volume-media-76dfe1c9-f250-4b7c-bbd6-0fc8ebc83d31\" data-label=\"06:16\" data-time=\"376\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3633f10c-9a97-4df3-ac85-1d2cf2e3bb81",
+   "value": "2021-04-26",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f6fcb36c-19f3-41bc-addd-57abb9a8aa6c",
+   "value": "2021-04-28",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/321",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "466fc634-30f5-4cc0-aa50-372962fd7a5e",
+   "type": "revisionDesc",
+   "when": "2021-05-18T22:43:59Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "c23fd0dc-667f-4636-9e61-55ef8efd1979",
+   "type": "revisionDesc",
+   "when": "2021-05-20T04:36:33Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新標題"
+  },
+  {
+   "id": "d07d2319-a469-49f8-b44b-72f86945765a",
+   "type": "revisionDesc",
+   "when": "2026-02-18T22:06:09Z",
+   "version": "1.2",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

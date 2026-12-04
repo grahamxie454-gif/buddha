@@ -1,0 +1,110 @@
+{
+ "id": "volume-7f316e85-9ddf-4bd7-8812-4d61c81178a3",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2022-01-04T09:21:04Z",
+ "volume": 377,
+ "work": "B000035",
+ "title": "0377　諸菩薩應當發起一切道",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-5d336ada-f746-4cae-9321-ac8bebfe92ec",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 12:13 ~ 6A 15:23"
+  },
+  {
+   "id": "volume-front-73810b13-0757-4ecf-9cf3-cfdb35631cec",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L7 ~ P9-L9 勝者母中亦云……是相違因。"
+  },
+  {
+   "id": "volume-front-8c5acaa8-c46d-4b0d-bd82-771322214575",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P168-LL1 ~ P170-LL5　( 2016 南普陀版：P169-L2 ~ P170-LL3 )"
+  },
+  {
+   "id": "volume-front-a97476a3-33d8-46f1-9f83-a7d50c29485a",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "現在我們繼續下去……這個是相違因。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1",
+   "type": "media",
+   "title": "廣海明月0377音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/377/6021da83-f298-4e18-baa8-343ef7b824e5",
+   "keywords": [],
+   "duration": 550,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-e1736230-22ce-4ea7-b970-a84537e74f6d",
+  "duration_start": "2021-11-08",
+  "duration_end": "2021-11-10"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"377\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"377\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-c4a75a1c-c45c-4fc4-a736-c506b32a0859\" data-toc-ids=\"[&quot;toc-bf892de9-061c-4002-9034-7b27e4f86730&quot;,&quot;toc-417d9bc3-01d1-4a67-af76-cea819c71892&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-83d0e6a8-0896-46ce-bfba-bcc91c6e3e20\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"00:00\" data-time=\"0\"></span></p><p>好！那我們現在繼續聽。我們前一節課講到「<span class=\"scripture-kai\">阿逸多云：『諸欲饒益眾生，由道種智成辦世間利。』</span>」接下來就是「<span class=\"scripture-kai\">《勝者母》中亦云</span>」。請大家好好聽、專注聽！<span class=\"seek-to\" id=\"seek-to-6b96759a-da09-413c-ad3a-96a491254372\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"00:19\" data-time=\"19\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">現在我們繼續下去。</span></p><p><span class=\"scripture-kai\">《勝者母》中亦云：</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">《勝者母》就是《般若》，它那個《般若》它到底指哪一個《般若》？那個我不知道，這個上面也沒有說明。怎麼說？</span></p><p><span class=\"scripture-kai\">「以諸菩薩應當發起一切道，應當了知一切道，謂所有聲聞道，所有獨覺道，所有佛陀道。如是諸道亦應圓滿，亦應成辦諸道所作。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">實際上呢，這個《勝者母》就是《大般若》，所以說不肯定，因為《般若》分成好幾品，第一品是最廣的，第二品比較簡一點，第三品比較略一點，第四品更略。但它那個內容都是，宗要部分一個，不過呢最主要的，有的開得比較詳細一點，最詳的就是第一分，這樣。那麼所以現在這個不管是一、二、三、四哪一分當中，精要是共同的。說這個菩薩應該在任何起發，然後呢發這個心去，在任何那一個部分上面要去學、要去行，然後呢，因為發了這個心要去了知。那麼哪一些呀？包括總含的，含攝成功三部分，聲聞、獨覺、佛陀，就是剛才說的三乘。「如是諸道亦應圓滿，亦應成辦諸道所作。」上面這個完全都要圓滿，完全都要圓滿。他為什麼說這個呢？因為說那個《般若》是在《阿含》以後，《阿含》只是說你是自己的問題解決了，就是這樣。到最後告訴你，你自以為解決了，實際上的問題還不是，還要更進一層，慢慢地圓滿，你真正要圓滿的時候，那些都要做的。然後呢，還要把那個所有的那些要做的，統統要做圓滿。</span><span class=\"seek-to\" id=\"seek-to-ea9ce9c4-0e91-40c0-a1f5-7ec0e0147989\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"02:31\" data-time=\"151\"></span></p></blockquote><p>這一段說：「<span class=\"scripture-kai\">以諸菩薩應當發起一切道，應當了知一切道，謂所有聲聞道，所有獨覺道，所有佛陀道。如是諸道亦應圓滿，亦應成辦諸道所作。</span>」這個「<span class=\"scripture-kai\">《勝者母》</span>」就是指《大般若經》，師父說不管是第一品、第二品，它最重要的、最精要的部分是什麼呀？共同的是什麼呀？菩薩應該要什麼？在任何一部分上都要去學、都要去行。「<span class=\"scripture-fangsong\">發了這個心</span>」之後要學什麼？「所有聲聞道，所有獨覺道，所有佛陀道」，對不對？就是三乘。「如是諸道亦應圓滿，亦應成辦諸道所作。」<span class=\"seek-to\" id=\"seek-to-2c810a8a-3da5-4a02-9111-e25e6b205537\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"03:24\" data-time=\"204\"></span></p><p>然後接著師父說：《般若經》是在《阿含》以後說的，《阿含》說自己的問題解決了，還不夠啊！實際上還要更進一步慢慢地圓滿，那些都是要做的，把所有的那些都要做圓滿。這裡邊概括地說了一下：菩薩應該發起一切道，應該了知聲聞道、獨覺道、佛陀道。這個觀點是哪部經上講的呀？《般若經》上講的。《般若經》上這樣說，那麼我們的接受度是多高呢？當一個菩薩發心之後，要學這麼多嗎？一定要學習聲聞道嗎？一定要學習小乘嗎？所以下面就說：「<span class=\"scripture-kai\">故有說云，是大乘人故，不應學習劣乘法藏者，是相違因。</span>」聽聽這一段。<span class=\"seek-to\" id=\"seek-to-638f96d6-3039-4ec9-9709-d3f41185700a\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"04:27\" data-time=\"267\"></span></p><blockquote><p><span class=\"scripture-kai\">故有說云，是大乘人故，不應學習劣乘法藏者，是相違因。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼他為什麼這地方要引這一段話呢？這個，因為當時有很多人說：我是大乘的，那些是小乘的，我不要學。不對！不對！所以經上面告訴我們這麼說，實際上呢理論上也很清楚，你這個大乘之所以為大，要解決一切人的問題。解決一切人的問題，你曉得他問題在哪裡，你如果不曉得，你怎麼解決啊？所以小的、大的，沒有一個例外。所以如果有人說：「我是大乘人，那個小乘的東西不要學。」那錯的，是違背的。所以它下面這個就說：有人說這大乘人，不應該學習這個劣乘──劣乘就是指相對這個大，比較差，就是指小乘。這個錯的，這個是相違因。</span><span class=\"seek-to\" id=\"seek-to-d24a4b61-4b3a-407b-8c7e-13e58001593a\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"05:32\" data-time=\"332\"></span></p></blockquote><p>對《般若經》中佛陀的教誡，我不知道是聽了《般若經》上這樣說不認同，還是從來不了解《般若經》上是這樣說的，不知道菩薩的標準是要發起一切道、了知一切道。如果是由於不了解《般若經》上佛陀的教誡，問題就欠缺「親近善知識、聽聞正法」，只要聽了他就會改掉。還有一種就是知道了《般若經》上這樣講，在學習的過程中他內心有疑問，那這個疑問就是：「大乘人為什麼要學習劣乘的法藏呢？」<span class=\"seek-to\" id=\"seek-to-f43edfcc-f6e4-4b04-b0dd-0ac79895b406\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"06:19\" data-time=\"379\"></span></p><p>那麼在這裡邊，師父就定義何謂「大」。就是我們認為那個大之所以為大，它一定是有一個小的在這兒放著，對不對？大和小如果不是同屬性的話，它是沒有包含它的意思，對不對？比如說一顆小的石子和一個大的金子，這個是沒法包容的；但是如果一小塊金子和一塊大的金子，它們是可以熔成一塊金子，而且這個小的金子熔進大的金子之後，它就成為大了，它們在屬性上沒有什麼相違背的東西。很顯然，有這樣的問題是因為把小的和大的完全地對立起來了，對立起來之後，就變成了不知道什麼叫大。<span class=\"seek-to\" id=\"seek-to-166764ad-cd19-47ad-a11b-93de0e232dcd\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"07:10\" data-time=\"430\"></span></p><p>師父說：那經典上告訴我們說實際上理論也很清楚，那麼這個大乘之所以為大。大家記住這個師父的解釋，是要什麼？「<span class=\"scripture-fangsong\">要解決一切人的問題。</span>」你們看完這行字後，注意力放在哪裡？「一切人」，對不對？要解決一切人的問題！所以這個大乘之所以為大，它首先是要解決人的問題──它要解決的是一切人，而且「一切人」前面還要有個「解決」，很顯然要解決一切人的問題。這個人就是他已經決定他要發這樣的心，這樣的心就是解決一切人的問題。<span class=\"seek-to\" id=\"seek-to-ab521053-3d5a-400a-a146-99c0ee3fe2a5\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"07:56\" data-time=\"476\"></span></p><p>那麼解決一切人的問題，我們首先就要研究一切人的問題是什麼？問題在哪裡如果不知道的話，師父說：那你怎麼解決呢？在這一切人裡邊有沒有是小乘的、大乘的種姓的？都是有的，沒有一個例外，小乘的人也要在其中。所以從這個觀點說，如果我們發這樣的心，卻不學習劣乘法藏者是什麼呀？是相違因。<span class=\"seek-to\" id=\"seek-to-13a4d297-259a-4b5f-bfaf-11ae3f840a02\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"08:34\" data-time=\"514\"></span></p><p>大家有沒有發現？師父解釋的角度，是從它的目的性，分析它的目的──你要幹什麼？你的目的是要到哪裡，然後再看你的腳下要怎麼走。那麼大乘的目的就是要解決一切人的問題，解決一切人的問題就不可能把任何種類的人拋棄在一切人之外，因為那就不成為一切人了。所以這樣的話，就沒有理由說：「某一部分的法類我不要學。」因為為什麼會有那一部分法類，就是要為解決那一部分人的問題而講的。<span class=\"seek-to\" id=\"seek-to-e157af39-a789-4d19-8663-a029a2070ea1\" data-media-id=\"volume-media-9ba0389d-3b4d-4f4b-b5e6-b6cdc2e475a1\" data-label=\"09:10\" data-time=\"550\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-39239155-6480-4149-8627-cd820b676c9d",
+   "value": "2021-11-08",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-a8f3f9b7-0cb9-44f3-a697-f89e46658501",
+   "value": "2021-11-10",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/377",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "cb6ce72b-c44c-4ed3-ba01-d20f8a605468",
+   "type": "revisionDesc",
+   "when": "2021-11-07T14:30:09Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "d477d2c5-1e0f-4bee-9e5d-2547c674f065",
+   "type": "revisionDesc",
+   "when": "2022-01-04T09:21:04Z",
+   "version": "1.0.1",
+   "who": "anson8283",
+   "text": "修正格式。"
+  }
+ ]
+}

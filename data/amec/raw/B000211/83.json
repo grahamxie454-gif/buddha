@@ -1,0 +1,155 @@
+{
+ "id": "volume-1d7eee17-c94c-4b7d-90c5-5f16fb201b99",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2026-03-07T00:35:00Z",
+ "volume": 83,
+ "work": "B000211",
+ "title": "0083　觀察自性有無須決斷無第三聚",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-e868fcfb-611f-40c8-be81-a943129ed5bd",
+   "type": "front",
+   "title": "《廣論・毗缽舍那（上）校訂本》段落",
+   "value": "P61-L1 ~ P61-LL1如是隨於……亦皆同故。"
+  },
+  {
+   "id": "volume-front-b77d7e70-65a6-418c-8df4-12df5e1b9712",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P423-L6 ~ P423-LL2隨於何事……亦相同故。"
+  },
+  {
+   "id": "volume-front-eb739709-086c-4da2-a1f1-04e4735a24d1",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-793b842d-6a29-4a26-95b9-dca520b56834",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0083影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/e_PIh7_Z3b0",
+   "keywords": [],
+   "duration": 641,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0083音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/83/8419dc10-8d32-43fb-ab0c-6505af127d5b",
+   "keywords": [],
+   "duration": 640,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0083影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/83/9120d1b0-a252-46e2-a5b6-663fcf36875c",
+   "keywords": [],
+   "duration": 640,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-dddb9d16-e4bc-42a1-a99d-047b746dc29f",
+  "duration_start": "2026-03-07",
+  "duration_end": "2026-03-13"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"83\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"83\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-e5ec3f95-98df-4361-9e99-8722ee06ef59\" data-toc-ids=\"[&quot;toc-514fbe92-fe57-4cbc-b01c-95b93438b176&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-c3ef8a6c-98d0-4fef-a497-10d0408264e8\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-cf3ca034-456f-4caa-933b-ac70496a0ca2\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fd76620d-991d-48b5-9cbb-c296559f67f1\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>今天我們該學《廣論》423頁第6行了！有打開書吧？在《校訂本》是61頁第1行，有找到吧？我們一起看原文：<span class=\"seek-to\" id=\"seek-to-4ee4456f-006a-4a4f-8c7d-513069ee5a34\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"00:30\" data-time=\"30\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5afc855b-ea1e-404c-9d17-db586a6cd68f\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"00:30\" data-time=\"30\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-23ec8bf5-d0d2-4d2e-aa0b-4c73467e411a\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"00:30\" data-time=\"30\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">如是隨於何事觀察「自性或有或無」，於有無二須能決斷，若有第三非彼所攝，理不應觀「自性有無二者何是」。如同問曰：「若顯色中有，是青中有或黃中有？」</span><span class=\"seek-to\" id=\"seek-to-09c30b10-7d8d-4e31-bf65-79d51daf2617\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"01:00\" data-time=\"60\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-232d9ab8-f6c7-4020-aeb3-ae9eb77013cd\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"01:00\" data-time=\"60\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c34a427e-0276-499b-95fd-16949f616be2\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"01:00\" data-time=\"60\" data-is-hide=\"false\"></span></p></blockquote><p>在觀察任何事物的時候，透過觀察那個事物「是有自性還是無自性」，就必須承許要斷定為所觀察的是「有自性或者無自性」這兩者之一。因為如果有第三種情形，它不包含在所觀察的這兩者當中的話，那麼觀察那個事物「是有自性還是無自性二者當中的哪一者」，這樣的觀察就不合理了吧？對不對？非常不合理！<span class=\"seek-to\" id=\"seek-to-bcddd60c-3722-4001-9544-760882e2a7b0\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"01:36\" data-time=\"96\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9192dc94-cd9f-4cb6-806b-e331d19837e3\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"01:36\" data-time=\"96\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-024650ea-1105-4356-96ba-0bcf570d3f9f\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"01:36\" data-time=\"96\" data-is-hide=\"false\"></span></p><p>舉個例子說，如果有人提問：「是存在於顏色當中的話，那麼是存在於青色，還是存在於黃色中呢？」這樣的提問方式並不合理。為什麼不合理呀？乍聽是不是很合理？顏色只有青色和黃色嗎？因為顏色有很多種呀，並不是只有青色與黃色這兩種顏色啊！既然顏色不一定是青色或黃色其中的一種，那麼當這個事物是顏色的時候，如果你進一步觀察說：「這個事物是青色還是黃色？」這樣的觀察它就是不全面的。<span class=\"seek-to\" id=\"seek-to-2cfd0431-b4ca-4999-b4c5-fe016d156f10\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"02:20\" data-time=\"140\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8690689f-54de-41d7-8768-d2c915ada6e5\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"02:20\" data-time=\"140\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0cafd55e-546c-4b5b-9183-7aff8c9daf56\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"02:20\" data-time=\"140\" data-is-hide=\"false\"></span></p><p>例如顏色當中有青色與黃色這兩種顏色以外的第三種顏色，那就不應該問說：「這個東西它是顏色的話，那是青色還是黃色呢？」因為它有很多色。同樣地，他宗認為有「有自性」與「無自性」這兩者以外的第三種情形的話，那麼他宗在觀察抉擇的時候，也不應該提問說：「這個事物是有自性還是無自性？」對不對？因為它的選項太多，它有第三聚。<span class=\"seek-to\" id=\"seek-to-e9a57fff-ca84-4013-be41-22826c37f3e7\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"02:57\" data-time=\"177\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1ced117c-c0e3-4933-8469-9e51d6dd596a\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"02:57\" data-time=\"177\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-782c2fab-817b-4cce-922d-4be1cc3bcb54\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"02:57\" data-time=\"177\" data-is-hide=\"false\"></span></p><p>我們再接著看：<span class=\"seek-to\" id=\"seek-to-ff14ff99-ee1b-4de0-84b2-bd1e4f8831c0\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"03:03\" data-time=\"183\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b3a621e9-7c31-446d-93c2-d469c7547548\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"03:03\" data-time=\"183\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-09a01f0e-adf6-4b9e-8490-1077260a43bb\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"03:03\" data-time=\"183\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">如是能斷自性有無決定者，亦待總於所知，能斷有無決定。如於諦實，能斷諦實一、多決定者，觀待總於一多能得決定。能如是決斷者，須能遮第三聚，故許俱非之法，實屬亂說。以《迴諍論》云：「若違無自性，應成唯自性。」</span><span class=\"seek-to\" id=\"seek-to-c2188ea1-6db3-4447-81ab-0a6415d4e192\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"03:40\" data-time=\"220\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9c06eb66-8e4e-4812-b23c-8cd36b40d305\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"03:40\" data-time=\"220\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e624c1fe-6e8f-470a-9376-9acd0cdc3415\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"03:40\" data-time=\"220\" data-is-hide=\"false\"></span></p></blockquote><p>要如此地斷定為有自性與無自性這兩者其中之一，也必須取決於總體而言能斷定一件事──什麼事啊？就是決斷所知是有、無二者其中之一。就像要斷定諦實成立的話，一定要諦實成立的一與諦實成立的多其中的一者，要觀待於總體而言斷定是所知的話，一定是一與多其中的一者。<span class=\"seek-to\" id=\"seek-to-f6c7d033-a173-4966-a43b-4d3d2f4e0a90\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"04:15\" data-time=\"255\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a031270e-aab9-4e9c-83f6-c1478c02082d\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"04:15\" data-time=\"255\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-27791638-e67d-471a-9ffa-d3cb39dd8f7f\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"04:15\" data-time=\"255\" data-is-hide=\"false\"></span></p><p>這個可以廣泛討論：為什麼一定是一與多？辯下來的話就會這樣。<span class=\"seek-to\" id=\"seek-to-e6eb7716-c4e3-4928-8047-f075c2182e55\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"04:25\" data-time=\"265\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-45652715-3054-470d-bf17-6e488118d2e9\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"04:25\" data-time=\"265\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f51c302c-60c9-4542-b900-91a0a78e58fe\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"04:25\" data-time=\"265\" data-is-hide=\"false\"></span></p><p>意思就是，先確定「只要是存在的，就必須是單一與眾多這兩者其中之一」，這個前提成立了，才能更進一步地推理說「只要是諦實成立的，就必須是諦實成立的一與諦實成立的眾多──單一與眾多──這二者其中之一」。同樣地，總體而言，所知要麼是存在，要麼是不存在，這個前提成立了，才能更進一步斷定說「要麼是有自性，要麼是無自性」。<span class=\"seek-to\" id=\"seek-to-e1f13f83-833c-4b2a-b830-604429bdb4b5\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"05:05\" data-time=\"305\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9e8ee5f8-b73b-448d-994c-3d8ed8308b76\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"05:05\" data-time=\"305\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-702adc67-b598-4b35-9e53-0fdd2bd813ce\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"05:05\" data-time=\"305\" data-is-hide=\"false\"></span></p><p>一旦如此斷定為所觀察的這兩種可能性，就必須排除不包含這兩種可能性之外的第三類情形。所以還承許有一種法，它既不是有自性，也不是無自性，大師就說這是「<span class=\"scripture-kai\">實屬亂說</span>」，是胡言亂語，因為在《迴諍論》中說：「如果與無自性相反的，就會徹底地成立為有自性」的緣故。一旦破除了無自性，就會成立有自性；反過來，一旦破除有自性，也一定會成立什麼？一定會成立無自性。不可能破除有自性之後，還沒有成立無自性，停留在──注意──停留在一個既不是有自性，也不是無自性的狀態中。同樣地，也不可能破除無自性之後──注意──破除無自性之後，它沒有成立有自性，而是停留在既不是無自性，也不是有自性的狀態。<span class=\"seek-to\" id=\"seek-to-620b50b4-ba47-4b39-aad0-6a1ed7702fb0\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"06:15\" data-time=\"375\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-93535250-1bde-4061-8b67-85cd680a8f9f\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"06:15\" data-time=\"375\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-181dbf3b-9d22-44ef-8b03-2c8632773df0\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"06:15\" data-time=\"375\" data-is-hide=\"false\"></span></p><p>大家考慮考慮是不是這樣的道理？能考慮清楚嗎？<span class=\"seek-to\" id=\"seek-to-c5c422a1-4fe7-4243-9b01-83545ce0460b\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7ced4ce5-d7c7-4c9e-83ac-2336425fbbee\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-79276f48-6cb8-4ad2-9ac3-05e17d84a504\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"06:31\" data-time=\"391\" data-is-hide=\"false\"></span></p><p>接著學，到哪兒了？「<span class=\"scripture-kai\">又如是許者</span>」，對吧？<span class=\"seek-to\" id=\"seek-to-a8a3f64d-cd47-4cfc-bed0-fb063036bf88\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"06:37\" data-time=\"397\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ede70686-daf4-4cef-a6e5-7b97ca0a9bb5\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"06:37\" data-time=\"397\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1f8ea985-72d4-4fce-8046-27bb79d27386\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"06:37\" data-time=\"397\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">又如是許者，隨於何法皆不能遮第三聚法而得定數，唯懷疑惑，以於有無等排遣一品，則於他品不確立故。若許於是非等少分無第三聚者，則於有無亦皆同故。</span><span class=\"seek-to\" id=\"seek-to-aa06d33f-4503-42d3-9cd5-7ba8acaa86f5\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6a06f8bc-7afb-44da-bd0d-5299b6c1d828\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-084c73e6-602c-4335-935a-eb2c893207c3\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span></p></blockquote><p>另外，這樣的承許會導致對任何法──注意喔──對任何法都無法排除第三類的數量決定。意思是什麼呢？意思就是，對任何法都無法確定「沒有二者皆是的事例」，以及「沒有二者皆非的事例」。這裡的「<span class=\"scripture-kai\">第三聚</span>」就是所觀察的兩邊以外的第三種狀態。第三種狀態，要麼是兩者皆是，要麼是兩者皆非，都是第三聚或者第三類，它就是另外的狀況。<span class=\"seek-to\" id=\"seek-to-c3858dc8-5b19-4dac-b253-4c9b2aae2233\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"07:43\" data-time=\"463\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fc8614b3-af91-4f84-89dc-7c71579918ac\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"07:43\" data-time=\"463\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-11334013-bd65-4ec6-b7c2-5a49d235bf4f\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"07:43\" data-time=\"463\" data-is-hide=\"false\"></span></p><p>按照他宗的承許，對於任何法都無法確立「沒有二者皆是的第三類事例」以及「沒有二者皆非的第三類事例」，所以只會造成疑惑。為什麼會造成疑惑呢？為什麼會造成疑惑？<span class=\"seek-to\" id=\"seek-to-1f4a37a1-2288-4796-93bf-68cbd8cc952f\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"08:09\" data-time=\"489\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5b307de9-f510-47ee-8872-535a8457efd8\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"08:09\" data-time=\"489\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1c4c8e32-3a53-4a54-a551-782254227c42\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"08:09\" data-time=\"489\" data-is-hide=\"false\"></span></p><p>因為對於有、無等等──注意，有、無──否定了其中一者，卻不能肯定為另一者的緣故。因為按照他宗的想法來說，可以說：「我沒有肯定另一者，我只說排除那一者」，就像他宗說：「我是說『非有』，而不是說『無』」一樣。只是排除「有」，並沒有成立「無」。<span class=\"seek-to\" id=\"seek-to-4b7217c9-8de8-491a-b288-16aad14f2dd0\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"08:44\" data-time=\"524\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-251b8cf0-719e-4b44-9c14-415327de9c5a\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"08:44\" data-time=\"524\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f5230ea4-8c0b-4381-aa11-b20f17ff1fcf\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"08:44\" data-time=\"524\" data-is-hide=\"false\"></span></p><p>如果承許對於「是、非」等少數的事例來說沒有第三類，不可能有「又是，又不是」或者「既不是『是』，也不是『非』」的第三類的話，那麼同樣的道理也可以類推到有、無，對於有、無來說，也是完全一樣的。如果不是「有」，就是「無」；反過來，如果不是「無」，那就是「有」。<span class=\"seek-to\" id=\"seek-to-edd011fe-2563-4d33-a41c-ea686fe2d928\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3710c969-328b-45c4-8f44-704062605bfa\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-57245a86-5ef3-430c-9833-a9f7d355002d\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"09:16\" data-time=\"556\" data-is-hide=\"false\"></span></p><p>有沒有發現，大師非常清晰的理路，為我們抉擇出思路上的偏差，還有漏洞，還有似是而非的這種覺得自己很合理的東西，要用這麼清晰的理路才能抉擇空性！<span class=\"seek-to\" id=\"seek-to-ce1ee7a4-3946-4825-97ee-a87cd062e2b7\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"09:34\" data-time=\"574\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8d27c35a-c6cb-4d3d-83dd-b49e5851797a\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"09:34\" data-time=\"574\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9544ebcd-f780-473b-a15b-09e821197705\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"09:34\" data-time=\"574\" data-is-hide=\"false\"></span></p><p>可以說空性的這個教理，一開始學的時候大家會略顯吃力。但最近我收到一些同學的回信，我很高興，你們有些人聽空性還會流眼淚，那可是很珍貴的眼淚！還有的人說：「聽不懂，但是我很高興。」那都是善根呀！你們要好好珍惜！雖然聽著、聽著有人說：「我聽了好幾遍還是發懵，但是我還是會繼續學！」我就非常非常地隨喜有這樣的耐力和這樣的決斷。做什麼呀？我們要去攀登空性的這個高峰，因為太值得攀登了！為什麼？有傳承的法流在為我們解釋呀！解釋得這麼清晰，所以多熟悉即是！<span class=\"seek-to\" id=\"seek-to-ac252858-442e-40c1-a3fc-a14ab55d6b86\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"10:27\" data-time=\"627\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ff577c52-fc6a-40cb-83f4-c3f763a30bb9\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"10:27\" data-time=\"627\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-61a411b7-a74b-47e1-bf24-a9c5520f5de0\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"10:27\" data-time=\"627\" data-is-hide=\"false\"></span></p><p>好！你們要多加油，謝謝！<span class=\"seek-to\" id=\"seek-to-1d2abea4-1564-4645-88af-dba52486c375\" data-media-id=\"volume-media-793b842d-6a29-4a26-95b9-dca520b56834\" data-label=\"10:32\" data-time=\"632\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6866cb76-b36d-43aa-aa59-003cf6fa2eda\" data-media-id=\"volume-media-1fcceef8-3b30-417c-b1fb-2b26593024bd\" data-label=\"10:32\" data-time=\"632\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b8dffc53-7ded-4f65-abdb-e70b549edc80\" data-media-id=\"volume-media-fc464cef-31ba-4855-9aaf-f682462c1f39\" data-label=\"10:32\" data-time=\"632\" data-is-hide=\"false\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">6</td><td>隨於</td><td>如是隨於</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">7</td><td>若第三聚</td><td>若有第三</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">7</td><td>自性有無</td><td>自性有無二者何是</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">7</td><td>有說顯色中有，問青中有或黃中有。</td><td>問曰：「若顯色中有，是青中有或黃中有？」</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">8</td><td>須</td><td>亦待</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">9</td><td>須總於</td><td>觀待總於</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">9</td><td>許有</td><td>許</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">10</td><td>如</td><td>以</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">10</td><td>應是有自性</td><td>應成唯自性</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">10</td><td>如是</td><td>又如是</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">11</td><td>決斷</td><td>排遣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">11</td><td>決斷</td><td>確立</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">12</td><td>是非等</td><td>是非等少分</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">423</td><td style=\"text-align:center;\">12</td><td>亦相同故</td><td>亦皆同故</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/83/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/83/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/83/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/83/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/83/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-8fcd6730-fffa-4166-865e-2e9600b07817",
+   "value": "2026-03-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-5fadec67-1037-44b1-8d67-aac8e6e9f721",
+   "value": "2026-03-13",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/83",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "176d0dc7-1f77-4202-9e62-5a3af9c0efd2",
+   "type": "revisionDesc",
+   "when": "2026-03-06T19:15:27Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "d92b7135-47ef-415b-9959-0d1f20aff9d7",
+   "type": "revisionDesc",
+   "when": "2026-03-07T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

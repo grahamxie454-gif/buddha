@@ -1,0 +1,126 @@
+{
+ "id": "volume-528b7bb0-806a-48ff-96be-d3166288f6dc",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T14:11:30Z",
+ "volume": 39,
+ "work": "B000036",
+ "title": "0039　諸大教典中的修定方法（二）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-80d9a962-c666-48e7-ac0b-c6fb4599c378",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P37-L9 ~ P38-L10又總三乘……全無疑惑。"
+  },
+  {
+   "id": "volume-front-3b237fd7-500e-45f2-8fea-6deeed09a5ff",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P348-LL1 ~ P349-L6又總三乘……全無疑惑。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0039影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/0A-b5rcgO8E",
+   "keywords": [],
+   "duration": 478,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0039音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/39/f64e146e-46f7-46d5-94b7-3a80f0e14485",
+   "keywords": [],
+   "duration": 478,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0039影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/39/00060aa4-bdaa-43f2-8ff9-c11bb446e480",
+   "keywords": [],
+   "duration": 477,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-cc71f2ba-ba8f-4282-a8a3-a5d2921b385f",
+  "duration_start": "2021-07-10",
+  "duration_end": "2021-07-16"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"39\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"39\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-856c79c3-cb49-4130-a345-b7158f0db21e\" data-toc-ids=\"[&quot;toc-7331768f-5ce3-45ac-899d-9ceeab4a46ac&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-6acacd09-64cc-4b39-bcef-95d4e60221d6\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-80d8bced-b060-4b1f-8a92-7ad3522b7a27\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-9b458e5f-d317-4d53-8796-10123a929e62\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了，這一週大家有沒有重覆地<span class=\"seek-to\" id=\"seek-to-f8524a06-d3f0-4e43-9748-afff07fe7950\" data-media-id=\"undefined\" data-label=\"00:00\" data-time=\"0\"></span>聽前一講呀？那麼今天我們要繼續學習「<span class=\"scripture-outline\">正釋修習之次第</span>」，請大家翻開《廣論》348頁最後1行，看原文。有沒有找到行呀？<span class=\"seek-to\" id=\"seek-to-c6d465bf-0aa4-402f-bdf5-a47de9b2b1e7\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-a1948f95-ec1d-42dd-bc26-c69e7e4ae1f3\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-1ee2e440-a070-42a1-9f24-3a4958e57a9f\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"00:45\" data-time=\"45\"></span></p><blockquote><p><span class=\"scripture-kai\">又總三乘修道次第引導之理，無著菩薩於《瑜伽師地》中極廣決擇，故彼為最廣開示修行之論。又於一論廣說之事，餘則從略。止觀二法，《攝決擇》說於《聲聞地》應當了知，故《聲聞地》最為廣者。</span><span class=\"seek-to\" id=\"seek-to-2030db63-4242-45d1-86a7-c4feda70b4a0\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-05ef74de-f0bc-400b-8073-3eab1fba8d0d\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-df5d6ffa-dda2-4d2a-bda5-51ffa1f65d46\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"01:19\" data-time=\"79\"></span></p></blockquote><p>總體而言，在無著菩薩的《瑜伽師地論》當中，詳細地抉擇三乘道次第的引導方法，所以《瑜伽師地論》是一部極為詳細地開示修持的教典。而在其中一部詳盡地解說的內容，在其他部當中就不會廣說了。關於止觀二法，《攝決擇分》說必須從《聲聞地》當中了知，所以《聲聞地》是極其詳盡開示止觀的論典──要記得，《聲聞地》。那麼我們再接著往下看，看原文：<span class=\"seek-to\" id=\"seek-to-0730a27b-4ee4-433b-addf-b9d3c6f31eba\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"02:07\" data-time=\"127\"></span><span class=\"seek-to\" id=\"seek-to-8bd295af-d34e-4691-afac-4a1e914eb44c\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"02:07\" data-time=\"127\"></span><span class=\"seek-to\" id=\"seek-to-8a63c189-923c-4f63-ba81-4a573ff191c1\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"02:07\" data-time=\"127\"></span></p><blockquote><p><span class=\"scripture-kai\">慈尊亦於《莊嚴經論》、《辨中邊論》說九種住心方便及八斷行，獅子賢論師、嘎瑪喇西拉論師、寂靜論師等印度智者隨前諸論，亦多著有修定次第。</span><span class=\"seek-to\" id=\"seek-to-099cb1ea-6b02-483f-b27d-d3b2703203e8\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"02:25\" data-time=\"145\"></span><span class=\"seek-to\" id=\"seek-to-b9e486a0-cdbb-471e-b5a5-33bac168944f\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"02:25\" data-time=\"145\"></span><span class=\"seek-to\" id=\"seek-to-0de43cc5-f6ac-4761-93b2-52476c7c17c5\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"02:25\" data-time=\"145\"></span></p></blockquote><p>至尊慈氏也在《經莊嚴論》與《辨中邊論》當中，宣說了九住心的方便及八種斷行。還有獅子賢論師、嘎瑪喇西拉論師──記得嘎瑪喇西拉論師是誰吧？就是蓮花戒論師，嘎瑪喇西拉是梵文的音譯，義譯就是蓮花戒。獅子賢論師、蓮花戒論師、寂靜論師等印度的智者，也依據著《經莊嚴論》與《辨中邊論》等教典，而撰寫了許多修定的次第。我們再往下看，看原文：<span class=\"seek-to\" id=\"seek-to-b2370ea1-53a3-4ae8-bfc9-b83fb7f16659\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"03:10\" data-time=\"190\"></span><span class=\"seek-to\" id=\"seek-to-b629818a-991e-49b8-9ac8-44dc2adb75c0\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"03:10\" data-time=\"190\"></span><span class=\"seek-to\" id=\"seek-to-dbed1c18-7980-45dd-8efb-011c4bb318f3\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"03:10\" data-time=\"190\"></span></p><blockquote><p><span class=\"scripture-kai\">又除緣本尊身、空點、咒字等所緣不同外，其定大體，前諸大論與咒所說極相隨順，現見尤於定五過失及除過方便等，經反極詳。</span><span class=\"seek-to\" id=\"seek-to-a8d20b59-6151-4f9e-8f50-fd92fcb1b80a\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-bb677325-f65b-4144-9e13-9f2e020cc22c\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-d8b87585-6b59-41c2-9465-60f0ed5936d2\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"03:32\" data-time=\"212\"></span></p></blockquote><p>說除了緣著本尊的身相、明點與種子字等這個所緣不同之外，定的一個總體的、大概的樣貌，前面那些諸大教典中的說法與密乘中所說的都是極為相順的。尤其是關於修定的過程中會出現的五種過失，以及如何去除這些過失的方法，在顯教當中都有極為詳盡的宣說。我們再往下看，看原文：<span class=\"seek-to\" id=\"seek-to-30061702-53b4-4b07-b0ba-74feb6a604bc\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"04:13\" data-time=\"253\"></span><span class=\"seek-to\" id=\"seek-to-247d9a7d-fff0-4e85-932c-5447be1db01f\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"04:13\" data-time=\"253\"></span><span class=\"seek-to\" id=\"seek-to-680378ff-ed93-49d9-9e43-24a3343b945b\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"04:13\" data-time=\"253\"></span></p><blockquote><p><span class=\"scripture-kai\">然見能知依彼大論修者，幾同晝星。將自心垢責為論過，謂彼唯能開闢外解，妄執別有開示心要義理教授，現見於彼所說修定次第，正修定時竟為何似，全無疑惑。</span><span class=\"seek-to\" id=\"seek-to-8f929d79-8172-4bd6-97ae-bc48cf4cd4bf\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"04:35\" data-time=\"275\"></span><span class=\"seek-to\" id=\"seek-to-5b2d37a3-b4a0-4866-bbb2-f75eb7eb76d9\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"04:35\" data-time=\"275\"></span><span class=\"seek-to\" id=\"seek-to-6bd1f5e8-3ddb-42c3-90c9-d7a0acddb954\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"04:35\" data-time=\"275\"></span></p></blockquote><p>然而見到懂得依照諸大論典而修行的人，宗大師說：「<span class=\"scripture-kai\">幾同晝星</span>」，已經寥若晨星，就像白天的星星一樣，是非常非常少的。因此將自己內心的過失的汙垢推給這些教典，認為這些教典只是開闢外在的理解，只是在剖析外在的知識，除了諸大教典之外，另外還有一個開示心要意涵的教授。現見當行持諸大教典中所說的修定的次第的時候，卻連一個「究竟是如何」這樣的疑惑都不會生起。那意思是什麼呢？意思就是，學習了諸大教典中所說的修定的次第，學了喔！學了之後，但是在實修的時候，卻連「諸大教典中所說的修定次第到底是如何修的」這樣的疑問、疑惑都沒有生起來，更不要說會依著教典所說的修定次第去修行了。這是一個什麼狀態？學了之後全部忘光！<span class=\"seek-to\" id=\"seek-to-2dab61cc-5a97-4aa6-93ea-5729c4542a5c\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"05:52\" data-time=\"352\"></span><span class=\"seek-to\" id=\"seek-to-3fadc163-8559-48bf-96b9-9a120f31e721\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"05:52\" data-time=\"352\"></span><span class=\"seek-to\" id=\"seek-to-617b2f41-c8fb-4fa9-a52f-435bda19aa6d\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"05:52\" data-time=\"352\"></span></p><p>仁波切也講過：「知道依靠諸大論典宣說的內容而修定的人，就像白天的星星一樣。」那麼現在的人修定到底是怎麼修的呀？把自己心裡的過失認為是教典的過失，而不能依照教典所說的密意去修持；認為教典講了那麼多，就是為了闡述外在的知識而已，而不覺得內在的修持的口訣是在那裡面。所以在修行的時候，也就是連一念、一個懷疑的心都不會生起，比如說思考：「這問題經典寫的是不是這樣啊？」連這樣的想法都沒有，就認為自己認為的就是對的！不需要照著教典，想怎麼修就怎麼修。<span class=\"seek-to\" id=\"seek-to-f10d0a33-89a4-43fe-840c-26a3cb87c317\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-cfc48846-d140-4b98-b912-73eba11f127a\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-de903054-87bd-4600-bb32-0f7c2fb2cb22\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"06:47\" data-time=\"407\"></span></p><p>看一看，那是宗大師的教誡喔！<span class=\"seek-to\" id=\"seek-to-086416b8-271a-4fc4-9f99-b30e2f8c87d4\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-2ed719e2-32ce-48e9-885b-118b36e1c4d7\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-8639f3f9-39dc-4328-9289-101766b6504a\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"06:54\" data-time=\"414\"></span></p><p>所以我們一定要緊緊地依循著諸大教典教導我們修定的方式去修行，而不要自己認為該怎麼修就怎麼修，一定要依著具有清淨傳承的修行教授來修。<span class=\"seek-to\" id=\"seek-to-209d79f4-c136-4a18-abb0-0cde1c37db4a\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"07:11\" data-time=\"431\"></span><span class=\"seek-to\" id=\"seek-to-7ed0e58f-ec38-41fd-911a-18d8975351e2\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"07:11\" data-time=\"431\"></span><span class=\"seek-to\" id=\"seek-to-d2f9b0fb-5f4a-4b0c-a194-b3b5a296606f\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"07:11\" data-time=\"431\"></span></p><p>那麼我們學了這樣的教典之後，在修的時候，不僅僅要在修的時候生起這樣的疑惑，而且在學的時候也要想：「到底教典要怎麼修的？次第是怎麼樣的？數量是怎麼樣的？」這個要在內心中非常清晰地憶持，然後在修的時候照著修，才是沿著清淨的傳承的修行教授而修的，對不對？是不是這樣？<span class=\"seek-to\" id=\"seek-to-fef7b29e-fabc-4ea1-a848-270bd3c30e7b\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-a99c01c8-ab48-4d3a-95fe-23d5646378e3\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-2853341c-0efa-4c9b-b6a1-2566d648c100\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"07:43\" data-time=\"463\"></span></p><p>好！今天就講到這裡，謝謝大家！<span class=\"seek-to\" id=\"seek-to-910cdd5e-4493-421a-98c6-b469b560ebb9\" data-media-id=\"volume-media-cb683770-6a5c-4e44-a746-a8b8863f726c\" data-label=\"07:47\" data-time=\"467\"></span><span class=\"seek-to\" id=\"seek-to-34f110ca-5624-42af-9382-f4ee820c1ce8\" data-media-id=\"volume-media-7dc6d48a-b208-4c4c-ad52-e12998fd47f6\" data-label=\"07:47\" data-time=\"467\"></span><span class=\"seek-to\" id=\"seek-to-7f2b5d6b-9b75-4a0d-89ff-30d4689f21bc\" data-media-id=\"volume-media-ebc68af8-c52d-432a-960b-639a242fd7a1\" data-label=\"07:47\" data-time=\"467\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">13</td><td>道次第</td><td>道次第引導之理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">13</td><td>《五分》</td><td>《瑜伽師地》</td><td>據常用譯法改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">1</td><td>然於一處</td><td>又於一論</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">2</td><td>則於</td><td>亦於</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">2</td><td>九住心</td><td>九種住心方便</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">3</td><td>蓮花戒</td><td>嘎瑪喇西拉</td><td>為配合箋註，據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">3</td><td>佛像、空點、種子形</td><td>本尊身、空點、咒字</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">4</td><td>尤於</td><td>現見尤於</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">5</td><td>較</td><td>極</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">5</td><td>然能</td><td>然見能知</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">5</td><td>妄執開示心要義理別有教授</td><td>妄執別有開示心要義理教授</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">349</td><td style=\"text-align:center;\">6</td><td>於彼</td><td>現見於彼</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-4614ee13-c776-4f8b-8b1c-b87dd9f73b7c",
+   "value": "2021-07-10",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-e652ddca-c89e-429d-ab55-1183a4b3ee59",
+   "value": "2021-07-16",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/39",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "012a3ca4-ed48-45b2-8e43-614f2942e9b2",
+   "type": "revisionDesc",
+   "when": "2021-07-10T03:50:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "2bf81fcd-3d78-49aa-805a-a9b494d1f7de",
+   "type": "revisionDesc",
+   "when": "2021-07-14T16:50:55Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正正文：「師子賢」改為「獅子賢」\n修正影片字幕"
+  },
+  {
+   "id": "84f6354f-03f7-407e-bfaf-12b95edffe7f",
+   "type": "revisionDesc",
+   "when": "2023-10-06T14:11:30Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n新增時間碼：06:47、06:54。\n修正時間碼：04:12 改 04:13、07:42 改 07:43。\n修正本文：【嘎瑪拉希拉】改【嘎瑪喇西拉】。\n修正改譯表：【嘎瑪拉希拉】改【嘎瑪喇西拉】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

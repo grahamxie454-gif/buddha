@@ -1,0 +1,102 @@
+{
+ "id": "volume-518dc01e-99d9-4207-9edc-9861b542acd8",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2022-05-15T20:21:28Z",
+ "volume": 429,
+ "work": "B000035",
+ "title": "0429　共道是此度非餘",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-11297383-43e1-41ff-975b-22bd32e486e5",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L1 ~ P11-L2 波羅蜜多……二所共道。"
+  },
+  {
+   "id": "volume-front-15183b23-f75d-4e5c-a044-203eb4ff1137",
+   "type": "front",
+   "title": "音檔",
+   "value": "6B 19:19 ~ 6B 20:03"
+  },
+  {
+   "id": "volume-front-49d2b88e-2bde-4760-b814-556d049e880a",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P189-LL4 ~ P190-L5　( 2016 南普陀版：P189-LL3 ~ P190-L6 )"
+  },
+  {
+   "id": "volume-front-3231b853-bc95-4171-8a37-8819abce4e58",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "波羅蜜多……顯教、密教的共同的。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca",
+   "type": "media",
+   "title": "廣海明月0429音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/429/a03bb1a1-3d47-497f-bbfd-deeec30f562a",
+   "keywords": [],
+   "duration": 348,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-62efcc79-6243-43d8-98d7-4a27996b4fe9",
+  "duration_end": "2022-05-18",
+  "duration_start": "2022-05-16"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"429\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"429\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-3a24937e-d44f-4b29-91c7-232b8c74b772\" data-toc-ids=\"[&quot;toc-5dc13fa0-f074-479d-bcbf-8d6505778017&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-98aa6d55-92c0-4895-bc9a-ca8096e348e3\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p><span class=\"scripture-kai\">波羅蜜多道者，如《佛母》中云：</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">《佛母》跟前面一樣《勝者母》，就是《般若》。</span></p><p><span class=\"scripture-kai\">「所有去來現在佛，共道是此度非餘。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所有過去、未來、現在的一切佛是共同的，沒有一個例外，沒有一個例外，都要走這個路，就是六度。</span></p><p><span class=\"scripture-kai\">是趣佛陀道之棟梁，故不應捨。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那個是「棟梁」，別的東西可以省略一點，棟梁是絕對不能少。</span></p><p><span class=\"scripture-kai\">金剛乘中亦多說此，故是經續二所共道。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼，然後密乘當中也處處地方說這個，所以這個是顯教、密教的共同的。</span><span class=\"seek-to\" id=\"seek-to-582d8462-0291-4e54-8be6-40ba05d62c95\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"00:46\" data-time=\"46\"></span></p></blockquote><p>在說出了上述的觀點：唯有少數開遮之外，其他的都是極隨順，要趣上上的必須完具下下。注意！必須完具下下乘道功德種類之後，結果出現了「<span class=\"scripture-kai\">波羅蜜多道者，如《佛母》云</span>」。有沒有發現，其實《廣論》很多時候講出了一個觀點，然後我們想：「一定要完具下下乘功德種類嗎？所有人都要這樣嗎？這是誰規定的？」有的人就會這樣去問。<span class=\"seek-to\" id=\"seek-to-31976fea-8e86-4930-a972-886c688e09d7\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"01:18\" data-time=\"78\"></span></p><p>接著宗大師好像聽到了那種心思一樣，就說──《佛母》，就是《般若經》──《般若經》中說了。那《般若經》誰說的？佛說的。《般若經》中說什麼？「<span class=\"scripture-kai\">所有去來現在佛，共道是此度非餘。</span>」所有的佛成佛了都是這樣走的，沒有其他的路。<span class=\"seek-to\" id=\"seek-to-df0572c2-a2be-4586-a50e-066afdd67668\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"01:38\" data-time=\"98\"></span></p><p>那現在就問題來了！我是不想要走到諸佛之外，那聽法的你會想走到三世諸佛之外嗎？所有的佛成佛，「<span class=\"scripture-fangsong\">沒有一個例外，沒有一個例外，</span>」師父說了兩次，「<span class=\"scripture-fangsong\">都要走這條路，就是六度。</span>」那自己可以跳過六度去成佛嗎？自己有這種可能性嗎？走在所有諸佛之外的成佛之路，這裡邊已經說了「沒有一個例外」。因為「諸佛」的意思，就是他們已經成功了這條路，他們的成功經驗就是全部沿著這樣一條路走上來的，沒有其他的，沒有一個佛不是沿著這樣的路走上來的。這是在《般若經》中佛金口宣說的。<span class=\"seek-to\" id=\"seek-to-28cb3652-9a3f-4045-93cc-ad4d2f04f99f\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"02:24\" data-time=\"144\"></span></p><p>所以，「共道是此度非餘」，是吧？那個「此度」應該是棟梁吧，對不對？「是趣佛道之棟梁，故不應捨。」所以這個「此度」，它沒有下下道的功德，也是不能完成上上道的功德的。你要說這個「棟梁」是什麼？你會看到那種好幾層樓的，它那個柱子肯定不是從上面開始支的，它一定是從地面開始支、支、支到上面，所以它是貫穿式的。因為沒有這樣一個貫穿式的東西，房子好像出現不了。<span class=\"seek-to\" id=\"seek-to-0143f362-1b17-411b-b62f-028c033b4668\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"02:59\" data-time=\"179\"></span></p><p>在我們這裡，通常都說：「哎！這個地方可不可以釘一個什麼東西、安一個什麼東西？」然後他們就說：「你不要釘，水管在裡邊，水管可能就漏了。」還有的時候說：「啊！這房子太小了，可不可以把那個牆打掉把它通了？」有人就說：「這是主體牆，不能動！」因為一動整個房子就塌了。我會常常聽到這種話，說：「哇！這個是不是這棟房子的主體牆？」主體牆是不能動的，一動整個房子就不見了！<span class=\"seek-to\" id=\"seek-to-2026329a-06d9-4564-b92a-18793cdddba2\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"03:26\" data-time=\"206\"></span></p><p>這個主體一定是從下面多少層到上面多少層，這個樓的主體，它是貫穿式的，所謂「主體」，對不對？所以這個貫穿式的，就是你要走上面一定要從下面，它是一向連貫的一個次第，是不應該棄捨的。所以它這個棟梁的意思，我覺得它的支撐力是從地面一直到頂層，對不對？它不可能支撐一段，這上面不管了，那好像很奇怪！貫穿式的支撐，我覺得還是顯示了一個道次。<span class=\"seek-to\" id=\"seek-to-3a6ddf97-8c32-414f-be8f-ac690ae7739a\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"04:00\" data-time=\"240\"></span></p><p>不僅僅是波羅蜜多的《佛母般若》這樣說，「<span class=\"scripture-kai\">金剛乘中亦多說此，故是經續二所共道</span>」。《般若經》中這樣說，金剛乘的典籍也這樣說嗎？「多說此」，所以「經續二所共道」也是一樣的，它都是把這個共道要明晰地表示出來。<span class=\"seek-to\" id=\"seek-to-7b77e7d2-ea14-4f38-9c41-3367b5709e6f\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"04:20\" data-time=\"260\"></span></p><p>討論到這裡，有人還想再走其他的路嗎？三世諸佛都是這麼走的，那你還要走其他的路嗎？如果覺得自己比三世諸佛聰明，那就可以走其他的路。如果比三世諸佛聰明，幹嘛還要皈依佛、還要跟隨佛學？自己教自己就可以了。所以這就是一個問題，佛已經是遍智了，如果你超越了佛的話，那你超越了什麼？超越了遍智──一切都知道了，你比一切知道了還知道了一個什麼？<span class=\"seek-to\" id=\"seek-to-6e6b661b-ba51-4761-8566-fa6ce9d21f7b\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"04:52\" data-time=\"292\"></span></p><p>「哎，我就是不想要傳統！」請問這個三世諸佛是傳統嗎？絕對的傳統！所謂陳舊，是它好像對現在沒有用的感覺，可是佛陀發現的真理是貫穿三世的，盡未來際他都是了知的，請問你怎麼把它列為陳舊？你怎麼把它列為只是舊的傳統？這個傳統是完全貫徹到你的盡未來際，所以它對我們來說永遠是剎那、剎那、剎那，是新的，而且是你不知道的東西。你的心剎那去證得、剎那去證得的事情，你不知道的事情佛陀都知道，他為什麼是舊的傳統？輪迴才是舊的傳統，才是要被革新掉的東西！對不對？<span class=\"seek-to\" id=\"seek-to-31086123-b030-4d7b-8341-2a061e5dec14\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"05:31\" data-time=\"331\"></span></p><p>實際上我要成的佛是未來式。佛陀也可以說在我的未來等我，他是沒有三世差別的。而我的輪迴真的是一個陳舊的、一個老舊的輪迴！不是菩薩所處的，那個是凡夫的一個惡濁的、苦澀的世界。<span class=\"seek-to\" id=\"seek-to-d58aebb0-0ded-4f47-beb7-ce60d6d99684\" data-media-id=\"volume-media-58ca50f7-ad4b-431f-8c25-24bb4745f3ca\" data-label=\"05:48\" data-time=\"348\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-2fecc775-96c2-4d22-8206-5292980cde76",
+   "value": "2022-05-18",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-b048ca2a-b85b-47e4-8e4c-9f2630b4be48",
+   "value": "2022-05-16",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/429",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "603f46a3-168c-4241-be87-7bee47c9c0fe",
+   "type": "revisionDesc",
+   "when": "2022-05-15T20:21:28Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "volume-98a31dd3-d2f4-4809-b63e-36a3e02d44c4",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.3",
+ "timestamp": "2026-01-20T09:04:03Z",
+ "volume": 48,
+ "work": "B000211",
+ "title": "0048　必須善為辨識所破的原因（二）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-5b2cb3a2-98aa-4eb7-826a-3622f9153ef0",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P409-LL2 ~ P410-L4第二正決……能取事無。」"
+  },
+  {
+   "id": "volume-front-0768c910-8e02-490d-aefa-896197ed1cfd",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0048影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/x_Py-eY7HoE",
+   "keywords": [],
+   "duration": 457,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0048音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/48/6d0743cd-38ee-41f0-ae2d-bfcbdc970ef2",
+   "keywords": [],
+   "duration": 456,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0048影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/48/fe13b837-05c5-493c-94ee-f3473bed174a",
+   "keywords": [],
+   "duration": 456,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-cba326de-470e-4f06-ba11-3e9e938d87a9",
+  "duration_start": "2025-06-07",
+  "duration_end": "2025-06-13"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"48\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"48\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-9016ffe8-23c9-4b25-9511-ee22d13c17dd\" data-toc-ids=\"[&quot;toc-54408406-ecd9-44d9-8615-3778f93ea8e1&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-c025cf9c-2a87-4b43-9365-01b1f9ad5359\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9aea5597-04cb-472f-bf68-79bbf62bf3dd\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9d738f9f-4aad-4563-871f-f495684847e1\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！又到了我們一起學習毗缽舍那的時間了，這段時間會是你我生命中最珍貴的，能夠實現暇滿隨順的大義的時間，所以大家要好好地珍惜，專注地聽聞！<span class=\"seek-to\" id=\"seek-to-392fe949-8a37-4bd1-96c4-de1c7b1eedc3\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"00:36\" data-time=\"36\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ddc1cdda-29fc-4c7f-8adc-c9e9c8b40c10\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"00:36\" data-time=\"36\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f881f337-93ac-4a9b-a8f4-fd92d8c1f665\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"00:36\" data-time=\"36\" data-is-hide=\"false\"></span></p><p>上一講我們學到證達空性之前，必須認識空性的什麼呀？那兩個字──「所破」是什麼。認識所破這點至關重要，大師舉了一個譬喻，說就像要確定沒有這個補特伽羅，必須要知道：沒有的這個補特伽羅他是個什麼樣貌、長什麼樣子呢？同樣地，要定解所謂的「無我」與「無自性」的內涵，也必須認識所沒有的我與所沒有的自性。因為如果沒有完善地現起所破的總相，就沒有辦法無顛倒地定解破除所破，對吧？是這樣吧！那意思是什麼呢？我們想了解空性，一定要先了解空性的所破是什麼，了解了所破的界限以後，才能知道破除這個所破的空性是什麼。<span class=\"seek-to\" id=\"seek-to-801ba1e7-80a3-4523-b418-f2c6f2c6cf13\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"01:42\" data-time=\"102\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-843b9b18-4395-4b62-84ed-744a0a725fbd\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"01:42\" data-time=\"102\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-705695de-98e5-4a1e-b027-722340886d07\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"01:42\" data-time=\"102\" data-is-hide=\"false\"></span></p><p>宗大師這麼重視「認識所破」，有沒有什麼依據呀？是用宗大師自己的觀點嗎？是寂天菩薩所寫的《入行論》。因為《入行論》中說：「<span class=\"quoting-treatise\">未觸假設事，非能取事無。</span>」意思是：如果沒有在心中現起所破的這個行相，而觸及並確定認識到顛倒實執假立的所破之事，也就是那個諦實成立；沒有接觸到這個假設事，就是「未觸假設事」。然後你並未觸及、認識顛倒實執所假立的這個諦實成立，就不能夠透過內心證達而執取「諦實成立不存在的這個無事──無諦實的空性」。總攝起來，「未觸假設事，非能取事無」，這句話的意思就是：沒有認識空性的所破，就無法認識空性。<span class=\"seek-to\" id=\"seek-to-ae0fe69f-44ee-4e6e-b637-d26052503eda\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"02:46\" data-time=\"166\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-01cd187f-8a56-442c-a08a-8943c78a0d4e\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"02:46\" data-time=\"166\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-42db707c-e067-42dc-9560-c85a8ed2f8a5\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"02:46\" data-time=\"166\" data-is-hide=\"false\"></span></p><p>所以對於辨識所破，不能只是停留在文字上的解釋，如果沒有從體驗上定解，就不算辨識所破。體驗上定解是什麼意思？就是你在經驗上要認識它，在心中現起的時候要認識它。而就像有人說：「小偷是一個穿黑衣服的人。」但是他這麼說，他有沒有見過呢？他不一定見過。如果真正那個偷東西的人來到的時候，他辨認不出來，這能認為他認識那個小偷嗎？是辨認不出來的。所以必須是達到不是透過他人解釋才能理解，而是透過──注意喔──透過觀擇，在自心中直接辨認體驗。就是你透過一個自己的經驗，當這個心中的所破現起的時候，你要直接能看到：就是你！注意喔！是自己認識。<span class=\"seek-to\" id=\"seek-to-abe0a39b-64b9-435f-87fd-c66f7a1dac89\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"03:50\" data-time=\"230\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-eae028ec-37ee-4b13-bdc4-85c49d76ed71\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"03:50\" data-time=\"230\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c6b32543-8c3e-42e0-9e7a-e96579a5d3ae\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"03:50\" data-time=\"230\" data-is-hide=\"false\"></span></p><p>所以有善知識就說：如果我們沒有了解執著所破的心如何執著所破的行相，這樣的話，應該是沒有辦法破除所破的。這個時候可能就有人提出一個問難說：「空性的所破是不存在的，不管是自性成立、還是自方成立、還是諦實成立，這些所破都是不存在的。既然所破不存在，我們要如何來認識它呢？」這跟前面所舉的譬喻並不相同，前面以補特伽羅作為譬喻，補特伽羅是存不存在啊？補特伽羅是存在的。但是抉擇空性的時候要破除的這個所破，它是不是真實存在的呢？其實這個所破是不存在的。「人」是存在的，我們有辦法去認識它，而「所破」──自方成立、自性成立等等是不存在的。<span class=\"seek-to\" id=\"seek-to-58db3a61-87e3-4a65-a86b-2612c471f984\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"04:47\" data-time=\"287\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a807b028-68fd-440b-bda0-b4b3a3eabc08\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"04:47\" data-time=\"287\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9920b00d-5476-4654-b473-0b24ebc89698\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"04:47\" data-time=\"287\" data-is-hide=\"false\"></span></p><p>這裡有個疑問：既然說所破不存在，不存在的東西我們為什麼還要破它？我們為什麼還要認識它呢？<span class=\"seek-to\" id=\"seek-to-dfc7a266-3476-4339-b649-a192aff1c9ce\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"04:57\" data-time=\"297\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-d9d69eb7-47b1-4208-8d5f-b0d9913ef5af\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"04:57\" data-time=\"297\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-468e0ae5-720c-470b-8207-dc8d9c33d1f2\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"04:57\" data-time=\"297\" data-is-hide=\"false\"></span></p><p>在這個地方就有很多說法大家可以聽一聽，但是最主要的，宗大師在《廣論》當中有非常清楚地解釋，這是一個很重要的問題：必須認識所破除的所破的總相。出現了「總相」──所破的總相，所破的總相是什麼相呢？也就是義共相。在認識所破的時候，我們必須要認識所破的什麼呀？義共相。也就是所破在內心當中如何現起的那個行相──明明不存在，卻認為存在的那個義共相，這就是我們必須好好認識的。<span class=\"seek-to\" id=\"seek-to-e9e16ad7-03cf-4960-9bb0-9f733675fbaf\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"05:41\" data-time=\"341\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e6370437-4935-4c37-a9b3-a9d11cf6f550\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"05:41\" data-time=\"341\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1e29aa1f-e3fd-4e93-9471-b5b7c1cabc56\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"05:41\" data-time=\"341\" data-is-hide=\"false\"></span></p><p>如果到這裡大家不了解的話，比如說兔子角這件事是不存在的，但是你說你心裡會不會有兔子角的義共相呢？你會不會想起來一個兔子，欸！好像有個角、頭上有個角的兔子，你可能會想起來這種很奇怪的動物，但是牠是不存在的。你現起來自己想像出來那個長角的兔子的「兔子角」的義共相，有沒有清楚？大概是那樣。<span class=\"seek-to\" id=\"seek-to-9a431a19-3acb-4f9f-9dca-5e27578f98e5\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"06:08\" data-time=\"368\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-2c794463-9324-4fa1-9348-fa6c1f2eeb2f\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"06:08\" data-time=\"368\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-63fd10bf-e9de-4bda-a850-cc8276aa2d2d\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"06:08\" data-time=\"368\" data-is-hide=\"false\"></span></p><p>實際上如何認識所破的這一點？宗大師在《廣論・毗缽舍那》當中，已經為我們宣說得非常、非常地清楚，就是在那一段裡的那句話：「<span class=\"scripture-kai\">若未善現所破總相，則其破彼亦復不得無倒定解故。</span>」所以剛開始的時候，我們必須要觀察內心是如何執著所破？所執著的所破是什麼？心在執著這個境界的時候，它呈現是什麼樣的行相？是用什麼樣的方式去執取？我們必須要先能夠認識。如果剛開始沒有辦法認識到這一點，縱使引用再多的經論，或者透由各種不同的正理來證成，也是沒有辦法破除所破的。<span class=\"seek-to\" id=\"seek-to-5a543bf1-6a98-43f9-ae62-9d47061142a0\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"07:03\" data-time=\"423\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-14a272f9-9e94-49c7-a5f0-93706a908bad\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"07:03\" data-time=\"423\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-cff73f85-c668-434c-a5a6-5e8b27b38204\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"07:03\" data-time=\"423\" data-is-hide=\"false\"></span></p><p>這一小段集中在說什麼？在說內心中現起所破的那個行相的時候，我們要把它變成像慢鏡頭那樣，一點一點地觀看：欸，它怎麼去執的？那個境是什麼？那個義共相是什麼？所破的那個它不存在，但是你假想出來的那個義共相到底是什麼樣子？就是像慢鏡頭要把它看清楚！<span class=\"seek-to\" id=\"seek-to-cfe98736-2e5c-4f6b-98d5-c4dcf057798b\" data-media-id=\"volume-media-5db6aaf9-ffa0-4e33-b6e3-75807065f206\" data-label=\"07:26\" data-time=\"446\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a83cf2df-dd66-486a-ab9c-ba2dde9184bd\" data-media-id=\"volume-media-8720e080-d76f-42f2-b607-657d0a7ca6b9\" data-label=\"07:26\" data-time=\"446\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-680beda4-8054-4ffa-a009-97e380e23ac8\" data-media-id=\"volume-media-36e2e5f4-a6fe-4879-bba9-71ffcf6ca6bb\" data-label=\"07:26\" data-time=\"446\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/48/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/48/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/48/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/48/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/48/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-1bf64726-41bc-4d2e-8bbf-4735987f9656",
+   "value": "2025-06-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-9a45eab4-4640-4ab5-bfcd-a19ed985ec39",
+   "value": "2025-06-13",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/48",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "6c4f6854-9571-430d-9fad-2036aadfac75",
+   "type": "revisionDesc",
+   "when": "2025-06-06T19:48:47Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "9940b889-b98e-41d8-95fe-79386a628af3",
+   "type": "revisionDesc",
+   "when": "2025-06-07T00:30:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "48c6e7d7-e10b-4cb4-9d73-2e70d2792aed",
+   "type": "revisionDesc",
+   "when": "2025-06-12T13:14:41Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正影片：影片版本更新。"
+  },
+  {
+   "id": "89f753f9-9fd7-421f-9af8-5f7943c6a474",
+   "type": "revisionDesc",
+   "when": "2025-06-24T13:11:42Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正影片：影片版本更新。"
+  },
+  {
+   "id": "7457f07d-7275-4f16-a086-d3384632fdcf",
+   "type": "revisionDesc",
+   "when": "2026-01-20T09:04:03Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

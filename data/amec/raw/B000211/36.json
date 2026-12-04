@@ -1,0 +1,141 @@
+{
+ "id": "volume-c65772f8-0023-41ff-a686-822a33e145fe",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2025-03-15T00:35:00Z",
+ "volume": 36,
+ "work": "B000211",
+ "title": "0036　由證達我無自性而證達我所無自性",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-5e36dfc9-d385-424f-b236-b35736cd9cd7",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P408-L1 ~ P408-L6若一切種……無我性故。"
+  },
+  {
+   "id": "volume-front-2704e71b-9121-4684-a8ff-992b56ba34a0",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0036影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/-M4Ai-dHchg",
+   "keywords": [],
+   "duration": 583,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0036音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/36/55506a22-3ce7-415f-be5b-dcc6daed43bd",
+   "keywords": [],
+   "duration": 582,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0036影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/36/a1ccef27-4586-4fa1-b7a3-1470ddafa9c6",
+   "keywords": [],
+   "duration": 582,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-5281e60c-73e0-492a-b862-bfff7d301f83",
+  "duration_start": "2025-03-15",
+  "duration_end": "2025-03-21"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"36\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"36\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-6369625b-8ca0-4cee-839b-89b3bdf673ce\" data-toc-ids=\"[&quot;toc-b850fd84-8d52-44ec-87a2-84b4d96c4949&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-b17b2d74-7a69-404f-8f11-3d20d8bf51d3\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-066cbc62-4732-46a8-99e5-9c18bfc182b1\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-9d451b47-fcdb-48c4-8f33-2fea3d81344b\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論‧毗缽舍那》的時候了。這一週你們有沒有做很多善事？有沒有注意防範自己的煩惱？用在《廣論》上學的各種教理來對治煩惱，有沒有努力？如果有努力的話，就非常好！<span class=\"seek-to\" id=\"seek-to-a9e2ac6c-34d1-4153-8c8e-3e41d4f17db5\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"00:35\" data-time=\"35\"></span><span class=\"seek-to\" id=\"seek-to-ba2f2b05-db2d-4438-9edc-2f2cce368f24\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"00:35\" data-time=\"35\"></span><span class=\"seek-to\" id=\"seek-to-5c71da64-f982-4196-a2bc-9df37876a656\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"00:35\" data-time=\"35\"></span></p><p>現在我們要繼續學了！上節課我們學到求解脫者要去觀察是具有幾種差別的我？三種，對吧？觀察什麼呢？就是具有三種差別的我與蘊體上是自性成立的一，還是與蘊體上是自性成立的異？如果我是自性成立的話，那麼我要嘛與蘊體是自性成立的一，要嘛是與蘊體自性成立的異，只有這兩種可能性，沒有第三種可能性。經過這樣的觀察之後，會得到什麼結論呢？今天就繼續往下學。在《廣論》408頁第1行，看原文：<span class=\"seek-to\" id=\"seek-to-72ffaa65-125a-4263-a356-50edfb188d5d\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"01:18\" data-time=\"78\"></span><span class=\"seek-to\" id=\"seek-to-29171bae-90ec-4a70-a6f2-99867c929337\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"01:18\" data-time=\"78\"></span><span class=\"seek-to\" id=\"seek-to-df15aa7d-4ca1-455b-adc3-539b100701d4\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"01:18\" data-time=\"78\"></span></p><blockquote><p><span class=\"scripture-kai\">若於一切種善觀察已，求解脫者見無所得，是故於彼等，云：『我性且非有，豈能有我所？』由我不可得故，則其我所我施設處亦極不可得，猶如燒車，其支亦燒，全無所得。如是諸瑜伽師，若時通達無我，爾時亦能通達蘊事我所皆無有我。」</span><span class=\"seek-to\" id=\"seek-to-48b8c399-0517-4eec-b74a-230f3543459a\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"01:56\" data-time=\"116\"></span><span class=\"seek-to\" id=\"seek-to-f37ce301-d807-4780-a6a9-5ad4ea0efeea\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"01:56\" data-time=\"116\"></span><span class=\"seek-to\" id=\"seek-to-246fd7a1-5a1a-4695-8455-1e29d70f9664\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"01:56\" data-time=\"116\"></span></p></blockquote><p>這段是講什麼？就是觀察者在一切情況中觀察的時候，很用功在觀察、努力觀察，追求解脫者──注意！你看他這個名字是「追求解脫者」──他找不到這樣一個「我」，找不到自性成立的「我」。注意！找不到自性成立的「我」，因為我與蘊體是自性成立的一，或者與蘊體是自性成立的異，都不合理，所以我一定不是自性成立的。如果我是自性成立的，要嘛與蘊體是自性成立的一，要嘛與蘊體是自性成立的異，但一、異這兩方面都不合理，所以自然就會得出一個結論：自性成立的我並不存在，是完全找不到的！<span class=\"seek-to\" id=\"seek-to-8369a6c2-1571-4025-a4a4-714913e825e7\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"02:54\" data-time=\"174\"></span><span class=\"seek-to\" id=\"seek-to-6980d551-ea4c-4b78-bc54-f5424223f9bc\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"02:54\" data-time=\"174\"></span><span class=\"seek-to\" id=\"seek-to-0ca52e3d-b0eb-4d74-90c8-a853c7b92795\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"02:54\" data-time=\"174\"></span></p><p>在這些施設處──蘊體當中，「既然沒有有自性的我本身，怎麼會有有自性的我所呢？」由於我的自性不可得，也就是找不到我的自性成立，因此施設為「我」的基礎的我所，也就是蘊體，也是絕對自性不可得，因為找不到五蘊的自性呀！就像馬車如果被大火都燒毀了，燒得什麼也不剩，那麼馬車的車輪還有很多眾多的支分也一定會被燒得一乾二淨，就是不可得、不存在。同樣地，這個譬喻在說什麼？就是說瑜伽師何時證達了無自性我，那個時候也會證達我的施設處──蘊體我所，並沒有自性成立的我。<span class=\"seek-to\" id=\"seek-to-671f285d-26ec-4101-89e7-a27650887c3b\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"04:06\" data-time=\"246\"></span><span class=\"seek-to\" id=\"seek-to-f104fd35-3347-4698-b35d-b0796ddc79fc\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"04:06\" data-time=\"246\"></span><span class=\"seek-to\" id=\"seek-to-02c0bd5d-21ed-4da3-a609-7c0802b9d4a3\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"04:06\" data-time=\"246\"></span></p><p>會不會太快？好！我們往下看。跟上我！注意！<span class=\"seek-to\" id=\"seek-to-f32cf201-e79b-4e02-b748-7fa3bfa06bb6\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"04:19\" data-time=\"259\"></span><span class=\"seek-to\" id=\"seek-to-2759b3e2-5c7c-4cd3-8c30-83e1b8d3d7a2\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"04:19\" data-time=\"259\"></span><span class=\"seek-to\" id=\"seek-to-8525419c-8a27-45d0-a039-24e60e7382b8\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"04:19\" data-time=\"259\"></span></p><blockquote><p><span class=\"scripture-kai\">此說於我達無性時，亦能通達我所諸蘊無我無性。《入中論釋》亦云：「由緣色等自性成顛倒故，亦不能達補特伽羅無我，以於施設我事諸蘊而緣執故。如云：『乃至有蘊執，爾時有我執。』」此說未達蘊無自性，不能通達補特伽羅無我性故。</span><span class=\"seek-to\" id=\"seek-to-e3bec61e-5168-4e3d-b9d3-d613b97a2437\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"04:50\" data-time=\"290\"></span><span class=\"seek-to\" id=\"seek-to-e0293114-c67e-4f93-b7c2-38a47f3729dc\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"04:50\" data-time=\"290\"></span><span class=\"seek-to\" id=\"seek-to-e30ee2e3-efab-4536-a0cb-471fc3d4a694\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"04:50\" data-time=\"290\"></span></p></blockquote><p>我們再看整體這兩段的解釋。大師引完了《明顯句論》這段文之後，就有解釋說：這段文是提到證達我無自性的時候，也會透過證達我無自性的力量，證達我所蘊體無我，也就是無自性。不僅《明顯句論》這麼說，《入中論釋》中也說：「由於緣著我的施設處色等各自的體性，所以令內心成為顛倒。如果聲聞、獨覺沒有證達法無我，因此也不會證達補特伽羅無我，因為對於施設我的基礎──蘊體，增益為自性成立而有所得的緣故。所以《寶鬘論》中也說：『只要還有蘊執，那個時候他就有我執。』」大師解釋《寶鬘論》中這句話是說：如果還沒有證達蘊體無自性，就不會證達補特伽羅無我。<span class=\"seek-to\" id=\"seek-to-7b36dc13-8f96-4695-b15d-c3b540e86180\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"05:47\" data-time=\"347\"></span><span class=\"seek-to\" id=\"seek-to-6d54cb5f-d783-4483-b3cd-d2c4451f90c3\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"05:47\" data-time=\"347\"></span><span class=\"seek-to\" id=\"seek-to-fa352f89-8d7c-495f-9aa8-86729e4abf04\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"05:47\" data-time=\"347\"></span></p><p>有善知識也曾說：「<span class=\"scripture-kai\">此說未達蘊無自性，不能通達補特伽羅無我性故。</span>」這句話可以討論一下，意涵、內涵是很深廣的！<span class=\"seek-to\" id=\"seek-to-12f91a81-8d4b-4bae-9931-bfcd65dbce0e\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"06:00\" data-time=\"360\"></span><span class=\"seek-to\" id=\"seek-to-058ed41b-78f2-45b7-afdc-04ea857123ec\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"06:00\" data-time=\"360\"></span><span class=\"seek-to\" id=\"seek-to-ec6d7bb2-b1c7-4dbb-b68c-505ffcc87e0c\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"06:00\" data-time=\"360\"></span></p><p>我們觀察一下：自續派以下雖然也承許，注意！自續派以下雖然也承許「沒有補特伽羅能獨立實有的我」，注意喔！這全部在討論「我」。雖然他成立「沒有補特伽羅能獨立實有的我」，但依然無法證達補特伽羅無我，因為應成派在安立補特伽羅無我及法無我的時候，最主要是透過「差別事」，在這之上來安立補特伽羅無我及法無我的內涵，而不是從所破的粗細來區分的。在補特伽羅之上的無自性，也就是補特伽羅無我；在非補特伽羅的法之上的無自性，就是什麼呀？就是法無我。所以補特伽羅無我與法無我都是破除什麼呀？有沒有發現？都是破除──三個字，「有自性」！從所破的角度來說並沒有粗細的差別，只是空性的差別事不同而已。<span class=\"seek-to\" id=\"seek-to-1c2a1e13-f890-458b-b54d-14f6aa4dd3e8\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"07:07\" data-time=\"427\"></span><span class=\"seek-to\" id=\"seek-to-3e248a0e-9247-4a2d-9eef-c7c06702efa3\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"07:07\" data-time=\"427\"></span><span class=\"seek-to\" id=\"seek-to-86e46589-71f5-49b6-890c-ef974cd6f28f\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"07:07\" data-time=\"427\"></span></p><p>自續派以下的論師，在安立補特伽羅無我及法無我的時候，承許補特伽羅無我與法無我的所破有什麼呀？有粗細的差別。從破除不同程度的所破──粗細──來安立補特伽羅無我及法無我。補特伽羅無我之上的所破是什麼？就是「能獨立實有的我」。這是什麼？這就是粗分的所破。而法無我之上的所破是「諦實成立」，這是細分的所破。因此想要證達法無我，必須要破除細分的所破，也就是證得諦實空；如果想要證得補特伽羅無我，只要破除粗分的所破就可以了。正因為補特伽羅無我與法無我的所破它有粗細的差別，所以證得補特伽羅無我──注意，往下推了喔！因為它有粗細的差別，所以證得補特伽羅無我，並不一定能夠證得法無我。注意！有沒有看到？注意！這是自續派以下的內道宗義師的觀點。<span class=\"seek-to\" id=\"seek-to-88396269-3179-41bb-b993-9eea38349d29\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"08:18\" data-time=\"498\"></span><span class=\"seek-to\" id=\"seek-to-7d731d1e-14fb-4888-8f93-a9d6dda6a92c\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"08:18\" data-time=\"498\"></span><span class=\"seek-to\" id=\"seek-to-c6782ab6-31b1-419e-b89d-bea2d61d73c6\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"08:18\" data-time=\"498\"></span></p><p>接著該到什麼了？應成派的觀點。那應成派又是怎麼看待這個問題的呢？應成派在安立補特伽羅無我及法無我的時候，剛才講過是透過什麼呀？最主要是透過「差別事」，在這之上來安立補特伽羅無我及法無我的內涵，而不是從「所破的粗細」來區分的。所以在補特伽羅之上的無自性──注意！再說一遍：在補特伽羅之上的無自性，就是補特伽羅無我；在非補特伽羅的法之上的無自性，就是法無我。所以補特伽羅無我與法無我都是破除什麼呀？三個字──有自性！從所破的角度來說，它並沒有粗細的差別，只是緣著不同的去破除有自性而已，對不對？只是空性的差別事不同而已。有沒有聽清？<span class=\"seek-to\" id=\"seek-to-13f37379-589e-4f0c-abea-ee3c6c55c162\" data-media-id=\"volume-media-510330df-696c-4d0a-8a9b-2c27ae66ea35\" data-label=\"09:35\" data-time=\"575\"></span><span class=\"seek-to\" id=\"seek-to-ea12d8e6-0ce9-4fbf-ab68-3562f749fe3e\" data-media-id=\"volume-media-18688739-5ca1-4e81-815c-f257e0b92ceb\" data-label=\"09:35\" data-time=\"575\"></span><span class=\"seek-to\" id=\"seek-to-77d5eb86-5419-484e-b53a-6966a0399620\" data-media-id=\"volume-media-d01c83c5-4d9c-4a88-8058-5db8f78201c3\" data-label=\"09:35\" data-time=\"575\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">1</td><td>若一切</td><td>若於一切</td><td style=\"width:25%;\">據'48年版改譯。</td></tr><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">1</td><td>故於彼云</td><td>是故於彼等，云</td><td style=\"width:25%;\">據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">3</td><td>其車支分亦為燒毀</td><td>其支亦燒</td><td style=\"width:25%;\">據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">3</td><td>觀行師</td><td>瑜伽師</td><td style=\"width:25%;\">據體例改譯。</td></tr><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">4</td><td>云</td><td>亦云</td><td style=\"width:25%;\">據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">408</td><td style=\"text-align:center;\">5</td><td>於諸蘊施設我事</td><td>於施設我事諸蘊</td><td style=\"width:25%;\">據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/36/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/36/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/36/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/36/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/36/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-dcf540e6-b5f3-4327-b777-310cc78094f0",
+   "value": "2025-03-15",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-c3e1aa05-94a8-4482-9c93-0f46a559c5ae",
+   "value": "2025-03-21",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/36",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "20620295-2a03-465f-9c78-d60dbb0ba6b9",
+   "type": "revisionDesc",
+   "when": "2025-03-15T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "volume-ac2a97ce-cfcc-41c7-90a8-dcc4b508f7bd",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2021-12-26T10:00:00Z",
+ "volume": 389,
+ "work": "B000035",
+ "title": "0389　大小乘的差別與取捨",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-edb61934-e78d-4f07-b099-9c41d8ef8ed0",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 17:32 ~ 6A 20:50"
+  },
+  {
+   "id": "volume-front-0c37aac7-bb41-4737-8df6-14cba0a8675b",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L10 ~ P9-L12 趣入大乘道者……其因相者亦即此也。"
+  },
+  {
+   "id": "volume-front-c6d80ed3-a36c-4f15-b1d5-bcf2ec685473",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P171-LL3 ~ P173-L5　( 2016 南普陀版：P171-LL1 ~ P173-L7 )"
+  },
+  {
+   "id": "volume-front-f2aae6e7-9fc1-48d4-8c4e-6861745452d9",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "趣入大乘道者……哪一個不該做。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0",
+   "type": "media",
+   "title": "廣海明月0389音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/389/703ef615-613f-4f3d-81cd-7c32d216eab0",
+   "keywords": [],
+   "duration": 432,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-d91c6d05-6f9d-41e8-bc8e-0ed71d5b93ca",
+  "duration_end": "2021-12-29",
+  "duration_start": "2021-12-27"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"389\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"389\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-d499e643-7fe7-4885-b6b5-198925ed31df\" data-toc-ids=\"[&quot;toc-d1908670-cd38-4716-8ca5-19eb0b07221b&quot;]\"></span><span class=\"toc-anchor\" id=\"toc-anchor-e2781022-3c45-41b5-bb84-8ec1817cd517\" data-toc-ids=\"[&quot;toc-75cd150c-14ff-443b-b4fd-186824b362be&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-51d2f74f-66e0-4519-ad97-e7c326fb199e\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p><span class=\"scripture-kai\">趣入大乘道者，有共不共二種道。共者即是劣乘藏中所說諸道。此等何因而成應捨，故除少分希求獨自寂靜樂等不共者外，所餘一切，雖大乘人亦應修持。故諸菩薩方廣藏中，廣說三乘，其因相者亦即此也。</span><span class=\"seek-to\" id=\"seek-to-f476d7ef-4959-467b-9aed-3ccfca6e9466\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"00:29\" data-time=\"29\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">真正我們修學大乘的行者，所走的這個道路有兩條，一條叫共道，一條叫不共道。共就是共同的，不共就是不跟別人共同的，跟誰共？跟二乘、劣乘人共同的。還有一條呢？就是不是下乘人，劣乘聲聞、緣覺不走的，只有菩薩單獨的，叫不共同的。就像我們現在念書，我們現在念到大學，小學部分跟那些小學生共的，到了大學的話，那小學生不上來了，那個就是大學生不共的，就是這個意思。就是我們來說的話，是，我們也是世間的人，所以作為世間人是共同的；可是穿這一件衣服──比丘，那個也是我們不共的，同樣的道理。那麼我們現在呢，修學的內容也是這個，「共者即劣乘藏中所說諸道」，共同的就是這個基礎。那個就是聲聞、緣覺也要學的，也要學的，那麼這個是共同的。從這個基礎上面再加上去，不同的，你為了目的大，所以你那個基礎打得更深、更廣，這是不同的，如此的基礎是必定要。</span><span class=\"seek-to\" id=\"seek-to-7974c16b-87ee-41cd-8b01-2895f73915a4\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"01:52\" data-time=\"112\"></span></p></blockquote><p>好！我們在研討這一段之前，請大家和我一起把原文念一遍：「<span class=\"scripture-kai\">趣入大乘道者，有共不共二種道。共者即是劣乘藏中所說諸道。此等何因而成應捨，故除少分希求獨自寂靜樂等不共者外，所餘一切，雖大乘人亦應修持。故諸菩薩方廣藏中，廣說三乘，其因相者亦即此也。</span>」<span class=\"seek-to\" id=\"seek-to-e2584c3a-bf9b-444d-ace7-b48a7c684d46\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"02:35\" data-time=\"155\"></span></p><p>考一考大家剛才聽聞的狀態。第一個問題：談到共不共的時候，有沒有確定是什麼行者？有，對吧？什麼行者？「<span class=\"scripture-fangsong\">真正我們修學大乘的行者</span>」，才會提到共道的問題，對吧？那麼所走的道路有兩條，是什麼？「<span class=\"scripture-fangsong\">一條叫共道，一條叫不共道。</span>」共是什麼？「<span class=\"scripture-fangsong\">就是共同的</span>」。不共的呢？「<span class=\"scripture-fangsong\">就是不跟別人共同的</span>」。請問：跟誰共？「<span class=\"scripture-kai scripture-fangsong\">跟二乘</span>」。那麼還有一條是什麼啊？不共的，就是聲聞、緣覺不走的，只有菩薩單獨的，叫不共的。<span class=\"seek-to\" id=\"seek-to-fd9f5978-632b-4d19-93c5-9136960181d0\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"03:24\" data-time=\"204\"></span></p><p>接著師父舉了幾個共與不共的例子啊？是幾個？是三個嗎？第一個是念書，對吧？小學生和大學生，大學生有一段是不共的，跟小學生就是共的。然後呢，接著又是什麼？世間人和比丘都是世間的人，作為世間的人是共同的，可是因為有戒律，穿這一身衣服──比丘，是不共的。那麼此處我們修學的內容，共者是什麼？是哪一個乘藏中的所說諸道？「<span class=\"scripture-kai\">共者即是劣乘藏中所說諸道。</span>」共是什麼意思？就是「<span class=\"scripture-fangsong\">基礎</span>」的意思，對吧？「<span class=\"scripture-fangsong\">就是聲聞、緣覺也要學的</span>」。那麼為什麼要有這樣的一個共道呢？師父說：「<span class=\"scripture-fangsong\">為了目的大</span>」，就是目的非常非常地大，所以基礎要打得更深、更廣，這個就是不同的了。所以基礎是一定需要的。</p><p>好！我們來聽下一段。<span class=\"seek-to\" id=\"seek-to-2873c1eb-aab4-4f03-8737-1785c08c4d02\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"04:39\" data-time=\"279\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼在這個情況之下，是，雖然是共同的，但是的的確確大乘跟小乘當中，有一些地方是有一點差別的。這個大乘戒當中有很多小乘戒沒有，那個是不共。還有呢，不但沒有，而且跟小乘共同的又恰恰相反的，那這個就麻煩了。所以這小乘是應該取，大乘應該捨；反過來，大乘應該取，要的，小乘應該捨。那麼為什麼原因，為什麼原因呢？這個地方就指出來。我們對這一點了解了，以後就對於這個大、小兩乘之間的差別，以及南傳、北傳我們的取捨，非常清楚、非常清楚。這個在菩薩戒裡邊，《梵網經》裡面說得很清楚，《梵網經》裡邊的，這個瑜伽菩薩戒，它這個戒條層次非常清楚。說我們現在修學大乘的菩薩，應該做些什麼事情？做這些，分成功六度。所以哪幾個戒嘛是布施度，哪幾個戒嘛是持戒度，這樣，然後呢再下面忍辱、精進、禪定、智慧，哪一個該做，哪一個不該做。</span><span class=\"seek-to\" id=\"seek-to-96ab9723-dde9-4aa4-8a15-936cb9a638fb\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"06:10\" data-time=\"370\"></span></p></blockquote><p>好！接著說：在這個情況下，雖然是共同的，但是大乘和小乘中舉出了一個討論的地方，是不是戒律，對吧？「<span class=\"scripture-fangsong\">大乘戒當中有很多小乘戒沒有</span>」，反之也是：「<span class=\"scripture-fangsong\">不但沒有，而且跟小乘共同的又恰恰相反的</span>」。接著師父說：麻煩就來了！為什麼呢？因為「<span class=\"scripture-fangsong\">小乘是應該取，大乘應該捨；反過來，大乘應該取，要的，小乘應該捨</span>」。注意！「<span class=\"scripture-fangsong\">那麼為什麼原因？</span>」這個原因是非常值得探究和了解清楚的。師父說：如果我們對這點了解了，以後對大、小乘之間的差別啊，以及南傳、北傳的我們的取捨，非常非常地清楚。接著師父講了什麼？一本戒經，叫《梵網經》，說這裡邊講得很清楚。那以後我們也會一起學習菩薩戒。<span class=\"seek-to\" id=\"seek-to-a7974710-db80-4c97-9f12-cf260bc51981\" data-media-id=\"volume-media-585ecf1f-d6db-4c5c-aace-f6700b32a6e0\" data-label=\"07:11\" data-time=\"431\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-97fe4b3a-5b57-42aa-82fd-35ea3fdfd6bd",
+   "value": "2021-12-29",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-bb504623-3822-4c6e-8f69-fbc99083fec9",
+   "value": "2021-12-27",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/389",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "06444324-174b-48c8-9766-4a0fdec7ae73",
+   "type": "revisionDesc",
+   "when": "2021-12-26T10:00:00Z",
+   "version": "1.0",
+   "who": "guopinhon77",
+   "text": "初版"
+  }
+ ]
+}

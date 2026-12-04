@@ -1,0 +1,126 @@
+{
+ "id": "volume-44c14a5a-1a1d-4d15-a1f5-ba259c84a0cb",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T01:07:52Z",
+ "volume": 38,
+ "work": "B000036",
+ "title": "0038　諸大教典中的修定方法（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-65174a33-ccae-4a0d-882d-825ba4f26768",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P36-L9 ~ P37-L9第二、正釋修習……得清淨解。"
+  },
+  {
+   "id": "volume-front-1d22c000-d721-4342-bdb4-72af393051b5",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P348-L7 ~ P348-L13第二、正釋修習……得清淨解。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0038影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/ch3eLP9yfTc",
+   "keywords": [],
+   "duration": 697,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0038音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/38/d9856df0-205d-46ce-b16e-2379cb1ac4d8",
+   "keywords": [],
+   "duration": 696,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0038影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/38/9fb99a5f-689e-4fd6-ae2d-07a50fab11b3",
+   "keywords": [],
+   "duration": 696,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-cbfedd48-e791-47cc-b9df-96ddb5095428",
+  "duration_start": "2021-07-03",
+  "duration_end": "2021-07-09"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"38\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"38\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-93996a72-490d-463f-87c6-8b3e889b0a72\" data-toc-ids=\"[&quot;toc-58678635-32b4-46e5-b0dd-071867c2a75a&quot;,&quot;toc-3225cb83-0c82-4652-accf-17d3fd42352c&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-af498702-322a-4201-bf77-6a53371f7723\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-0e6e9bf0-3b5f-47c8-bbf2-ad8d7a931310\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-ea1812a7-5100-46c4-9e4d-a739397c9066\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了，這一週你們過得還好吧？上一次我們學完了「<span class=\"scripture-outline\">身何威儀而修</span>」，主要是學習毗盧八法，那麼今天我們會接著向下學。請大家翻開《廣論》348頁第7行，請看原文：<span class=\"seek-to\" id=\"seek-to-1d6f50e9-4977-47b5-b6c3-cacda6e1b218\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"00:40\" data-time=\"40\"></span><span class=\"seek-to\" id=\"seek-to-c97ccf8f-5573-4eb1-ad46-a9acab167906\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"00:40\" data-time=\"40\"></span><span class=\"seek-to\" id=\"seek-to-0f4c83f4-6080-4842-93a1-85aa09bb680b\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"00:40\" data-time=\"40\"></span></p><blockquote><p><span class=\"scripture-outline super_\">第二、</span><span class=\"scripture-outline\">正釋修習之次第者：</span><span class=\"scripture-kai\">諸《道次第》多依《辨中邊論》所說，由八斷行斷五過失，修奢摩他。善知識拉梭瓦所傳之教授，謂於彼上須加《聲聞地》所說六力、四種作意及九住心而修。</span><span class=\"seek-to\" id=\"seek-to-55d0674d-c286-4c09-8c78-53874ddb0199\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"01:09\" data-time=\"69\"></span><span class=\"seek-to\" id=\"seek-to-cc72e228-65dd-46c1-8ebc-6934ab7bbffd\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"01:09\" data-time=\"69\"></span><span class=\"seek-to\" id=\"seek-to-66a3259a-86fd-4bc6-be2f-0a5ca0948332\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"01:09\" data-time=\"69\"></span></p></blockquote><p>正說修持的次第，大多數的《道次第》都是宣說從《辨中邊論》所說斷除五種過失的八種斷行這樣的一個角度來修持奢摩他。《辨中邊論》是至尊彌勒為無著菩薩宣說的慈氏五論中其中的一部論。那《辨中邊論》提到的八斷行，到底什麼是八斷行呢？其實就是指八個對治品。那麼這八個對治品到底是做什麼的呢？就是斷除修定過程中所出現的五種過失。<span class=\"seek-to\" id=\"seek-to-b99df38c-85d9-470c-a50b-482712ff06be\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"02:01\" data-time=\"121\"></span><span class=\"seek-to\" id=\"seek-to-fab824df-47d9-417c-90f4-149d8cc73e67\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"02:01\" data-time=\"121\"></span><span class=\"seek-to\" id=\"seek-to-2822e2f5-61db-4e8d-9661-4ee9e4979be9\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"02:01\" data-time=\"121\"></span></p><p>五種過失是什麼呀？懈怠、忘失教授、沉掉、不作行，還有作行。<span class=\"seek-to\" id=\"seek-to-35e26a1e-2017-4131-a688-fe581c4c0b44\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-b92edcb4-ea9d-42d4-bb49-bed75ea8edfa\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-a4e9a144-aa61-4b86-aa11-394008fbd8ee\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"02:17\" data-time=\"137\"></span></p><p>為了斷除這五種過失，就要修持八斷行。<span class=\"seek-to\" id=\"seek-to-509e1dd2-168e-4043-8d57-8a1366bda9ea\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-522708e2-a1b3-4474-b4ac-224a85ee1639\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-8f309b63-68d4-49ca-99dc-87e9f6090c78\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"02:22\" data-time=\"142\"></span></p><p>八斷行就是：信心、欲求、精勤、輕安、正念、正知、作行的思、正住的捨。<span class=\"seek-to\" id=\"seek-to-ba70c2f3-9ab5-494d-a6bd-6fcec4d815a9\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"02:35\" data-time=\"155\"></span><span class=\"seek-to\" id=\"seek-to-e72c8a5a-324e-41e5-92b2-0b55e1b43650\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"02:35\" data-time=\"155\"></span><span class=\"seek-to\" id=\"seek-to-361c68ad-5c2f-4be2-823e-8eeb9b7d8872\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"02:35\" data-time=\"155\"></span></p><p>在八斷行中第一個過失是什麼呀？懈怠，由信心、欲求、精勤、輕安來對治，所以是前四個斷行對治第一個過失。有沒有發現是四個打一個，應該是穩勝！<span class=\"seek-to\" id=\"seek-to-7443ae7d-bde0-4420-9fba-faf6ae19129b\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"02:59\" data-time=\"179\"></span><span class=\"seek-to\" id=\"seek-to-f2779868-e444-4519-abef-ba391daf7982\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"02:59\" data-time=\"179\"></span><span class=\"seek-to\" id=\"seek-to-a860f44a-d90f-4863-985d-08017d83b39a\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"02:59\" data-time=\"179\"></span></p><p>那麼第二個過失就是忘失教授，忘了！由什麼來對治呀？由正念對治。<span class=\"seek-to\" id=\"seek-to-5aca2650-6e18-4dd1-ad90-0e34279d2306\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"03:08\" data-time=\"188\"></span><span class=\"seek-to\" id=\"seek-to-f295a0fb-cf31-4787-908f-b7e17029f2c1\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"03:08\" data-time=\"188\"></span><span class=\"seek-to\" id=\"seek-to-4eb50a10-1939-45e9-9dc7-ad40696029d7\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"03:08\" data-time=\"188\"></span></p><p>第三個過失就是沉掉，就是昏沉、掉舉，然後由什麼來對治呢？由正知對治。那麼昏沉和掉舉為什麼由正知對治呢？因為有的人昏沉了自己不知道，心從善所緣上跑掉了也不知道，所以修定的時候一定要訓練我們的正知。要知道自己的心什麼時候跑掉了，還要知道自己的心什麼時候對所緣的抓取力不夠，開始變得有點鬆，甚至所緣還在的時候就力道不強了，這就開始要出問題了。所以這個沉掉由正知對治是非常必要的！因為有沉、有掉就沒法修起來定。<span class=\"seek-to\" id=\"seek-to-a74ee32c-4bdb-49b4-b01c-3e495350b246\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"03:59\" data-time=\"239\"></span><span class=\"seek-to\" id=\"seek-to-7400814c-f1f7-49f5-a79c-d35f7d1792a2\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"03:59\" data-time=\"239\"></span><span class=\"seek-to\" id=\"seek-to-ce49bc63-52e9-4493-b85e-5eb872ded69b\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"03:59\" data-time=\"239\"></span></p><p>第四個過失就是不作行，它是由作行的思來對治。<span class=\"seek-to\" id=\"seek-to-5e338ba8-0e84-4e3e-9231-0785a3432423\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"04:05\" data-time=\"245\"></span><span class=\"seek-to\" id=\"seek-to-a684512b-a6c8-4ee5-95b1-7bb298902d1e\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"04:05\" data-time=\"245\"></span><span class=\"seek-to\" id=\"seek-to-2c10a7a4-afec-49de-8c1b-75c88310060a\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"04:05\" data-time=\"245\"></span></p><p>第五個過失就是作行，由正住的捨來對治。關於其中詳細的內容，後面我們會詳細解釋，這裡邊只是做一個簡單的介紹。<span class=\"seek-to\" id=\"seek-to-cde94943-771d-4c18-8af6-cd167b48f818\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"04:20\" data-time=\"260\"></span><span class=\"seek-to\" id=\"seek-to-94e7dcab-71bf-4e26-81f1-aecfd809b83b\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"04:20\" data-time=\"260\"></span><span class=\"seek-to\" id=\"seek-to-7f6cc684-f42f-4c1f-bc06-48721eef8563\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"04:20\" data-time=\"260\"></span></p><p>在善知識拉梭瓦所傳的眾多的教授中，在這個基礎之上，提到必須透過《聲聞地》所說的六種力，還有四種作意、九住心而修持。關於拉梭瓦這位善知識，是那措譯師的主要的弟子之一。那措譯師就是《八十讚》的作者，長期擔任阿底峽尊者的翻譯。拉梭瓦這位祖師他通達五明，跟隨許多噶當派的師長學法，為了求得阿底峽尊者傳承的教授，他前往去依止那措譯師。那措譯師也為拉梭瓦傳授了許多的顯密教法，並且為他宣說了阿底峽尊者一生的行誼，之後就由拉梭瓦的弟子記錄成書。<span class=\"seek-to\" id=\"seek-to-964ae36e-b4e1-410c-85a8-a0324ca9f42f\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"05:16\" data-time=\"316\"></span><span class=\"seek-to\" id=\"seek-to-7aec2eae-8f7a-4e3a-b89e-feab05012918\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"05:16\" data-time=\"316\"></span><span class=\"seek-to\" id=\"seek-to-5404e844-b085-4e40-979e-b6b700134899\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"05:16\" data-time=\"316\"></span></p><p>在善知識拉梭瓦所傳的教授中，提到必須透過六種力、四種作意與九住心而修持。那麼這又分別是什麼？先看六種力。六種力你們猜第一個力是什麼？第一個力居然是「聽聞力」。對！就是聽聞正法的聽聞，聽聞力。那麼第二個力會是什麼呢？聽完了之後，不知道你們有沒有猜對？「思惟力」。也聽了、也思了，接著會是什麼力呢？往後想一想，喔！「憶念力」。接著是「正知力、精進力、串習力」。我再說一遍：聽聞力、思惟力、憶念力、正知力、精進力、串習力，六個。這是什麼呀？六種力。<span class=\"seek-to\" id=\"seek-to-28cbd3b4-a07b-4456-bd75-4bb1594bdae3\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"06:12\" data-time=\"372\"></span><span class=\"seek-to\" id=\"seek-to-4cb334ac-e534-4b2d-a27a-7afcc0acbbf1\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"06:12\" data-time=\"372\"></span><span class=\"seek-to\" id=\"seek-to-cd10f3cc-a7ce-43b6-9884-f0228a8cf055\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"06:12\" data-time=\"372\"></span></p><p>接著是四種作意。「力勵運轉作意、有間缺運轉作意、無間缺運轉作意」，還有「無功用運轉作意」，這是四種作意。那麼該到什麼了？九住心。<span class=\"seek-to\" id=\"seek-to-677f619f-1392-45f5-abd7-8bcfe32310b2\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"06:34\" data-time=\"394\"></span><span class=\"seek-to\" id=\"seek-to-d8833f06-5480-425b-ad14-55a4a85a3155\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"06:34\" data-time=\"394\"></span><span class=\"seek-to\" id=\"seek-to-bc437554-97c1-4457-97d6-27a78d3aec33\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"06:34\" data-time=\"394\"></span></p><p>九住心是什麼呢？「內住、續住、安住、近住、調順、寂靜、最極寂靜、專注一趣、平等住」。<span class=\"seek-to\" id=\"seek-to-f7aed7ea-85bd-4bce-a7c7-65e93225caa9\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-c26fe155-f0f4-406c-a0ed-663e578e65da\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-42cfe792-2087-4579-ae32-11e1c8cf50d8\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"06:47\" data-time=\"407\"></span></p><p>關於六種力、四種作意還有九住心，我們學到後面都會逐一詳細地解釋。我們再往下看。<span class=\"seek-to\" id=\"seek-to-e522ebab-48bf-46e8-958b-88baa679701c\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-78c9dadb-a194-4614-a577-c791fda0d9ed\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-3e6e5b2f-16d3-4e5b-92d6-65f64379c20c\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"06:57\" data-time=\"417\"></span></p><blockquote><p><span class=\"scripture-kai\">德稱大師於自《道次第》云：「四作意中攝九種住心方便，及六過失、八對治行，是為一切正定方便，眾多契經及《莊嚴經論》、《辨中邊論》、無著菩薩《瑜伽師地論》、《中觀修次》三篇等，開示修靜慮之方便中一切皆同。若能先住正定資糧，以此方便勵力修習，決定能得妙三摩地。近世傳說修靜慮之甚深教授中，全不見此方便之名。若不具足正定資糧及無此方便，雖長時修，不說能成等持。」</span><span class=\"seek-to\" id=\"seek-to-9cdb4844-b17c-4c55-b6ee-ec3b263f1509\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-ae292013-aafe-4d49-9930-17517d6ebf2e\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-6c41cf38-1cfd-4032-abfd-46a64ce7a829\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"07:53\" data-time=\"473\"></span></p></blockquote><p>德稱大師是我們都熟悉的一位祖師──霞惹瓦大師，在德稱大師自己的《道次第》當中提到：四種作意當中含攝了九住心的方便，以及六種過失，還有六種過失的對治品八種斷行。在眾多的經典，像《經莊嚴論》、《辨中邊論》，還有聖無著論師的《瑜伽師地論》、蓮花戒論師的《中觀修次》三篇等等。這一切開示靜慮方法的教典當中，也同樣都開示了四種作意、九住心、八種斷行是一切等持的方法。<span class=\"seek-to\" id=\"seek-to-2d10c7d1-ab8b-4f3b-9237-774178e93756\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"08:41\" data-time=\"521\"></span><span class=\"seek-to\" id=\"seek-to-52741ce8-42a4-4f1f-bc8b-e2edee6389dc\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"08:41\" data-time=\"521\"></span><span class=\"seek-to\" id=\"seek-to-4da7b39e-2729-4ecd-bea0-9a80e7f096fa\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"08:41\" data-time=\"521\"></span></p><p>這裡邊提到「六種過失」，六種過失還記得是什麼吧？懈怠、忘失所緣、沉沒、掉舉、不作行、作行。如果將沉沒、掉舉合併為一種，就是前面《辨中邊論》所說的五種過失。五種過失、六種過失只是開合的不一樣，內涵是完全一致的、相同的。<span class=\"seek-to\" id=\"seek-to-9066bc20-1463-41d9-9f07-c280f19e9856\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"09:08\" data-time=\"548\"></span><span class=\"seek-to\" id=\"seek-to-6a9ba1fd-8b40-4e5a-a5de-01a0a0b021bd\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"09:08\" data-time=\"548\"></span><span class=\"seek-to\" id=\"seek-to-23db4520-ccc8-48a0-8be9-403466bbfb19\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"09:08\" data-time=\"548\"></span></p><p>如果最初透過安住於等持的資糧，而用這些方法勤修，注意！一定能獲得三摩地。我再講一遍：如果最初透過安住於等持的資糧，然後來用這些方法勤修的話，一定能夠獲得三摩地！這裡邊再次強調了資糧的重要性。接下來說，近代眾多號稱是甚深靜慮的這種口訣當中，甚至連這些方法的名稱都沒有提到。如果不具備等持的資糧的話，又沒有這些方法，那麼即使長久地努力修定、修行，也不能說會修成等持啊！<span class=\"seek-to\" id=\"seek-to-307d216f-4e20-4fec-9096-764ab612d449\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"10:08\" data-time=\"608\"></span><span class=\"seek-to\" id=\"seek-to-c2ba2ef0-5ee9-4fd7-a0c1-0aa7cdc2acf5\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"10:08\" data-time=\"608\"></span><span class=\"seek-to\" id=\"seek-to-adb57ff8-659a-4396-b9e9-6ffa67e7562b\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"10:08\" data-time=\"608\"></span></p><p>宗大師引完德稱大師的《道次第》之後，接著說：<span class=\"seek-to\" id=\"seek-to-1cbd8d56-bb23-47de-9bdc-73e61ef7dde2\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"10:14\" data-time=\"614\"></span><span class=\"seek-to\" id=\"seek-to-a7e350ed-a783-457d-b5fa-e78e68b584e9\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"10:14\" data-time=\"614\"></span><span class=\"seek-to\" id=\"seek-to-bd96b357-17e4-4cf7-a87e-ef390ff57749\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"10:14\" data-time=\"614\"></span></p><blockquote><p><span class=\"scripture-kai\">現見此語是於諸大教典修定方法，得清淨解。</span><span class=\"seek-to\" id=\"seek-to-caf981b5-67e6-49b2-b5f7-05cbffdd4344\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"10:20\" data-time=\"620\"></span><span class=\"seek-to\" id=\"seek-to-ed299d69-2653-4ca2-b9b9-86c430db6009\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"10:20\" data-time=\"620\"></span><span class=\"seek-to\" id=\"seek-to-e4ab51f0-0d37-40b1-998f-a11890e00057\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"10:20\" data-time=\"620\"></span></p></blockquote><p>說霞惹瓦大師的這段話，就是對於諸大教典中的修定方法獲得了清淨定解，所以是清淨的，是我們可以依著來修定的。<span class=\"seek-to\" id=\"seek-to-5ace22e4-e7c6-4df7-b701-4146ed371ab6\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"10:40\" data-time=\"640\"></span><span class=\"seek-to\" id=\"seek-to-679d56a6-76a4-4867-a55f-be587009760b\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"10:40\" data-time=\"640\"></span><span class=\"seek-to\" id=\"seek-to-01c4ff7a-f5c8-4f81-946d-d07dc9f81ab3\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"10:40\" data-time=\"640\"></span></p><p>有沒有看到宗大師再次幫我們抉擇出什麼樣是修定的資糧，沿著什麼樣的方法修定？而一些沒有傳承的修定方式，不管是說得多麼地神奇，如果沒有經典的依據是不足為憑的。所以如果能夠得到修定的諸大教典的這個清淨的見地，具足了修習止的資糧，沿著這個方法來修的話，一定會得妙三摩地！那現在我們就聽著這樣的一個清淨的傳承，所以要發願修成妙三摩地。謝謝大家！<span class=\"seek-to\" id=\"seek-to-14d8be26-5b6d-4a32-8b3a-ef61609bef5e\" data-media-id=\"volume-media-a3fd7ebf-6fc3-4e58-8025-5608c13b4267\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-66941757-f567-4f46-9817-8a74b500a2a5\" data-media-id=\"volume-media-2159ff2f-ce96-4cf3-8e4f-58eb0a08737e\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-044b6a6b-e8ff-4a07-b69d-6a2ac4b71033\" data-media-id=\"volume-media-04cca528-5bbe-47b5-81aa-bd0a3f0c5dc1\" data-label=\"11:32\" data-time=\"692\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">7</td><td>次第</td><td>次第者</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">8</td><td>更於彼上加《聲聞地》所說六力、四種作意及九住心</td><td>謂於彼上須加《聲聞地》所說六力、四種作意及九住心而修</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">8</td><td>大師</td><td>大師於自</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">9</td><td>九住心，及斷六過</td><td>九種住心方便，及六過失</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">10</td><td>中觀宗三編《修次》</td><td>《中觀修次》三篇</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">11</td><td>現在</td><td>近世</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">12</td><td>定終不成</td><td>不說能成等持</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">348</td><td style=\"text-align:center;\">12</td><td>此語</td><td>現見此語</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-f0c2fccc-d80f-4095-971b-81f268248928",
+   "value": "2021-07-03",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f4eff8b0-0bb4-4db2-b879-b00e2cc2533f",
+   "value": "2021-07-09",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/38",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "2fa6714e-e16f-481e-9b74-807e038f1d83",
+   "type": "revisionDesc",
+   "when": "2021-07-03T03:40:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "4ce1babb-5e01-49cf-a677-33f75cae146e",
+   "type": "revisionDesc",
+   "when": "2021-07-03T12:07:21Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "新增媒體、修正「第二、」上標樣式。"
+  },
+  {
+   "id": "47597096-c4c1-47da-95f2-d005c4e2828b",
+   "type": "revisionDesc",
+   "when": "2023-10-06T01:07:52Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n新增時間碼：02:01、02:17、02:22、02:59、04:05、06:34、06:47、08:41。\n修正本文：【八種斷行，從這樣的一個角度】改【八種斷行這樣的一個角度】、【清淨定解的這個話語】改【清淨定解】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "volume-f7b1d162-66c4-4241-8667-aea032295755",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.3",
+ "timestamp": "2026-03-05T16:17:22Z",
+ "volume": 491,
+ "work": "B000035",
+ "title": "0491　清淨教授必須授與決定信解",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-4604f2c2-9a39-4562-a7c4-57c0ae302c16",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P12-L4 ~ P12-LL5 故諸大車……正法業障。"
+  },
+  {
+   "id": "volume-front-3ebe68c4-85ef-4bda-ad36-24874a19bf2a",
+   "type": "front",
+   "title": "音檔",
+   "value": "7B 27:27 ~ 8A 02:49"
+  },
+  {
+   "id": "volume-front-d8bc0096-aa3e-4983-a19f-38160beb8c67",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P226-LL1 ~ P232-L9　( 2016 南普陀版：P226-LL2 ~ P232-L9 )"
+  },
+  {
+   "id": "volume-front-35193fec-24cb-4231-a0dd-87f20a87547d",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "故諸大車……這個毛病。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b",
+   "type": "media",
+   "title": "廣海明月0491音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/491/1cd58af9-ba0b-4138-ae91-c5608c673579",
+   "keywords": [],
+   "duration": 894,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-f596e067-3b8f-4d13-a662-4f181aad7ae0",
+  "duration_start": "2024-05-09",
+  "duration_end": "2024-05-15"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"491\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"491\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-b3706b0a-c883-477c-9798-e16289b05bed\" data-toc-ids=\"[&quot;toc-5ce9b772-6ac2-49ff-b82a-b1c5e1770655&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-7c4d7299-219d-46a1-b42f-2d20c62af229\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！這一週你們有努力修行嗎？前一段時間因為身體不好，所以間斷了一講。在學習之前大家要提起殊勝的意樂，注意！全神貫注！好！我們一起來聽師父的帶子：<span class=\"seek-to\" id=\"seek-to-47ea51c0-7ab3-4b94-a864-172603a87c3f\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"00:22\" data-time=\"22\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">故諸大車，造諸釋論及諸教授。是故若是清淨教授，於諸廣大經論，須能授與決定信解。</span><span class=\"seek-to\" id=\"seek-to-0350697b-83f7-4d95-9e30-99e1510ea394\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"00:36*\" data-time=\"36\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">下面這段話，所以這個「大車」，這個大車就是它兩個大派。這兩個大乘的作法，造種種的解釋經的這種論典，以及特別地說明這個精要的要義的這些。如果說它這些東西是清淨的教授，換句話說這個教授本身是有圓滿傳承、有修持經驗，也就是沒有錯誤的話，它一定有這樣的一個特質。什麼特質啊？所以對大經大論，告訴你，喏，這個大經大論說的內容是什麼，產生決定的信解。你會曉得：「啊，千真萬確！」為什麼要說這個話？為什麼要說這個話？就告訴我們，真正修持的重要的關鍵都在這裡；現在我們哪，修行不要經論的，那就是針對的這一點。看了這一點我們要了解，不但我們現在這裡是這樣，當年印度也有這種毛病，這個東西歷來已久，歷來已久。</span><span class=\"seek-to\" id=\"seek-to-1294ad52-df22-48c9-b9a0-d170eda023e3\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"01:49\" data-time=\"109\" data-is-hide=\"false\"></span></p></blockquote><p>「<span class=\"scripture-kai\">故諸大車，造諸釋論及諸教授</span>」的「<span class=\"scripture-kai\">故</span>」，就是因此的意思。那因為什麼呢？就是前面那一段，「<span class=\"scripture-kai\">故諸契經及續部寶勝者聖言，是勝教授。雖其如是，然因末代諸所化機，若不具足定量釋論及善教授，於佛至言自力趣者，密意莫獲。</span>」說珍貴的經典及密續等佛陀的教言，都是殊勝的教授。雖然如此，但是對末世的所化機來說，如果不具足定量的解釋，還有善知識的口訣，憑藉著自己的力量趣入佛陀的教言的話，那麼會無法獲得如來的密意。<span class=\"seek-to\" id=\"seek-to-9fcea3c6-b6f4-4cc0-ab25-b2f8cc740641\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"02:38\" data-time=\"158\" data-is-hide=\"false\"></span></p><p>大家可以想一下，如果得不到如來的密意，那就是我們自己那一套。我們自己那一套是什麼呢？就是生、老、病、死，六苦、八苦，就這些痛苦，解脫不了的！因為如來的密意就是解脫痛苦的。因此，祖師們就要造論來解釋佛陀的密意，幫我們去解脫或者成佛。<span class=\"seek-to\" id=\"seek-to-a19ee188-cb93-4b65-89c7-c16d5e12ea05\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"03:04\" data-time=\"184\" data-is-hide=\"false\"></span></p><p>上面寫的「<span class=\"scripture-kai\">大車</span>」，大車是什麼呀？師父說是深見、廣行兩大派的祖師，造種種的解釋經典的論典，以及特別說明經典的要義。「大車」就是解釋佛陀密意堪為依據、堪為定量的祖師，他們解釋佛陀的密意是正確無誤的、可以依循的，就像為我們開拓了一條可以行走的大路，所以稱之為大車。<span class=\"seek-to\" id=\"seek-to-8d1da23f-fa0f-43d0-8f5d-44340dcd62d8\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"03:35\" data-time=\"215\" data-is-hide=\"false\"></span></p><p>可以想一想，走一條大路，然後直達目的的感覺。請問大家目的是哪裡呀？是成佛對吧！如果走一條直路去成佛，那該多麼地開心和安全啊！這就是祖師們的恩德呀！<span class=\"seek-to\" id=\"seek-to-022861c4-eef4-4020-819c-3ea7c18ae322\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"03:52\" data-time=\"232\" data-is-hide=\"false\"></span></p><p>接著說：「<span class=\"scripture-kai\">是故若是清淨教授</span>」，出現了「教授」兩個字，「教授」前面出現了什麼？「清淨」。「清淨教授」前面還有什麼？就是「若是清淨教授」，說如果是清淨教授的話，請問具備什麼樣的特質？師父說：「<span class=\"scripture-fangsong\">這個教授本身是有圓滿傳承、有修持經驗，也就是沒有錯誤的話，它一定有這樣的一個特質。</span>」<span class=\"seek-to\" id=\"seek-to-b600f44d-6ec9-4420-8dd2-be4f9e010cc7\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span></p><p>「<span class=\"scripture-fangsong\">什麼特質啊？</span>」就是「<span class=\"scripture-kai\">須能授與決定信解</span>」。對什麼授決定信解？「<span class=\"scripture-kai\">於諸廣大經論</span>」。注意看！這個清淨的教授，能幫助學它的人產生決定信解，是要對於廣大經論產生決定信解。師父用了「<span class=\"scripture-fangsong\">千真萬確</span>」四個字告訴我們：「<span class=\"scripture-fangsong\">真正修持的重要的關鍵都在這裡</span>」。都在哪裡？都在大經大論中，是吧？那麼大經大論說的內容是什麼呢？就要產生決定的信解，然後「<span class=\"scripture-fangsong\">你會曉得：『啊，千真萬確！』</span>」<span class=\"seek-to\" id=\"seek-to-62f521a2-dd17-4bb2-8876-9c25f30b90b1\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"05:09\" data-time=\"309\" data-is-hide=\"false\"></span></p><p>什麼事千真萬確？說：「<span class=\"scripture-fangsong\">真正修持的重要的關鍵都在這裡。</span>」就是對於大經大論的內容要產生絕對的信解，信什麼？相信或人、或天──或者我們是一個人，或者是一個天人──他要求解脫者，就是不想要在輪迴裡，想要究竟成佛。說現時的，還有久遠的──注意喔──一切義利，不是說小小的利益，或者局部的利益，或者一段時間的利益，而是現時、久遠的一切時間、無限長的義利，都在經論裡邊。那一條路──達成離開痛苦、解脫痛苦的那條路，就在經論裡邊。<span class=\"seek-to\" id=\"seek-to-45cf395f-2a42-4256-a7bc-8d0c593329ab\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"05:58\" data-time=\"358\" data-is-hide=\"false\"></span></p><p>我說的這是什麼？對！就是如果這樣去相信，那就是一個信解。如果你得到決定信解就是決定信解。<span class=\"seek-to\" id=\"seek-to-73bdcb95-94a6-49a5-a8fb-458c954e6829\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"06:10\" data-time=\"370\" data-is-hide=\"false\"></span></p><p>那我們的心是不是會認為：求解脫的路、解脫痛苦的路都在經典裡呢？還是我們會覺得：那一套啊──看點什麼、吃點什麼、逛個街啊，或者聊大天，才能解脫痛苦。對吧！<span class=\"seek-to\" id=\"seek-to-24167044-fbcc-484c-8838-36f66387b6dc\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"06:30\" data-time=\"390\" data-is-hide=\"false\"></span></p><p>那我們的現行是什麼呢？接著師父提出了我們的現行，什麼現行？「現在我們修行不要經論」，接著師父說：「<span class=\"scripture-fangsong\">針對的這一點</span>」，針對哪一點呢？就是修行不要經論這一點，又說了一句：這個毛病有多久了？「<span class=\"scripture-fangsong\">歷來已久</span>」！師父說了兩遍「歷來已久」。<span class=\"seek-to\" id=\"seek-to-22d7dbfc-7974-4d5c-850e-2e3047133d19\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"06:51\" data-time=\"411\" data-is-hide=\"false\"></span></p><p>我們的毛病就是修行不要經論，而祖師們造論就是為了解釋佛經、解釋經典。那經典對求解脫者來說，它意味著什麼？「是無欺最勝的教授」，而我們恰恰是不要經典，而經典恰恰是我們最需要的。有沒有發現，我們就是經典要教我們的徹底反方？<span class=\"seek-to\" id=\"seek-to-30f72f19-cdfe-4c22-8e94-fed9b3f8d742\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"07:20\" data-time=\"440\" data-is-hide=\"false\"></span></p><p>那再問大家說：如果你學了不清淨的教授，會不會對廣大經論授與決定信解呢？接下來就聽下一段師父的解釋：<span class=\"seek-to\" id=\"seek-to-d57f3df7-6ce0-4d1b-91b7-552b3af7bd15\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"07:35\" data-time=\"455\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼現在我們看看，他下面繼續下去。</span><span class=\"seek-to\" id=\"seek-to-d1d9f286-7745-4551-910d-273c26316144\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"07:39*\" data-time=\"459\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">若於教授雖多練習，然於廣大佛語釋論所有義理，不能授與決定信解。或反顯示彼不順道，唯應棄捨。若起是解，諸大經論是講說法，其中無有可修要旨，別有開示修行心要正義教授，遂於正法執有別別講修二法，應知是於無垢經續無垢釋論，起大敬重而作障礙。說彼等中，不顯內義，唯是開闢廣大外解，執為可應輕毀之處，是集誹謗正法業障。</span><span class=\"seek-to\" id=\"seek-to-cf28c687-9296-4640-aec7-4b633ac06081\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"08:25*\" data-time=\"505\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">這一段話。所以現在呢？如果說清淨的教授，這個教授，這一個告訴我們的是沒有錯誤的話，那麼他一定對那個大經大論，確定讓我們了解內容，信得過這個是修行的最佳指導，照著他去做，必然達到我們要的圓滿結果。反過來，對於他講的那些內容而說了很多，結果對於這個佛陀的這種義理，沒辦法給你決定信解，沒辦法給你決定信解的話，不但是沒辦法給你決定信解，而且反過來說：「啊，這個不合理！這應該棄捨的。」這個話怎麼講呢？譬如我們現在平常一般地來講修行了，啊，這個講修行哪，不要用經教的，就這樣。講了半天所以現在我們講的道理，講了半天，現在修行啦，怎麼辦啊？這個不要了，現在我們跑著去修行了，這兩件事情。很多地方有這個毛病。</span><span class=\"seek-to\" id=\"seek-to-71b376d5-2412-42f7-abc0-02ca87d57f21\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"09:38\" data-time=\"578\" data-is-hide=\"false\"></span></p></blockquote><p>師父在這一段中說清淨的教授，舉了兩個例子。清淨的教授有什麼特質呢？「<span class=\"scripture-fangsong\">告訴我們的是沒有錯誤的話，那麼他一定對那個大經大論，確定讓我們了解內容，信得過</span>」，注意這幾個字！「<span class=\"scripture-fangsong\">信得過這個是修行的最佳指導</span>」，注意！最佳指導。「<span class=\"scripture-fangsong\">照著他去做，必然達到我們要的圓滿結果。</span>」這裡邊有一個「信得過最佳指導」，還有「照著他去做」，然後接著後面「必然」，師父的語氣是很確定的。必然會怎樣呢？就是「達到」，達到誰要的圓滿結果？就是我們自己想要的結果。<span class=\"seek-to\" id=\"seek-to-3909e08e-be6f-4efb-976e-89ca103695ec\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"10:26\" data-time=\"626\" data-is-hide=\"false\"></span></p><p>是「結果」嗎？通常我們聽的時候會漏掉「圓滿」，是「我們要的圓滿結果」。這個圓滿的結果是什麼樣的？不是去掉一點點苦、一絲絲苦，而是把所有、所有的苦都去掉，一點點苦都沒有了，而且要把所有的樂、所有的樂都圓滿，那就是佛果。<span class=\"seek-to\" id=\"seek-to-6021b33a-aadd-4164-837d-55c0be7bb1d0\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"10:48\" data-time=\"648\" data-is-hide=\"false\"></span></p><p>這是在講什麼？就是講清淨的教授，對吧？清淨的教授的特質。<span class=\"seek-to\" id=\"seek-to-09e4c347-9726-40fd-aeed-756b630377fc\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"10:54*\" data-time=\"654\" data-is-hide=\"false\"></span></p><p>那麼不清淨的教授就是另一段了，就是沒有辦法產生決定信解，不但沒有辦法產生決定信解，還會顯示彼不順道。宗大師說：「<span class=\"scripture-kai\">唯應棄捨</span>」，就是說我們必定要棄捨的，只應該棄捨它！<span class=\"seek-to\" id=\"seek-to-1d068bf3-12f4-4263-80d0-75fa6141361e\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"11:14\" data-time=\"674\" data-is-hide=\"false\"></span></p><p>那我問大家說：「唯應棄捨」捨的是什麼？捨的是不清淨的教授，對吧？那為什麼唯應棄捨呢？因為「<span class=\"scripture-kai\">顯示彼不順道</span>」。什麼是「顯示彼不順道」？那個「彼」喔！就是與大經大論不相順、與大經大論相悖的道。那與大經大論相悖的道是什麼？就是絕對不會離苦得樂，我們的苦不會減輕的，這就是與大經大論相悖的道，因為只有佛才開示了離苦得樂究竟的這條道，所以離開這個是沒辦法離苦得樂的。<span class=\"seek-to\" id=\"seek-to-46e35d58-acd2-4433-80d8-86e5c6bf8d0e\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"12:04\" data-time=\"724\" data-is-hide=\"false\"></span></p><p>所以如果這個教授顯示了與經論不相順的道的話，那這個教授是不是我們學人唯應棄捨的？你要它有什麼用呢？你已經很苦了，這個教授也不能去除苦，反而苦可能還更嚴重，那要它有什麼用？一定是唯應棄捨，所以一定要捨棄這種不清淨的教授。這種不清淨的教授，要捨棄它，因為它讓我們捨棄大經大論，是這樣嗎？對不對？所以絕對不可以捨棄大經大論！<span class=\"seek-to\" id=\"seek-to-1a46249b-413e-41a7-b12a-bd72e773e589\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"12:36\" data-time=\"756\" data-is-hide=\"false\"></span></p><p>那舉個例子，什麼是不清淨的教授呢？譬如說「修行不需要經論」，這種經驗教授就一定要棄捨的。大家讀這個漢文的意思，有人可能會覺得：唯應棄捨，是不是棄捨經論啊？實際上要棄捨不清淨的教授。你們去看那個《四家合註入門》，這個問題我有在《四家合註入門》裡專門問過，說：「是棄捨經論，還是棄捨口訣？」然後仁波切說是棄捨口訣，對吧？是棄捨「反顯示彼不順道」的教授，是棄捨這個。<span class=\"seek-to\" id=\"seek-to-73d4421f-c933-4b5f-b456-a4a70c3e06a2\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"13:13\" data-time=\"793\" data-is-hide=\"false\"></span></p><p>那麼師父的解釋，是在解釋不清淨教授其中的一種，師父為我們舉了不清淨教授的例子。比如說這個教授告訴我們說：經論沒有那麼重要，修行的時候你自己修就好了；不需要經論，經論是應該棄捨的。這個教授是不是清淨的教授呢？這個教授不是清淨的教授，因為它顯示了與經論不相順的道。所以大師說「唯應棄捨」這樣的教授，就是要把這樣的教授徹底丟掉！千萬不要放在眼前，也不要放在耳畔，也不要進入內心。因為這樣的教授就是害人，因為它不清淨；它顯示的東西，是與佛陀的經給我們開示離苦得樂的道違背的。所以我們要是照著這樣的教授修的話，是達不到我們要的離苦得樂的這個目標的。<span class=\"seek-to\" id=\"seek-to-2779d150-bf5a-47d1-be19-fbfcba6f1fb3\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"14:12\" data-time=\"852\" data-is-hide=\"false\"></span></p><p>有沒有聽清？現在是不是再想一下：那我們現在有沒有得到清淨的教授？我們得到的這個清淨教授，是沒有讓我們不需要經典的，對不對？沒有說這樣的任何一條。都是要我們緊緊地依靠經典，然後達成自他的解脫，乃至成佛。<span class=\"seek-to\" id=\"seek-to-dbc42e01-c9bc-4898-87b6-c85603d4f893\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"14:35\" data-time=\"875\" data-is-hide=\"false\"></span></p><p>為什麼我們會得到這樣清淨的教授？是因為師父的恩德啊！師父把傳承帶給了我們。有從佛陀一直到現在沒有間斷的這個傳承，我們沿著這樣的路才能走向解脫。<span class=\"seek-to\" id=\"seek-to-bf4676b4-fbc8-42ae-b047-613ea955d466\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"14:50\" data-time=\"890\" data-is-hide=\"false\"></span></p><p>好！今天就到這裡，謝謝大家！<span class=\"seek-to\" id=\"seek-to-76290faa-c837-444f-a3cb-337db6a63c52\" data-media-id=\"volume-media-6469967a-a96a-4884-b9c3-06e5e81fa61b\" data-label=\"14:54\" data-time=\"894\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-913f9400-f5e0-4a4a-b708-3581c9de5094",
+   "value": "2024-05-09",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-220f326f-56f0-4603-a50c-5aa8e6beb817",
+   "value": "2024-05-15",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/491",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "139a8839-ee0b-4c52-9974-af37ecae87ec",
+   "type": "revisionDesc",
+   "when": "2024-05-08T20:15:10Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "5a230818-aec5-4b8c-903e-92ecf558be02",
+   "type": "revisionDesc",
+   "when": "2024-05-09T01:20:51Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "238684dd-89b8-495e-9aa9-cea30a8bbe13",
+   "type": "revisionDesc",
+   "when": "2024-05-23T17:59:53Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正內文：【什麼是千真萬確】改【什麼事千真萬確】。"
+  },
+  {
+   "id": "2cb16538-449d-4dea-9ba9-f53611b7674c",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:17:22Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

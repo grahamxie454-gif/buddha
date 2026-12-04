@@ -1,0 +1,110 @@
+{
+ "id": "volume-e23e34d7-7ed3-4d79-bf47-b1948d071a99",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-25T18:21:44Z",
+ "volume": 232,
+ "work": "B000035",
+ "title": "0232　運用有限智慧，抉擇善知識的標準（二）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-c0e7dcd2-e6f4-453b-abbe-83a37572fbeb",
+   "type": "front",
+   "title": "音檔",
+   "value": "4A 07:13 ~ 08:42"
+  },
+  {
+   "id": "volume-front-24d725c4-57eb-40fb-b8e2-886004397d87",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P2-L9 ~ P2-L10 由是菩提道次引導分四……引導學徒之次第。"
+  },
+  {
+   "id": "volume-front-616ec39d-f816-4264-b690-c9a9294f8b65",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P100-LL4 ~ P101-L6　( 2016 南普陀版：第1冊 P100-LL4 ~ P101-L7 )"
+  },
+  {
+   "id": "volume-front-7137fff7-b68c-44f4-b09d-360f9d379ad6",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "那麼還有一點……一個重要的條件。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91",
+   "type": "media",
+   "title": "廣海明月0232音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/232/2a3559a9-ca79-4b85-adc0-27b8be369adf",
+   "keywords": [],
+   "duration": 256,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-3e031288-bb0b-4a18-8d54-d5f0e9cf42df",
+  "duration_start": "2020-06-18",
+  "duration_end": "2020-06-21"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"232\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"232\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b856e276-2ba0-4fe0-a22a-50eec7145a8e\" data-toc-ids=\"[&quot;toc-30b07b9c-5d4e-48af-a3d5-2d18e6401c7d&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-5eba8fb3-56a3-4a51-97e7-3aced845ac8c\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"00:00\" data-time=\"0\"></span></p><p>我舉一下祖師的例子。像賈曹傑大師所著的《釋量論顯明解脫道疏》有了這樣的一個提問，大家可以聽一聽，看跟師父在這一段講的有什麼關係。說：「那麼，在做了這樣的觀察的時候，是在認他為導師之前，就知道他有證達解脫道的功德嗎？還是在這之前是不知道的？如果已經知道了，那就表明自己已經了解滅苦的方便了，所以再去尋求他就成為無義了！假設不知道就去依止，那就是還不能辨別誰是所應依止、所不應依止的，理當最初遇到什麼人就依止誰。」這樣的一個疑問──一定要選擇一個這麼殊勝的導師去學，但是我們怎麼樣去了解他的功德？問題有聽明白吧？<span class=\"seek-to\" id=\"seek-to-d1e949ec-7109-45e6-87d2-f7c0583b502a\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"01:18\" data-time=\"78\"></span></p><p>這樣會不會有過失呢？回答：是沒有這樣的過失的。「我這裡所說的是具有觀察的人尋求知識的軌理，他在最初的時候，用正量曉達粗分的義理，並且以伺察意了知其些許細分功德，然後又詢問他人，並且透過共許，也能得知那一部分。」跟師父在這一段講的是不是差不多？抉擇慧沒有特別特別地多，但是有伺察意──就是師父說有那麼一點智慧。「了知其些許細分功德，然後又詢問他人」，大家共許出來，經過了時空考驗的，有智慧的人選擇的、又是有福德的人選擇的，「透過共許也能得知那一部分」。是不是一樣的？這是賈曹傑大師對這個問題的設問和回答。<span class=\"seek-to\" id=\"seek-to-2779c74b-a103-460e-b1f7-47110086be85\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"02:16\" data-time=\"136\"></span></p><p>再看貢唐大師所著的《辨了義不了義善說藏釋難論》中，也做出了同樣的結論：「所以在最初的時候，雖然還不能以正量證達他具足通達實性的功德，但是也要透過經中所說通達空性相的身語行誼，以及觀察他所宣講的教理，一方面自己觀察，同時也詢問於他人，然後發起信心而依之為師。」這一點是要透過經典去觀察。透過經典還是有那個問題──同樣是研究經典，有的人研究得深，有的人研究得淺；智慧深的人就會研究得深，智慧淺的人就會研究得淺。所以還是必須得用伺察意觀察，同時也詢問他人。賈曹傑大師和貢唐大師同時提到了這一點，師父也在此處提到了這一點。<span class=\"seek-to\" id=\"seek-to-bf1c2f2f-279b-4b1f-b7d6-48e64a4f0ca9\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"03:15\" data-time=\"195\"></span></p><p>這段話如果師父不在此處幫我們考慮的話，不知道大家會不會覺得為難，或者有些人就略過去了？因為要選擇善知識，選擇之後就一直要修信念恩，不能改變，要跟隨他修學，所以只有一點點智慧的時候，怎麼樣去相應這件事情？師父用這麼簡短的一句話，給了我們這麼明晰的準則，不知道諸位心裡有沒有一個震動？<span class=\"seek-to\" id=\"seek-to-92f84e22-f987-442c-b9b7-9a3af6269797\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"03:49\" data-time=\"229\"></span></p><p>可能這段話不仔細講的話，會覺得好像講的就是挺普通的一件事情，但是再看一看祖師們在論典中所設問和回答的，就知道他還是在討論一個量則的問題。當我們在擁有這一點點慧力，又有福報可以詢問到那些有智慧的人的時候，我們是否可以依止到真正的善知識？應該是可以的！<span class=\"seek-to\" id=\"seek-to-79f7cea3-b68e-4411-be91-2180382a9999\" data-media-id=\"volume-media-3b6863fe-00da-489c-aad8-a8f9b5dcdb91\" data-label=\"04:16\" data-time=\"256\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-204863b7-e425-4894-8004-7c8be68911fa",
+   "value": "2020-06-18",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-e8ad1882-b484-4312-8ba9-55696ce728e1",
+   "value": "2020-06-21",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/232",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "75f5bb39-ac97-4775-bb70-29c759788d09",
+   "type": "revisionDesc",
+   "when": "2021-05-20T09:19:13Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "947974a4-7800-4ef8-92d4-0603ca4f3d6a",
+   "type": "revisionDesc",
+   "when": "2023-10-25T18:21:44Z",
+   "version": "1.1",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

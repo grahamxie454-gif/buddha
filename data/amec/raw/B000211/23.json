@@ -1,0 +1,141 @@
+{
+ "id": "volume-7d0a0b01-4c16-4c58-ad13-1e0ec8ba99bc",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2024-10-05T00:35:00Z",
+ "volume": 23,
+ "work": "B000211",
+ "title": "0023　藏地先覺區分中觀師的方式",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-490f7d01-78b0-4c86-b667-35a92b09c42f",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P404-L7 ~ P404-LL4又有一類……亦有許者。"
+  },
+  {
+   "id": "volume-front-5c4dd2ec-3ddd-4a63-9391-52ef72dea09e",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0023影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/A3MmHr6O-wI",
+   "keywords": [],
+   "duration": 498,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0023音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/23/5c000074-f6cc-4bfa-9e53-fb4923c4f594",
+   "keywords": [],
+   "duration": 498,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0023影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/23/7b3e88b8-10af-454a-aa18-975e9d4e3903",
+   "keywords": [],
+   "duration": 498,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-b549165d-8e7f-4068-a066-30f6695d5944",
+  "duration_start": "2024-10-05",
+  "duration_end": "2024-10-11"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"23\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"23\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-d2ceed43-e2ca-4817-bb63-0189ae0bdbb1\" data-toc-ids=\"[&quot;toc-a4edf97a-1ca5-4684-93a8-51eb69d12a3c&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-d6ac8a43-db44-4519-81cb-645d550436e6\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-22c737b3-a650-4a54-97e1-692e444a534c\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7d4099d1-e56f-4963-b56f-19b75e41f755\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！上次我們學習到中觀師可以分為哪兩種啊？根本教典中觀師及隨持中觀師這兩種。那今天我們要繼續學習中觀師不同的派別，看看是怎麼分的。請大家翻開《廣論》404頁，看第7行，原文：<span class=\"seek-to\" id=\"seek-to-872de722-5fe1-4df2-9fcf-49bf1dc14127\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-1cfece18-4fe1-45b0-88a0-6a4a97612659\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-57f6e73e-74cf-418d-8e8b-dbe04cb2758c\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"00:37\" data-time=\"37\"></span></p><blockquote><p><span class=\"scripture-kai\">於此又有一類先覺善知識作如是言：「就立名言軌理而立名者，略有二類大中觀師，謂於名言許外境有者，名經部行中觀師，及於名言許無外境者，名瑜伽行中觀師。</span><span class=\"seek-to\" id=\"seek-to-6bf854ec-8d36-4850-8e6a-f936b507d63e\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"01:02\" data-time=\"62\"></span><span class=\"seek-to\" id=\"seek-to-3b68d968-5890-4eec-adad-7bb0f5409352\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"01:02\" data-time=\"62\"></span><span class=\"seek-to\" id=\"seek-to-56338982-393b-4e1a-80f4-cdf374c80680\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"01:02\" data-time=\"62\"></span></p></blockquote><p>對此有一些先輩的善知識說：透過安立名言的方式而命名的中觀師有兩種，哪兩種呢？承許名言中有外境的，就是經部行中觀師；承許在名言中沒有外境的，就是瑜伽行中觀師。經部行中觀師與瑜伽行中觀師──注意喔──不是從安立空性的角度來區分的，而是從安立空性以外的世俗法的角度來區分的。空性以外的法就是世俗法，也就是這裡所說的什麼呀？對！這裡所說的名言。<span class=\"seek-to\" id=\"seek-to-ee1c10a9-bc3c-485e-bc64-5c0fcee0140f\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"01:50\" data-time=\"110\"></span><span class=\"seek-to\" id=\"seek-to-a233ceff-df6b-4586-9a57-ffe1d8abc9bc\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"01:50\" data-time=\"110\"></span><span class=\"seek-to\" id=\"seek-to-9585d560-9fa3-43f0-9d85-c699e155ef45\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"01:50\" data-time=\"110\"></span></p><p>從安立名言的角度來說，中觀師可以分為兩種：第一種是在名言中承許有外境的──這裡的外境，是指與內心不同實質、不同體性的外境；在名言中承許有這種外境的，稱之為經部行中觀師。經部宗承許與內心不同實質、不同體性的外境是存在的；這類中觀師在這方面的想法與經部宗是相順的，所以稱之為經部行中觀師。<span class=\"seek-to\" id=\"seek-to-babd97b5-c2f6-4e7a-afae-8964b4821792\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"02:26\" data-time=\"146\"></span><span class=\"seek-to\" id=\"seek-to-79694856-d092-4388-a67a-1c38b5d63017\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"02:26\" data-time=\"146\"></span><span class=\"seek-to\" id=\"seek-to-36fe809c-ef0f-4450-ba5f-6bf8f33fe8dc\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"02:26\" data-time=\"146\"></span></p><p>第二種是在名言中不承許外境的，也就是在名言中不承許與內心不同實質、不同體性的外境，稱之為瑜伽行中觀師。唯識宗承許與內心不同實質、不同體性的外境是不存在的，所有的法都是心的體性，萬法唯心；這一類中觀師的承許在這方面的想法與唯識宗相順，唯識宗也稱之為瑜伽行派，所以將這類中觀師稱之為瑜伽行中觀師。這兩種中觀師──注意──是從安立名言的角度來分類，也就是從「在名言中承不承許外境」這個角度來分類的。<span class=\"seek-to\" id=\"seek-to-74d7c9f8-f9a9-4bea-989d-9ab5439eadbe\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"03:19\" data-time=\"199\"></span><span class=\"seek-to\" id=\"seek-to-4f88a887-f0a9-4f8b-8198-62cdcee6db32\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"03:19\" data-time=\"199\"></span><span class=\"seek-to\" id=\"seek-to-6c0c21cf-deb0-4cae-9e7f-763a40ce0af2\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"03:19\" data-time=\"199\"></span></p><p>好！我們接著往下看。<span class=\"seek-to\" id=\"seek-to-c026dac3-f555-4772-869a-af6ac23304c1\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"03:22\" data-time=\"202\"></span><span class=\"seek-to\" id=\"seek-to-9b9beca1-b986-42e6-a9cf-b89811e4f9fe\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"03:22\" data-time=\"202\"></span><span class=\"seek-to\" id=\"seek-to-4d38989a-7412-4973-a9db-3c9d45a7494b\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"03:22\" data-time=\"202\"></span></p><blockquote><p><span class=\"scripture-kai\">就許勝義理而立名者，亦有二種，謂許勝義諦現空雙聚，名說理成如幻，及許勝義諦唯於現境斷絕戲論，名說極無所住。」二中初者，許是靜命論師及蓮花戒等。其如幻及極無所住之名，印度論師亦有許者。</span><span class=\"seek-to\" id=\"seek-to-a6237079-0dd4-4c7a-a948-8deb1bba982c\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"03:56\" data-time=\"236\"></span><span class=\"seek-to\" id=\"seek-to-3d75531d-b730-4e97-80bd-1dfd37923cd3\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"03:56\" data-time=\"236\"></span><span class=\"seek-to\" id=\"seek-to-929a67ee-083a-4d2b-8be4-ad8e72dcc17b\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"03:56\" data-time=\"236\"></span></p></blockquote><p>說透過承許勝義的方式命名的中觀師，有幾種啊？也有兩種：將「現空雙聚」承許為勝義諦的，名為理成如幻；將「對於顯現僅僅遮斷戲論」承許為勝義諦的，名為極無所住。在這兩種當中，承許前者理成如幻就是靜命論師與蓮花戒論師等。如幻與極無所住的名字，是某些印度論師也承許的。<span class=\"seek-to\" id=\"seek-to-ea1b3448-8ac3-4b02-9270-50c7cb5fe8ca\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"04:32\" data-time=\"272\"></span><span class=\"seek-to\" id=\"seek-to-0fc4b8d5-e94d-4df1-8b51-6992a54bb0d5\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"04:32\" data-time=\"272\"></span><span class=\"seek-to\" id=\"seek-to-be75a10f-bd9d-490c-88aa-362c05196528\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"04:32\" data-time=\"272\"></span></p><p>所以從安立勝義的角度，注意喔！從安立勝義的角度，中觀師也可以分為兩種，第一種就是承許現空雙聚是勝義諦，稱之為什麼？理成如幻。「現空雙聚」就是顯現與空性兩者聚合，這裡的顯現是指顯現有法，比如顯現瓶子、顯現補特伽羅，在所顯現的有法之上，運用正理破除諦實成立顯現的那一分與諦實空的那一分聚合，就是現空雙聚。承許現空雙聚是勝義諦、是空性的，就稱之為理成如幻的中觀師。<span class=\"seek-to\" id=\"seek-to-02fec93a-bf47-4ea6-a219-a1a4d1b9a64b\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"05:23\" data-time=\"323\"></span><span class=\"seek-to\" id=\"seek-to-9281f394-db54-4e07-b542-07b6eeda2fe4\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"05:23\" data-time=\"323\"></span><span class=\"seek-to\" id=\"seek-to-851ee9d3-e0b4-4a8a-9c75-e90b7652f9cb\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"05:23\" data-time=\"323\"></span></p><p>第二種是承許在顯現上僅僅遮斷戲論是勝義諦、是空性，稱之為什麼？極無所住。這類中觀師不承許現空雙聚是勝義諦，那麼什麼是勝義諦呢？在顯現分上僅僅遮斷諦實戲論的無遮，是勝義諦。這裡的「戲論」就是指有諦實，遮止諦實就是這裡的「斷絕戲論」。那麼承許在顯現上僅僅斷絕戲論，除了遮止諦實的戲論以外，不會再引申出其他法，所以稱之為「唯於現境斷絕戲論」，承許這就是勝義諦，就稱之為什麼？極無所住的中觀師。這兩種中觀師，是從安立勝義的角度來分類，也就是從「承許什麼是勝義諦」的角度來分的。<span class=\"seek-to\" id=\"seek-to-305c5d22-1846-4ece-bfa9-d82eb8b4d04d\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"06:23\" data-time=\"383\"></span><span class=\"seek-to\" id=\"seek-to-250bca23-54de-46f2-ac8f-364b74ebdcf9\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"06:23\" data-time=\"383\"></span><span class=\"seek-to\" id=\"seek-to-c05ab747-f9bc-45e4-bdb2-4453970f670c\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"06:23\" data-time=\"383\"></span></p><p>「<span class=\"scripture-kai\">二中初者，許是靜命論師及蓮花戒等。</span>」在理成如幻與極無所住這兩種中觀師當中，先覺承許靜命論師與蓮花戒論師等是第一種中觀師，也就是理成如幻的中觀師，承許現空雙聚是勝義諦。這以上是先覺的說法。<span class=\"seek-to\" id=\"seek-to-5fa13a18-1d47-4862-a8e8-f114bc2ccb1a\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"06:49\" data-time=\"409\"></span><span class=\"seek-to\" id=\"seek-to-e4fa179b-faa5-4651-9d58-e689e4e071f1\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"06:49\" data-time=\"409\"></span><span class=\"seek-to\" id=\"seek-to-e34d028e-b79b-4023-9b38-44090db3f6a3\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"06:49\" data-time=\"409\"></span></p><p>接下來宗大師說：「<span class=\"scripture-kai\">其如幻及極無所住之名，印度論師亦有許者。</span>」就是不只是藏地的論師，有些印度論師他也承許理成如幻與極無所住的這個名稱，所以這兩個名稱不是藏地的先覺自己開創的，就是它發源地不是藏地，在印度就已經有論師這樣承許了。<span class=\"seek-to\" id=\"seek-to-af714a2b-cff7-443b-bf07-7df68158d363\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"07:15\" data-time=\"435\"></span><span class=\"seek-to\" id=\"seek-to-2a6402c2-2253-4107-baae-886b93f89ff8\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"07:15\" data-time=\"435\"></span><span class=\"seek-to\" id=\"seek-to-fa57ca66-b23a-4837-a9b9-984b7b3b616f\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"07:15\" data-time=\"435\"></span></p><p>總攝一下，今天我們學到藏地先覺的承許：從安立名言的角度而命名的中觀師有兩種──承許名言中有外境的，是經部行中觀師；承許名言中沒有外境的，是瑜伽行中觀師。從安立勝義的角度而命名的中觀師也有兩種：將現空雙聚承許為勝義諦的，是什麼？是理成如幻。對不對？將對於顯現唯遮斷戲論承許為勝義諦的，是極無所住。<span class=\"seek-to\" id=\"seek-to-7db4af63-c0f6-48f9-9902-4ec2ee75d0f5\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-6fa61b86-baad-496d-b3ce-5b5a8feb0047\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"07:53\" data-time=\"473\"></span><span class=\"seek-to\" id=\"seek-to-8a9fd563-cd5e-47e1-8b01-ffed33ffe5de\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"07:53\" data-time=\"473\"></span></p><p>接下來下一節課，我們會學習：宗大師對於這兩種分類，他是如何看待的、如何解釋的。敬請期待！<span class=\"seek-to\" id=\"seek-to-499cb65f-4871-483d-9393-ddaa3f75ad7e\" data-media-id=\"volume-media-28deb842-2f69-4c27-b6c9-83c1a5fc967c\" data-label=\"08:07\" data-time=\"487\"></span><span class=\"seek-to\" id=\"seek-to-b041d31d-4416-4df5-a972-58ca84ebbded\" data-media-id=\"volume-media-fe5f85e6-ae19-4871-a102-bef87e3bd83c\" data-label=\"08:07\" data-time=\"487\"></span><span class=\"seek-to\" id=\"seek-to-4dd8f75d-2b24-478a-8e89-dc2eab0c591a\" data-media-id=\"volume-media-4aa72593-e4a5-40a7-ad61-be57a3dbd37e\" data-label=\"08:07\" data-time=\"487\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">7</td><td>又有</td><td>於此又有</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">7</td><td>知識</td><td>善知識</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">7</td><td>就立名言</td><td>就立名言軌理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">7</td><td>略於</td><td>略有</td><td>據'48年版改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">8</td><td>外境者</td><td>外境有者</td><td>據'48年版改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">8</td><td>不許</td><td>許無</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">8</td><td>就立勝義亦立二名</td><td>就許勝義理而立名者，亦有二種</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">9</td><td>名理成</td><td>名說理成</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">9</td><td>極無所住</td><td>說極無所住</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/23/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/23/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/23/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/23/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/23/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-1727f0ac-c2cb-4b12-a03a-4ea7575728fd",
+   "value": "2024-10-05",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-59ad3e7f-cfe1-4a90-afd8-4fbc7c66157a",
+   "value": "2024-10-11",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/23",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "73fd034e-c2de-493f-b8a2-44f46db964f1",
+   "type": "revisionDesc",
+   "when": "2024-10-05T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

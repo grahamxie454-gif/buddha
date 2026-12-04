@@ -1,0 +1,102 @@
+{
+ "id": "volume-2ffdfe99-09e1-4512-aea7-35dd9c19437b",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2026-09-23T16:00:00Z",
+ "volume": 567,
+ "work": "B000035",
+ "title": "0567　由聞知諸法",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-321397ab-7d64-40b2-a49f-41b643e74185",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P15-LL5 ~ P15-LL5 聽聞集……由聞得涅槃。」"
+  },
+  {
+   "id": "volume-front-8cada7e4-101c-45cb-b0db-362785d2db7b",
+   "type": "front",
+   "title": "音檔",
+   "value": "9A 25:28 ~ 9B 01:22"
+  },
+  {
+   "id": "volume-front-ade6a5ca-d5d7-4b6e-ba65-f959695604d6",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第2冊 P16-LL5 ~ P19-LL2　( 2016 南普陀版：P16-LL4 ~ P19-LL4 )"
+  },
+  {
+   "id": "volume-front-0d6ade05-0895-4f26-ba77-09724af3fc86",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "現在我們看……整個的。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01",
+   "type": "media",
+   "title": "廣海明月0567音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/567/22e303f8-e2dd-47e4-ad73-b5d4075b0687",
+   "keywords": [],
+   "duration": 525,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-c0bc3247-597f-4254-bd03-f5e8338968da",
+  "duration_start": "2026-09-24",
+  "duration_end": "2026-09-30"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"567\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"567\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-7a9874b0-b5a3-43c3-b3e2-ce56481490b6\" data-toc-ids=\"[&quot;toc-32078c0a-803b-4838-98cd-29751dab67bd&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-51b6af54-345b-4e65-9719-faeb72089c2a\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！我們一起來聽師父講的：「現在我們看，說聽聞佛法對我們有什麼殊勝的利益？」<span class=\"seek-to\" id=\"seek-to-15e32e7e-d2b1-40aa-a881-cb3c151b0c85\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"00:11\" data-time=\"11\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">現在我們看，說聽聞佛法有什麼殊勝的利益？</span></p><p><span class=\"scripture-kai\">《聽聞集》云：</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那個是龍樹菩薩寫的。</span></p><p><span class=\"scripture-kai\">「由聞知諸法，由聞遮諸惡，由聞斷無義，由聞得涅槃。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">四句話。這話的意思好像很簡單，你由聽聞啦才曉得法，這個法是代表一切，一切法由聽聞你才知道。不，這個地方有個特別意義，佛法所講的法，它有一個目標，如果說不能跟那個目標相應都是戲論，戲論是好聽的，另外一個名詞──魔業。魔跟佛有什麼不同？魔跟佛的差別是恰恰相反。佛是把我們從生死輪迴當中救出來的，把這個錯誤的行相指出來，讓我們了解這錯了，怎麼去覺悟；由於覺悟，然後從這個痛苦當中透脫出來。魔不是！他恰恰相反，專門把你拖下去的。所以我們對這個法正確的了解，是要了解這一點。假定你了解了這一點，而不能跟這個相應的話，那個就是一點意思都沒有，是戲論。所以不是我們說懂得很多，我們有太多這種情況之下，一聽：啊，這個覺得都懂了，這個東西好像一點意思都沒有。或者他講是那點，你有你的見解，那個東西啊，這是個很糟糕的事情，很糟糕的事情。</span><span class=\"seek-to\" id=\"seek-to-6fa6fa68-96c1-45f2-b71b-7c5e9f72e6af\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"02:00\" data-time=\"120\" data-is-hide=\"false\"></span></p></blockquote><p>這一段師父是在講「<span class=\"scripture-fangsong\">《聽聞集》云：『由聞知諸法，由聞遮諸惡，由聞斷無義，由聞得涅槃。』</span>」這是龍樹菩薩在《聽聞集》中的偈子，有沒有發現都是「由聞、由聞、由聞、由聞」？是什麼？都是由於聽聞才會怎樣、怎樣、怎樣，對不對？所以它是「聽聞」。<span class=\"seek-to\" id=\"seek-to-e4b7569b-efda-4164-980d-0d0c99e297bb\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"02:28\" data-time=\"148\" data-is-hide=\"false\"></span></p><p>師父在這一段講的一個非常重要的事情，就是這個「聞」是具有目標性的，為什麼呢？因為佛法所講的這個法，它就是有目標。請問大家目標是什麼呀？是不是跟佛陀他的功德有關？那佛陀的功德和他的意願是什麼呢？或者說他的大悲願？就是要把我們從生死輪迴當中救出來。<span class=\"seek-to\" id=\"seek-to-ffe4321d-71fc-4ea9-b467-58a5d9b1d9eb\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"03:05\" data-time=\"185\" data-is-hide=\"false\"></span></p><p>那為什麼會有生死呢？<span class=\"seek-to\" id=\"seek-to-ae418be3-15a1-4d60-bd41-ad3ffa18075f\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"03:08\" data-time=\"188\" data-is-hide=\"false\"></span></p><p>師父說：「<span class=\"scripture-fangsong\">錯誤的行相指出來，讓我們了解這錯了，怎麼去覺悟；由於覺悟，然後從這個痛苦當中透脫出來。</span>」有注意到這一段吧？所以這個佛法有目標性，目標是什麼？「覺悟」。覺悟了之後把錯的改過來，然後痛苦就結束了！好像就說起來這麼簡單，對吧？然後在這裡師父還講了一個「魔不是這樣的」！他是要把我們在這個生死中拖下去。說：了解了這一點，對我們是非常、非常重要的。但是如果了解了之後又不相應的話，那就是戲論。<span class=\"seek-to\" id=\"seek-to-6e1f244b-d0b3-46e2-afeb-4a8c80d1ae3d\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"04:03\" data-time=\"243\" data-is-hide=\"false\"></span></p><p>什麼是「相應」啊？就是要身體力行，實踐佛陀的教法，對不對？<span class=\"seek-to\" id=\"seek-to-a1384f22-9600-46a8-8d0d-e6bfec3f0569\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"04:09\" data-time=\"249\" data-is-hide=\"false\"></span></p><p>然後師父還舉了一種現象，就是：懂得很多──我們大多情況之下，一聽覺得這個都懂，然後就覺得這個東西好像一點意思都沒有；或者他講是那一點，你有你的見解──就是自己沒有理解。然後師父說：「這是很糟糕、很糟糕的事情。」舉出了幾種特例。<span class=\"seek-to\" id=\"seek-to-6a97b1dd-83c6-4c6d-aa74-dfa25e594831\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"04:36\" data-time=\"276\" data-is-hide=\"false\"></span></p><p>在這一段，我希望大家把所聞的目標放在──佛法是有目標的，極其清晰的目標！什麼目標呢？佛出世就是為了把我們從生死當中救出來。怎麼救呢？就要為我們說法，令我們覺悟；由於覺悟，我們知道了錯誤的這個無明和行相，然後從痛苦中透脫出來。所以「由聞知諸法」的「法」，就是要離苦得樂。<span class=\"seek-to\" id=\"seek-to-34a5bbdb-ca1f-48ee-8480-fdda1e5e65f5\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"05:13\" data-time=\"313\" data-is-hide=\"false\"></span></p><p>接著第二段。<span class=\"seek-to\" id=\"seek-to-216a29b2-959d-4218-b7e4-d7c17cfe1e4e\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"05:17\" data-time=\"317\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">現在這個地方說「聞知諸法」，特別的意義什麼呢？要得到真正的正見，了解這個法的特質，了解這個法的特質。而我們眼前並不是完全不知道，我們曉得這個叫什麼、那個叫什麼，說得一大堆，可是這些東西對我們真正的苦樂有關係嗎？</span><span class=\"seek-to\" id=\"seek-to-02d1475e-ebcd-45d6-9c10-c2b76c311b25\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"05:44\" data-time=\"344\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">沒有直接關係。對我們眼前極大部分的事情，知道得越多，倒是知見稠林，煩惱叢生，不如不知！所以他這個地方真正告訴我們的，由於聽聞佛法而得到正見，正見就是告訴你迷悟的關鍵，哪一個是對，哪一個是……那麼曉得內外的差別。乃至於，內──內就是佛道，佛道當中小、大的差別，乃至宗派的差別。你這樣就曉得什麼是該做的，什麼是不該做的，以至取捨等等，能夠分別得清清楚楚。而主要的這個取捨，歸根結柢是在我們內心上面。從外面的萬事萬物，一直慢慢、慢慢地認識到這一點，這個才是真正重要。這個必須透過聽聞，必須透過聽聞，重要的！那麼這一點哪，換句話說，由於了解事相，一直到究竟圓滿達成，整個的。</span><span class=\"seek-to\" id=\"seek-to-adbb9356-43ae-4f12-be35-bc1f9326c668\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"06:57\" data-time=\"417\" data-is-hide=\"false\"></span></p></blockquote><p>我再問大家一個問題：師父這一段是不是又提到了迷和悟？<span class=\"seek-to\" id=\"seek-to-bf7bedd0-9042-4109-b766-6fe257c5dd50\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"07:04\" data-time=\"424\" data-is-hide=\"false\"></span></p><p>舉了一個例子，說：和我們的苦樂沒有真正的關係的這種知見稠林，不是此處所說的法，對不對？師父說：「<span class=\"scripture-fangsong\">極大部分的事情，知道得越多，倒是知見稠林，煩惱叢生，不如不知！</span>」為什麼？浪費人身啊！它對真正的苦樂沒有影響力呀！那麼聽聞佛法為什麼就有影響力呢？因為我們會得到正見。<span class=\"seek-to\" id=\"seek-to-515fe250-06c5-4106-b83f-c9b6c7cedc65\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"07:39\" data-time=\"459\" data-is-hide=\"false\"></span></p><p>請問迷悟的關鍵是什麼？就是正見！正見是什麼？就告訴我們哪一個是對的、哪一個是錯的。<span class=\"seek-to\" id=\"seek-to-888ddf3d-99f2-44e0-a861-bf15f3dbc6ef\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"07:49\" data-time=\"469\" data-is-hide=\"false\"></span></p><p>那麼最終說要向內，所以要取捨，能夠分判得非常地清楚。請問在哪裡取捨？在內心上面取捨。從外面的萬事萬物，一直慢慢、慢慢地認識到什麼？認識到在內心上取捨才是重要的，內心建立正見是重要的。而這一點必須透過「聽聞」，師父又強調一遍：「<span class=\"scripture-fangsong\">必須透過聽聞！</span>」所以才能夠了解內心上的取捨，才能夠分別得非常清楚。<span class=\"seek-to\" id=\"seek-to-67a7f8a8-2c32-4145-bd08-876161bb0bf7\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"08:29\" data-time=\"509\" data-is-hide=\"false\"></span></p><p>這一點是不是佛法的特質啊？告訴我們在內心上的善惡是什麼，怎樣樹立正見，因為這樣才能夠真正地離苦得樂。<span class=\"seek-to\" id=\"seek-to-0a6b2b62-8074-4df1-83ea-abc2c29b8702\" data-media-id=\"volume-media-518cf8c7-2a89-4fec-a333-a4f1d6550e01\" data-label=\"08:45\" data-time=\"525\" data-is-hide=\"false\"></span></p><p>&nbsp;</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-71627061-504d-49aa-8ffc-f59fe01410a5",
+   "value": "2026-09-24",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-ff813f90-98e2-4f55-bebf-ca648d1d837e",
+   "value": "2026-09-30",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/567",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "962f2721-e2ff-420c-920a-e9350750d78a",
+   "type": "revisionDesc",
+   "when": "2026-09-23T16:00:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "volume-882bd5f5-c4d5-44dc-8848-4dac6511ccab",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T14:47:30Z",
+ "volume": 49,
+ "work": "B000036",
+ "title": "0049　哪種補特伽羅應緣的淨行所緣（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-375f067a-57c1-46f5-a43b-63b255cfee32",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P47-L7 ~ P48-L8二、顯示何等……當知亦爾。」"
+  },
+  {
+   "id": "volume-front-e5aa8b5e-8ac7-44b2-9df9-dd3af8710046",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P354-L1 ~ P354-L8二顯示何等……當知亦爾。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0049影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/z_MqeKpkGRU",
+   "keywords": [],
+   "duration": 729,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0049音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/49/ded3c630-7ea7-43e1-ad3b-1a9e568fe437",
+   "keywords": [],
+   "duration": 728,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0049影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/49/493a98f6-6218-462c-916f-792497b8c9ed",
+   "keywords": [],
+   "duration": 728,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-ff678e5e-c3e7-41bd-9bcb-bd6e7f57edbb",
+  "duration_end": "2021-09-24",
+  "duration_start": "2021-09-18"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"49\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"49\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-58fcfe0c-9d69-4b21-8faa-56a3082a2816\" data-toc-ids=\"[&quot;toc-1e5f0d6c-8082-4b99-aef9-701c1ad70002&quot;,&quot;toc-bed800aa-1c85-4f17-b759-2cb2c84fe0f2&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-ce31fd46-5658-4339-ba9a-285d7b1a04a8\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-6422038e-ed46-47ee-bb3f-68d4d050711c\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-68250aa3-9270-47ae-bee9-7c9d3d940fd7\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間了，很開心吧？上一次我們學完了「明正所緣」，今天我們繼續往下學「<span class=\"scripture-outline\">顯示何等補特伽羅應緣何境</span>」。請大家把《廣論》打開354頁第1行，請和我一起看原文：<span class=\"seek-to\" id=\"seek-to-b04bde8c-08c5-4a29-8982-19b2dc836526\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-f56bab58-7afc-4948-8010-724b4dafa8f5\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"00:45\" data-time=\"45\"></span><span class=\"seek-to\" id=\"seek-to-d484325a-4c75-49e0-8b30-6f7dc319b63b\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"00:45\" data-time=\"45\"></span></p><blockquote><p><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">顯示何等補特伽羅應緣何境者：</span><span class=\"scripture-kai\">若貪增上，乃至尋思增上補特伽羅，如《聲聞地》引《頡隸伐多問經》云：「頡隸伐多，若有比丘勤修觀行，是瑜伽師若唯有貪行，應於不淨緣安住其心；若唯有瞋行，應於慈愍；若唯癡行，應於緣性緣起；若唯有慢行，應於界差別安住其心。」又云：「若唯有尋思行，應於阿那阿波那念安住其心，如是名為於相稱緣安住其心。」</span><span class=\"seek-to\" id=\"seek-to-e6d3d390-7897-4826-8c00-bd301296e6c9\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"01:43\" data-time=\"103\"></span><span class=\"seek-to\" id=\"seek-to-18cbe3ba-077f-4dd6-b16d-70719d409322\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"01:43\" data-time=\"103\"></span><span class=\"seek-to\" id=\"seek-to-b9e5ee2f-3a65-4948-af97-e9d857ffa683\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"01:43\" data-time=\"103\"></span></p></blockquote><p>這一段是在講什麼類別的人要緣什麼境，顯示什麼樣的補特伽羅應該緣什麼樣的境修定呢？如果是貪欲增上的──有沒有注意到都是和內在的煩惱有關係的──如果是貪欲增上的，乃至於尋思增上的補特伽羅，這裡邊的「<span class=\"scripture-kai\">增上</span>」是什麼意思啊？就是「比較強烈」的意思。貪欲增上，就是貪欲比較強烈；尋思增上，就是尋思比較強烈。尋思比較強烈是什麼？就是比較散亂，東想西想，心裡像個跑馬場一樣馬不停蹄。那麼這些補特伽羅到底應當緣著什麼樣的所緣來修奢摩他呢？<span class=\"seek-to\" id=\"seek-to-5e4d2539-9a7b-4a3d-8dc3-210c119a45af\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"02:36\" data-time=\"156\"></span><span class=\"seek-to\" id=\"seek-to-efc5cda8-54ad-45a5-b352-4685beb9fb32\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"02:36\" data-time=\"156\"></span><span class=\"seek-to\" id=\"seek-to-dc18f61d-ec81-496d-8500-afa60e9f7027\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"02:36\" data-time=\"156\"></span></p><p>在《聲聞地》裡所引的《頡隸伐多請問經》中，佛陀告訴長老頡隸伐多。大家知不知道長老頡隸伐多是誰呢？他是佛陀的聲聞弟子中坐禪第一的喔！頡隸伐多長老是摩竭陀國王舍城外那羅陀村大婆羅門的兒子，而且，注意喔！他是舍利弗尊者的弟弟。關於他出家的因緣是挺奇特的，有一次他不知道去做什麼，走在路上下起了大雨，他為了避雨就趕快跑進了一個神祠，在裡邊休息一下、避雨一下，就是一個小廟。然後在深夜裡他就看見有兩個鬼搶著吃人的屍體，他在深夜裡看到了這樣的一個場景，由此體悟到了人生虛幻啊！所以就前往佛陀的住處，聽聞佛陀的開示，然後成為了一個出家人──出家入道。<span class=\"seek-to\" id=\"seek-to-c95c96d6-d379-42ca-9f7f-2edbcda9e490\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"04:06\" data-time=\"246\"></span><span class=\"seek-to\" id=\"seek-to-4803afe5-8d63-44d2-95e8-89c772511f87\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"04:06\" data-time=\"246\"></span><span class=\"seek-to\" id=\"seek-to-dd200864-6ddf-411d-91fc-9f48058197c6\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"04:06\" data-time=\"246\"></span></p><p>佛陀在經典中就告訴這個長老頡隸伐多，跟這個長老說，說什麼？勤修觀行的比丘瑜伽師──「<span class=\"scripture-kai\">勤修觀行</span>」，藏文直譯過來就是修行瑜伽、行持瑜伽的意思──行持瑜伽的這個比丘瑜伽師如果是唯獨貪欲現行，這個瑜伽師還是比較精勤地修行的，如果他唯獨貪欲現行的話，內心裡貪欲很熾盛，那麼內心要投注於不淨的所緣；如果是瞋心現行者，那麼內心要投注於慈心；如果是愚癡現行的人，內心要投注於此緣的緣起──「<span class=\"scripture-kai\">緣性緣起</span>」，藏文直譯過來就是「此緣的緣起」，也就是依靠這個因緣而起。如果是，注意！下一個，如果是我慢現行的人，內心要投注於什麼？投注於界的差別。《頡隸伐多問經》中又說：如果是唯獨尋思現行者，內心要投注於「<span class=\"scripture-kai\">阿那阿波那念</span>」。什麼是「阿那阿波那念」？也就是要憶念出入息。這就是內心投注於相稱、相符順的所緣，對不對？<span class=\"seek-to\" id=\"seek-to-4586c370-0865-43cc-97bc-538652f17eb7\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-dc589519-a480-40c5-979c-c8299818630d\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-440a45a7-af57-4a17-94ce-dbdb1abd4bcb\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"05:42\" data-time=\"342\"></span></p><p>我們再往下看，往下看喔！<span class=\"seek-to\" id=\"seek-to-a3556fcd-786a-43eb-bad0-5a9c474ed1cf\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"05:45\" data-time=\"345\"></span><span class=\"seek-to\" id=\"seek-to-5f9fd254-e51e-4bc4-b01a-739de3bdeab3\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"05:45\" data-time=\"345\"></span><span class=\"seek-to\" id=\"seek-to-2bf8c0ba-c9d7-459a-a932-53b9c45221c1\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"05:45\" data-time=\"345\"></span></p><blockquote><p><span class=\"scripture-kai\">《聲聞地》亦云：「此中若是貪、瞋、癡、慢及尋思行補特伽羅，彼於最初唯應先修淨行所緣而淨諸行，其後乃能證得住心。又彼所緣唯是各別決定，是故彼等定應以彼所緣勤修。」故定勤修彼等所緣。</span><span class=\"seek-to\" id=\"seek-to-8431e45e-aec8-4629-8df1-5f21f3e6fdb7\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"06:13\" data-time=\"373\"></span><span class=\"seek-to\" id=\"seek-to-03b20553-cdca-4e8e-a7cc-451497c07bf0\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"06:13\" data-time=\"373\"></span><span class=\"seek-to\" id=\"seek-to-55e311cf-adde-44b7-800a-c96d91f0e11d\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"06:13\" data-time=\"373\"></span></p></blockquote><p>那麼這一段又在說什麼呢？還是《聲聞地》。在《聲聞地》中也有說：「其中貪欲、瞋恚、愚癡、我慢，還有尋思現行的這種類型的修行人、補特伽羅，最初只應在淨行所緣當中淨化自己的現行，之後才能夠證得住心。而他們的所緣也只能是各別決定，不能說統一都修一個，是各別決定的，所以他們一定要透過那個所緣精進修行。」因此必定應當精勤修習這些所緣。<span class=\"seek-to\" id=\"seek-to-e58ae0b9-c6f7-4c8f-950c-330d60137926\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-594d0074-4952-4faa-a0bc-346ab306d668\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-ee326f9a-510c-4e13-9c15-03406d0e438b\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"06:52\" data-time=\"412\"></span></p><p>有的善知識說：就像放一碗滿滿的水在地上，你必須把地面上的那個石塊呀、沙礫呀清潔乾淨；又像必須止息狂風，才能讓水面得到平靜。必須先平息粗猛的這個煩惱才能修起來寂止。<span class=\"seek-to\" id=\"seek-to-61ddbd16-5ea4-4680-9f62-53223b6cbd7d\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"07:22\" data-time=\"442\"></span><span class=\"seek-to\" id=\"seek-to-c4dd1cc3-2215-4f5f-9f6a-e3ee52a716ca\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"07:22\" data-time=\"442\"></span><span class=\"seek-to\" id=\"seek-to-c9ae900c-a2a2-44dc-ba47-0b9c5c6df244\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"07:22\" data-time=\"442\"></span></p><p>這上面是講了貪、瞋、癡、慢及尋思現行的補特伽羅應當緣著什麼所緣，如果不是貪、瞋、癡、慢及尋思任何一者比較強烈的補特伽羅，那又要緣著什麼所緣呢？再看看宗大師怎麼說。<span class=\"seek-to\" id=\"seek-to-9545899d-9b33-49d9-b1ce-e32234cf76db\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"07:45\" data-time=\"465\"></span><span class=\"seek-to\" id=\"seek-to-be6959d1-a304-46b4-b14c-4b21aa072acf\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"07:45\" data-time=\"465\"></span><span class=\"seek-to\" id=\"seek-to-deeea05f-a2d9-4381-9d3e-b70c92558252\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"07:45\" data-time=\"465\"></span></p><blockquote><p><span class=\"scripture-kai\">若是等分或是薄塵補特伽羅，於前所緣隨樂持心即可，無須決定。《聲聞地》云：「等分行者，隨其所樂精勤修習，唯為少分住心，非為淨行。如等分行者，薄塵行者當知亦爾。」</span><span class=\"seek-to\" id=\"seek-to-7d0db329-786e-43c2-a4ee-44caa84a1d53\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"08:10\" data-time=\"490\"></span><span class=\"seek-to\" id=\"seek-to-b0d7eef4-d949-4627-bc5d-284a7e66e624\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"08:10\" data-time=\"490\"></span><span class=\"seek-to\" id=\"seek-to-ab8f1e52-ab88-41b4-9169-79e9d038e40c\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"08:10\" data-time=\"490\"></span></p></blockquote><p>說如果是「<span class=\"scripture-kai\">等分</span>」，看這兩個字：「等分」，就是「均等現行」。那麼是什麼等分了？就是把煩惱等分了。像貪、瞋、癡、慢這種放在盤子裡一看，沒有什麼特別多的，都差不多很平均，有這種類型的。比如說貪、瞋、癡、慢及尋思這幾種沒有任何一者比較強烈的，都是很平均的、差不多，均等現行。還有一種，「<span class=\"scripture-kai\">或是薄塵補特伽羅</span>」，注意「薄塵」！你看那個「塵」，它是塵埃的塵、塵勞的塵，就是他煩惱比較輕微的補特伽羅。在前面講過的那些所緣當中，對於所喜好的一個所緣執持內心就可以了。就是這裡面講的等分的或者薄塵的補特伽羅，在前面的所緣中找一個自己喜歡的修就可以了，不需要限定緣什麼所緣。像前面貪欲熾盛的還有瞋心熾盛的，它都有限定什麼所緣，但是均等的就不限定，你找一個你喜歡的。<span class=\"seek-to\" id=\"seek-to-52bfaaf7-5801-4db0-8044-40831144b0f5\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"09:19\" data-time=\"559\"></span><span class=\"seek-to\" id=\"seek-to-38f8ce46-1988-488c-934d-7c19faa94451\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"09:19\" data-time=\"559\"></span><span class=\"seek-to\" id=\"seek-to-92beebd3-057d-4b75-919f-62a3d8c3d174\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"09:19\" data-time=\"559\"></span></p><p>因為《聲聞地》中說：均等現行者，由於只是為了少分的住心，所以應當精勤修習所喜好的所緣，而不是為了淨化現行。注意！這裡邊提到了「<span class=\"scripture-kai\">唯為少分住心</span>」，這是什麼意思呢？如月格西有解釋，這裡的「少分住心」，不是指一點點的住心，而是它有個比較的，比較什麼呢？就是相較於貪等煩惱比較強烈的補特伽羅修寂止而言。貪等煩惱比較強烈的補特伽羅透過淨行所緣而修寂止時，不僅僅是為了獲得住心，還要藉由淨行所緣降伏心中粗猛的煩惱；而等分行者或薄塵行者他不需要做這個，他不需要透過修習淨行所緣降伏粗猛的煩惱，只要緣取這個所緣而修住心，所以才說「少分住心」。<span class=\"seek-to\" id=\"seek-to-52b7a1c8-78ca-4d66-9e3f-c447e46eb802\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"10:30\" data-time=\"630\"></span><span class=\"seek-to\" id=\"seek-to-1fd2d89f-a43c-48a0-aedc-820d445d6910\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"10:30\" data-time=\"630\"></span><span class=\"seek-to\" id=\"seek-to-acbbb510-4766-4843-82ed-202bbec7a5c9\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"10:30\" data-time=\"630\"></span></p><p>換句話說，等分行者或薄塵的行者只要修住心就好了，不需要先降伏自心中很粗猛的那個煩惱。如同均等現行者可以精勤修習所喜好的所緣，我們應該了解到煩惱輕微的也可以這樣的，找一個自己喜歡的，不一定要限定緣什麼所緣，看他們喜好哪一個所緣，對哪一個所緣有歡喜心就可以緣那個所緣。<span class=\"seek-to\" id=\"seek-to-db566827-9c40-47ec-88a3-f83c4fc80d9f\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"11:06\" data-time=\"666\"></span><span class=\"seek-to\" id=\"seek-to-ea85c83d-d491-4074-b747-5d1728a9fa07\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"11:06\" data-time=\"666\"></span><span class=\"seek-to\" id=\"seek-to-eca6f441-6cad-4552-b39e-97b79b5fb3a4\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"11:06\" data-time=\"666\"></span></p><p>看一看，這個煩惱有一個突起的，就是很多的、很熾盛的，這個就要限定；如果都是均等的，還有煩惱比較輕微的人，他不需要規範這麼多，找一個自己喜歡的就可以了。那麼大家的問題可能是說：我是哪種類型呢？大家可以觀察一下。<span class=\"seek-to\" id=\"seek-to-b60c6066-5e80-4b18-a648-cd6dc0e25a9c\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-37cb730c-49a3-452b-9791-167b4b0f485f\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-09055422-f225-4622-b56b-7e918be6bc28\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"11:31\" data-time=\"691\"></span></p><p>現在我們是哪種類型呢？現在我們是要好好地聞思「什麼是止、什麼是觀」的這種類型的，對不對？現在我們就在學習！所以大家好好珍惜這個能一起學習奢摩他還有毗缽舍那的因緣，要珍惜這樣的因緣好好學下去。謝謝大家！<span class=\"seek-to\" id=\"seek-to-df0d7c39-32ff-41c4-b7d2-c4934e681ee5\" data-media-id=\"volume-media-6989bdec-f209-4e67-9aa3-ef47a4d246e8\" data-label=\"11:57\" data-time=\"717\"></span><span class=\"seek-to\" id=\"seek-to-a29f06a6-b121-46ed-9f39-604c65e9146c\" data-media-id=\"volume-media-85e46ad6-0fa2-4b7b-8f11-f1529435b646\" data-label=\"11:57\" data-time=\"717\"></span><span class=\"seek-to\" id=\"seek-to-9f33c7ee-e349-40a4-b38f-9ddd325a509f\" data-media-id=\"volume-media-13e30818-7bf3-47cb-bcbd-f54f8c986a0a\" data-label=\"11:57\" data-time=\"717\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">1</td><td>事</td><td>境者</td><td>據’48年版《廣論》改譯。</td></tr><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">5</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">6</td><td>又彼所緣各別決定，故於所緣定應勤修</td><td>又彼所緣唯是各別決定，是故彼等定應以彼所緣勤修</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">6</td><td>故於所緣定應勤學</td><td>故定勤修彼等所緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">7</td><td>攝心</td><td>持心即可</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">354</td><td style=\"text-align:center;\">8</td><td>住心</td><td>少分住心</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-283a2d8d-d7f8-4ac3-a233-ecffdeac3169",
+   "value": "2021-09-24",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-67222264-0c0b-4b76-9c7a-8099a04186cf",
+   "value": "2021-09-18",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/49",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "59729a48-019f-4d8c-86c5-190f58db83e8",
+   "type": "revisionDesc",
+   "when": "2021-09-18T03:50:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "8a19ec28-c5d8-4fa9-9466-dcc1ec5812c7",
+   "type": "revisionDesc",
+   "when": "2023-10-06T14:47:30Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n修正本文：【就像放一碗滿滿的水，這樣一個水在地上】改【就像放一碗滿滿的水在地上】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

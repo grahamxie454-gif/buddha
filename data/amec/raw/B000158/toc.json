@@ -1,0 +1,32 @@
+{
+ "toc": [
+  {
+   "id": "toc-6bd4a2cb-5d69-445a-9051-46a1f42fb85f",
+   "nodeType": "node",
+   "label": "菩提道次第引導科判",
+   "work": "B000158",
+   "volume": 1,
+   "anchor": "toc-anchor-e49ec08e-631f-4899-a869-cae06a946b3b",
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-01-13T17:16:50Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-f7c2589c-7342-4ebb-a200-a36d8144acd8",
+   "nodeType": "node",
+   "label": "卷一",
+   "work": "B000158",
+   "volume": 1,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-01-13T17:16:50Z"
+   }
+  }
+ ]
+}

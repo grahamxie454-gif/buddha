@@ -1,0 +1,67 @@
+{
+ "id": "volume-858f77ec-5ec4-4003-b3b5-18071d59126a",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.2",
+ "timestamp": "2026-09-07T13:59:46Z",
+ "volume": 1,
+ "work": "B000364",
+ "title": "前言",
+ "lang": "zh-hant",
+ "front": [],
+ "media": [],
+ "meta": {
+  "id": "volume-meta-data-16c99123-8a34-482f-9c0b-ede76ebe779c"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000364\"><meta name=\"volume\" content=\"1\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000364\" data-volume=\"1\">\n        <h1 class=\"title1\">菩提道次第廣論・毗缽舍那（校訂本）</h1><p class=\"author\">宗喀巴大師　造論</p><p class=\"author\">法尊法師　譯論</p><p class=\"author\">真如老師　總監</p><p class=\"author\">釋如法、釋如密等　校訂</p><span class=\"toc-anchor\" id=\"toc-anchor-5d28750b-d4b4-4c72-926d-3d3e4d29479a\" data-toc-ids=\"[&quot;toc-10101251-f909-4bfc-894c-6f3d5d871e30&quot;]\"></span><h2 class=\"title2\">譯場成員</h2><figure class=\"table\"><table style=\"border-style:solid;border-width:0px;\"><tbody><tr><td class=\"nowrap\" style=\"border-style:solid;border-width:0px;text-align:right;vertical-align:top;width:100px;\">原　　譯／</td><td style=\"border-style:solid;border-width:0px;vertical-align:top;\">法尊法師</td></tr><tr><td class=\"nowrap\" style=\"border-style:solid;border-width:0px;text-align:right;vertical-align:top;width:100px;\">授義師長／</td><td style=\"border-style:solid;border-width:0px;vertical-align:top;\">哲蚌赤蘇仁波切、哈爾瓦．嘉木樣洛周仁波切、大格西功德海、如月格西</td></tr><tr><td class=\"nowrap\" style=\"border-style:solid;border-width:0px;text-align:right;vertical-align:top;width:100px;\">總　　監／</td><td style=\"border-style:solid;border-width:0px;vertical-align:top;\">真　如</td></tr><tr><td class=\"nowrap\" style=\"border-style:solid;border-width:0px;text-align:right;vertical-align:top;width:100px;\">主　　譯／</td><td style=\"border-style:solid;border-width:0px;vertical-align:top;\">釋如法</td></tr><tr><td class=\"nowrap\" style=\"border-style:solid;border-width:0px;text-align:right;vertical-align:top;width:100px;\">主　　校／</td><td style=\"border-style:solid;border-width:0px;vertical-align:top;\">釋如密<br>釋性華、釋如行、釋性忠、釋性柏、釋性理、釋性展、釋性黎、釋性銘、釋性鴻、釋性揚、釋如貴、釋賢浩、釋性回、釋清育、釋性勇、釋見越、釋融法、釋起演、釋起論、釋法穩、潘呂棋昌、蔡纓勳、江寶珠、蔡忠道、張瑞麟、吳孟洲、葉郭枝、趙軍、張嘉、潘竑、張力元</td></tr></tbody></table></figure><span class=\"toc-anchor\" id=\"toc-anchor-a9307d83-db25-48dd-bab1-34359a4bd2bb\" data-toc-ids=\"[&quot;toc-4ec66370-6185-4abd-9f38-eaac5488fc8d&quot;]\"></span><h2 class=\"title2\">出版說明</h2><p class=\"no-indent\">一、本書之藏文原本，係依哲蚌寺果芒僧院所出版的《菩提道次第廣論四家合註》作為基礎，參校《四家合註》異本、《廣論》青海本等，擇善而從。</p><p class=\"no-indent\">二、本書之漢文原本，依《菩提道次第廣論》第三版（福智之聲出版社，2010）為底本，而進行《四家合註‧毗缽舍那》章翻譯，次別錄其中《廣論‧毘缽舍那》章。因法尊法師的恩德，《廣論》中最艱深的〈止觀〉章得以廣被漢土，本譯經院方能在此基礎上，翻譯《四家合註》並完善法尊法師的譯文。故在原來的譯文上，針對較微細的藏文字句、義理稍作刪補，令尊法師所盛讚的「奇寶」，能盡可能呈現出宗喀巴大師論述的原貌，圓滿尊法師弘揚佛教的事業。因此，譯經院進行詳細校訂，反覆討論而後改譯。</p><p class=\"no-indent\">三、本書所譯法相名詞，主要以玄奘大師及法尊法師所譯為主。未見先賢譯法者，則依藏文原義及據師長授義譯之。</p><p class=\"no-indent\">四、本書之新式標點，為原譯文所無，本譯經院按照教育部標點符號用法，依據文義補之。</p><p class=\"no-indent\">五、本書校訂處眾多，礙於篇幅，另表列於《菩提道次第廣論四家合註白話校註集6‧毗缽舍那（上）》（福智文化，2025）及大慈恩譯經基金會網站（https://www.amrtf.org/）而作說明，提供讀者參閱。</p><p class=\"no-indent\">六、由於編校人力有限，疏漏乃至錯誤之處，定屬難免，祈諸方大德不吝斧正。</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000364/1",
+ "_style_sheet": [
+  {
+   "id": "work-theme-365958b1-b84d-45ff-bad8-1f07b9fca7f8",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000364/css/dark.css"
+  },
+  {
+   "id": "work-theme-77a68424-c138-447c-99af-e80074e97295",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000364/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "07d4b48a-cea2-46c4-a5f8-1905a1f2b586",
+   "type": "revisionDesc",
+   "when": "2026-03-29T13:25:47Z",
+   "version": "1.0",
+   "who": "fabao10",
+   "text": "初版"
+  },
+  {
+   "id": "f3be1c77-d897-45a7-af4b-c12d2c26f2ab",
+   "type": "revisionDesc",
+   "when": "2026-09-05T12:00:28Z",
+   "version": "1.0.1",
+   "who": "fabao10",
+   "text": "更新表格"
+  },
+  {
+   "id": "3b6eb37e-1cdc-4621-8bb0-8c301f455eae",
+   "type": "revisionDesc",
+   "when": "2026-09-07T13:59:46Z",
+   "version": "1.0.2",
+   "who": "fabao10",
+   "text": "修正格式"
+  }
+ ]
+}

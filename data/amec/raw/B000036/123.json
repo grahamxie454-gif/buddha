@@ -1,0 +1,118 @@
+{
+ "id": "volume-887bd69a-9487-4d88-befa-1436534dfcbb",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2025-05-19T15:13:20Z",
+ "volume": 123,
+ "work": "B000036",
+ "title": "0123　成就寂止的標準（四）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-1a329fb3-1013-4ce9-8f6d-5962f2b2c4ab",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P103-L5 ~ P104-L3若爾，云何……名心堪能。"
+  },
+  {
+   "id": "volume-front-e1116653-d8a4-4852-8656-e5a04107da30",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P382-LL6 ~ P382-LL1若爾云何……名心堪能。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-894e87e9-37a8-4dc7-982e-395ed8915662",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0123影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/Lk3dEdtMw_c",
+   "keywords": [],
+   "duration": 576,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0123音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/123/f4948193-8557-43a7-aa9e-a6303d2933d2.",
+   "keywords": [],
+   "duration": 575,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0123影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/123/f62a8f19-d132-4ac9-933f-14f3483480a2",
+   "keywords": [],
+   "duration": 575,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-b6ff443a-66bc-41d8-b172-2d8f62086f06",
+  "duration_start": "2023-03-18",
+  "duration_end": "2023-03-24"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"123\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"123\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-16742d0c-28ff-4760-bbcb-e1aae387c714\" data-toc-ids=\"[&quot;toc-3621f5de-d0c0-4ef3-89b0-eb0504b70407&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-9014bf36-e78a-442e-b777-e66b583b44d7\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7b7e258d-f624-421a-aa2e-f1c4c771b975\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-2c62062b-7571-430b-9903-b8fa19e02626\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了。請大家翻開《廣論》382頁第8行，《廣論》校訂本是103頁第5行。準備好了吧？發心準備好了吧？準備好了，和我一起看原文，看《廣論》：<span class=\"seek-to\" id=\"seek-to-c760fe14-f97b-49d1-b6f1-32e082a038ad\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-4ffce908-e5e9-4af8-aae7-98018d823895\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-60e60495-81b9-4cee-abb8-1889ad76676c\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"00:37\" data-time=\"37\"></span></p><blockquote><p><span class=\"scripture-kai\">若爾，云何能得輕安之理？得輕安已，又云何為能成奢摩他理？</span><span class=\"seek-to\" id=\"seek-to-d39eae4e-2eaf-4210-8698-8ea31f168476\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"00:49\" data-time=\"49\"></span><span class=\"seek-to\" id=\"seek-to-19dbead4-b5e6-4244-9367-9095f535d28f\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"00:49\" data-time=\"49\"></span><span class=\"seek-to\" id=\"seek-to-8926c508-159c-4b26-bd97-638c41b6e3d4\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"00:49\" data-time=\"49\"></span></p></blockquote><p>如果心想：那麼，獲得輕安的方法是什麼呢？獲得了輕安後，成為奢摩他的過程到底是怎樣的？這裡邊它有一個思考：既然成辦奢摩他的關鍵原來是在於獲得輕安，那要如何獲得輕安呢？這是一個好問題。還有：獲得輕安之後，又要如何才能成辦奢摩他呢？就是這樣一個問題。接著宗大師該回答了。<span class=\"seek-to\" id=\"seek-to-bfc003ef-a796-4a5d-898b-f28d837978a2\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"01:20\" data-time=\"80\"></span><span class=\"seek-to\" id=\"seek-to-1a01ad76-0644-4b29-a540-235734edb7ee\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"01:20\" data-time=\"80\"></span><span class=\"seek-to\" id=\"seek-to-8a111a70-6099-49f2-802d-58063f1aeca9\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"01:20\" data-time=\"80\"></span></p><blockquote><p><span class=\"scripture-kai\">答：應知輕安如《集論》云：「云何輕安？謂止息身心粗重續流故，身心堪能性，除遣一切障礙為業。」</span><span class=\"seek-to\" id=\"seek-to-72c580c5-d0e9-4086-a076-7d43c939b526\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"01:37\" data-time=\"97\"></span><span class=\"seek-to\" id=\"seek-to-e63a7679-142b-4268-9d63-e9cdac4ed087\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"01:37\" data-time=\"97\"></span><span class=\"seek-to\" id=\"seek-to-88155d42-8ad1-445f-b7ac-158ada5c0b8d\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"01:37\" data-time=\"97\"></span></p></blockquote><p>宗大師回答說：應當了知所謂輕安，就如同《集論》中說的：「何謂輕安？是指截斷了身心粗重的續流，因此身心堪能，它具有消除一切障礙的作業。」<span class=\"seek-to\" id=\"seek-to-d4d0c59f-ee29-45f3-a0d9-2e40c075153f\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"01:57\" data-time=\"117\"></span><span class=\"seek-to\" id=\"seek-to-9248179d-2a5a-4cb3-a7c6-2d02294ed3cc\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"01:57\" data-time=\"117\"></span><span class=\"seek-to\" id=\"seek-to-99b4245b-cb22-4871-8dc4-45b341067ad5\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"01:57\" data-time=\"117\"></span></p><p>有沒有發現這裡邊出現了「<span class=\"scripture-kai\">身心粗重</span>」，有注意到吧？身心粗重前面有一個什麼？「<span class=\"scripture-kai\">止息</span>」，有看到吧？<span class=\"seek-to\" id=\"seek-to-cca6a9c8-8ba0-4177-af64-41c0f98fa582\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"02:09\" data-time=\"129\"></span><span class=\"seek-to\" id=\"seek-to-d39b9ab5-0f41-473f-82c7-df12d3025e6a\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"02:09\" data-time=\"129\"></span><span class=\"seek-to\" id=\"seek-to-ac3dfd8c-734b-4437-a49b-f54ae3556118\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"02:09\" data-time=\"129\"></span></p><p>那麼，什麼是「身心粗重」呢？<span class=\"seek-to\" id=\"seek-to-a02fa6b0-3cb7-4a17-8d26-4ada152e744d\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"02:14\" data-time=\"134\"></span><span class=\"seek-to\" id=\"seek-to-f20d40ed-2e97-41df-a043-020d6275d821\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"02:14\" data-time=\"134\"></span><span class=\"seek-to\" id=\"seek-to-8d7241cd-d7da-45c4-b6d7-aa1007e1c5f2\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"02:14\" data-time=\"134\"></span></p><p>大師會給我們講，接著往下看《廣論》。不要走神！看書。<span class=\"seek-to\" id=\"seek-to-4b6a84d2-111a-47db-af5c-50bc790fde22\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-9ff8e399-8656-43e4-bdfd-ab653029bc30\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-06f6177d-18aa-495e-b5cc-00619f9169f0\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"02:22\" data-time=\"142\"></span></p><blockquote><p><span class=\"scripture-kai\">身心粗重者，謂其身心於修善行，無有堪能隨欲遣使。能對治此身心輕安者，由離身心二種粗重，則遣身心令行善事極有堪能。</span><span class=\"seek-to\" id=\"seek-to-b45bca54-6997-451c-b9b5-b6331b36b63d\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"02:40\" data-time=\"160\"></span><span class=\"seek-to\" id=\"seek-to-a6e001e9-efa2-4443-b024-81017b224b69\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"02:40\" data-time=\"160\"></span><span class=\"seek-to\" id=\"seek-to-579c51e0-ad76-4ba8-a6ed-c69c2ea6a44b\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"02:40\" data-time=\"160\"></span></p></blockquote><p>這裡邊說：「<span class=\"scripture-kai\">身心粗重</span>」，是指要修持善行的時候卻不行了，不能隨心所欲地駕馭自己的身心。那麼能對治它的就是「<span class=\"scripture-kai\">身心輕安</span>」，由於遠離了身心兩種粗重，所以要駕馭身心趣向於善行就變得極其堪能。<span class=\"seek-to\" id=\"seek-to-1201108f-e6c8-49aa-85b8-15df462d4156\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"03:08\" data-time=\"188\"></span><span class=\"seek-to\" id=\"seek-to-cb3c0a5d-533a-4a29-8428-cfe0482cb793\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"03:08\" data-time=\"188\"></span><span class=\"seek-to\" id=\"seek-to-fe39b616-18c7-434c-81c6-2848f860b83b\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"03:08\" data-time=\"188\"></span></p><p>好！我們再聚焦一下「身心粗重」，觀察一下，有沒有發現它的特色？居然是讓我們身體感到疲勞、內心感到倦怠，這直接的苦受會在身心上。注意哦！因為它這個是身心粗重！注意！最不悅意的是我們在行善法的時候，會身體感到疲勞、內心感到倦怠，導致行善難以持之以恆呀！更無法隨心所欲地去做自己想要做的那些善行。這種身心粗重會阻礙我們行善法，問題嚴不嚴重？很嚴重喔！那這麼嚴重的問題可以解決嗎？身心粗重可以被對治嗎？原文說什麼了？《廣論》上說：「<span class=\"scripture-kai\">能對治此身心輕安</span>」，說輕安就是能對治粗重，一旦生起了輕安，就能在行善的時候感到身心非常地自由、非常地輕鬆、非常地自在。<span class=\"seek-to\" id=\"seek-to-936f329d-7b78-4c37-a880-5f3057c5c3b5\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"04:22\" data-time=\"262\"></span><span class=\"seek-to\" id=\"seek-to-d0d91f7a-201e-4ad1-80a6-d56eadff08cd\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"04:22\" data-time=\"262\"></span><span class=\"seek-to\" id=\"seek-to-48fe3cb5-f57d-43b9-bd34-a28ecb61a7bb\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"04:22\" data-time=\"262\"></span></p><p>看來我們應該好好地認識一下身心粗重的禍害，那麼大師又告訴我們什麼了呢？再繼續向下看：<span class=\"seek-to\" id=\"seek-to-763c156d-61ff-46c3-8d89-256b85b47836\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"04:33\" data-time=\"273\"></span><span class=\"seek-to\" id=\"seek-to-9067b298-5cdc-4553-b269-6db716e9b9c4\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"04:33\" data-time=\"273\"></span><span class=\"seek-to\" id=\"seek-to-becc314d-ecd4-4904-a030-ab6c620774f3\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"04:33\" data-time=\"273\"></span></p><blockquote><p><span class=\"scripture-kai\">又能障礙樂斷煩惱，煩惱品攝內身粗重，若勤功用斷煩惱時，其身重等不堪能性得遣除已，身獲輕利，名身堪能。</span><span class=\"seek-to\" id=\"seek-to-da4b7769-966c-4ec8-9291-823d0d716f43\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"04:52\" data-time=\"292\"></span><span class=\"seek-to\" id=\"seek-to-6d215845-088e-42af-92c1-62a30b092fa7\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"04:52\" data-time=\"292\"></span><span class=\"seek-to\" id=\"seek-to-09051adb-8f99-4d09-8826-8fa1141481a9\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"04:52\" data-time=\"292\"></span></p></blockquote><p>其中會障礙樂於斷除煩惱，並且屬於染汙方面的身粗重，在勤奮地斷除煩惱的時候，就是你特別用功修行的時候，會感到這個身體非常地沉重等等。那麼遠離了這樣的身不堪能，就能夠使身體靈動和輕盈了，這就是「<span class=\"scripture-kai\">身堪能</span>」。再看：<span class=\"seek-to\" id=\"seek-to-5e2d2d82-3b0d-4c2a-bb3e-74f2f8c77fe4\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"05:23\" data-time=\"323\"></span><span class=\"seek-to\" id=\"seek-to-a01a3a78-6835-40e2-880a-26344a7e8007\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"05:23\" data-time=\"323\"></span><span class=\"seek-to\" id=\"seek-to-ea969bae-a5c3-4eb4-a7f3-997db914f84c\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"05:23\" data-time=\"323\"></span></p><blockquote><p><span class=\"scripture-kai\">如是為斷煩惱，所謂能障樂斷煩惱，煩惱品攝內心粗重，由是勤功用時，不堪愛樂運轉注善所緣得遣除已，心於所緣運轉無滯，名心堪能。</span><span class=\"seek-to\" id=\"seek-to-1eafaaf1-146a-44c6-8703-a8e9fe62d5ef\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"05:48\" data-time=\"348\"></span><span class=\"seek-to\" id=\"seek-to-afa49ab5-96d1-4008-8ad2-4e3b543238a6\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"05:48\" data-time=\"348\"></span><span class=\"seek-to\" id=\"seek-to-798a2520-0095-43c6-91c2-9df704b7fa8d\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"05:48\" data-time=\"348\"></span></p></blockquote><p>同樣地，會障礙樂於斷除煩惱，這屬於染汙方面的心粗重，為了斷除煩惱而勤奮用功的時候心不高興，它無法欣喜地趣入投注於善所緣這件事。但是遠離了這樣的不堪能，內心就能夠毫無滯礙地趣入於所緣，這個就是「<span class=\"scripture-kai\">心堪能</span>」。<span class=\"seek-to\" id=\"seek-to-6ec271bc-8ff8-43ed-aece-74a69efe2dab\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"06:24\" data-time=\"384\"></span><span class=\"seek-to\" id=\"seek-to-d825f374-de2b-4f25-9399-4950469cf7ac\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"06:24\" data-time=\"384\"></span><span class=\"seek-to\" id=\"seek-to-9797b33b-dace-4aa5-aea2-a2bdc3907c37\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"06:24\" data-time=\"384\"></span></p><p>再總結一下，身、心的這個粗重和什麼很像，大家聽起來？對！和煩惱很像，類似。都會對修行造成非常負面的影響，甚至它會中斷我們！當我們有心想要斷除煩惱、樂於斷除煩惱，而且想要精勤地用功斷除煩惱的時候，大家知道這是我們生命裡多麼珍貴的覺醒！可是也都體驗過，努力一段時間之後，身心就受不了，我們就給自己下了一堆定義，比如說：哎呀！自己沒有善根啊、懈怠呀，還有人說心不誠等等；還有人說：越修煩惱好像怎麼越多？今天看到此處，有沒有明白是什麼在作祟？身心粗重。身心粗重就會成為阻礙。<span class=\"seek-to\" id=\"seek-to-392bce10-c370-4c5b-8e14-4602ca79f013\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"07:29\" data-time=\"449\"></span><span class=\"seek-to\" id=\"seek-to-e76abd8f-5544-47b3-a12e-64e2aa3415bb\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"07:29\" data-time=\"449\"></span><span class=\"seek-to\" id=\"seek-to-30395f22-b845-4b03-b91d-58cd3753bcd7\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"07:29\" data-time=\"449\"></span></p><p>它怎麼樣成為阻礙呢？身心粗重的狀態，使得我們在斷煩惱的過程中，感到身體沉重、內心不喜，不喜什麼？不喜修善呀！這個禍害不除的話，能證菩提嗎？難證菩提呀！可是，誰出現了？輕安出現了，真是大好的消息啊！透過身心輕安，能讓身體在行善的時候保持輕盈喔！注意這個字！「輕盈」。可以想像自己身體輕盈的時候，行善比如說供佛、拜佛、背上書包來教室裡聽法等等，還有承事父母親啊，很多嘛！身體在行善的時候保持輕盈。心也能長時歡喜地安住於善所緣，心也是堪能的，這樣我們就可以自由自在地修善法。<span class=\"seek-to\" id=\"seek-to-9137047c-669e-4b6f-8aa5-de87c185daee\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"08:32\" data-time=\"512\"></span><span class=\"seek-to\" id=\"seek-to-3de578bc-f09a-4359-86a8-c4b24e295753\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"08:32\" data-time=\"512\"></span><span class=\"seek-to\" id=\"seek-to-1bfc439f-be49-45a5-9a32-717eda0e300f\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"08:32\" data-time=\"512\"></span></p><p>有沒有覺得我們被身心粗重控制的心力一朝得到輕安，彷彿離開牢籠的鳥一樣，啊！一飛沖天，而感受到行善時候身心的輕盈和自在！會不會覺得只要想一想，我們就會有一種：有朝一日，我們定將打敗行善法的這個阻礙！痛不痛快？有朝一日得到輕安就打敗它，非常地痛快！因為那個時候我們就可以自由自在地痛擊煩惱、斷除煩惱！斷除煩惱，煩惱的因就不生煩惱的果，就沒有苦果了，所以這是「從樂趣勝樂」的旅程。謝謝！<span class=\"seek-to\" id=\"seek-to-164e0d1c-2fd0-4845-806b-a24f89aea7a2\" data-media-id=\"volume-media-894e87e9-37a8-4dc7-982e-395ed8915662\" data-label=\"09:25\" data-time=\"565\"></span><span class=\"seek-to\" id=\"seek-to-a118a56c-6717-4951-b353-bc022c3ea974\" data-media-id=\"volume-media-cc608eac-8ccf-44bc-8669-bc0f57fd891e\" data-label=\"09:25\" data-time=\"565\"></span><span class=\"seek-to\" id=\"seek-to-b2e8e437-1907-49b4-8082-f0c6751d1a38\" data-media-id=\"volume-media-19197b3c-98a5-4770-91b2-0e52f9e4f10b\" data-label=\"09:25\" data-time=\"565\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">8</td><td>輕安</td><td>輕安之理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">8</td><td>云何而能成奢摩他</td><td>又云何為能成奢摩他理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">9</td><td>粗重</td><td>粗重續流故</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">10</td><td>隨所欲轉</td><td>隨欲遣使</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">10</td><td>則其身心於善事轉</td><td>則遣身心令行善事</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">11</td><td>皆得遣除</td><td>得遣除已</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">12</td><td>如是能障樂斷煩惱，煩惱品攝內心粗重，若勤功用斷煩惱時，愛樂運轉攀緣善境不堪能性皆得遣除</td><td>如是為斷煩惱，所謂能障樂斷煩惱，煩惱品攝內心粗重，由是勤功用時，不堪愛樂運轉注善所緣得遣除已</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-282476d6-1960-45e9-942c-23b06408a01e",
+   "value": "2023-03-18",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f62e27e9-bfac-4045-a510-6f33d2376b8f",
+   "value": "2023-03-24",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/123",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "5291cad4-87fc-4c9d-9e22-be0f75987b15",
+   "type": "revisionDesc",
+   "when": "2023-03-18T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "a7bb929a-3a25-447b-804a-da78373bbbab",
+   "type": "revisionDesc",
+   "when": "2025-05-19T15:13:20Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【自由自在地什麼？痛擊煩惱、】改【自由自在地痛擊煩惱、】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

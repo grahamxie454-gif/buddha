@@ -1,0 +1,1703 @@
+{
+ "source": {
+  "work": "B000158",
+  "title": "菩提道次第引導科判",
+  "version": "1.0.1",
+  "timestamp": "2023-01-13T17:16:50Z",
+  "url": "https://amec.amrtf.org/reader/B000158/1"
+ },
+ "sections": [
+  {
+   "key": "daoqian",
+   "title": "道前基礎",
+   "textBase": {
+    "work": "B000026",
+    "volumes": [
+     1,
+     2,
+     3
+    ],
+    "version": "1.0.1",
+    "note": "startOffset 為原文卷一至卷三 body 純文字串接後的字元位置"
+   },
+   "tree": [
+    {
+     "id": "0",
+     "title": "皈敬頌・立誓造論・敦囑勵聽",
+     "level": 1,
+     "startPage": 1,
+     "startOffset": 0,
+     "startPhrase": null,
+     "segment": true,
+     "note": "論首偈頌與總標，引導科判未列為科"
+    },
+    {
+     "id": "1",
+     "title": "為顯其法根源淨故開示造者殊勝",
+     "children": [
+      {
+       "id": "1.1",
+       "title": "圓滿種中受生事理",
+       "level": 2,
+       "startPage": 2,
+       "startOffset": 673,
+       "segment": true,
+       "startPhrase": "今初如拏錯"
+      },
+      {
+       "id": "1.2",
+       "title": "其身獲得功德事理",
+       "children": [
+        {
+         "id": "1.2.1",
+         "title": "知見廣博獲教功德事理",
+         "level": 3,
+         "startPage": 3,
+         "startOffset": 856,
+         "segment": true,
+         "startPhrase": "今初如讚云‧「二十一歲"
+        },
+        {
+         "id": "1.2.2",
+         "title": "如理修行獲證功德事理",
+         "children": [
+          {
+           "id": "1.2.2.1",
+           "title": "成就增上戒學",
+           "children": [
+            {
+             "id": "1.2.2.1.1",
+             "title": "成就別解脫律儀事理",
+             "level": 5,
+             "startPage": 4,
+             "startOffset": 1405,
+             "segment": true,
+             "startPhrase": "成就最勝別解脫律儀事理者"
+            },
+            {
+             "id": "1.2.2.1.2",
+             "title": "成就菩薩律儀事理",
+             "level": 5,
+             "startPage": 4,
+             "startOffset": 1538,
+             "segment": true,
+             "startPhrase": "成就菩薩律儀者"
+            },
+            {
+             "id": "1.2.2.1.3",
+             "title": "成就持明律儀事理",
+             "level": 5,
+             "startPage": 5,
+             "startOffset": 1718,
+             "segment": true,
+             "startPhrase": "成就金剛乘律儀者"
+            }
+           ],
+           "level": 4,
+           "startPage": 4,
+           "startOffset": 1325,
+           "startPhrase": "獲得證德事理者"
+          },
+          {
+           "id": "1.2.2.2",
+           "title": "成就增上定學",
+           "children": [
+            {
+             "id": "1.2.2.2.1",
+             "title": "共者",
+             "level": 5,
+             "startPage": 5,
+             "startOffset": 1936,
+             "segment": true,
+             "startPhrase": "共者‧謂由奢摩他門"
+            },
+            {
+             "id": "1.2.2.2.2",
+             "title": "不共",
+             "level": 5,
+             "startPage": 5,
+             "startOffset": 1951,
+             "segment": true,
+             "startPhrase": "不共定學者"
+            }
+           ],
+           "level": 4,
+           "startPage": 5,
+           "startOffset": 1929,
+           "startPhrase": "成就定學分二"
+          },
+          {
+           "id": "1.2.2.3",
+           "title": "成就增上慧學",
+           "children": [
+            {
+             "id": "1.2.2.3.1",
+             "title": "共者",
+             "level": 5,
+             "startPage": 5,
+             "startOffset": 2015,
+             "segment": true,
+             "startPhrase": "共者‧謂得止觀雙運"
+            },
+            {
+             "id": "1.2.2.3.2",
+             "title": "不共",
+             "level": 5,
+             "startPage": 5,
+             "startOffset": 2032,
+             "segment": true,
+             "startPhrase": "不共者‧謂得圓滿次第"
+            }
+           ],
+           "level": 4,
+           "startPage": 5,
+           "startOffset": 2009,
+           "startPhrase": "成就慧學中"
+          }
+         ],
+         "level": 3,
+         "startPage": 4,
+         "startOffset": 1325,
+         "startPhrase": "獲得證德事理者"
+        }
+       ],
+       "level": 2,
+       "startPage": 3,
+       "startOffset": 822,
+       "startPhrase": "獲得功德事理分二"
+      },
+      {
+       "id": "1.3",
+       "title": "得已於教所作事業",
+       "children": [
+        {
+         "id": "1.3.1",
+         "title": "於印度所作事理",
+         "level": 3,
+         "startPage": 6,
+         "startOffset": 2095,
+         "segment": true,
+         "startPhrase": "今初於勝金剛座"
+        },
+        {
+         "id": "1.3.2",
+         "title": "藏中所作事理",
+         "level": 3,
+         "startPage": 6,
+         "startOffset": 2299,
+         "segment": true,
+         "startPhrase": "藏中所作事理者"
+        }
+       ],
+       "level": 2,
+       "startPage": 6,
+       "startOffset": 2067,
+       "startPhrase": "於聖教所作事中分二"
+      }
+     ],
+     "level": 1,
+     "startPage": 2,
+     "startOffset": 563,
+     "startPhrase": "今初總此教授"
+    },
+    {
+     "id": "2",
+     "title": "令於教授起敬重故開示其法殊勝",
+     "children": [
+      {
+       "id": "2.1",
+       "title": "通達一切聖教無違殊勝",
+       "level": 2,
+       "startPage": 8,
+       "startOffset": 3429,
+       "segment": true,
+       "startPhrase": "今初聖教者"
+      },
+      {
+       "id": "2.2",
+       "title": "一切聖言現為教授殊勝",
+       "level": 2,
+       "startPage": 11,
+       "startOffset": 4845,
+       "segment": true,
+       "startPhrase": "一切聖言現為教授者"
+      },
+      {
+       "id": "2.3",
+       "title": "易於獲得勝者密意殊勝",
+       "level": 2,
+       "startPage": 14,
+       "startOffset": 6017,
+       "segment": true,
+       "startPhrase": "易於獲得勝者密意者"
+      },
+      {
+       "id": "2.4",
+       "title": "極大罪行自趣消滅殊勝",
+       "level": 2,
+       "startPage": 14,
+       "startOffset": 6140,
+       "segment": true,
+       "startPhrase": "極大惡行自行消滅者"
+      }
+     ],
+     "level": 1,
+     "startPage": 8,
+     "startOffset": 3272,
+     "startPhrase": "顯示法殊勝中"
+    },
+    {
+     "id": "3",
+     "title": "如何講聞二種殊勝相應正法",
+     "children": [
+      {
+       "id": "3.1",
+       "title": "聽聞軌理",
+       "children": [
+        {
+         "id": "3.1.1",
+         "title": "思惟聞法所有勝利",
+         "level": 3,
+         "startPage": 15,
+         "startOffset": 6643,
+         "segment": true,
+         "startPhrase": "今初聽聞集云"
+        },
+        {
+         "id": "3.1.2",
+         "title": "於法法師承事",
+         "level": 3,
+         "startPage": 16,
+         "startOffset": 7048,
+         "segment": true,
+         "startPhrase": "於法法師發起承事者"
+        },
+        {
+         "id": "3.1.3",
+         "title": "正聽軌理",
+         "children": [
+          {
+           "id": "3.1.3.1",
+           "title": "斷器三過",
+           "level": 4,
+           "startPage": 17,
+           "startOffset": 7329,
+           "segment": true,
+           "startPhrase": "正聞軌理分二"
+          },
+          {
+           "id": "3.1.3.2",
+           "title": "依六種想",
+           "children": [
+            {
+             "id": "3.1.3.2.1",
+             "title": "於自起如病者想",
+             "level": 5,
+             "startPage": 17,
+             "startOffset": 7571,
+             "segment": true,
+             "startPhrase": "於自安住如病想者"
+            },
+            {
+             "id": "3.1.3.2.2",
+             "title": "於說法師起醫者想",
+             "level": 5,
+             "startPage": 17,
+             "startOffset": 7697,
+             "segment": true,
+             "startPhrase": "於說法師住如醫想者"
+            },
+            {
+             "id": "3.1.3.2.3",
+             "title": "於所教誡起藥品想",
+             "level": 5,
+             "startPage": 18,
+             "startOffset": 7827,
+             "segment": true,
+             "startPhrase": "於所教誡起藥品想者"
+            },
+            {
+             "id": "3.1.3.2.4",
+             "title": "於殷重修起療病想",
+             "level": 5,
+             "startPage": 18,
+             "startOffset": 7900,
+             "segment": true,
+             "startPhrase": "於殷重修起療病想者"
+            },
+            {
+             "id": "3.1.3.2.5",
+             "title": "於如來所起善士想",
+             "level": 5,
+             "startPage": 20,
+             "startOffset": 8820,
+             "segment": true,
+             "startPhrase": "於如來所住善士想者"
+            },
+            {
+             "id": "3.1.3.2.6",
+             "title": "於正法理起久住想",
+             "level": 5,
+             "startPage": 20,
+             "startOffset": 8844,
+             "segment": true,
+             "startPhrase": "於正法理起久住想者"
+            }
+           ],
+           "level": 4,
+           "startPage": 17,
+           "startOffset": 7566,
+           "startPhrase": "依六想中"
+          }
+         ],
+         "level": 3,
+         "startPage": 17,
+         "startOffset": 7329,
+         "startPhrase": "正聞軌理分二"
+        }
+       ],
+       "level": 2,
+       "startPage": 15,
+       "startOffset": 6573,
+       "startPhrase": "如何講聽二種殊勝相應法中分三"
+      },
+      {
+       "id": "3.2",
+       "title": "講說軌理",
+       "children": [
+        {
+         "id": "3.2.1",
+         "title": "思惟說法所有勝利",
+         "level": 3,
+         "startPage": 20,
+         "startOffset": 9203,
+         "segment": true,
+         "startPhrase": "今初若不顧慮"
+        },
+        {
+         "id": "3.2.2",
+         "title": "發起承事大師及法",
+         "level": 3,
+         "startPage": 21,
+         "startOffset": 9463,
+         "segment": true,
+         "startPhrase": "發起承事大師及法者"
+        },
+        {
+         "id": "3.2.3",
+         "title": "以何意樂加行而說",
+         "level": 3,
+         "startPage": 21,
+         "startOffset": 9527,
+         "segment": true,
+         "startPhrase": "以何意樂加行而說中"
+        },
+        {
+         "id": "3.2.4",
+         "title": "於何等境應說不說所有差別",
+         "level": 3,
+         "startPage": 22,
+         "startOffset": 9939,
+         "segment": true,
+         "startPhrase": "於何等境應說不說‧所有差別者"
+        }
+       ],
+       "level": 2,
+       "startPage": 20,
+       "startOffset": 9149,
+       "startPhrase": "第二說法軌理分四"
+      },
+      {
+       "id": "3.3",
+       "title": "於完結時共作軌理",
+       "level": 2,
+       "startPage": 23,
+       "startOffset": 10249,
+       "segment": true,
+       "startPhrase": "於完結時共作軌理者"
+      }
+     ],
+     "level": 1,
+     "startPage": 15,
+     "startOffset": 6573,
+     "startPhrase": "如何講聽二種殊勝相應法中分三"
+    },
+    {
+     "id": "4",
+     "title": "如何正以教授引導學徒之次第",
+     "children": [
+      {
+       "id": "4.1",
+       "title": "道之根本親近知識軌理",
+       "children": [
+        {
+         "id": "4.1.1",
+         "title": "令發定解故稍開宣說",
+         "children": [
+          {
+           "id": "4.1.1.1",
+           "title": "所依善知識之相",
+           "level": 4,
+           "startPage": 24,
+           "startOffset": 10962,
+           "segment": true,
+           "startPhrase": "今初總諸至言"
+          },
+          {
+           "id": "4.1.1.2",
+           "title": "能依學者之相",
+           "level": 4,
+           "startPage": 28,
+           "startOffset": 12571,
+           "segment": true,
+           "startPhrase": "第二能依學者"
+          },
+          {
+           "id": "4.1.1.3",
+           "title": "彼應如何依師之理",
+           "children": [
+            {
+             "id": "4.1.1.3.1",
+             "title": "意樂親近軌理",
+             "children": [
+              {
+               "id": "4.1.1.3.1.1",
+               "title": "總示親近意樂",
+               "level": 6,
+               "startPage": 29,
+               "startOffset": 13444,
+               "segment": true,
+               "startPhrase": "今初華嚴經說"
+              },
+              {
+               "id": "4.1.1.3.1.2",
+               "title": "特申修習根本信心",
+               "level": 6,
+               "startPage": 31,
+               "startOffset": 14250,
+               "segment": true,
+               "startPhrase": "第二修信為根本者"
+              },
+              {
+               "id": "4.1.1.3.1.3",
+               "title": "隨念深恩應起敬重",
+               "level": 6,
+               "startPage": 34,
+               "startOffset": 15467,
+               "segment": true,
+               "startPhrase": "第三隨念恩者"
+              }
+             ],
+             "level": 5,
+             "startPage": 29,
+             "startOffset": 13444,
+             "startPhrase": "今初華嚴經說"
+            },
+            {
+             "id": "4.1.1.3.2",
+             "title": "加行親近軌理",
+             "level": 5,
+             "startPage": 35,
+             "startOffset": 15997,
+             "segment": true,
+             "startPhrase": "第二加行親近軌理者"
+            }
+           ],
+           "level": 4,
+           "startPage": 29,
+           "startOffset": 13138,
+           "startPhrase": "第三彼應如何依師軌理者"
+          },
+          {
+           "id": "4.1.1.4",
+           "title": "依止勝利",
+           "level": 4,
+           "startPage": 37,
+           "startOffset": 16814,
+           "segment": true,
+           "startPhrase": "第四親近勝利者"
+          },
+          {
+           "id": "4.1.1.5",
+           "title": "未依過患",
+           "level": 4,
+           "startPage": 39,
+           "startOffset": 17639,
+           "segment": true,
+           "startPhrase": "第五不依過患者"
+          },
+          {
+           "id": "4.1.1.6",
+           "title": "攝彼等義",
+           "level": 4,
+           "startPage": 40,
+           "startOffset": 18422,
+           "segment": true,
+           "startPhrase": "第六攝彼等義者"
+          }
+         ],
+         "level": 3,
+         "startPage": 23,
+         "startOffset": 10635,
+         "startPhrase": "今初攝決定心"
+        },
+        {
+         "id": "4.1.2",
+         "title": "總略宣說修持軌理",
+         "children": [
+          {
+           "id": "4.1.2.1",
+           "title": "正明修法",
+           "children": [
+            {
+             "id": "4.1.2.1.1",
+             "title": "座時應如何行",
+             "children": [
+              {
+               "id": "4.1.2.1.1.1",
+               "title": "加行法",
+               "level": 6,
+               "startPage": 41,
+               "startOffset": 18855,
+               "segment": true,
+               "startPhrase": "今初初加行法有六"
+              },
+              {
+               "id": "4.1.2.1.1.2",
+               "title": "正行應如何修",
+               "children": [
+                {
+                 "id": "4.1.2.1.1.2.1",
+                 "title": "總共修法",
+                 "level": 7,
+                 "startPage": 45,
+                 "startOffset": 20476,
+                 "segment": true,
+                 "startPhrase": "今初所言修者"
+                },
+                {
+                 "id": "4.1.2.1.1.2.2",
+                 "title": "此處修法",
+                 "level": 7,
+                 "startPage": 45,
+                 "startOffset": 20708,
+                 "segment": true,
+                 "startPhrase": "此處修法者"
+                }
+               ],
+               "level": 6,
+               "startPage": 45,
+               "startOffset": 20458,
+               "startPhrase": "正行分二"
+              },
+              {
+               "id": "4.1.2.1.1.3",
+               "title": "後時如何行",
+               "level": 6,
+               "startPage": 46,
+               "startOffset": 20836,
+               "segment": true,
+               "startPhrase": "後時如何行者"
+              }
+             ],
+             "level": 5,
+             "startPage": 41,
+             "startOffset": 18855,
+             "startPhrase": "今初初加行法有六"
+            },
+            {
+             "id": "4.1.2.1.2",
+             "title": "座間應如何行",
+             "level": 5,
+             "startPage": 46,
+             "startOffset": 21023,
+             "segment": true,
+             "startPhrase": "未修中間如何行者"
+            }
+           ],
+           "level": 4,
+           "startPage": 41,
+           "startOffset": 18788,
+           "startPhrase": "略說修習軌理分二"
+          },
+          {
+           "id": "4.1.2.2",
+           "title": "破除此中顛倒分別",
+           "level": 4,
+           "startPage": 52,
+           "startOffset": 24094,
+           "segment": true,
+           "startPhrase": "第二破除於此修軌邪執分別者"
+          }
+         ],
+         "level": 3,
+         "startPage": 41,
+         "startOffset": 18788,
+         "startPhrase": "略說修習軌理分二"
+        }
+       ],
+       "level": 2,
+       "startPage": 23,
+       "startOffset": 10565,
+       "startPhrase": "第四如何正以教授"
+      },
+      {
+       "id": "4.2",
+       "title": "既親近已如何修心次第",
+       "children": [
+        {
+         "id": "4.2.1",
+         "title": "於有暇身勸取心要",
+         "children": [
+          {
+           "id": "4.2.1.1",
+           "title": "正明暇滿",
+           "children": [
+            {
+             "id": "4.2.1.1.1",
+             "title": "閒暇",
+             "level": 5,
+             "startPage": 59,
+             "startOffset": 27262,
+             "segment": true,
+             "startPhrase": "今初如攝功德寶云"
+            },
+            {
+             "id": "4.2.1.1.2",
+             "title": "圓滿",
+             "children": [
+              {
+               "id": "4.2.1.1.2.1",
+               "title": "自圓滿",
+               "level": 6,
+               "startPage": 60,
+               "startOffset": 27679,
+               "segment": true,
+               "startPhrase": "五自圓滿者"
+              },
+              {
+               "id": "4.2.1.1.2.2",
+               "title": "他圓滿",
+               "level": 6,
+               "startPage": 60,
+               "startOffset": 27812,
+               "segment": true,
+               "startPhrase": "五他圓滿者"
+              }
+             ],
+             "level": 5,
+             "startPage": 60,
+             "startOffset": 27679,
+             "startPhrase": "五自圓滿者"
+            }
+           ],
+           "level": 4,
+           "startPage": 59,
+           "startOffset": 27262,
+           "startPhrase": "今初如攝功德寶云"
+          },
+          {
+           "id": "4.2.1.2",
+           "title": "思其義大",
+           "level": 4,
+           "startPage": 60,
+           "startOffset": 28047,
+           "segment": true,
+           "startPhrase": "第二思惟暇滿利大者"
+          },
+          {
+           "id": "4.2.1.3",
+           "title": "思惟難得",
+           "level": 4,
+           "startPage": 62,
+           "startOffset": 29123,
+           "segment": true,
+           "startPhrase": "第三思惟極難得者"
+          }
+         ],
+         "level": 3,
+         "startPage": 59,
+         "startOffset": 27189,
+         "startPhrase": "第二依已如何修心之次第分二"
+        },
+        {
+         "id": "4.2.2",
+         "title": "如何攝取心要之理",
+         "children": [
+          {
+           "id": "4.2.2.1",
+           "title": "於道總建立發決定解",
+           "children": [
+            {
+             "id": "4.2.2.1.1",
+             "title": "三士道中總攝一切至言之理",
+             "level": 5,
+             "startPage": 66,
+             "startOffset": 30464,
+             "segment": true,
+             "startPhrase": "第二如何取心要之理分二"
+            },
+            {
+             "id": "4.2.2.1.2",
+             "title": "顯示由三士門如次引導之因相",
+             "children": [
+              {
+               "id": "4.2.2.1.2.1",
+               "title": "顯示何為由三士道引導之義",
+               "level": 6,
+               "startPage": 67,
+               "startOffset": 31164,
+               "segment": true,
+               "startPhrase": "如次引導之因相分二"
+              },
+              {
+               "id": "4.2.2.1.2.2",
+               "title": "如是次第引導之因相",
+               "children": [
+                {
+                 "id": "4.2.2.1.2.2.1",
+                 "title": "正明因相",
+                 "level": 7,
+                 "startPage": 68,
+                 "startOffset": 31615,
+                 "segment": true,
+                 "startPhrase": "第二如是次第引導之因相分二"
+                },
+                {
+                 "id": "4.2.2.1.2.2.2",
+                 "title": "所為義",
+                 "level": 7,
+                 "startPage": 72,
+                 "startOffset": 33615,
+                 "segment": true,
+                 "startPhrase": "第二所為義"
+                }
+               ],
+               "level": 6,
+               "startPage": 68,
+               "startOffset": 31615,
+               "startPhrase": "第二如是次第引導之因相分二"
+              }
+             ],
+             "level": 5,
+             "startPage": 67,
+             "startOffset": 31164,
+             "startPhrase": "如次引導之因相分二"
+            }
+           ],
+           "level": 4,
+           "startPage": 66,
+           "startOffset": 30464,
+           "startPhrase": "第二如何取心要之理分二"
+          },
+          {
+           "id": "4.2.2.2",
+           "title": "正於彼道取心要之理",
+           "level": 4,
+           "startPage": 74,
+           "startOffset": 34265,
+           "startPhrase": "第二正取心要分三"
+          }
+         ],
+         "level": 3,
+         "startPage": 66,
+         "startOffset": 30464,
+         "startPhrase": "第二如何取心要之理分二"
+        }
+       ],
+       "level": 2,
+       "startPage": 59,
+       "startOffset": 27189,
+       "startPhrase": "第二依已如何修心之次第分二"
+      }
+     ],
+     "level": 1,
+     "startPage": 23,
+     "startOffset": 10565,
+     "startPhrase": "第四如何正以教授"
+    }
+   ]
+  },
+  {
+   "key": "zhiguan",
+   "title": "止觀（奢摩他・毗缽舍那上）",
+   "textBase": {
+    "works": [
+     [
+      "B000083",
+      [
+       2,
+       3,
+       4
+      ]
+     ],
+     [
+      "B000364",
+      [
+       2,
+       3,
+       4
+      ]
+     ]
+    ],
+    "note": "startOffset 為兩部校訂本 body 純文字串接後的字元位置；未收錄者標 outOfScope（毗缽舍那校訂本目前只出到卷十九）"
+   },
+   "tree": [
+    {
+     "id": "Z1",
+     "title": "修習止觀之勝利",
+     "level": 1,
+     "startOffset": 0,
+     "startPhrase": "敬禮勝",
+     "segment": true,
+     "startPage": 336
+    },
+    {
+     "id": "Z2",
+     "title": "顯示此二攝一切定",
+     "level": 1,
+     "startOffset": 653,
+     "startPhrase": "第二者：譬如一樹，雖有無",
+     "segment": true,
+     "startPage": 337
+    },
+    {
+     "id": "Z3",
+     "title": "止觀自性",
+     "level": 1,
+     "startOffset": 893,
+     "startPhrase": "第三中，奢摩他自性者，如",
+     "segment": true,
+     "startPage": 338
+    },
+    {
+     "id": "Z4",
+     "title": "須雙修之因相",
+     "level": 1,
+     "startOffset": 2546,
+     "startPhrase": "第四、須雙修止觀之因相：",
+     "segment": true,
+     "startPage": 341
+    },
+    {
+     "id": "Z5",
+     "title": "次第決定之理",
+     "level": 1,
+     "startOffset": 4060,
+     "startPhrase": "次第決定之理者：如《入行",
+     "segment": true,
+     "startPage": 344
+    },
+    {
+     "id": "Z6",
+     "title": "各別學法",
+     "children": [
+      {
+       "id": "Z6.1",
+       "title": "學奢摩他法",
+       "children": [
+        {
+         "id": "Z6.1.1",
+         "title": "修止資糧",
+         "children": [
+          {
+           "id": "Z6.1.1.1",
+           "title": "住隨順處",
+           "level": 4,
+           "startOffset": 5134,
+           "startPhrase": "各別學法，分三：一、學奢",
+           "segment": true,
+           "startPage": 346
+          },
+          {
+           "id": "Z6.1.1.2",
+           "title": "少欲",
+           "level": 4,
+           "startOffset": 5364,
+           "startPhrase": "二、少欲，無增上貪眾多上",
+           "segment": true,
+           "startPage": 346
+          },
+          {
+           "id": "Z6.1.1.3",
+           "title": "知足",
+           "level": 4,
+           "startOffset": 5382,
+           "startPhrase": "三、知足，但得微劣法衣等",
+           "segment": true,
+           "startPage": 346
+          },
+          {
+           "id": "Z6.1.1.4",
+           "title": "斷諸雜務",
+           "level": 4,
+           "startOffset": 5401,
+           "startPhrase": "四、斷諸雜務，皆當斷除行",
+           "segment": true,
+           "startPage": 346
+          },
+          {
+           "id": "Z6.1.1.5",
+           "title": "清淨尸羅",
+           "level": 4,
+           "startOffset": 5441,
+           "startPhrase": "五、清淨尸羅，於別解脫及",
+           "segment": true,
+           "startPage": 346
+          },
+          {
+           "id": "Z6.1.1.6",
+           "title": "斷除欲等諸惡尋思",
+           "level": 4,
+           "startOffset": 5487,
+           "startPhrase": "六、斷除欲等諸惡尋思，謂",
+           "segment": true,
+           "startPage": 346
+          }
+         ],
+         "level": 3,
+         "startOffset": 5134,
+         "startPhrase": "各別學法，分三：一、學奢",
+         "startPage": 346
+        },
+        {
+         "id": "Z6.1.2",
+         "title": "依止資糧修奢摩他之理",
+         "children": [
+          {
+           "id": "Z6.1.2.1",
+           "title": "加行",
+           "level": 4,
+           "startOffset": 5845,
+           "startPhrase": "依止資糧修奢摩他之理，分",
+           "segment": true,
+           "startPage": 347
+          },
+          {
+           "id": "Z6.1.2.2",
+           "title": "正行",
+           "children": [
+            {
+             "id": "Z6.1.2.2.1",
+             "title": "身何威儀而修",
+             "level": 5,
+             "startOffset": 5915,
+             "startPhrase": "正行，分二：一、身何威儀",
+             "segment": true,
+             "startPage": 347
+            },
+            {
+             "id": "Z6.1.2.2.2",
+             "title": "正釋修習之次第",
+             "children": [
+              {
+               "id": "Z6.1.2.2.2.1",
+               "title": "引生無過三摩地法",
+               "children": [
+                {
+                 "id": "Z6.1.2.2.2.1.1",
+                 "title": "心注所緣先如何修",
+                 "level": 7,
+                 "startOffset": 6320,
+                 "startPhrase": "正釋修習之次第者：諸《道",
+                 "segment": true,
+                 "startPage": 348
+                },
+                {
+                 "id": "Z6.1.2.2.2.1.2",
+                 "title": "注所緣時應如何修",
+                 "children": [
+                  {
+                   "id": "Z6.1.2.2.2.1.2.1",
+                   "title": "明心住之事──所緣",
+                   "children": [
+                    {
+                     "id": "Z6.1.2.2.2.1.2.1.1",
+                     "title": "總建立所緣",
+                     "children": [
+                      {
+                       "id": "Z6.1.2.2.2.1.2.1.1.1",
+                       "title": "正明所緣",
+                       "level": 10,
+                       "startOffset": 7417,
+                       "startPhrase": "注所緣時應如何修，分二：",
+                       "segment": true,
+                       "startPage": 350
+                      },
+                      {
+                       "id": "Z6.1.2.2.2.1.2.1.1.2",
+                       "title": "顯示何等補特伽羅應緣何境",
+                       "level": 10,
+                       "startOffset": 9160,
+                       "startPhrase": "二、顯示何等補特伽羅應緣何境者",
+                       "segment": true,
+                       "startPage": 354
+                      },
+                      {
+                       "id": "Z6.1.2.2.2.1.2.1.1.3",
+                       "title": "顯示所緣異門",
+                       "level": 10,
+                       "startOffset": 10001,
+                       "startPhrase": "顯示所緣異門：定所緣處、",
+                       "segment": true,
+                       "startPage": 355
+                      }
+                     ],
+                     "level": 9,
+                     "startOffset": 7417,
+                     "startPhrase": "注所緣時應如何修，分二：",
+                     "startPage": 350
+                    },
+                    {
+                     "id": "Z6.1.2.2.2.1.2.1.2",
+                     "title": "明此處之所緣",
+                     "level": 9,
+                     "startOffset": 10161,
+                     "startPhrase": "二、明此處所緣者：如作是",
+                     "segment": true,
+                     "startPage": 356
+                    }
+                   ],
+                   "level": 8,
+                   "startOffset": 7417,
+                   "startPhrase": "注所緣時應如何修，分二：",
+                   "startPage": 350
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.1.2.2",
+                   "title": "如何心注所緣之理",
+                   "children": [
+                    {
+                     "id": "Z6.1.2.2.2.1.2.2.1",
+                     "title": "立無過規",
+                     "level": 9,
+                     "startOffset": 11969,
+                     "startPhrase": "之理，分三：一、立無過規",
+                     "segment": true,
+                     "startPage": 359
+                    },
+                    {
+                     "id": "Z6.1.2.2.2.1.2.2.2",
+                     "title": "破有過規",
+                     "level": 9,
+                     "startOffset": 13288,
+                     "startPhrase": "破有過規：有此邪執是所應",
+                     "segment": true,
+                     "startPage": 362
+                    },
+                    {
+                     "id": "Z6.1.2.2.2.1.2.2.3",
+                     "title": "示座時量",
+                     "level": 9,
+                     "startOffset": 14675,
+                     "startPhrase": "示座時量：若爾，由念令心",
+                     "segment": true,
+                     "startPage": 364
+                    }
+                   ],
+                   "level": 8,
+                   "startOffset": 11969,
+                   "startPhrase": "之理，分三：一、立無過規",
+                   "startPage": 359
+                  }
+                 ],
+                 "level": 7,
+                 "startOffset": 7417,
+                 "startPhrase": "注所緣時應如何修，分二：",
+                 "startPage": 350
+                },
+                {
+                 "id": "Z6.1.2.2.2.1.3",
+                 "title": "注所緣後應如何修",
+                 "children": [
+                  {
+                   "id": "Z6.1.2.2.2.1.3.1",
+                   "title": "有沈掉時應如何修",
+                   "children": [
+                    {
+                     "id": "Z6.1.2.2.2.1.3.1.1",
+                     "title": "修習對治不知沈掉",
+                     "children": [
+                      {
+                       "id": "Z6.1.2.2.2.1.3.1.1.1",
+                       "title": "決擇沈掉之相",
+                       "level": 10,
+                       "startOffset": 15204,
+                       "startPhrase": "注所緣後應如何修，分二：",
+                       "segment": true,
+                       "startPage": 365
+                      },
+                      {
+                       "id": "Z6.1.2.2.2.1.3.1.1.2",
+                       "title": "於正修時生覺沈掉正知之方便",
+                       "level": 10,
+                       "startOffset": 16139,
+                       "startPhrase": "生覺沈掉正知之方便者：非",
+                       "segment": true,
+                       "startPage": 367
+                      }
+                     ],
+                     "level": 9,
+                     "startOffset": 15204,
+                     "startPhrase": "注所緣後應如何修，分二：",
+                     "startPage": 365
+                    },
+                    {
+                     "id": "Z6.1.2.2.2.1.3.1.2",
+                     "title": "修習對治知已不為斷彼勤加功用",
+                     "children": [
+                      {
+                       "id": "Z6.1.2.2.2.1.3.1.2.1",
+                       "title": "正明其思，滅沉掉法",
+                       "level": 10,
+                       "startOffset": 16825,
+                       "startPhrase": "勤加功用：修習正念、正知",
+                       "segment": true,
+                       "startPage": 368
+                      },
+                      {
+                       "id": "Z6.1.2.2.2.1.3.1.2.2",
+                       "title": "明依何因而生沈掉",
+                       "level": 10,
+                       "startOffset": 18452,
+                       "startPhrase": "第二、明能生沈掉之因者：",
+                       "segment": true,
+                       "startPage": 371
+                      }
+                     ],
+                     "level": 9,
+                     "startOffset": 16825,
+                     "startPhrase": "勤加功用：修習正念、正知",
+                     "startPage": 368
+                    }
+                   ],
+                   "level": 8,
+                   "startOffset": 15204,
+                   "startPhrase": "注所緣後應如何修，分二：",
+                   "startPage": 365
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.1.3.2",
+                   "title": "離沈掉時應如何修",
+                   "level": 8,
+                   "startOffset": 19143,
+                   "startPhrase": "離沈掉時應如何修：如前所",
+                   "segment": true,
+                   "startPage": 373
+                  }
+                 ],
+                 "level": 7,
+                 "startOffset": 15204,
+                 "startPhrase": "注所緣後應如何修，分二：",
+                 "startPage": 365
+                }
+               ],
+               "level": 6,
+               "startOffset": 6320,
+               "startPhrase": "正釋修習之次第者：諸《道",
+               "startPage": 348
+              },
+              {
+               "id": "Z6.1.2.2.2.2",
+               "title": "依彼引生住心次第",
+               "children": [
+                {
+                 "id": "Z6.1.2.2.2.2.1",
+                 "title": "正明引生住心次第",
+                 "children": [
+                  {
+                   "id": "Z6.1.2.2.2.2.1.1",
+                   "title": "於彼彼內住",
+                   "level": 8,
+                   "startOffset": 20496,
+                   "startPhrase": "一、於彼彼內住者，謂從一",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.2",
+                   "title": "續住",
+                   "level": 8,
+                   "startOffset": 20541,
+                   "startPhrase": "二、續住者，謂初所注心令",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.3",
+                   "title": "安住",
+                   "level": 8,
+                   "startOffset": 20577,
+                   "startPhrase": "三、安住者，謂若忘念散於",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.4",
+                   "title": "近住",
+                   "level": 8,
+                   "startOffset": 20620,
+                   "startPhrase": "四、近住者，《修次初篇》",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.5",
+                   "title": "調順",
+                   "level": 8,
+                   "startOffset": 20750,
+                   "startPhrase": "五、調順者，謂由思惟正定",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.6",
+                   "title": "寂靜",
+                   "level": 8,
+                   "startOffset": 20838,
+                   "startPhrase": "六、寂靜者，謂於散亂觀其",
+                   "segment": true,
+                   "startPage": 376
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.7",
+                   "title": "最極寂靜",
+                   "level": 8,
+                   "startOffset": 20931,
+                   "startPhrase": "七、最極寂靜者，謂若貪心",
+                   "segment": true,
+                   "startPage": 377
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.8",
+                   "title": "專注一境",
+                   "level": 8,
+                   "startOffset": 21012,
+                   "startPhrase": "八、專注一境者，為令無勞",
+                   "segment": true,
+                   "startPage": 377
+                  },
+                  {
+                   "id": "Z6.1.2.2.2.2.1.9",
+                   "title": "平等住",
+                   "level": 8,
+                   "startOffset": 21123,
+                   "startPhrase": "九、平等住者，《修次》中",
+                   "segment": true,
+                   "startPage": 377
+                  }
+                 ],
+                 "level": 7,
+                 "startOffset": 20448,
+                 "startPhrase": "依彼引生住心次第，分三：",
+                 "startPage": 376
+                },
+                {
+                 "id": "Z6.1.2.2.2.2.2",
+                 "title": "由六力成彼之法",
+                 "level": 7,
+                 "startOffset": 21315,
+                 "startPhrase": "由六力成彼之法：力有六種",
+                 "segment": true,
+                 "startPage": 377
+                },
+                {
+                 "id": "Z6.1.2.2.2.2.3",
+                 "title": "彼具四種作意之理",
+                 "level": 7,
+                 "startOffset": 22408,
+                 "startPhrase": "第三、彼具四作意之理：如",
+                 "segment": true,
+                 "startPage": 379
+                }
+               ],
+               "level": 6,
+               "startOffset": 20448,
+               "startPhrase": "依彼引生住心次第，分三：",
+               "startPage": 376
+              }
+             ],
+             "level": 5,
+             "startOffset": 6320,
+             "startPhrase": "正釋修習之次第者：諸《道",
+             "startPage": 348
+            }
+           ],
+           "level": 4,
+           "startOffset": 5915,
+           "startPhrase": "正行，分二：一、身何威儀",
+           "startPage": 347
+          }
+         ],
+         "level": 3,
+         "startOffset": 5845,
+         "startPhrase": "依止資糧修奢摩他之理，分",
+         "startPage": 347
+        },
+        {
+         "id": "Z6.1.3",
+         "title": "修已成就奢摩他量",
+         "children": [
+          {
+           "id": "Z6.1.3.1",
+           "title": "顯示奢摩他成與未成之界限",
+           "children": [
+            {
+             "id": "Z6.1.3.1.1",
+             "title": "顯示正義",
+             "level": 5,
+             "startOffset": 22901,
+             "startPhrase": "由修成辦奢摩他量，分三：",
+             "segment": true,
+             "startPage": 380
+            },
+            {
+             "id": "Z6.1.3.1.2",
+             "title": "有作意相及斷疑",
+             "level": 5,
+             "startOffset": 25082,
+             "startPhrase": "第二中，有作意相者：言「",
+             "segment": true,
+             "startPage": 385
+            }
+           ],
+           "level": 4,
+           "startOffset": 22901,
+           "startPhrase": "由修成辦奢摩他量，分三：",
+           "startPage": 380
+          },
+          {
+           "id": "Z6.1.3.2",
+           "title": "總示依奢摩他趣道軌理",
+           "level": 4,
+           "startOffset": 27380,
+           "startPhrase": "總示依奢摩他趣道軌理：如",
+           "segment": true,
+           "startPage": 389
+          },
+          {
+           "id": "Z6.1.3.3",
+           "title": "別顯往趣世間道軌",
+           "children": [
+            {
+             "id": "Z6.1.3.3.1",
+             "title": "顯往粗靜為相之道先須獲得正奢摩他",
+             "level": 5,
+             "startOffset": 29380,
+             "startPhrase": "別顯往趣世間道軌，分二：",
+             "segment": true,
+             "startPage": 393
+            },
+            {
+             "id": "Z6.1.3.3.2",
+             "title": "依奢摩他離欲界欲之理",
+             "level": 5,
+             "startOffset": 30097,
+             "startPhrase": "依奢摩他離欲界欲之理：唯",
+             "segment": true,
+             "startPage": 394
+            }
+           ],
+           "level": 4,
+           "startOffset": 29380,
+           "startPhrase": "別顯往趣世間道軌，分二：",
+           "startPage": 393
+          }
+         ],
+         "level": 3,
+         "startOffset": 22901,
+         "startPhrase": "由修成辦奢摩他量，分三：",
+         "startPage": 380
+        }
+       ],
+       "level": 2,
+       "startOffset": 5134,
+       "startPhrase": "各別學法，分三：一、學奢",
+       "startPage": 346
+      },
+      {
+       "id": "Z6.2",
+       "title": "學毘鉢舍那法",
+       "children": [
+        {
+         "id": "Z6.2.1",
+         "title": "依止毗缽舍那資糧",
+         "children": [
+          {
+           "id": "Z6.2.1.1",
+           "title": "明了義不了義經",
+           "level": 4,
+           "startOffset": 33294,
+           "startPhrase": "第二、學習毘缽舍那之法，",
+           "segment": true,
+           "startPage": 401
+          },
+          {
+           "id": "Z6.2.1.2",
+           "title": "解釋龍猛意趣源流",
+           "level": 4,
+           "startOffset": 34760,
+           "startPhrase": "第二、解釋龍猛意趣之理為",
+           "segment": true,
+           "startPage": 404
+          },
+          {
+           "id": "Z6.2.1.3",
+           "title": "決擇空性正見之法",
+           "children": [
+            {
+             "id": "Z6.2.1.3.1",
+             "title": "悟入真實性之次第",
+             "level": 5,
+             "startOffset": 35714,
+             "startPhrase": "決擇空性正見之法，分二：",
+             "segment": true,
+             "startPage": 406
+            },
+            {
+             "id": "Z6.2.1.3.2",
+             "title": "正決擇真實性",
+             "children": [
+              {
+               "id": "Z6.2.1.3.2.1",
+               "title": "正明正理所破",
+               "children": [
+                {
+                 "id": "Z6.2.1.3.2.1.1",
+                 "title": "必須善明所破之因相",
+                 "level": 7,
+                 "startOffset": 37635,
+                 "startPhrase": "第二、正決擇真實義，分三",
+                 "segment": true,
+                 "startPage": 409
+                },
+                {
+                 "id": "Z6.2.1.3.2.1.2",
+                 "title": "遮遣餘派未明所破而妄破除",
+                 "children": [
+                  {
+                   "id": "Z6.2.1.3.2.1.2.1",
+                   "title": "辨識所破遮破太過",
+                   "children": [
+                    {
+                     "id": "Z6.2.1.3.2.1.2.1.1",
+                     "title": "説其所欲",
+                     "level": 9,
+                     "startOffset": 37980,
+                     "startPhrase": "遮遣餘派未明所破而妄破除",
+                     "segment": true,
+                     "startPage": 410
+                    },
+                    {
+                     "id": "Z6.2.1.3.2.1.2.1.2",
+                     "title": "顯其非理",
+                     "children": [
+                      {
+                       "id": "Z6.2.1.3.2.1.2.1.2.1",
+                       "title": "顯示彼宗破壞中觀不共勝法",
+                       "children": [
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.1.1",
+                         "title": "明中觀勝法",
+                         "level": 11,
+                         "startOffset": 38684,
+                         "startPhrase": "顯其非理，分二：一、顯彼",
+                         "segment": true,
+                         "startPage": 411
+                        },
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.1.2",
+                         "title": "彼宗如何破壞之理",
+                         "level": 11,
+                         "startOffset": 41723,
+                         "startPhrase": "第二、其宗如何壞彼之理：",
+                         "segment": true,
+                         "startPage": 417
+                        },
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.1.3",
+                         "title": "諸中觀師如何答彼",
+                         "level": 11,
+                         "startOffset": 42467,
+                         "startPhrase": "第三、諸中觀師如何答覆：",
+                         "segment": true,
+                         "startPage": 420
+                        }
+                       ],
+                       "level": 10,
+                       "startOffset": 38684,
+                       "startPhrase": "顯其非理，分二：一、顯彼",
+                       "startPage": 411
+                      },
+                      {
+                       "id": "Z6.2.1.3.2.1.2.1.2.2",
+                       "title": "顯所設難皆非能破",
+                       "children": [
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.2.1",
+                         "title": "觀察堪不堪忍正理觀擇而為破除，然不能破",
+                         "level": 11,
+                         "startOffset": 46734,
+                         "startPhrase": "初者：若如理觀擇色等",
+                         "segment": true,
+                         "startPage": 428
+                        },
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.2.2",
+                         "title": "觀察由量成不成立而為破除，然不能破",
+                         "level": 11,
+                         "startOffset": 49287,
+                         "startPhrase": "第二、觀察由量成不成立",
+                         "segment": true,
+                         "startPage": 432
+                        },
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.2.3",
+                         "title": "觀察是否四句所生而為破除，然不能破",
+                         "level": 11,
+                         "startOffset": 56281,
+                         "startPhrase": "觀察是否四句所生而為破除",
+                         "segment": true,
+                         "startPage": 446
+                        },
+                        {
+                         "id": "Z6.2.1.3.2.1.2.1.2.2.4",
+                         "title": "觀察有事無事等四句而為破除，然不能破",
+                         "level": 11,
+                         "startOffset": 57577,
+                         "startPhrase": "第四、開示破除有事無事等",
+                         "segment": true,
+                         "startPage": 448
+                        }
+                       ],
+                       "level": 10,
+                       "startOffset": 46734,
+                       "startPhrase": "顯所設難皆非能破，分四：",
+                       "startPage": 427
+                      }
+                     ],
+                     "level": 9,
+                     "startOffset": 38684,
+                     "startPhrase": "顯其非理，分二：一、顯彼",
+                     "startPage": 411
+                    }
+                   ],
+                   "level": 8,
+                   "startOffset": 37980,
+                   "startPhrase": "遮遣餘派未明所破而妄破除",
+                   "startPage": 410
+                  },
+                  {
+                   "id": "Z6.2.1.3.2.1.2.2",
+                   "title": "明所破義遮破太狹",
+                   "level": 8,
+                   "outOfScope": true
+                  }
+                 ],
+                 "level": 7,
+                 "startOffset": 37980,
+                 "startPhrase": "第二、遮遣餘派未明所破而妄破除，分二",
+                 "startPage": 410
+                },
+                {
+                 "id": "Z6.2.1.3.2.1.3",
+                 "title": "自派辨識所破",
+                 "children": [
+                  {
+                   "id": "Z6.2.1.3.2.1.3.1",
+                   "title": "正明所破義",
+                   "level": 8,
+                   "outOfScope": true
+                  },
+                  {
+                   "id": "Z6.2.1.3.2.1.3.2",
+                   "title": "於諸所破加不加此之理",
+                   "level": 8,
+                   "outOfScope": true
+                  },
+                  {
+                   "id": "Z6.2.1.3.2.1.3.3",
+                   "title": "釋於所破應不應加勝義簡別",
+                   "level": 8,
+                   "outOfScope": true
+                  }
+                 ],
+                 "level": 7,
+                 "outOfScope": true
+                }
+               ],
+               "level": 6,
+               "startOffset": 37635,
+               "startPhrase": "第二、正決擇真實義，分三",
+               "startPage": 409
+              },
+              {
+               "id": "Z6.2.1.3.2.2",
+               "title": "破所破時應成自續以誰而破",
+               "level": 6,
+               "outOfScope": true
+              },
+              {
+               "id": "Z6.2.1.3.2.3",
+               "title": "依其作用於相續中生見之法",
+               "level": 6,
+               "outOfScope": true
+              }
+             ],
+             "level": 5,
+             "startOffset": 37635,
+             "startPhrase": "第二、正決擇真實義，分三",
+             "startPage": 409
+            }
+           ],
+           "level": 4,
+           "startOffset": 35714,
+           "startPhrase": "決擇空性正見之法，分二：",
+           "startPage": 406
+          }
+         ],
+         "level": 3,
+         "startOffset": 33294,
+         "startPhrase": "第二、學習毘缽舍那之法，",
+         "startPage": 401
+        },
+        {
+         "id": "Z6.2.2",
+         "title": "毗缽舍那所有差別",
+         "level": 3,
+         "outOfScope": true
+        },
+        {
+         "id": "Z6.2.3",
+         "title": "修習毗缽舍那之法",
+         "level": 3,
+         "outOfScope": true
+        },
+        {
+         "id": "Z6.2.4",
+         "title": "由修習故毗缽舍那成就之量",
+         "level": 3,
+         "outOfScope": true
+        }
+       ],
+       "level": 2,
+       "startOffset": 33294,
+       "startPhrase": "第二、學習毘缽舍那之法，",
+       "startPage": 401
+      },
+      {
+       "id": "Z6.3",
+       "title": "彼二雙運之法",
+       "level": 2,
+       "outOfScope": true
+      }
+     ],
+     "level": 1,
+     "startOffset": 5134,
+     "startPhrase": "各別學法，分三：一、學奢",
+     "startPage": 346
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "volume-ab81e123-cc86-418a-8845-28e641b7b6a7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-03-23T23:30:32Z",
+ "volume": 108,
+ "work": "B000036",
+ "title": "0108　善來阿羅漢的故事（七）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-54f16b9a-4605-4fc8-a758-84d542646272",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P89-LL1 ~ P90-L5前說正定……彼二而修。"
+  },
+  {
+   "id": "volume-front-485ff781-770d-4a6d-88f8-af1c1d46c48b",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P375-L2 ~ P375-L6前說正定……二邊而修。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0108影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/SMKK9zZ_K0M",
+   "keywords": [],
+   "duration": 1062,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0108音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/108/ffb0d81b-ac5d-427d-97d4-4b9bdab74cfe",
+   "keywords": [],
+   "duration": 1059,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0108影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/108/cbf4f2d6-df03-40c1-afae-3801a4e51e7d",
+   "keywords": [],
+   "duration": 1061,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-d6c040d5-0aa7-431f-81f8-a00c331255a7",
+  "duration_end": "2022-11-18",
+  "duration_start": "2022-11-12"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"108\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"108\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-f981d66f-3234-4fb1-8841-fa927b4b956c\" data-toc-ids=\"[&quot;toc-4ef0d7d0-c0d6-4842-80df-5c11018dce16&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-f2748edf-0720-4f6b-b30d-5234f3a30d0c\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-cab37b2f-d9db-42ff-91bd-bb7c237c4107\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b619e0f9-6bb6-468e-9f6f-0a881ba40269\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"00:00\" data-time=\"0\"></span></p><p>比丘們看見這樣的事情，都心生疑惑，就請問世尊道：「善來比丘之前是造了什麼業，出生在有錢安樂的家庭？後來又遭受貧窮困苦，長時間地當乞丐，而且還被叫做『惡來』，還被同伴們丟進了垃圾堆裡？又是造了什麼業，值遇了世尊您，斷除了所有的煩惱，得到了阿羅漢果？」<span class=\"seek-to\" id=\"seek-to-c0451bc7-61c3-4518-9a53-19e64099ba84\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"00:52\" data-time=\"52\"></span><span class=\"seek-to\" id=\"seek-to-7905d363-1579-4c9d-9975-064ed99616fe\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"00:52\" data-time=\"52\"></span><span class=\"seek-to\" id=\"seek-to-b3f7a5fc-7472-4688-8b49-a0900391765c\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"00:52\" data-time=\"52\"></span></p><p>佛陀就開始告訴比丘們說：「你們好好聽啊！比丘們，善男子善來造集的業，因緣聚合時，像山洪一般誰也無法阻擋，必定會出現結果。善來自己造集的業，難道會由其他人來各別承受嗎？比丘們，已經造集的業，不會成熟在外在的地界、不會在水界、不會在火界，也不會在風界；所造集的那些善不善業，會成熟在士夫所攝持的蘊、界、處。假使經百劫，所造業不亡，因緣會遇時，果報還自受啊！」<span class=\"seek-to\" id=\"seek-to-d642251c-652e-4272-9614-c23f19086404\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"01:48\" data-time=\"108\"></span><span class=\"seek-to\" id=\"seek-to-fe437c6a-5397-4e62-bfc3-9967ab2cec8f\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"01:48\" data-time=\"108\"></span><span class=\"seek-to\" id=\"seek-to-762e9400-698a-4fab-bae4-16004efdbfdd\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"01:48\" data-time=\"108\"></span></p><p>於是世尊就開始宣說善來尊者往昔的故事。世尊說：<span class=\"seek-to\" id=\"seek-to-7e151cd7-3cdd-42d7-8d76-932d3f845ab9\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"01:55\" data-time=\"115\"></span><span class=\"seek-to\" id=\"seek-to-9e7a2317-8e13-40b1-86b5-712d3577c250\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"01:55\" data-time=\"115\"></span><span class=\"seek-to\" id=\"seek-to-dd7d3849-aafa-4b21-9490-78eb831f6be6\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"01:55\" data-time=\"115\"></span></p><p>「往昔在沒有佛陀出世的時候，有一個獨覺出現在世間，他心懷悲憫，但是不開口說法。那個時候有一位長者，有一天到他的花園裡邊休憩玩樂。當時這位獨覺聖者示現疾病纏身，為了乞食，穿著破衣爛衫進入了他那個華麗的花園。結果長者看見了就非常地不高興，不高興到什麼程度呢？竟然到達了心裡無法容忍的程度！就告訴僕人說：『這個惡來，不容許他進我的花園！』然後僕人看到那個又貧、又病的獨覺就心生悲憫，沒有立刻上前驅趕。結果長者無法容忍，竟然自己上去，居然掐住了那個獨覺的脖子，把他推進了垃圾堆裡。然後對他說：『你怎麼不去跟乞丐為伍，到我的花園裡做什麼！』」<span class=\"seek-to\" id=\"seek-to-428ff10b-1124-4086-858f-b0ee554b7c79\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"03:13\" data-time=\"193\"></span><span class=\"seek-to\" id=\"seek-to-872197bb-28b6-4035-b3d4-73f1508583ec\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"03:13\" data-time=\"193\"></span><span class=\"seek-to\" id=\"seek-to-91409208-37c6-44d5-9bf1-5a7913a78221\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"03:13\" data-time=\"193\"></span></p><p>這個時候，大家可以想一想，他不認識獨覺，獨覺知道自己是聖者呀！「所以他想：『這位煩惱強猛現行的長者，如果太過瞋怒就不好了，要拯救他呀！』於是這個獨覺聖者就像鵝王展翅一般湧上了虛空，示現了熾燃、照耀、降雨，還有放電等等十八種神變。」大家可以想像那種場景，「一個凡夫啊，看見了神通、神變這種事情，就會立刻傾心於神變的功德。」大家可以想想，應該馬上就嚇到了，而且開始生起悔心了。<span class=\"seek-to\" id=\"seek-to-aef1944b-7ea0-41ee-874d-7299b8c382a8\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"04:07\" data-time=\"247\"></span><span class=\"seek-to\" id=\"seek-to-3a070f41-382b-4a68-888b-4262d9df3987\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"04:07\" data-time=\"247\"></span><span class=\"seek-to\" id=\"seek-to-7aad969a-170a-4393-bf35-4f9cb8453755\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"04:07\" data-time=\"247\"></span></p><p>「所以那位剛才發瞋恨心的長者像什麼？就像一個從根截斷的樹一樣，遠遠地拜倒在獨覺聖者的腳下，大聲地說：『善來！聖者！您是真實的福田啊！希望您下來，可憐我這個不識賢聖的鄙人，接受我的懺悔，別讓我萬劫不復、受苦沉淪啊！』這時候因為獨覺聖者是在虛空中，他看到這個長者真心誠意，然後就從虛空中下來了。下來之後，長者行禮以後，就為他準備了種種上妙的飲食、鮮花、薰香等等，來供養這位獨覺，並且悔除自己的惡業。然後就發弘誓願，說：『願我今天所作供養的善根，在未來世生在大富人家，值遇殊勝無上的導師，承事善知識心無厭倦，讓我開悟，趣入解脫之門！』」<span class=\"seek-to\" id=\"seek-to-59c56ea0-5bef-44ca-8f39-be6148a73540\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"05:18\" data-time=\"318\"></span><span class=\"seek-to\" id=\"seek-to-df89386f-1d2f-4dcc-824c-d568c149d9c0\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"05:18\" data-time=\"318\"></span><span class=\"seek-to\" id=\"seek-to-077a9980-2d4c-40b1-9ff0-374898182680\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"05:18\" data-time=\"318\"></span></p><p>佛說到這裡的時候，就說：「比丘們啊！那個時候的長者是誰呢？就是善來！他曾經傷害損惱了獨覺，而且把獨覺叫惡來，又把他推進了垃圾堆。因為這樣的業力，他五百生中一直都當乞丐，而且被人們叫做惡來，還會被同伴丟進了垃圾堆裡面。又由於往昔供養發願的力量，他都生在大富人家，而且在我的教法中出家，斷除煩惱，成為了阿羅漢。比丘你們自己所作的業還要自己承受，果報是不會消失的，所以你們應當修種種的善行，千萬別造惡業，這些都要好好修學啊！」<span class=\"seek-to\" id=\"seek-to-26673f80-fca0-4b18-8e86-7d898e535cd9\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"06:21\" data-time=\"381\"></span><span class=\"seek-to\" id=\"seek-to-7a55fdcc-c201-4a49-8c70-2139b76b2e27\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"06:21\" data-time=\"381\"></span><span class=\"seek-to\" id=\"seek-to-79d7ea23-24a5-4470-84ae-8432395ec3c7\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"06:21\" data-time=\"381\"></span></p><p>到此處，我們也可以想一想：那個長者對獨覺聖者不恭敬的時間，比起五百生來說應該是非常短暫的；推他進了那個垃圾堆裡一次，結果五百生都重複地被推進了垃圾堆裡；他叫那個獨覺惡來，結果五百生中他都被人輕視，並且被叫惡來；他看到獨覺那個樣子，分辨不出來凡夫和聖者，結果把獨覺當成了乞丐，然後自己五百生中都成為真正的乞丐。那就是對具力業門造下的業呀！就一定會感得非常可怕的那個作已增長的業。<span class=\"seek-to\" id=\"seek-to-7b5f576e-c783-434f-867b-2ed3e84424c1\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"07:23\" data-time=\"443\"></span><span class=\"seek-to\" id=\"seek-to-2626113a-309e-49ce-9ebd-a009ef64526b\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"07:23\" data-time=\"443\"></span><span class=\"seek-to\" id=\"seek-to-92369f1e-8169-4803-a44f-2042a88c174e\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"07:23\" data-time=\"443\"></span></p><p>而且那個長者，有沒有記得？他懷著瞋心，還用手掐住獨覺聖者的脖子，把他推進那個堆裡面。其實照理來說，這樣的惡業應該會導致墮落三惡趣的，但經典裡沒有這樣記載，不知道是不是因為懺悔得力，淨化了墮落三惡趣的惡業？但是我們看到就是轉生到人道了之後，還要背負著這樣的惡業，時間好漫長啊！五百生，非常地難熬啊！已經痛苦到快活不下去了，快餓死了！而且被大家欺負，就只能哭泣！<span class=\"seek-to\" id=\"seek-to-301d8e22-1c94-4cdc-a70e-c388068498b3\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"08:02\" data-time=\"482\"></span><span class=\"seek-to\" id=\"seek-to-0c903b68-0338-4228-96a0-545ccab5c527\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"08:02\" data-time=\"482\"></span><span class=\"seek-to\" id=\"seek-to-ff4176c3-70fc-4fe2-9d22-d4e3769e862e\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"08:02\" data-time=\"482\"></span></p><p>但是反過來，他供養獨覺聖者的善業有沒有成熟？也成熟了！當初他發願說：「願我今天所作供養的善根，在未來世生在大富人家。」而且說：「值遇殊勝無上的導師。」對不對？他值遇佛陀了！還有，「承事善知識心無厭倦，讓我開悟，趣入解脫之門！」開悟了，成阿羅漢了！這樣的善業也成熟了，所以才能值遇佛陀。所以善、惡業，有沒有發現是別別成熟的？<span class=\"seek-to\" id=\"seek-to-038d9a28-4fc1-44ed-96d7-1709e05adca6\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"08:38\" data-time=\"518\"></span><span class=\"seek-to\" id=\"seek-to-f73b9217-5fc8-4632-9622-4b11ca7165da\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"08:38\" data-time=\"518\"></span><span class=\"seek-to\" id=\"seek-to-e56eac2f-03a0-445d-902b-45ba31bd7e82\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"08:38\" data-time=\"518\"></span></p><p>我也在想我自己呀！我想我們。啊！用怎樣的眼睛能夠辨別凡聖啊？就一雙俗眼睛，看不出來呀！如果到處觀過、到處看不起別人，就從眼睛看出去這種感覺來下定義的話，萬一碰到一位聖者，大家想想那還能要嗎？造完了惡業之後自己是不知道的，因為不知道眼前人是誰呀，所以就終其一生連懺悔的機會都沒有，那真叫萬劫不復啊！所以在身口意對境的造業上不可不慎啊！不可不慎！<span class=\"seek-to\" id=\"seek-to-8352a490-f0f9-4990-a69f-82e2129ef3dd\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"09:35\" data-time=\"575\"></span><span class=\"seek-to\" id=\"seek-to-33cf85b7-58a0-4973-a879-9581d308a9b6\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"09:35\" data-time=\"575\"></span><span class=\"seek-to\" id=\"seek-to-b910d041-79fc-4137-a608-973473886dbc\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"09:35\" data-time=\"575\"></span></p><p>接著，弟子們又請問佛陀說：「世尊，具壽善來造了什麼業？由於這樣的業的異熟，被世尊宣稱為再再入火界定的眾中最為第一？」你們也有這個問題吧？<span class=\"seek-to\" id=\"seek-to-1ef67c0e-cc21-4a83-a51e-88c560e2de5c\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"09:57\" data-time=\"597\"></span><span class=\"seek-to\" id=\"seek-to-ce224ddf-74c0-4e82-9733-1be2c17b947c\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"09:57\" data-time=\"597\"></span><span class=\"seek-to\" id=\"seek-to-cfc6f4ed-d246-4aa5-aa8c-6777660f26a3\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"09:57\" data-time=\"597\"></span></p><p>聽佛陀的回答。說：「這也是由於願力。在哪裡發願的呢？比丘們，在往昔過去賢劫，那個時候人們的壽命能活到兩萬歲的時候，有導師迦葉如來、摧敵者、正等覺、明行足、善逝、世間解、調御丈夫無上士、天人師、佛、世尊出世，並安住在瓦拉納西的仙人論處鹿野苑。善來就在那位佛陀的教法中出家，而度他出家的那位比丘，被迦葉如來正等覺宣稱為再再入火界定的眾中最為第一──就是他的老師。<span class=\"seek-to\" id=\"seek-to-3c8eac55-08ad-417a-a755-d732a9d11e64\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"10:49\" data-time=\"649\"></span><span class=\"seek-to\" id=\"seek-to-43c1c9f2-2d19-4a82-867f-1c757b16f70c\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"10:49\" data-time=\"649\"></span><span class=\"seek-to\" id=\"seek-to-86f35f59-bdf9-468c-bcba-37efd751daaa\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"10:49\" data-time=\"649\"></span></p><p>當時善來畢生行持梵行，可是卻沒有獲得任何的功德，結果到了臨命終的時候，他就發願說：『我在薄伽梵迦葉如來正等覺無上福田尊前，畢生行持梵行，卻沒有獲得任何功德。薄伽梵迦葉如來正等覺，為釋迦佛的前生殊勝婆羅門童子曾經授記，說：「婆羅門童子，你在未來人們壽命能活到百歲的時候，將成為如來、摧敵者、正等覺、明行足、善逝、世間解、調御丈夫無上士、天人師、佛、世尊（薄伽梵），名為『釋迦牟尼』。」我願以此生畢生行持梵行的善根，在釋迦牟尼佛的教法中出家，斷盡一切煩惱，現證阿羅漢，如我的親教師被薄伽梵迦葉如來正等覺宣稱為：再再入火界定的眾人中的最為第一，我也希望被那位薄伽梵釋迦能仁、釋迦獅子、釋迦王中之尊，宣稱為再再入火界定的眾中最為第一的那個弟子。』他就是由於那個願力，現在就被宣稱為再再入火界定的眾中最為第一。」<span class=\"seek-to\" id=\"seek-to-07128628-dbbe-4dc4-a2cf-abcc7adeb477\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"12:36\" data-time=\"756\"></span><span class=\"seek-to\" id=\"seek-to-6817a11c-4508-420f-ae90-67249800ada1\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"12:36\" data-time=\"756\"></span><span class=\"seek-to\" id=\"seek-to-0a61285d-b98b-4ba6-99fa-0d41db9f1bd4\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"12:36\" data-time=\"756\"></span></p><p>講到這裡，稍停一下，我們可以想一下。善來尊者在那一輩子，他一輩子行持梵行卻沒有什麼修行的成就，這種狀況到臨命終的時候，有的人就會生起不好的念頭。而善來尊者在那個時候，他的示現就是把他一生的梵行，按照教導他的那個佛陀授記釋迦佛的前生那個童子，迴向他能夠遇到釋迦佛。所以看看持戒的力量有多大！這個梵行的戒律，他就把所有的這些善迴向。<span class=\"seek-to\" id=\"seek-to-fa45110e-ce07-4735-baa2-9ddacf673744\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"13:23\" data-time=\"803\"></span><span class=\"seek-to\" id=\"seek-to-7db0d05a-6e6a-4c33-99af-bcb1ab839131\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"13:23\" data-time=\"803\"></span><span class=\"seek-to\" id=\"seek-to-f16b3dfe-5bd2-4972-bc1f-d1852189a96d\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"13:23\" data-time=\"803\"></span></p><p>有的時候我們會想：「啊！我好好努力地持戒，可是我此生好像也沒有獲得什麼修行的功德，也沒有什麼成就。」但是你拿這樣的戒、你拿這樣的梵行去迴向的話，那個結果就會出現。你說這是不是戒善的力量？他是比丘！而且他也是想像他的老師一樣成為第一──入火界定第一。他就是用那個火界定最後把毒龍降伏的。沒有追悔自己所造作的善，也沒有抱怨說：「唉呀！我這麼努力修行，這麼一生持梵行我沒有什麼成就。」都沒有抱怨，而是拿自己所造的善迴向，這是我們都該學習的。接著我們再回到故事中。<span class=\"seek-to\" id=\"seek-to-3340870e-9342-453e-a125-8ef9dd84ad24\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"14:15\" data-time=\"855\"></span><span class=\"seek-to\" id=\"seek-to-b9113af2-3c7d-4e40-9faa-4ac429869b08\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"14:15\" data-time=\"855\"></span><span class=\"seek-to\" id=\"seek-to-8aac8207-d0dc-4c89-96cd-fcbe054e72cf\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"14:15\" data-time=\"855\"></span></p><p>佛陀繼續說：「比丘們啊！既然如此，純黑業的異熟是純黑的，純白業的異熟是純白的，雜業的異熟也是相雜的。比丘們，所以要斷除純黑業和雜業，致力於純白業！比丘們，你們要這樣修學呀！」<span class=\"seek-to\" id=\"seek-to-3549773a-009e-4fd9-b4b2-fa134de6a38f\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"14:40\" data-time=\"880\"></span><span class=\"seek-to\" id=\"seek-to-0e995c01-a4bc-4e7c-99c2-a02bb7fbd5e5\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"14:40\" data-time=\"880\"></span><span class=\"seek-to\" id=\"seek-to-cbadc715-ec06-4f72-bf01-59c65c676d15\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"14:40\" data-time=\"880\"></span></p><p>佛陀叮囑比丘們要這樣修學，那麼自許為佛弟子和修行者的我們，一起學習了這一篇之後，內心中可有觸動？對自己的生命要做一些什麼樣的改變呢？尤其是對於業果認知的部分，就像佛陀說的：「純黑業的異熟，它感得的就是純黑的；純白業的異熟，它也是純白的；那雜業的異熟，也是相雜的。應該斷除什麼？要斷除純黑和相雜的，應該努力地修什麼？要修純白的業呀！」因為純白的業才會有純淨的快樂，不會被痛苦染雜。<span class=\"seek-to\" id=\"seek-to-9e191c30-8586-4b3d-97c4-49d117d1a837\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"15:29\" data-time=\"929\"></span><span class=\"seek-to\" id=\"seek-to-95ef7281-5ca4-480a-8ea9-08bebc16499a\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"15:29\" data-time=\"929\"></span><span class=\"seek-to\" id=\"seek-to-49703fd1-bd89-458e-8d31-d26e32862339\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"15:29\" data-time=\"929\"></span></p><p>我們在人世間修行也好、生存也好，常常覺得身不由己呀！好像被大環境左右，或者被自己周圍的人左右。好像快樂的原因並不在自己的手裡，快樂的主宰也不在自己的手裡，被這個大環境推著，好像走向一個不可知的未來。但是有沒有發現，前面說那個業成熟在哪兒？不是成熟在別人頭上，是成熟在自己的蘊、界、處。所以命運之手是誰？到底是誰？是不是自己的身語意呀！<span class=\"seek-to\" id=\"seek-to-36316cf0-cc70-4b20-b796-a3a2b59d933d\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"16:15\" data-time=\"975\"></span><span class=\"seek-to\" id=\"seek-to-df07f627-a6ac-4bd9-b2b7-f336fb56123c\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"16:15\" data-time=\"975\"></span><span class=\"seek-to\" id=\"seek-to-8d9dd22b-a74c-48f0-83da-253aebd83d19\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"16:15\" data-time=\"975\"></span></p><p>身處於這樣的一個大環境中，我們真的對現在和未來無能為力嗎？我們有沒有責任要為自己打造一個美好的未來呢？要打造一個什麼樣的未來呢？當下可以努力嗎？要怎麼努力呢？是不是要從深信因果，諸惡莫作，眾善奉行開始，而且要自淨其意，學出離心、菩提心、空性，要學習大悲心、無害行等等這一切，從聽聞軌理到親近善知識開始。有沒有發現？我們已經走上了造集純白善業這樣的一個路──由於善知識的引領，由於美好的佛教。所以大家要好好珍惜自己當下的緣起，珍惜這一世的暇滿人身或暇滿的隨順，為自己打造一個輝煌的未來──珍惜當下！<span class=\"seek-to\" id=\"seek-to-924e4902-bb2c-45ff-96f8-8772b6a2a360\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"17:28\" data-time=\"1048\"></span><span class=\"seek-to\" id=\"seek-to-ea627343-a7af-4546-87c6-146c48512c78\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"17:28\" data-time=\"1048\"></span><span class=\"seek-to\" id=\"seek-to-817fba05-3005-4590-a0bb-595fb23f6529\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"17:28\" data-time=\"1048\"></span></p><p>謝謝！<span class=\"seek-to\" id=\"seek-to-b7d502af-2cdd-4a41-a31d-f7f1d59ed50f\" data-media-id=\"volume-media-5d63cd4e-d4fb-4c36-a9bd-680407dd0fbd\" data-label=\"17:29\" data-time=\"1049\"></span><span class=\"seek-to\" id=\"seek-to-60ae4b57-3e7c-446d-85b6-f52f81471b88\" data-media-id=\"volume-media-2bda431b-9148-4bf7-b2a5-332e6b51a6a9\" data-label=\"17:29\" data-time=\"1049\"></span><span class=\"seek-to\" id=\"seek-to-5f899e9a-cade-4c78-af3f-6be9499b2b3c\" data-media-id=\"volume-media-a3378445-96db-4d42-ae3a-32dbc1603ded\" data-label=\"17:29\" data-time=\"1049\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-5ec9f7f3-e47d-4c55-ab00-1ae2b69d2dc8",
+   "value": "2022-11-18",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-b033f335-bf00-44a7-8a42-ea51e736e7a9",
+   "value": "2022-11-12",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/108",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "74665c5d-baea-43f5-b0d1-877cd3902816",
+   "type": "revisionDesc",
+   "when": "2022-11-12T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "b18c5b4b-4bf5-4835-b175-feda6105913e",
+   "type": "revisionDesc",
+   "when": "2023-03-23T23:30:32Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "新增時間碼：01:55、17:28。\n修正時間碼：09:55改09:57、13:22改13:23、14:13改14:15、14:38改14:40、16:13改16:15。\n修正本文：【就從你的眼睛看出去】改【就從眼睛看出去】、【並且如我的親教師】改【如我的親教師】、【他是比丘嘛】改【他是比丘】。\n更新影片：影片版本更新。"
+  }
+ ]
+}

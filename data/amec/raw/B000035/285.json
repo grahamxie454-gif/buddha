@@ -1,0 +1,112 @@
+{
+ "id": "volume-3c98bc3c-fec6-48ea-a01c-27d4b5b443e5",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.2",
+ "timestamp": "2025-12-19T18:55:40Z",
+ "volume": 285,
+ "work": "B000035",
+ "title": "0285　於法鎧師前，十二年中聽受《大毗婆沙》",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-4ae50c8b-39a8-4c1e-ad94-ed4bfee4490c",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P4-L2 ~ P4-L4 此後乃至三十一歲……正法中樞要處者。"
+  },
+  {
+   "id": "volume-front-3ee016cc-a747-49e2-a820-e916db2bbc83",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P108-L5 ~ P109-LL1 學習上下部內明經咒之理……並且已經出版了。"
+  },
+  {
+   "id": "volume-front-ed55b03a-15da-447a-b905-fc4b496f4e25",
+   "type": "front",
+   "title": "備註",
+   "value": "四家合註《白話校註集》第1冊 P121-LL4註釋⑨ ~ P123-L5註釋⑪完 達摩惹喀大……阿羅漢為耶舍尊者。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3",
+   "type": "media",
+   "title": "廣海明月0285音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/285/90b2fc77-d403-40a2-8a32-834ff2f5a171",
+   "keywords": [],
+   "duration": 345,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-c9dff884-4c09-4219-af76-794c27551668",
+  "duration_start": "2020-12-21",
+  "duration_end": "2020-12-23"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"285\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"285\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-84bdba3e-cdf7-491f-b88f-812e34460f5f\" data-toc-ids=\"[&quot;toc-c4b8e9ec-11ff-4459-b52d-f9fa5343e400&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-7421195d-f8e4-419e-bb3d-9cef26eb5ac2\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>《大毘婆沙論》是一切有部的主要論典，全名就是《阿毘達磨大毘婆沙論》，有十萬頌，主要闡述一切有部所承許的根道果的內涵。成書的時間和作者，就像仁波切講的，有很多說法，漢傳的和藏傳還不一樣。我們漢傳對於《大毘婆沙論》的這個說法，主要是依據《大唐西域記》裡邊的記載。說是在佛陀滅度後四百年，那個時候部派林立、學說不一的狀態下，就由迦膩色迦王向脇尊者祈請之後，世友菩薩還有脇尊者等四百九十九位羅漢舉行了第四次結集，然後著述了幾部論，其中有《鄔波第鑠論》、《毘奈耶毘婆沙論》及《阿毘達磨毘婆沙論》。這是一種說法。<span class=\"seek-to\" id=\"seek-to-32aa8683-09c3-4f72-ad8f-aa0bb0b4e10d\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"00:59\" data-time=\"59\" data-is-hide=\"false\"></span></p><p>但在《大毘婆沙論》裡邊記載說：這個論不是在迦膩色迦王那個時代集的，這個論問世是在迦膩色迦王之後，所以時間上是有參差的。現今很多的中、日的學者都認為這個書成書於迦膩色迦王之後，是在龍樹菩薩出世之前，大概在公元 150 年到 200 年之間。這是漢傳的說法。<span class=\"seek-to\" id=\"seek-to-3c948d9d-3ca9-4491-af50-f75e820d4b98\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"01:28\" data-time=\"88\" data-is-hide=\"false\"></span></p><p>那麼藏傳的說法分三種，這都跟阿育王有關係。第一種就是在阿育王的時期，於印度賓陀山名優寺，有在聽嗎？由優波毱多尊者帶領五百羅漢弟子集結著作而成，這是一種說法。第二種說法，還是在名優寺，但作者為主持第二次集結阿羅漢的耶舍尊者等五百羅漢，這是第二種說法。第三種是依據克主傑大師所著的《密續總綱》裡邊說，一切有部承許《大毘婆沙論》是集凡聖二眾之力著作而成，經部宗則承許為未登聖位的班智達所撰。<span class=\"seek-to\" id=\"seek-to-b8de5eed-7801-4f54-9770-c7df94e83610\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"02:15\" data-time=\"135\" data-is-hide=\"false\"></span></p><p>那麼「近護」是誰呢？就是第四代付法藏師，約公元前三世紀，就是優波毱多，也叫近隱。西晉三藏安法欽譯的《阿育王傳》中有這樣的記載，說這位尊者出生在摩突羅國，為毱多長者的第三個兒子，後來受商那和修度化出家，不久就證得了阿羅漢的果位。他非常地神勇，曾調伏魔王，令其守護僧伽，並且以神通教化弟子。凡是有一個人成就了阿羅漢，他就擲一個四寸的木條，丟在什麼地方呢？丟在一個洞穴裡，那個洞穴大概是長三十六尺、寬二十四尺，應該這是有精確記載的。後來當木條塞滿洞穴的時候，他就把法脈付予了第五代的付法藏師提多迦尊者，然後他就示現涅槃了。他一生度了很多很多的眾生，因此佛授記名為無相好佛，意思是說這位了不起的祖師，他除了沒有佛的相好，但他度生的事業與佛沒有差別。<span class=\"seek-to\" id=\"seek-to-fe6a02eb-afc9-4b37-adfc-9fc122a606b3\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"03:42\" data-time=\"222\" data-is-hide=\"false\"></span></p><p>這裡邊又說《阿育王傳》提到阿育王是以優波毱多尊者為師，但是在《多羅那他印度佛教史》中記載，優波毱多尊者大約在阿育王沒有登基前就已經示寂了，所以當阿育王在護持教法的時候，他碰到的是第七代的付法藏師──大善見。<span class=\"seek-to\" id=\"seek-to-85c06f6c-8cf2-4dc1-a709-788b27e479ad\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"04:10\" data-time=\"250\" data-is-hide=\"false\"></span></p><p>那麼，阿底峽尊者學《大毘婆沙論》的時候，是跟哪一位上師學的呀？達摩惹喀大，對吧！也可以義譯為法鎧，法鎧上師。這位上師是阿底峽尊者主要的上師之一，約 10 世紀。這位大善知識具有非常殊勝的布施的功德，曾經幫一位病人向醫生問診，然後這個醫生說需要以活人的血肉作藥──現在沒有人開這種藥了──那個時候，這位上師就布施了自身的血肉，然因過於疼痛而昏厥。昏迷中就見一位白衣人前來讚歎，並且用手加持他，然後傷口立刻就痊癒了，醒來之後就發現身體完好如初。這都是不可思議的菩薩在布施的時候會發生的事情，在佛經裡寫的也是這樣。我們看到白衣人馬上會想到誰呀？哇！是不是觀世音菩薩？這裡邊說相傳白衣人即是觀世音菩薩的化身。這位善知識最初是一切有部的菩薩，後來就進入中觀派，著有《修心利器之輪》。阿底峽尊者就是跟這樣的一位上師，十二年中聽受《大毘婆沙論》。<span class=\"seek-to\" id=\"seek-to-68de4d9d-1795-4ae3-8c85-ac68a95fc882\" data-media-id=\"volume-media-4a403590-06c8-4eab-b929-67d9cd7f10d3\" data-label=\"05:44\" data-time=\"344\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-1570e7ea-4a1b-4d1b-b0cd-225c05f52660",
+   "value": "2020-12-21",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-57380b8e-9b54-4b02-98cf-2a98221bf981",
+   "value": "2020-12-23",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/285",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "bee59d5e-09ff-4600-9e79-c89ff31dcc48",
+   "type": "revisionDesc",
+   "when": "2021-05-18T08:12:03Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "a2e4fab6-f4f1-4a76-bc4a-ae61718cd46e",
+   "type": "revisionDesc",
+   "when": "2021-05-19T11:43:20Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新標題"
+  },
+  {
+   "id": "bf70868d-8d23-40d0-95e9-7b7ce57b29fc",
+   "type": "revisionDesc",
+   "when": "2025-12-19T18:55:40Z",
+   "version": "1.2",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

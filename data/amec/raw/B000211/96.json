@@ -1,0 +1,127 @@
+{
+ "id": "volume-b8a005ac-e1e5-4297-b35a-7cad968ec659",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "0.0",
+ "timestamp": "2026-12-04T04:23:10Z",
+ "volume": 96,
+ "work": "B000211",
+ "title": "0096　複習：諸中觀師如何答覆（四）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-77f5553f-8f4b-467e-9769-569c938a9832",
+   "type": "front",
+   "title": "《廣論・毗缽舍那（上）校訂本》段落",
+   "value": "P62-L1 ~ P65-LL3如是爾者……一切斷見。"
+  },
+  {
+   "id": "volume-front-bd0c1468-4177-4d35-ba40-fca0361dcb7b",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P423-LL2 ~ P425-L7然彼說者……一切斷見。"
+  },
+  {
+   "id": "volume-front-cd6ccac7-8efd-49db-8bc8-99818112773f",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-2189c5d6-d756-43fd-bc67-d1ed01e159cf",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0096影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/o71GToxCcj8",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-d7f385ee-85c0-44f3-a888-5cec28c62c3c",
+  "duration_start": "2026-12-05",
+  "duration_end": "2026-12-11"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"96\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"96\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-a2cf1e5b-1276-4d47-9c6e-e24856dc5da1\" data-toc-ids=\"[&quot;toc-669467bf-d806-426d-ad77-091c607b7449&quot;]\"></span><p>&nbsp;</p><p class=\"text-center\">新講次即將上線，敬請期待！</p><p class=\"text-center\">講次首播時間&nbsp;<br>加拿大（PEI）時間：週五20:45&nbsp;<br>亞洲（台灣）時間：週六08:45</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/96/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/96/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/96/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/96/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/96/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-89af635e-161f-4fed-b0f2-98b236b5a538",
+   "value": "2026-12-05",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-53dd7301-8b15-4c07-aa0a-8f69800810b5",
+   "value": "2026-12-11",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/96",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "e27cc69c-60aa-4921-83d1-ab2a11fe7253",
+   "type": "revisionDesc",
+   "when": "2026-12-04T04:23:10Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "volume-daadd262-123c-416f-86c6-1ebd1dd66f1b",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2023-11-08T17:53:24Z",
+ "volume": 465,
+ "work": "B000035",
+ "title": "0465　妙音笑大師科判（二）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-5bd3800b-6be1-4ad6-90f8-72697996e0bf",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L11 ~ P11-L12 由是因緣……無違殊勝。"
+  },
+  {
+   "id": "volume-front-24d4fdf2-b8d5-46f9-a328-072ca00dff4d",
+   "type": "front",
+   "title": "音檔",
+   "value": "7B 03:48 ~ 7B 05:45"
+  },
+  {
+   "id": "volume-front-38c29f05-62ea-4617-8a15-f15adb6c876e",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P215-L1 ~ P215-LL3　( 2016 南普陀版：P215-L2 ~ P215-LL2 )"
+  },
+  {
+   "id": "volume-front-6403c000-999c-4aab-aba9-a50f8c76e542",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "由是因緣……想像得到。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e",
+   "type": "media",
+   "title": "廣海明月0465音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/465/3d31b1d6-5d5c-45cb-b840-d0a584fcd25e",
+   "keywords": [],
+   "duration": 300,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-088cbd2a-6375-4fe8-a26e-e038bcb18574",
+  "duration_end": "2023-11-15",
+  "duration_start": "2023-11-09"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"465\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"465\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-4d1aadaf-9653-44a7-a04b-04710954a04c\" data-toc-ids=\"[&quot;toc-1edc3af5-7c32-4a91-ba1b-0ebce1c7edd0&quot;]\"></span><p><span class=\"seek-to\" id=\"seek-to-28da1f48-b3c3-4071-9a4f-108304584e87\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"00:00\" data-time=\"0\"></span></p><p>第四個、成立聖教無違之因。在《四家合註白話校註集》的第168頁說：「趣入大乘道的時候」，有幾種方式啊？「共通和不共通兩種。共通的道，就是指小乘法藏中說到的眾多道，因此這些道怎麼會是應該捨棄的法類呢？所以除了希求獨自寂靜安樂等少許的特殊內容不共的以外，其他所有的一切，即便是大乘行者也都必須修持。所以在菩薩的方廣藏中廣說三乘法類」，菩薩的藏經為什麼講了那麼廣，都說三乘法，原因就是在這兒啊！<span class=\"seek-to\" id=\"seek-to-78fc7329-ec90-4b31-9b60-53252af7f190\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"00:40\" data-time=\"40\"></span></p><p>「另外，正遍知的佛陀，不是僅僅滅除少分的過失、圓滿少分的功德，而是完全地斷除了所有種類的過失、圓滿了所有種類的功德。能夠成辦如此果位的大乘道，也必須能滅除所有的過失、發起所有的功德，所以大乘道完整統攝了其他一切法乘所有的斷、證功德品類。因此所有的佛語全部都統攝在成佛大乘道各部分的支分之中。因為絕對沒有不能去除一點過失、不能發起一點功德的佛語，這是不存在的；這一切沒有任何一項是大乘的行者所不能成辦的！」換一句話說，除去一切過失、發起一切功德，一定要依靠佛語。<span class=\"seek-to\" id=\"seek-to-3bbcb89c-6247-4015-ac5a-1227928c371a\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"01:36\" data-time=\"96\"></span></p><p>第五個是什麼啊？斷諍。<span class=\"seek-to\" id=\"seek-to-5b207ab6-5a6f-407b-a175-99ffd1de0d87\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"01:40\" data-time=\"100\"></span></p><p>第六個是什麼？開示彼為應理。這分兩個：一個是經續相共應理，第二個是「若不爾者，便致謗法之理。」這個結果很嚴重！如果你不通達一切聖教無違就會謗法。所以這一點是直接可以遮除無間地獄，那麼漫長的、最可怕的地獄的因就遮除了，因為得到這個殊勝的教授。<span class=\"seek-to\" id=\"seek-to-645762c7-cfde-472b-a471-a0ffa720e0c9\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"02:05\" data-time=\"125\"></span></p><p>第七，通達一切聖教無違的方便。是什麼呢？記不記得？《廣論》上說：「<span class=\"scripture-kai\">是故應當依善依怙，於其一切正言，皆是一數取趣成佛支緣所有道理，令起堅固定解。</span>」諸現能修學的就開始修，如果現在不能夠實際去做到和停下來的，亦不應該以自未能趣而為因相就便棄捨。這句話就是說，我不因為現在做不到就丟掉，那應該怎麼辦呢？「<span class=\"scripture-kai\">應作是思：願於何時於如是等，由趣遮門，現修學耶？</span>」就是我什麼時候能把這些做不到的全都做到了呢？「<span class=\"scripture-kai\">遂於其因，集積資糧、淨治罪障、廣發正願。以是不久，漸漸增長智慧能力，於彼一切悉能修學。</span>」為什麼不能修學？就是資糧未聚、罪障未淨，正願沒發，棄捨了嘛！那如果反過來就是集聚資糧、淨治罪障，又廣發正願，不久什麼就增長了？智慧、能力、資糧全增長了。增長了之後，注意喔！「於彼一切悉能修學」，注意！「一切」喔！如果我們不能把這一切應學的能夠修學的話，就不可能進步了，一定是越學越廣、越學越廣。<span class=\"seek-to\" id=\"seek-to-99d0e590-1fd0-42ea-b731-f7cff656c70a\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"03:29\" data-time=\"209\"></span></p><p>這段之前我們仔細學過，師父把這段《廣論》總攝為幾個重點，還記得吧？怎麼學呀？怎麼有方便呢？第一、一定要依止善知識；第二、善巧修學佛法的整體大綱、質量、次第，就是要廣大聽聞；第三、知入處，還是要問善知識：現在要怎麼樣啊？有的人去請教善知識說：「最近修學遇到什麼問題，怎麼……」就是入處。甚至遇到發生一個事情，在這個事情中，自己的世俗知見一大堆，佛法的知見卻不翼而飛了。這種狀態下，那我在這件事情上，內心進入佛法的調心地方怎麼去「入」呢？都要知入處。整個道次第也要知入處，在每次事相上也要知道依戒而行的入處在哪裡。第四是知深進方便。第五、行果圓滿。是不是這就是「通達一切聖教無違」的方便啊？<span class=\"seek-to\" id=\"seek-to-67f78009-d41d-4adf-a920-0031d793e7cc\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"04:21\" data-time=\"261\"></span></p><p>第八個是什麼？此論開示一切聖教無違，故具此種殊勝。非常、非常美！就是這部論。<span class=\"seek-to\" id=\"seek-to-b04d9f6e-9ac8-4b2a-a9a2-dbe32a6023b3\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"04:32\" data-time=\"272\"></span></p><p>這就是我們今天學習的這段《廣論》的原文：「<span class=\"scripture-kai\">由是因緣，以此教授能攝經咒一切扼要，於一補特伽羅成佛道中而正引導。故此具足通達一切聖教無違殊勝。</span>」透過妙音笑大師的科判，我們可以總攝出《廣論》開示「通達一切聖教無違殊勝」的要點。<span class=\"seek-to\" id=\"seek-to-44ff7077-69b5-4d0d-9662-7fe7dc9be346\" data-media-id=\"volume-media-3fa73bc9-337b-4a36-8f71-3e7e7cb0d64e\" data-label=\"04:59\" data-time=\"299\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3f71820f-9808-4624-8b98-02d7d5b0c917",
+   "value": "2023-11-15",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-7e393faa-9d9d-474a-a509-a93810fdbdb0",
+   "value": "2023-11-09",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/465",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "07e495ba-e3d8-4c77-8c5e-3aebe98aca48",
+   "type": "revisionDesc",
+   "when": "2023-11-08T17:53:24Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  }
+ ]
+}

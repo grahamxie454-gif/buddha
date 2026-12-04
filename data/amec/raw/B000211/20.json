@@ -1,0 +1,173 @@
+{
+ "id": "volume-b22d772b-78a7-4f54-9bc2-af0b26372353",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.4",
+ "timestamp": "2024-09-19T02:22:10Z",
+ "volume": 20,
+ "work": "B000211",
+ "title": "0020　複習：唯奢摩他非為完足，更須毗缽舍那",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-dada7573-fc6e-48a0-9164-e985bd42bbfb",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P399-L2~ P401-LL1如是唯以……空性見解。"
+  },
+  {
+   "id": "volume-front-24119983-53ee-425b-a17b-9197d72d96da",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0020影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/Q4iYjkymCWk",
+   "keywords": [],
+   "duration": 888,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0020音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/20/66c670be-7093-44c3-8738-9bc86de8281c",
+   "keywords": [],
+   "duration": 887,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0020影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/20/829de13f-c1d3-4288-8cc2-122c2f9dc79c",
+   "keywords": [],
+   "duration": 887,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-183bc037-c8d2-429b-a87b-ff77886abc2b",
+  "duration_start": "2024-09-14",
+  "duration_end": "2024-09-20"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"20\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"20\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-75ec8681-77a3-4238-92b1-1800ddcd3b66\" data-toc-ids=\"[&quot;toc-14ece90b-6320-4ac5-9123-8ee0f69eb5f0&quot;,&quot;toc-c4c97e48-34af-4ba8-bb0b-ebfc36193cd0&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-45bfc7f3-93b7-4843-b152-69a5b5d38c95\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-360ad5f3-df01-4c69-8ece-db3a16dec4b4\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-4d2e9104-5223-4d59-bcd6-9db956a91ef7\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！我們今天一起學習毗缽舍那，我想了一下，我覺得我們都是一段一段這樣講的，大家會不會對已學的毗缽舍那沒有一種整體感？所以我想安排一個小小的複習課，從一開始《廣論》的原文開始迅速給大家穿一下，這樣的話你們以後想要迅速地看一下，也就可以看這一講。開始囉！<span class=\"seek-to\" id=\"seek-to-79644b0a-49e3-42cd-a46d-cac3b46c51a6\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"00:43\" data-time=\"43\"></span><span class=\"seek-to\" id=\"seek-to-4e9d51ef-7349-4ccc-b6b1-80dc14a1e923\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"00:43\" data-time=\"43\"></span><span class=\"seek-to\" id=\"seek-to-4bb3eea6-5d27-4c3e-9b94-567ac211caa1\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"00:43\" data-time=\"43\"></span></p><p>獲得了如同前文所說的寂止，也就是具有內心隨其所欲安住於一個善所緣，因而安置於何處都能夠安住的無分別，而且這無分別一定要遠離沉沒的清晰──它非常清晰，遠離了沉沒，而且要具有止觀的一種利益的特徵，就是歡喜與安樂。注意喔！當練到了這種高度的時候，已經具有清晰，又有歡喜與安樂，這個時候的人的狀態活得幸福嗎？太幸福了！因為整天都是歡喜與安樂，而且頭腦特別清晰，那這樣的話其實活著就是很美了！<span class=\"seek-to\" id=\"seek-to-d3dbbfeb-37fd-4373-a9cc-789a360af2d4\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"01:42\" data-time=\"102\"></span><span class=\"seek-to\" id=\"seek-to-8a328dd2-9ec1-4fb0-8c4e-fbf43c2f35bf\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"01:42\" data-time=\"102\"></span><span class=\"seek-to\" id=\"seek-to-e256e9f9-80e9-42ae-8987-0571282b6c57\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"01:42\" data-time=\"102\"></span></p><p>但是行不行呢？還是不行。僅僅如此仍然不可以喜足，為什麼？因為這樣的時光會被死主所摧壞，因為我們還必須發起對於真實性的義理無顛倒地定解的智慧，要修持勝觀。因為如果不是這樣的話，由於僅僅這樣的定，注意喔！奢摩他的那個定它是與外道共通的。如果只是單純對這樣的定進行串習，那也如同他們的道一樣──他們的道有什麼問題？就是不能正斷煩惱種子，所以終究儘管現法是很樂，每天都很舒服、很快樂、很喜樂，但是終究無法從三有中解脫，還是在死主的口中。<span class=\"seek-to\" id=\"seek-to-925667d9-13e5-4d60-9684-48427aa14c60\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"02:42\" data-time=\"162\"></span><span class=\"seek-to\" id=\"seek-to-2de852b9-1a2c-49ef-b6e0-01b93b9c599d\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"02:42\" data-time=\"162\"></span><span class=\"seek-to\" id=\"seek-to-ae79b7e3-2c43-44b1-a406-f03c097f67b7\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"02:42\" data-time=\"162\"></span></p><p>所以在《修次初篇》中也提到：「既然對於所緣內心堅固，應當以智慧觀擇。如此生起智慧的光明，藉此就能夠完全地斷除愚癡的種子。如果不這樣做的話，那就跟外道一樣，就只能透過修定啊、透過等持，即使修到最高的天上，即使壽命有八萬大劫，那個定力消失之後，所有的輪迴中的這些事情再度地找來。因為什麼？因為沒法斷除煩惱。所以就如同佛陀在經典中說過的：『<span class=\"scripture-kai\">世人雖修三摩地，然彼不能壞我想，其後仍為煩惱惱，如增上行修此定。</span>』」<span class=\"seek-to\" id=\"seek-to-ae2ee24e-cf7c-4aa2-9ded-d6fe1b62b8e1\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"03:44\" data-time=\"224\"></span><span class=\"seek-to\" id=\"seek-to-3b9cebbe-9430-46fa-8be7-8b37ac93f85e\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"03:44\" data-time=\"224\"></span><span class=\"seek-to\" id=\"seek-to-b40958c1-ffb6-47a3-9298-2631d9b71a67\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"03:44\" data-time=\"224\"></span></p><p>大師解釋說：其中提到「雖修三摩地」，就是前面所說的具足什麼呀？無分別、清晰，還有喜樂等特徵的這個等持。你雖然用功修持了這樣的定，但是還是無法斷除我執，佛陀說：「然彼不能壞我想」，是由於還沒有斷除我執，因此之後還是會產生煩惱，在這三界裡流轉。所以佛陀說：「其後」，就是你這個定境結束之後，還是「仍為煩惱惱」。「煩惱惱」的感覺是沒有一個有情會舒服的，它強烈地不知道到達多麼痛苦的境地，所以這個「煩惱惱」的問題一定要解決的！<span class=\"seek-to\" id=\"seek-to-19b22cc3-3f61-49e9-80f3-4aab9d4ead18\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"04:36\" data-time=\"276\"></span><span class=\"seek-to\" id=\"seek-to-f0b0794e-63ec-4957-b06b-254d25f17b17\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"04:36\" data-time=\"276\"></span><span class=\"seek-to\" id=\"seek-to-3f072e0a-015a-4772-93ad-9212e0957389\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"04:36\" data-time=\"276\"></span></p><p>如果心想：那麼要透過修持什麼才會獲得解脫呢？注意！到底怎樣才能獲得解脫呢？緊接著在這段經文之後，佛陀就說了「<span class=\"scripture-kai\">設若於法觀無我</span>」等一串文，就是指如果分別觀察無我之法，進而發起理解無我義理的智慧；「<span class=\"scripture-kai\">既觀察已若修習</span>」，是指獲得了無我正見之後，維繫無我的正見並且修持勝觀；「<span class=\"scripture-kai\">此因能得涅槃果</span>」，是指獲得了涅槃或者解脫果位之因，是什麼呀？即是無我正見。如果心想：那麼如同修持無我能獲得解脫一般，沒有無我而修持其他法，是否也能獲得解脫呢？意思就是說，只有這一個法嗎？只有這一個無我的法能獲得解脫，有沒有其他的呢？佛陀說：「<span class=\"scripture-kai\">由諸餘因不能靜</span>」，就是指即使修持無我正見以外的其他道，如果沒有證得無我，便無法止息痛苦與煩惱。<span class=\"seek-to\" id=\"seek-to-37aada3c-8331-4092-83ff-6fbf6175943b\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"05:56\" data-time=\"356\"></span><span class=\"seek-to\" id=\"seek-to-18154c4c-add9-4ad8-ac8d-fb8f1ff3aa3f\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"05:56\" data-time=\"356\"></span><span class=\"seek-to\" id=\"seek-to-f5d88648-ef20-44e9-bc3e-40a4f72438c4\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"05:56\" data-time=\"356\"></span></p><p>這段經文極其清楚地開示了──注意──極其清楚地開示了唯有無我慧才能截斷三有的根本。我再說一遍：唯有無我慧才能截斷三有的根本，你才能夠解脫生老病死這個非常可怕的魔咒。在《中觀修次》當中也有引述這段經文，破斥了支那和尚的承許，所以對於這點必須獲得定解。因為外道的仙人雖然也具有等持、神通，哎呀！數不清的那些眾多的功德，但是極其可惜，由於沒有無我正見，所以他們絲毫也無法跨出輪迴半步，還是在死主的口中受盡輪迴的折磨。<span class=\"seek-to\" id=\"seek-to-79bfce1e-2223-462c-8a86-0d41d00be0e7\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"06:55\" data-time=\"415\"></span><span class=\"seek-to\" id=\"seek-to-9f14fc24-4a79-4e5a-934f-ef9ed78eee34\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"06:55\" data-time=\"415\"></span><span class=\"seek-to\" id=\"seek-to-bf23f156-3697-485a-8bf4-ac8b52a5e635\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"06:55\" data-time=\"415\"></span></p><p>相同地，前面的文引述了《菩薩藏經》中說：「不了解至言當中所宣說的這個真實性，僅僅獲得等持就感到滿足了，對於修定產生錯覺──修定是修持甚深義之道的增上慢，因此他也無法從輪迴中解脫。我基於這個意趣而說」，注意聽！「我基於這個意趣而說：『從他人聽聞，能夠從老死中解脫。』」這是導師世尊自己解釋了自己的意趣，清楚地宣說。「從他人聽聞」指的是從他人聽什麼呢？聽聞宣說無我。<span class=\"seek-to\" id=\"seek-to-f93c86bc-cdf9-4e15-9c6f-d115c86bebb1\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-005fd00b-fec3-4fd8-90cc-5e629685ec98\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-6626e9ff-a5f8-43b9-bd48-e642997c4ff1\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"07:50\" data-time=\"470\"></span></p><p>因此要破除一種見解，這種見解是什麼呢？就是認為不必要向外從正士善知識進行聽聞無我義理的聞思，然後自己就能於內生起。就是說其實空性的道理你不用聽，你只要坐著、坐著、坐著，好像一個水杯慢慢地沉澱，空性見就自己浮上來那種感覺，自己生起來。對不起！沒有這樣的事情。就是要破除這種想法和這種執著，甚至很天真地認為這樣就可以證得空性，是沒有的！一定要跟隨善知識，聽聞佛所說的聞思修空性的法。對吧？所以佛陀才說：「從他人聽聞，能夠從老死中解脫。」這一點請不要有疑惑，也不要去質疑。<span class=\"seek-to\" id=\"seek-to-b20038b4-cd52-4fb4-a6c1-12054d451c8f\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"08:50\" data-time=\"530\"></span><span class=\"seek-to\" id=\"seek-to-01af37b1-8c7b-4f73-9930-fc395e4cb48f\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"08:50\" data-time=\"530\"></span><span class=\"seek-to\" id=\"seek-to-6417c989-942f-42a4-9648-e17adbe9721d\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"08:50\" data-time=\"530\"></span></p><p>但是你說：「那我可不可以問為什麼呢？」你可以去問為什麼，但是為什麼不是說：「這是不是不是真的？」這是佛陀所說的，因為我們是學佛的，一定要學佛陀是怎麼樣去證悟空性，解脫生老病死。他是示道大師，他一定了解這所有的方式，那跟隨著他學──我們也就走到那一天！<span class=\"seek-to\" id=\"seek-to-9fa4d5fa-6c16-47b9-bb1a-43baffe7a3e3\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"09:15\" data-time=\"555\"></span><span class=\"seek-to\" id=\"seek-to-82b6952f-30f7-490c-992c-fefe85fe769e\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"09:15\" data-time=\"555\"></span><span class=\"seek-to\" id=\"seek-to-434f96e8-d9e9-426a-8090-1fe3ebf2b009\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"09:15\" data-time=\"555\"></span></p><p>總體而言，一切佛語有些是直接宣說真實性──宣說空性，即使沒有直接宣說真實性的，也必然是間接地臨近、歸入於真實性。在發出了知真實的光明之前，其實都無法去除愚癡的黑暗；如果發起了知真實的光明，就能夠去除愚癡的黑暗。有了光明，黑暗一定沒有；有黑暗，光明就不存在。所以只用一種專注的寂止，是不能淨化正智，也不能夠去除愚癡的黑暗，就是必須要修習勝觀。<span class=\"seek-to\" id=\"seek-to-d2c9d15e-62f4-4a16-a3e6-78b4cb59ba5b\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"10:02\" data-time=\"602\"></span><span class=\"seek-to\" id=\"seek-to-6e9f5c13-6378-4b58-975c-d3646c32e43b\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"10:02\" data-time=\"602\"></span><span class=\"seek-to\" id=\"seek-to-f627c17d-8bf8-4233-a642-993c86757507\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"10:02\" data-time=\"602\"></span></p><p>因此心想：「要尋覓定解真實性無我義理的智慧」，必定應當尋求智慧，因為《修次中篇》中說：「接著修成寂止，要修持勝觀。應當如此地思惟：世尊一切的教言都是善妙宣說，都只是現前彰顯真實空性或者間接地趣向於真實空性。如果了知了空性的話，就能夠遠離一切見網，就如同發出光明便能消除黑暗一樣。只獲得寂止，是不能淨化正智──就是真正的智慧，或者清淨的智慧──也不能去除障蔽光明的黑暗。如果以智慧完善地修持真實，才能夠淨化正智，證達真實，唯有智慧才能正確地斷除蓋障。所以我應當安住於寂止，以智慧全面地探求真實，不應該僅僅以寂止為滿足。那真實是什麼呢？就是指勝義中一切事物由補特伽羅我及法我兩種空性。」<span class=\"seek-to\" id=\"seek-to-86dd4bd5-2a68-4d8a-9913-3dae8c721941\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-db4edcc9-785b-4abf-a0b6-a9a77b504a0d\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-e56a3348-ef3f-4cd2-ac81-38e30c486ab0\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"11:32\" data-time=\"692\"></span></p><p>而真實性，在六度當中是由哪一度來證達的呢？是由智慧度證達，靜慮等等是無法證達空性的，所以不應把單純的靜慮誤認為是智慧度，一定要生起智慧。因為《解深密經》當中說：「世尊！菩薩對一切諸法的無自性性，是以何種波羅蜜多受持的呢？佛陀回答說：觀自在！是以般若波羅蜜多受持的。」在《修信大乘經》中也說：「如果不安住於智慧，菩薩信解大乘，在大乘中再怎麼行持，我都不會說能夠出離。」<span class=\"seek-to\" id=\"seek-to-588cec8c-bcfc-44e9-a13a-6f8522333f95\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"12:25\" data-time=\"745\"></span><span class=\"seek-to\" id=\"seek-to-ff7832ca-5649-48b9-a50b-bed11dd988dd\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"12:25\" data-time=\"745\"></span><span class=\"seek-to\" id=\"seek-to-bde2440c-49e3-4491-b00a-f4e7a2b21950\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"12:25\" data-time=\"745\"></span></p><p>好！接著我們就要到第二科。第二科、學習毗缽舍那的方法，分為幾個？分為四個。第一個是依止毗缽舍那的資糧；第二個是毗缽舍那的分類；第三是修持毗缽舍那的方法；第四、透過修持而成就毗缽舍那的標準。<span class=\"seek-to\" id=\"seek-to-3ccf094f-4245-46dd-86ec-a25dbe4826e6\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"12:43\" data-time=\"763\"></span><span class=\"seek-to\" id=\"seek-to-d28ed76f-37e9-49a2-861e-80b9e053942a\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"12:43\" data-time=\"763\"></span><span class=\"seek-to\" id=\"seek-to-00cca522-e7ef-4c3f-afa6-19582c84af0e\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"12:43\" data-time=\"763\"></span></p><p>我們先來複習第一科：依止無顛倒地了知至言扼要的這個智者聽聞無垢的教典，透過聽聞以及思惟的智慧發起證達真實性的正見，這是必不可少的毗缽舍那之因的資糧。因為對於本相的義理，如果沒有徹底確認的正見，就不可能生起證達如所有性的勝觀證德。<span class=\"seek-to\" id=\"seek-to-19490e93-7273-48d4-8564-8785cd7565db\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"13:12\" data-time=\"792\"></span><span class=\"seek-to\" id=\"seek-to-046368ba-9022-40b9-9a60-346bfc4db237\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"13:12\" data-time=\"792\"></span><span class=\"seek-to\" id=\"seek-to-fb2b96d8-3fd6-4acb-8507-aa2ec6b17134\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"13:12\" data-time=\"792\"></span></p><p>而這樣的正見，不能依不了義，必須要依了義而尋求，所以就必須了知了不了義的差別，以證悟了義至言的義理。而這如果沒有依靠成為定量的開大車軌的大師解釋意趣的論典，就如同天生的盲者他沒有導盲的人亂走的話，會前往可怕的地方一樣。所以我們必須要依靠無顛倒的釋論，才能夠達到那個光明的地方，避開黑暗。<span class=\"seek-to\" id=\"seek-to-06813f6b-d087-44fd-8d2a-778b2ddacd1e\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"13:51\" data-time=\"831\"></span><span class=\"seek-to\" id=\"seek-to-1d11a5f9-cbc6-4758-9f3d-e49839159be3\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"13:51\" data-time=\"831\"></span><span class=\"seek-to\" id=\"seek-to-6b1bb462-0ba5-4464-a70b-522d0fd59e25\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"13:51\" data-time=\"831\"></span></p><p>那麼我們要依靠的是什麼樣的釋論呢？這樣我一邊複習，你們會一邊回憶出來嗎？回憶不出來也沒問題，慢慢地就可以捋出一條線。那麼依靠的是什麼樣的釋論呢？佛世尊親自在眾多的經典與續典中極其明晰地授記，能夠闡釋聖教的心藏──遠離一切有無二邊的甚深義，在三地當中眾所周知的聖者龍樹。所以應當依靠龍樹菩薩的論著，而尋求證達空性的正見。<span class=\"seek-to\" id=\"seek-to-0628c241-1b7e-4ad3-9dc7-d209bd554126\" data-media-id=\"volume-media-b225b55d-2dcd-4dc0-aaf3-1607639662c2\" data-label=\"14:40\" data-time=\"880\"></span><span class=\"seek-to\" id=\"seek-to-4b500580-2e5c-4c6c-aaa9-2a9b279cf7f6\" data-media-id=\"volume-media-87fecc22-b3c3-4e59-933b-8ebcc3e93270\" data-label=\"14:40\" data-time=\"880\"></span><span class=\"seek-to\" id=\"seek-to-65352e26-a32c-4baf-92cb-10bfa8a405dc\" data-media-id=\"volume-media-ebfcd4a4-8d79-4f29-8cd9-b5a070037172\" data-label=\"14:40\" data-time=\"880\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/20/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/20/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/20/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/20/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/20/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-58a86467-f2f5-4dde-8e74-ffb3c8f977d5",
+   "value": "2024-09-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-2d97f43c-3040-4e1b-907d-a41c688732fd",
+   "value": "2024-09-20",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/20",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "c9157471-31eb-4af6-8ea9-a41127aefa17",
+   "type": "revisionDesc",
+   "when": "2024-09-14T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "be6ef987-cdf5-421f-a731-7f2b778ca448",
+   "type": "revisionDesc",
+   "when": "2024-09-14T16:35:12Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正音檔：音檔版本更新。\n修正影片：影片版本更新。\n修正時間碼：01:41 改 01:42、02:41 改 02:42、04:35 改 04:36、07:49 改 07:50、09:14 改 09:15。"
+  },
+  {
+   "id": "eaf06c6d-59ec-47e9-9596-6249254ab906",
+   "type": "revisionDesc",
+   "when": "2024-09-16T17:31:51Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正本文：【般若般羅蜜多】改【般若波羅蜜多】。\n修正影片：影片版本更新。"
+  },
+  {
+   "id": "256e51d2-1b13-4b43-8edb-bbeec51c6238",
+   "type": "revisionDesc",
+   "when": "2024-09-18T04:47:34Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正本文：【我們已經走到那一天】改【我們也就走到那一天】。\n修正影片：影片版本更新。"
+  },
+  {
+   "id": "72409343-6e46-450a-9fbb-7a4f31e182dc",
+   "type": "revisionDesc",
+   "when": "2024-09-19T02:22:10Z",
+   "version": "1.0.4",
+   "who": "wayneljw",
+   "text": "修正影片：影片版本更新。"
+  }
+ ]
+}

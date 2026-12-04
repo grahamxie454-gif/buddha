@@ -1,0 +1,98 @@
+{
+ "id": "volume-9b160a90-936a-4623-a842-6e9069fb7d34",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-08-20T14:15:24Z",
+ "volume": 520,
+ "work": "B000035",
+ "title": "0520　廣大經續即是最勝教授",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-044ac916-4de1-4c13-a552-25939fac190c",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-LL1 ~ P12-L3 一切聖言……是勝教授。"
+  },
+  {
+   "id": "volume-front-a132c4cf-f5d2-43e1-aba9-53ae78239be4",
+   "type": "front",
+   "title": "四家合註入門段落",
+   "value": "第1冊 P202-L1 ~ P203-LL9 一切聖言……此文來理解。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79",
+   "type": "media",
+   "title": "廣海明月0520音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/520/87fc8363-9016-468f-a8c7-d7b7341081db",
+   "keywords": [],
+   "duration": 493,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-274dd1b5-5435-431b-810b-fe129f0c28f0",
+  "duration_start": "2025-09-11",
+  "duration_end": "2025-09-17"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"520\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"520\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-042bd7b4-0673-4c3e-9e7e-a84535144582\" data-toc-ids=\"[&quot;toc-c8d1fffa-be81-4954-b499-49b0cda59a4c&quot;,&quot;toc-c967deca-a50f-4dda-9021-5de5b6a6afc2&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-4d7af41f-86ff-46f9-8d09-7b2636b7b347\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>今天我們來學習《四家合註入門》，請大家把書翻到202頁，就是「一切聖言現為教授」《四家合註入門》的部分。有翻到吧？我們一起看：<span class=\"seek-to\" id=\"seek-to-9d0ff4a6-92c3-4d13-9985-90c66a21de07\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"00:17\" data-time=\"17\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">一切聖言現為教授</span><span class=\"scripture-kai scripture-supannotation-miao\">，</span><span class=\"scripture-kai super-supannotation-miao scripture-supannotation-miao\"> </span><span class=\"scripture-kai scripture-supannotation-miao\">分七：</span><span class=\"scripture-kai super-supannotation-miao scripture-supannotation-miao\"> </span><span class=\"scripture-kai scripture-supannotation-miao\">第一，開示廣大經續即是最勝教授</span><span class=\"scripture-kai\">者：總之能辦諸欲解脫，現時久遠一切利樂之方便者，是即唯有勝者至言，以能開示一切取捨要義盡離謬誤者，獨唯佛故。如是亦如《相續本母》云：「此世間中更無</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">毫許</span><span class=\"scripture-kai\">善巧於勝者</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">薄伽梵自身者故</span><span class=\"scripture-kai\">，</span><span class=\"scripture-kai scripture-supannotation-ba\">〔</span><span class=\"scripture-kai\">遍智</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">即謂自身。〕如實</span><span class=\"scripture-kai\">正知無餘</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">盡所有法及如所有</span><span class=\"scripture-kai\">勝</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">真實</span><span class=\"scripture-kai\">性</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai\">定非</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">其</span><span class=\"scripture-kai\">餘</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">補特伽羅所能了知</span><span class=\"scripture-kai\">，是故</span><span class=\"scripture-kai scripture-supannotation-ba\">〔</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">無有諂誑端行正道故名</span><span class=\"scripture-kai\">大仙</span><span class=\"scripture-kai scripture-supannotation-ba\">。〕</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">佛薄伽梵</span><span class=\"scripture-kai\">自立</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">為自宗之</span><span class=\"scripture-kai\">契經，皆勿</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">以輕毀佛語之意樂，將不了義說為了義，說了義為不了義，及謂大乘非佛說等倒說義理而擾</span><span class=\"scripture-kai\">亂</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">之</span><span class=\"scripture-kai\">。</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">擾亂契經當招何等罪耶？擾亂契經者，不應擾亂之因相者，以其</span><span class=\"scripture-kai\">壞牟尼</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">正法宗</span><span class=\"scripture-kai\">軌故</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai\">彼亦損於正法</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">謂成謗法障</span><span class=\"scripture-kai\">。」故諸契經及續部寶勝者聖言，是勝教授。</span><span class=\"seek-to\" id=\"seek-to-2a24cf5b-9b60-49f7-979c-84603604d44a\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"01:58\" data-time=\"118\" data-is-hide=\"false\"></span></p></blockquote><p>這是一段《四家合註》的文。接下來我們一起看一下仁波切的講解。這是第幾個殊勝啊？「四種殊勝」的第二個殊勝──「<span class=\"quoting-treatise\">一切聖言現為教授</span>」。「一切聖言現為教授」，對此妙音笑大師開出了幾個科判呀？對！七個科判。我們看這個科判分七的第一個是什麼呢？第一個就「<span class=\"quoting-treatise scripture-supannotation-miao\">開示廣大經續即是最勝教授</span><span class=\"quoting-treatise\">者</span>」。這個「教授」，注意！它下面要區分教授是什麼呢？什麼叫教授？它先區分了一下教授和口訣有什麼不同。<span class=\"seek-to\" id=\"seek-to-e2d37e48-8eea-4ded-95ac-2d02e3e25894\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"02:40\" data-time=\"160\" data-is-hide=\"false\"></span></p><p>這裡邊講的是「教授」，什麼是教授呢？不是那個大學教授的教授，不是那個教授。「教授」就是：能無倒開示解脫及一切遍智果位之清淨能詮，即是教授。我們看這裡邊有「無倒開示解脫」，就是沒有顛倒地開示令有情解脫，還有「一切遍智果位的清淨能詮」，這個「能詮」就是指宣說真理的聲音，這個就是教授。仁波切說：「所謂的教授，必須這樣理解。」<span class=\"seek-to\" id=\"seek-to-75b9c96c-993c-4de5-ad76-9df2bcca18cd\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span></p><p>有沒有發現，這個教授它講的是從開示解脫到成佛的──注意喔──清淨能詮，它是很清淨的。要這樣去理解這個「教授」。有沒有發現，這個教授所詮釋的跨度，什麼？解脫到一切遍智的果位，然後是清淨的。<span class=\"seek-to\" id=\"seek-to-da22988f-3af5-4dbd-ae4c-8dde05a5bfca\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"03:47\" data-time=\"227\" data-is-hide=\"false\"></span></p><p>那麼「口訣」又是什麼呢？說口訣的話，它是什麼的口訣？首先得有個對境。就是使論典的意思能夠更容易理解，它是一個方便，所以它就像鑰匙一樣。「對此不了解」，如果對這個經論不了解的話，那依照少許的口訣便能夠了解它的義理了，所以就是口訣。是幫助我們做什麼的？可以幫助我們理解經義的。<span class=\"seek-to\" id=\"seek-to-8c614100-b23f-4285-94ba-ff914d0b2576\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"04:18\" data-time=\"258\" data-is-hide=\"false\"></span></p><p>那教授和口訣一不一樣呢？是完全不一樣的，對不對？仁波切說：「中文不易分辨，教授還有更廣闊的範圍，有各式各樣的，外道也有教授，這一科就要說明佛說的一切顯密教法，即是所有教授中最殊勝之教授。」這裡邊還有一個類比，就是佛說的從解脫到一切遍智的這個清淨能詮，它是所有的地球上或者外星系能找到的這些教授裡最殊勝的教授。<span class=\"seek-to\" id=\"seek-to-a925d1d1-56a4-4bc6-bd2c-779c0d2b82b4\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"04:52\" data-time=\"292\" data-is-hide=\"false\"></span></p><p>接著往下看：「<span class=\"quoting-treatise\">總之能辦諸欲解脫，現時久遠一切利樂之方便者，是即唯有勝者至言</span>」，是說總之能辦一切諸欲解脫者──考慮一下自己是不是想解脫？那我們要從哪裡解脫呢？從輪迴中解脫，從煩惱中解脫。下面往下看：「現時」還有「久遠」兩個──有沒有發現這是一個時間的標註？「現時」就是指暫時利益。「久遠」，那是不是久遠的利益？不是，「久遠」是指永久的安樂。永久的安樂是什麼意思？就是沒苦了呀！全部都是安樂的，時間多長呢？無限地長。那何謂暫時利益呀？什麼樣的是一個暫時的利益呢？謂獲得人天等增上生果位。喔！說暫時的利益就是比如說此時我們生為人，在人道，這就是暫時利益；還有一個增上生的果位，一生比一生好。「永久的安樂」，世上有永久的安樂嗎？還有一件事能夠成辦永久的安樂嗎？那是什麼呢？「永久的安樂即是獲證佛陀的果位」，所以能夠獲證佛陀的果位，這一件事就是永久的安樂。<span class=\"seek-to\" id=\"seek-to-c412bb79-b8c9-4b57-a1b6-e9f9c0817d4b\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"06:20\" data-time=\"380\" data-is-hide=\"false\"></span></p><p>那誰的教授我們依之修行，能夠成辦永久的安樂和暫時的利益呢？就是勝者至言，對吧？所以能夠成辦這一切的方便是「唯有勝者至言」。為什麼呢？「<span class=\"quoting-treatise\">以能開示一切取捨要義盡離謬誤者，獨唯佛故</span>」，唯獨佛，完全沒有一點錯誤的、沒有一點錯謬地顯示了一切取捨要義。注意喔！它兩個（取捨）沒有錯誤，能顯示什麼？一切對境的取捨要義。注意！能夠如此開示清淨正道的只有佛，only，只有佛！除佛以外沒有人能這樣開示。所以一切佛語皆應執為最勝教授，應該依據此文來這樣理解。<span class=\"seek-to\" id=\"seek-to-ab1e8dea-bf67-4f59-9922-a885b37d7002\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"07:20\" data-time=\"440\" data-is-hide=\"false\"></span></p><p>有沒有聽清楚？哇！這《四家合註》講得非常清楚，仁波切講得非常非常地清晰啊！對不對？可以把這一段文字好好看一看！<span class=\"seek-to\" id=\"seek-to-0c4de3c4-d261-4d4d-94b8-053221ac4128\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"07:29\" data-time=\"449\" data-is-hide=\"false\"></span></p><p>我們如果想要完成取捨的要義，那你為什麼要取、為什麼要捨呢？一定要捨去痛苦、得到快樂。快樂分哪兩種呢？暫時的安樂，還有永久的就是痛苦完全消失了的那種快樂，這兩種只有佛陀知道。而且清淨地開示這個正道就只有佛，所以我們才皈依佛為示道大師，對不對？是通向哪裡的道呢？是通向暫時的人天果位，還有什麼？究竟的佛果的道，只有追隨著這樣的導師才能夠成辦這樣的果位。<span class=\"seek-to\" id=\"seek-to-8a332851-5b09-4273-a079-e206db692301\" data-media-id=\"volume-media-bb9cd70b-72af-4c04-90b1-0b83943eaa79\" data-label=\"08:12\" data-time=\"492\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-f76633d3-02ec-4cc6-acd9-9cddb12e727e",
+   "value": "2025-09-11",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-18e1bfc7-7545-4299-b37e-d0236ec42508",
+   "value": "2025-09-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/520",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "758b5d20-4795-42ec-90b3-c302f931c713",
+   "type": "revisionDesc",
+   "when": "2025-09-10T18:49:08Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "7b068b8b-9bea-4504-aa17-efa8fb0375ad",
+   "type": "revisionDesc",
+   "when": "2026-08-20T14:15:24Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

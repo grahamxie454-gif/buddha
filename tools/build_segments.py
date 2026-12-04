@@ -1,0 +1,453 @@
+"""把月光藏原始 JSON（data/amec/raw）依科判切成段落資料（data/lamrim/segments/{id}.json）。
+
+用法：python tools/build_segments.py
+需要先執行 tools/fetch_amec.py。只用 Python 標準函式庫。
+"""
+import difflib, html, json, os, re, sys
+from html.parser import HTMLParser
+
+ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+RAW = os.path.join(ROOT, "data", "amec", "raw")
+OUT = os.path.join(ROOT, "data", "lamrim", "segments")
+KEPAN = os.path.join(ROOT, "data", "lamrim", "kepan.json")
+READER = "https://amec.amrtf.org/reader/{}/{}"
+
+VOID = {"br", "img", "hr", "meta", "link", "input", "wbr"}
+DROP_CLASSES = {"seek-to", "toc-anchor"}
+KEEP_ATTRS = {"class"}
+ANNOT = re.compile(r"\b(super-)?supannotation-(ba|yu|miao)\b")
+
+
+def load(work, name):
+    with open(os.path.join(RAW, work, f"{name}.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def source(work, vol, v, info):
+    return {"title": info["title"], "work": work, "volume": vol, "version": v.get("version"),
+            "timestamp": v.get("timestamp"), "url": READER.format(work, vol)}
+
+
+class Flat(HTMLParser):
+    """把 body 攤平成事件串列並建立純文字；記錄頁碼錨點與「僅原文」文字位置。"""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.ev = []          # ("open", tag, attrs) / ("close", tag) / ("text", s, offset) / ("page", n, offset)
+        self.text = []
+        self.n = 0
+        self.stack = []       # (tag, dropped, annot)
+        self.in_body = False
+        self.root_map = []    # 僅原文（非箋註）字元在全文中的位置
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "body":
+            self.in_body = True
+            return
+        if not self.in_body or tag in ("html", "head", "meta"):
+            return
+        a = dict(attrs)
+        cls = set((a.get("class") or "").split())
+        if "pageAnchor" in cls:
+            self.ev.append(("page", int(a.get("data-pagenum")), self.n))
+            if tag not in VOID:
+                self.stack.append((tag, True, False))
+            return
+        drop = bool(cls & DROP_CLASSES)
+        annot = bool(ANNOT.search(a.get("class") or "")) or any(s[2] for s in self.stack)
+        if tag in VOID:
+            if not drop:
+                self.ev.append(("void", tag, {k: v for k, v in a.items() if k in KEEP_ATTRS}))
+            return
+        self.stack.append((tag, drop, annot))
+        if not drop:
+            self.ev.append(("open", tag, {k: v for k, v in a.items() if k in KEEP_ATTRS}))
+
+    def handle_endtag(self, tag):
+        if tag in ("body", "html", "head") or tag in VOID:
+            return
+        while self.stack:
+            t, drop, _ = self.stack.pop()
+            if not drop:
+                self.ev.append(("close", t))
+            if t == tag:
+                break
+
+    def handle_data(self, data):
+        if not self.in_body:
+            return
+        if any(s[1] for s in self.stack):
+            return
+        self.ev.append(("text", data, self.n))
+        annot = any(s[2] for s in self.stack)
+        if not annot:
+            self.root_map.extend(range(self.n, self.n + len(data)))
+        self.text.append(data)
+        self.n += len(data)
+
+
+def flatten(bodies):
+    p = Flat()
+    for b in bodies:
+        p.in_body = False
+        p.stack = []
+        p.feed(b)
+    p.close()
+    p.full = "".join(p.text)
+    p.root = "".join(p.full[i] for i in p.root_map)
+    return p
+
+
+def attrs_str(a):
+    return "".join(f' {k}="{html.escape(v, quote=True)}"' for k, v in a.items())
+
+
+def slice_html(p, a, b):
+    """輸出全文位置 [a, b) 範圍內的 HTML，於邊界補開/補關標籤。"""
+    out, stack, started = [], [], False
+    for e in p.ev:
+        kind = e[0]
+        if kind == "open":
+            stack.append(e)
+            if started:
+                out.append(f"<{e[1]}{attrs_str(e[2])}>")
+        elif kind == "close":
+            if stack:
+                stack.pop()
+            if started:
+                out.append(f"</{e[1]}>")
+        elif kind == "void":
+            if started:
+                out.append(f"<{e[1]}{attrs_str(e[2])}>")
+        elif kind == "page":
+            if a <= e[2] < b and started:
+                out.append(f'<span class="pg">〔P.{e[1]}〕</span>')
+        elif kind == "text":
+            s, off = e[1], e[2]
+            end = off + len(s)
+            if end <= a:
+                continue
+            if off >= b:
+                break
+            if not started:
+                started = True
+                out.extend(f"<{t}{attrs_str(at)}>" for _, t, at in stack)
+            out.append(html.escape(s[max(0, a - off):b - off], quote=False))
+    out.extend(f"</{t}>" for _, t, _ in reversed(stack)) if started else None
+    h = "".join(out)
+    h = re.sub(r"<(\w+)(?: [^>]*)?>\s*</\1>", "", h)  # 去除空標籤
+    return h.strip()
+
+
+def page_at(p, off):
+    pg = None
+    for e in p.ev:
+        if e[0] == "page":
+            if e[2] <= off:
+                pg = e[1]
+            else:
+                break
+    return pg
+
+
+def walk(nodes, parents=()):
+    for n in nodes:
+        yield n, parents
+        yield from walk(n.get("children", []), parents + (n,))
+
+
+SQUEEZE = re.compile(r"[\s‧　，、。；：「」『』（）()﹙﹚…《》〈〉！？]")
+
+
+def squeeze(s):
+    keep = [i for i, c in enumerate(s) if not SQUEEZE.match(c)]
+    return "".join(s[i] for i in keep), keep
+
+
+def find_phrase(hay, needle, start=0):
+    """忽略標點與空白搜尋；傳回 hay 中的位置或 -1。"""
+    hs, hk = squeeze(hay)
+    ns, _ = squeeze(needle)
+    if not ns:
+        return -1
+    lo = 0
+    while lo < len(hk) and hk[lo] < start:
+        lo += 1
+    i = hs.find(ns, lo)
+    return hk[i] if i >= 0 else -1
+
+
+def range_info(front):
+    """解析 front 中的「廣論段落」：('P27-L5 ~ P28-L3 如是修行……堪為聞器。') → (27, 28, '如是修行', '堪為聞器')"""
+    for f in front or []:
+        if f.get("title") == "廣論段落":
+            v = f.get("value") or ""
+            m = re.match(r"\s*P(\d+)-L+\d+(?:\s*~\s*P(\d+)-L+\d+)?\s*(.*)", v)
+            if not m:
+                return None, v
+            quote = m.group(3)
+            parts = re.split(r"…+|⋯+|\.{3,}", quote)
+            return (int(m.group(1)), int(m.group(2) or m.group(1)), parts[0].strip(), parts[-1].strip(" 。")), v
+    return None, None
+
+
+def front_text(front):
+    return "；".join(f"{f['title']}：{f['value']}" for f in front or [] if f.get("title") in ("廣論段落", "手抄頁/行", "音檔", "科判"))
+
+
+SECTIONS = {
+    "daoqian": {
+        "base": [("B000026", [1, 2, 3])], "end": "第二正取心要分三",
+        "fazun": None,
+        "hezhu": ("B000029", [2, 3, 4, 5, 6]),
+        "lectures": [("B000027", "jiangji"), ("B000035", "ghmy")],
+    },
+    "zhiguan": {
+        "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": None,
+        "fazun": ("B000026", list(range(14, 20))),
+        "hezhu": ("B000029", [27, 28, 29, 30]),
+        "lectures": [("B000027", "jiangji"), ("B000036", "zhenru"), ("B000211", "zhenru")],
+    },
+}
+SERIAL = {"ghmy", "zhenru"}   # 依講次順序連續的系列：未標段落者依前一講歸段
+
+
+def vols_of(spec):
+    out = []
+    for work, vols in spec:
+        out += [(work, v, load(work, str(v))) for v in vols]
+    return out
+
+
+def src_info(vols, label):
+    work = vols[0][0]
+    info = load(work, "work")
+    ws = sorted(set(w for w, _, _ in vols))
+    return {"title": "、".join(load(w, "work")["title"] for w in ws), "work": "、".join(ws),
+            "volume": label, "version": "、".join(str(load(w, "work").get("version")) for w in ws),
+            "timestamp": max(v.get("timestamp") or "" for _, _, v in vols),
+            "url": READER.format(work, vols[0][1])}
+
+
+class Aligner:
+    """以序列比對把來源文字位置對應到目標文字位置。"""
+
+    def __init__(self, src_text, dst_text, dst_map=None):
+        self.sa, self.ak = squeeze(src_text)
+        self.sb, self.bk = squeeze(dst_text)
+        self.dst_map = dst_map
+        self.blocks = difflib.SequenceMatcher(None, self.sa, self.sb, autojunk=False).get_matching_blocks()
+
+    def map(self, off):
+        import bisect
+        ia = bisect.bisect_left(self.ak, off)
+        ib = None
+        for bl in self.blocks:
+            if bl.size and bl.a <= ia < bl.a + bl.size:
+                ib = bl.b + (ia - bl.a)
+                break
+            if bl.a > ia:
+                ib = bl.b
+                break
+        if ib is None or ib >= len(self.bk):
+            return None
+        r = self.bk[ib]
+        if self.dst_map is None:
+            return r
+        return self.dst_map[r - 1] + 1 if r > 0 else 0
+
+
+def quote_ranges(front):
+    """front 中各「…段落」：傳回 [(kind, p0, q0, q1)]；kind = 'jiaoding'（校訂本）或 'fazun'（福智版廣論）。"""
+    out = []
+    for f in front or []:
+        t, v = f.get("title") or "", f.get("value") or ""
+        if "段落" not in t or "手抄" in t or "入門" in t:
+            continue
+        m = re.match(r"\s*P(\d+)-L+\d+(?:\s*~\s*P(\d+)-L+\d+)?\s*(.*)", v)
+        if not m:
+            continue
+        parts = re.split(r"…+|⋯+|\.{3,}", m.group(3))
+        kind = "jiaoding" if "校訂本" in t else "fazun"
+        out.append((kind, int(m.group(1)), parts[0].strip(), parts[-1].strip(" 。，")))
+    return out
+
+
+def find_quote(text, q0, q1, start=0):
+    i = find_phrase(text, q0, start) if q0 else -1
+    while i >= 0:
+        j = find_phrase(text, q1, i) if q1 else i
+        if j >= 0 and j - i < 6000:
+            return i, j
+        i = find_phrase(text, q0, i + 1)
+    return None
+
+
+def build_section(key, sec, nodes, report):
+    cfg = SECTIONS[key]
+    base_vols = vols_of(cfg["base"])
+    base = flatten([v["body"] for _, _, v in base_vols])
+    segs = [n for n in nodes if n.get("segment")]
+    # 只有第一部有頁碼標記（毗缽舍那校訂本無頁碼）
+    anchored_end = len(flatten([v["body"] for w, _, v in base_vols if w == cfg["base"][0][0]]).full)
+    # 起點
+    starts, cur = {}, 0
+    for n in nodes:
+        if n.get("outOfScope"):
+            continue
+        if n.get("startPhrase") is None:
+            starts[n["id"]] = 0
+            continue
+        i = find_phrase(base.full, n["startPhrase"], cur)
+        if i < 0:
+            report["missing"].append((key, n["id"], n["startPhrase"]))
+            i = cur
+        # 把「第二、」「三、」等序號一併劃入本段
+        m = re.search(r"(第?[一二三四五六七八九十]+、)$", base.full[max(0, i - 5):i])
+        if m and i - len(m.group(1)) >= cur:
+            i -= len(m.group(1))
+        starts[n["id"]] = cur = i
+    end_all = find_phrase(base.full, cfg["end"]) if cfg["end"] else len(base.full)
+    bounds = sorted(set(starts[s["id"]] for s in segs)) + [end_all]
+    seg_range = {s["id"]: (starts[s["id"]], min(x for x in bounds if x > starts[s["id"]])) for s in segs}
+
+    def seg_ids(a, b):
+        return [s["id"] for s in segs if seg_range[s["id"]][0] <= b and a < seg_range[s["id"]][1]]
+
+    # 法尊原譯（校訂本篇章才有）
+    fz = fz_vols = fz_al = None
+    if cfg["fazun"]:
+        fz_vols = vols_of([cfg["fazun"]])
+        fz = flatten([v["body"] for _, _, v in fz_vols])
+        fz_al = Aligner(base.full, fz.full)       # 校訂本 → 法尊
+        fz_back = Aligner(fz.full, base.full)     # 法尊 → 校訂本
+    # 合註
+    hz_vols = vols_of([cfg["hezhu"]])
+    hz = flatten([v["body"] for _, _, v in hz_vols])
+    hz_al = Aligner(base.full, hz.root, hz.root_map)
+    hz_cut = {}
+    for s in segs:
+        x = hz_al.map(seg_range[s["id"]][0])
+        if x is not None:
+            hz_cut[s["id"]] = x
+    hz_end = hz_al.map(end_all) if end_all < len(base.full) else None
+    hz_end = hz_end or len(hz.full)
+    # 合註只涵蓋部分範圍：對不到者（比對落在合註結尾）不顯示
+    hz_last_root = len(hz.root)
+
+    # 講記
+    lect = {s["id"]: {} for s in segs}
+    jiangji_tapes = {}
+
+    def add(lkey, work, vn, v, ids, inferred=False):
+        media = (v.get("media") or [{}])[0]
+        item = {"title": v.get("title"), "range": front_text(v.get("front")),
+                "audio": media.get("src"), "html": clean_lecture(v["body"]),
+                "source": source(work, vn, v, load(work, "work"))}
+        if inferred:
+            item["range"] = ("（未標段落，依前一講次歸入本段）" + (item["range"] or "")).strip()
+        for sid in ids:
+            lect[sid].setdefault(lkey, []).append(item)
+
+    for work, lkey in cfg["lectures"]:
+        d = os.path.join(RAW, work)
+        vols = sorted(int(f[:-5]) for f in os.listdir(d) if f[:-5].isdigit())
+        last = [segs[0]["id"]] if lkey in SERIAL else None
+        unm = 0
+        for vn in vols:
+            v = load(work, str(vn))
+            ids, outside = [], False
+            for kind, p0, q0, q1 in quote_ranges(v.get("front")):
+                if kind == "jiaoding" or (kind == "fazun" and fz is None):
+                    text, guide = base, base
+                else:
+                    text, guide = fz, fz
+                if text is None:
+                    continue
+                lo = next((e[2] for e in guide.ev if e[0] == "page" and e[1] == p0), 0)
+                hit = find_quote(text.full, q0, q1, max(0, lo - 400)) or (find_quote(text.full, q0, q1, 0) if lo else None)
+                if not hit:
+                    continue
+                i, j = hit
+                if text is fz:
+                    i, j = fz_back.map(i), fz_back.map(j)
+                    if i is None or j is None:
+                        continue
+                ids = seg_ids(i, j)
+                if ids:
+                    break
+                outside = True
+            if ids:
+                add(lkey, work, vn, v, ids)
+                last = ids
+                if work == "B000027":
+                    jiangji_tapes[v.get("title")] = ids
+            elif outside:
+                last = None
+                unm += 1
+            elif lkey in SERIAL and last and work != "B000027":
+                add(lkey, work, vn, v, last, inferred=True)
+            else:
+                unm += 1
+        report["unmapped"][f"{key}:{work}"] = unm
+
+    # 校訂本篇章：把福智版頁碼寫回科判節點（目錄顯示用）
+    if fz is not None:
+        for n in nodes:
+            if n["id"] in starts:
+                x = fz_al.map(starts[n["id"]])
+                if x is not None:
+                    n["startPage"] = page_at(fz, x)
+
+    os.makedirs(OUT, exist_ok=True)
+    base_src = src_info(base_vols, "、".join(str(v) for _, v, _ in base_vols))
+    for s in segs:
+        a, b = seg_range[s["id"]]
+        d = {"id": s["id"], "section": key, "title": s["title"],
+             "startPage": page_at(base, a), "endPage": page_at(base, b - 1),
+             "yuanwen": {"html": slice_html(base, a, b), "source": base_src}}
+        if fz is not None:
+            fa, fb = fz_al.map(a), fz_al.map(b) if b < len(base.full) else len(fz.full)
+            if fa is not None and fb is not None and fb > fa:
+                d["fazun"] = {"html": slice_html(fz, fa, fb), "startPage": page_at(fz, fa),
+                              "source": src_info(fz_vols, f"{fz_vols[0][1]}–{fz_vols[-1][1]}")}
+                # 頁碼一律用福智版《廣論》頁碼；校訂本頁碼另存
+                if a < anchored_end:
+                    d["yuanwen"]["startPage"], d["yuanwen"]["endPage"] = d["startPage"], d["endPage"]
+                d["startPage"], d["endPage"] = page_at(fz, fa), page_at(fz, fb - 1)
+        if s["id"] in hz_cut:
+            ha = hz_cut[s["id"]]
+            nxt = [x for x in hz_cut.values() if x > ha] + [hz_end]
+            hb = min(nxt)
+            if ha < hb and hz.root_map and ha <= hz.root_map[-1]:
+                d["hezhu"] = {"html": slice_html(hz, ha, hb),
+                              "source": src_info(hz_vols, f"{hz_vols[0][1]}–{hz_vols[-1][1]}")}
+        d.update(lect[s["id"]])
+        with open(os.path.join(OUT, f"{s['id']}.json"), "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False)
+    return len(segs)
+
+
+def main():
+    K = json.load(open(KEPAN, encoding="utf-8"))
+    report = {"missing": [], "unmapped": {}}
+    total = 0
+    for sec in K["sections"]:
+        nodes = [n for n, _ in walk(sec["tree"])]
+        total += build_section(sec["key"], sec, nodes, report)
+    with open(KEPAN, "w", encoding="utf-8") as f:
+        json.dump(K, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(ROOT, "data", "lamrim", "build_report.json"), "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    print(f"{total} 段；缺起句 {len(report['missing'])}；未對齊講次 {report['unmapped']}")
+
+
+def clean_lecture(body):
+    p = flatten([body])
+    h = slice_html(p, 0, len(p.full))
+    h = re.sub(r'<h2 class="title2">.*?</h2>', "", h)
+    return h
+
+
+if __name__ == "__main__":
+    main()

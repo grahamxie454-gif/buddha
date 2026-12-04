@@ -1,0 +1,118 @@
+{
+ "id": "volume-ca25b184-1305-4152-9ec1-89bec177f929",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.2",
+ "timestamp": "2026-03-05T16:23:59Z",
+ "volume": 506,
+ "work": "B000035",
+ "title": "0506　依法調心，切勿諍論（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-ddda7f8d-b6ba-4b80-8715-635c322563b8",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P13-L3 ~ P13-L4 雖經長時……而成過失。"
+  },
+  {
+   "id": "volume-front-0c89c0ff-68bc-4dda-9cb4-c2f8118da14b",
+   "type": "front",
+   "title": "音檔",
+   "value": "8A 23:05 ~ 8A 25:34"
+  },
+  {
+   "id": "volume-front-ddae4c6d-d042-459d-abdb-75f764d4d549",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P244-LL5 ~ P246-L3　( 2016 南普陀版：P244-LL6 ~ P246-L3 )"
+  },
+  {
+   "id": "volume-front-e90e880f-d40c-49e3-a64a-b23eec9d133f",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "如果說你……一塌糊塗。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566",
+   "type": "media",
+   "title": "廣海明月0506音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/506/a05820e1-765a-4c6f-b094-6d6373a31022",
+   "keywords": [],
+   "duration": 466,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-eac31d73-9787-44e1-abfa-f5c760b1358b",
+  "duration_start": "2024-09-19",
+  "duration_end": "2024-09-25"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"506\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"506\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-6104ddf4-8219-4231-912c-bd2d0991fc50\" data-toc-ids=\"[&quot;toc-3b464401-2df7-4ed3-8600-aeb1ae58d2ad&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-1aae7a7d-7c42-4f4d-8700-3a3f944495a0\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！我們要繼續研討《廣論》了，請大家和我一起來聽師父的帶子。在聽的時候，請大家要集中精神，用一個趣向於佛果位──為利一切如母有情要去成佛的這樣一個意樂，策勵自己要大乘發心。<span class=\"seek-to\" id=\"seek-to-40b87ed9-494c-4fad-8aff-dc6ffb124db6\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"00:24\" data-time=\"24\" data-is-hide=\"false\"></span></p><p>好！現在開始：<span class=\"seek-to\" id=\"seek-to-068b6521-8cd1-4c2a-97a2-1c7d0021765a\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"00:28\" data-time=\"28\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">如果說你已經學對了一門，你不想走剛才廣博的路。那個時候你牢牢地抱住的，好，說我現在一個參禪，就這一個；我現在念佛，就這一個，反正我見到阿彌陀佛以後，反正我見到這個本性以後就不怕！你其他的就不要管。實際上佛世也是如此，當初小乘甚至之所以各做各的不起諍論，為什麼？很簡單，他就聽到了佛告訴他一句話，唉，他那個生死心切得不得了，以整個的精神灌注在那裡，管你做些什麼東西。這樣啊！所以那個時候，叫「正法住世」，毫無諍論。</span><span class=\"seek-to\" id=\"seek-to-e84f7dbc-0884-401e-93c6-5520cb2a0311\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"01:08\" data-time=\"68\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">實際上那個諍論的因，早就已經擺在這個地方了，我不妨說一下實際上的公案。佛在世的那個弟子當中有各式各樣的，迦葉尊者是專門講苦行的，大家曉得他。他那個最後佛陀說：「某人啊！你現在年紀老啦，你也可以休息、休息，不要行頭陀啦！」迦葉尊者怎麼說：「世尊啊！我以前一直聽你，這一回可不聽你啦！」但是世尊並不是說因為不聽了，說：「你怎麼不聽招呼啊？」說：「善哉！善哉！像迦葉那樣做的話，他能夠堅持下去，那個教法就靠那個力量。」</span><span class=\"seek-to\" id=\"seek-to-c1d5c9da-bf88-470f-be5f-efa2d4360e1b\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"01:44\" data-time=\"104\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">但這個地方並不是說，那麼只有苦行哦！欸，不！你看另外一個人，二十億耳，大家曉得。二十億耳他是一個富貴子弟，那個宿生的圓滿的因，所以這一生生來富貴得不得了，富貴得不得了！所以他家裡邊，他腳底下還有這個絨絨的毛，家裡邊都是舖著厚厚的地毯，乃至於跑到別的地方去，譬如說到廟裡去啊什麼，他的父親就把那個一路上面就掃乾淨，把那地毯舖在上面，然後去。要我們可能嗎？就算以現在這個時候，世界一等一的最了不起的人，你也不可能說：「我現在要到台中火車站，把從這個地方開始，地毯一直舖到那裡去。」沒有！二十億耳就是這樣。後來他出家，出了家之後當然苦行，他怎麼修也不行，佛就告訴他：「給他好的，他要怎麼好就給他。」就給了他。給了他，他沒多久證果了。說明什麼？你看，在佛那個時候的弟子當中，就有的人是這麼個苦行，就有的人是這麼享受，他們有沒有諍論啊？是一點諍論都沒有。要我們現在就害了。唉呀！大家你和我差一點點，大家弄得一塌糊塗。</span><span class=\"seek-to\" id=\"seek-to-d8b9fc34-78ce-40ea-ac36-63472151dd2f\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"02:59\" data-time=\"179\" data-is-hide=\"false\"></span></p></blockquote><p>聽完了兩段半吧，我想問大家一個問題：師父講的這一段法義，如果你們總結幾個字的話，你們覺得師父是在講什麼？<span class=\"seek-to\" id=\"seek-to-e09a6f1b-dcfd-4735-a4c1-f6594f1e2445\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"03:14*\" data-time=\"194\" data-is-hide=\"false\"></span></p><p>是不是圍繞著有沒有諍論，或者毫無諍論這個觀點在講？<span class=\"seek-to\" id=\"seek-to-1a43caad-04ee-4c71-a384-266e9e43d25d\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"03:26\" data-time=\"206\" data-is-hide=\"false\"></span></p><p>我們從前邊看一下。師父說：「<span class=\"scripture-fangsong\">如果說你已經學對了一門，你不想走剛才廣博的路。那個時候你牢牢地抱住的</span>」，然後說或參禪、或念佛……。有沒有注意到這幾個字？「牢牢地抱住的」──形容這個行者他對於他選擇的法門的忠誠度，就是說他的全神貫注的那個精神。師父說：「<span class=\"scripture-fangsong\">見到阿彌陀佛以後，反正我見到這個本性以後就不怕！</span>」那其他的不用管。然後師父說：小乘之所以各做各的不起諍論，為什麼呀？因為他們聽到佛告訴他們一句話，那個生死心切得不得了，以整個的精神灌注在那裡，管你做些什麼東西啊！他都在用功。所以這裡邊有一個牢牢地抱住他的法門，或者他的善所緣。<span class=\"seek-to\" id=\"seek-to-44eda6d5-7ecc-4465-a50e-39d8a0405bca\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"04:37\" data-time=\"277\" data-is-hide=\"false\"></span></p><p>還有一點，說：「<span class=\"scripture-fangsong\">生死心切得不得了</span>」。大家都知道如果不念生死的話，我們就會耽著現世，由於耽著現世所產生的一切努力，很多祖師說可能會掉惡趣。所以怎麼樣去對治那個耽著現世的因呢？就要念生死。這些參禪或念佛的行者們，他們生死心切得不得了，師父這樣讚美他們──不得了！<span class=\"seek-to\" id=\"seek-to-f1554450-4d88-4f5f-b318-10bc543a2222\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"05:12\" data-time=\"312\" data-is-hide=\"false\"></span></p><p>然後以整個的精神灌注在那裡用功，「<span class=\"scripture-fangsong\">所以那個時候</span>」，師父讚美說是：「<span class=\"scripture-fangsong\">『正法住世』，毫無諍論。</span>」沒有時間諍論啊！大家都生死心切。生死心切，就要想到無限生命，比如說有人想要往生極樂世界、有人想要再得暇滿，都是一個希求後世嘛！像極樂世界就是希求從輪迴裡永遠地解脫等等。所以在這裡邊，大家各自用功、各自向哪裡掃塵除垢？向內心中掃塵除垢，所以不會和別人發生諍論。沒有時間，發現自己的煩惱那麼多都掃不完，哪有時間去跟別人諍論？<span class=\"seek-to\" id=\"seek-to-c73ee5ca-fff3-4240-bcc9-b4d8d4b00335\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"06:05\" data-time=\"365\" data-is-hide=\"false\"></span></p><p>所以這一段講的「毫無諍論」是源於生死心切，就是念死對治了耽著現世之心，然後精進用功，牢牢地抱住善所緣它所產生的毫無諍論，對不對？因是不是這個？<span class=\"seek-to\" id=\"seek-to-e34081fb-fb38-4ceb-a104-f1dd7a9c047d\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"06:23\" data-time=\"383\" data-is-hide=\"false\"></span></p><p>那接下來師父講的就很奇妙，他說這沒有諍論啊！沒有諍論很好啊！毫無諍論。可是師父說：「<span class=\"scripture-fangsong\">實際上那個諍論的因，早就已經擺在這個地方</span>」，他說是有諍論的因。那我們想：「有諍論的因，不就是會有諍論的果或者顯現嗎？」師父接著就給我們講了佛弟子中那個苦行的大迦葉，對吧？頭陀行的。然後說：「唉呀！你現在年紀老啦，也可以休息、休息，不要再行這個頭陀苦行啦！」佛陀告訴他的弟子。然後迦葉尊者聽話一輩子，這個時候好像有點任性，說：「我以前一直都聽你的，最後就不聽你的了！」這是師生喔！這是師生。但是世尊沒有因為他不聽了，說：「你怎麼不聽招呼呢？」就沒有說他。而是說：「<span class=\"scripture-fangsong\">善哉！善哉！</span>」讚美他這個弟子，說：如果「<span class=\"scripture-fangsong\">像迦葉那樣做的話，他能夠堅持下去，那個教法就靠那個力量。</span>」行持一生的頭陀行！所以在這裡邊看到了世尊和弟子好像努力的方向不一樣，但是沒有諍論，為什麼？因為都為了教法能夠延續下去。<span class=\"seek-to\" id=\"seek-to-cbb1a0f9-26ae-41b5-8192-db92a97df9b3\" data-media-id=\"volume-media-4e43aac4-3cb2-4a82-9015-47b5c4e2b566\" data-label=\"07:45\" data-time=\"465\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-9ab08092-27c3-4ce6-8d58-15d41cada477",
+   "value": "2024-09-19",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-0d7e67f6-b5e2-4f44-8ba2-af4cc66c0149",
+   "value": "2024-09-25",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/506",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "bef3d737-b899-406d-9db3-2d228238f586",
+   "type": "revisionDesc",
+   "when": "2024-09-18T22:01:33Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "7576533a-4c1d-49de-b506-02ee22060bb7",
+   "type": "revisionDesc",
+   "when": "2024-09-18T22:21:16Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正本文：【如果你已經學對了一門】改【如果說你已經學對了一門】。"
+  },
+  {
+   "id": "e465e5e2-d1b8-43e4-9036-ee8893cb350c",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:23:59Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

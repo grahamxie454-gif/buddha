@@ -1,0 +1,110 @@
+{
+ "id": "volume-b6c82bba-70d7-48f1-99da-ca5ece783614",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2021-10-14T02:50:15Z",
+ "volume": 370,
+ "work": "B000035",
+ "title": "0370　介紹《現觀》與三智",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-4c94adcc-e611-4f25-87cc-65e36ba403b0",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 07:39 ~ 6A 08:59"
+  },
+  {
+   "id": "volume-front-81a050a5-afbc-42b6-b7eb-6b0eeee9195a",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L6 ~ P9-L7 阿逸多云……由道種智成辦世間利。」"
+  },
+  {
+   "id": "volume-front-a8d1a551-8f3c-4322-b5cc-f155fb6d7699",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P166-LL4 ~ P167-L5　( 2016 南普陀版：P166-LL4 ~ P167-L6 )"
+  },
+  {
+   "id": "volume-front-b4c095f5-033c-4820-8ce7-f16ad5d2c467",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "下面引……這個是一件事情的兩面。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05",
+   "type": "media",
+   "title": "廣海明月0370音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/370/3c1e7d50-e272-4e94-acb0-c4dbd8fcd23c",
+   "keywords": [],
+   "duration": 384,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-29e6be66-7aee-4174-b6ba-f5a9a8be36ec",
+  "duration_end": "2021-10-17",
+  "duration_start": "2021-10-14"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"370\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"370\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-aa42d9d2-270e-432a-bf0f-0fac32b8d93c\" data-toc-ids=\"[&quot;toc-f513c582-dd3f-45d4-8487-3f5511ffc010&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-6895fb1c-f672-4706-807a-b78df8d4df3d\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">下面引</span></p><p><span class=\"scripture-kai\">阿逸多云：「諸欲饒益眾生，由道種智成辦世間利。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">阿逸多就是彌勒菩薩，彌勒菩薩，這個話是在《現觀莊嚴論》上的，因為是彌勒菩薩所講的，所以有的時候引說是論上，有的時候就直接講菩薩說的。說那個要想利益一切眾生，用什麼方法？由道種智。這個我們菩薩所要求的有三樣東西：一切智、道種智、一切智智。那麼這個裡面每一樣東西、每一樣東西的內涵的，這個地方我們解釋一下。什麼叫道種智呢？道種智就是用這個智慧，這種正確的認識能夠成辦、成就、完成世間的一切的利益。這個世間一切利益，就他人來說，是救濟了一切眾生；當你救濟一切眾生，對你自己來說的話，就成就了你的報身報土，這個是一件事情的兩面。</span><span class=\"seek-to\" id=\"seek-to-a3da01fe-4f23-40a3-9bc3-f81bb1f2838c\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"01:20\" data-time=\"80\"></span></p></blockquote><p>阿逸多云：「<span class=\"scripture-kai\">諸欲饒益眾生，由道種智成辦世間利。</span>」請問你們知道阿逸多是哪位菩薩吧？對！是彌勒菩薩。那麼彌勒菩薩，就共通的角度來說示現為菩薩相，實際上已經成佛了。佛經上記載彌勒菩薩現在安住在哪裡呀？在兜率天的兜率內院。將來人壽八萬歲的時候，他會降生到人世間示現成佛，成為賢劫千佛中的第五尊佛。大家會不會疑惑：兜率天是天界，那兜率天是輪迴之內，還是出輪迴？他住在兜率內院，是淨土，是天界中的淨土。對吧？<span class=\"seek-to\" id=\"seek-to-e3cf8199-ae38-47dd-87a9-cec9b3712b1a\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"02:28\" data-time=\"148\"></span></p><p>我們熟悉的玄奘大師、阿底峽尊者、種敦巴大師，還有很多噶當派的祖師，都是生往兜率天的兜率內院。還有誰呀？著名的無著菩薩，也去了兜率天。他聽彌勒菩薩宣說慈氏五論一個上午，回到人間的時候，人間已經過了多少年了？五十年了！有沒有很開心呢？現在我們在學習下一尊佛他宣說的論典，好親切吧！而這部論典就是在解釋釋迦佛宣說的《般若經》的隱義現觀的次第。<span class=\"seek-to\" id=\"seek-to-19ab9ae7-abf3-47a5-98b4-2e62bda758c9\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"03:08\" data-time=\"188\"></span></p><p>好！那再請問大家：這句話是出自彌勒菩薩所造的哪一部論啊？對！《現觀莊嚴論》。那彌勒菩薩最著名的論典，就我們所知的有哪幾部啊？數一下，你們可以跟我一起：《現觀莊嚴論》、《經莊嚴論》、《辨法法性論》、《辨中邊論》，還有什麼？《寶性論》。這就是非常著名的「慈氏五論」。昨天還有一個小沙彌跟我說，他背完了慈氏五論，不過他背的是藏文。<span class=\"seek-to\" id=\"seek-to-a708a5be-64b4-4f2d-9eb2-b181af2e9950\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"03:55\" data-time=\"235\"></span></p><p>好！現在我們回到那一句，阿逸多云：「諸欲饒益眾生，由道種智成辦世間利。」師父在這一段的解釋裡，為我們介紹了「三智」。請問三智是哪三智？一起說：一切智、道種智、一切智智。以前有學過三智的定義，還記得吧？如果你們在我對面的話，我就會說：「記得的請舉手」，然後你就可以現場回答一下。那我們現在來一起再複習一下：<span class=\"seek-to\" id=\"seek-to-95d6895d-7d15-42a2-8246-8811b2b16760\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"04:40\" data-time=\"280\"></span></p><p>「一切智」，也可以稱為基智：就是由現證一切事補特伽羅無我的這一分安立的安住於小乘證類的聖者心中的智慧。那麼這一大串的話，到底是什麼意思呢？大家以後可以好好地學《現觀》。<span class=\"seek-to\" id=\"seek-to-228982ef-c567-41a5-93d5-c0d0ec02e807\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"05:01\" data-time=\"301\"></span></p><p>「道種智」，也可以稱為道智：現證，注意！現證三種道──聲聞道、獨覺道、大乘道──無諦實的智慧所攝持的大乘聖者現觀。那「現觀」是什麼呢？現觀是與道是同義的。大乘聖者的現觀，就是指大乘聖者心中的大乘道。什麼叫「大乘道」呢？在大乘發心的攝持下，為了獲得佛果而修的道就是大乘道。在《現觀莊嚴論》中，第二品有專門詳細地解說道智的內涵。<span class=\"seek-to\" id=\"seek-to-d1a4705c-7cf9-4105-9a39-98a5a7a51fba\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"05:54\" data-time=\"354\"></span></p><p>好！下面我們再看「一切智智」。一切智智也可以稱為一切相智：一剎那間現證一切如所有、盡所有行相的究竟智；也就是在一剎那間能夠現證一切法的究竟的智慧。「一切如所有、盡所有」包含了什麼呀？就包含了一切的法。<span class=\"seek-to\" id=\"seek-to-b2c0a05a-9b59-4994-bcd2-00f70d126ef7\" data-media-id=\"volume-media-9e4fd42b-7b47-47f3-b2f6-91fd52e3ea05\" data-label=\"06:23\" data-time=\"383\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-76a1c66f-1260-40e3-a9b0-a28cd2deecd8",
+   "value": "2021-10-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-aa2963ef-8711-4e8e-923f-724095f730cf",
+   "value": "2021-10-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/370",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "5361bc83-4b1c-44f3-8c63-5a7d5f4ff9f5",
+   "type": "revisionDesc",
+   "when": "2021-10-13T03:13:00Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "19f1d9f5-5b92-42d7-80e1-a88c800ce4bd",
+   "type": "revisionDesc",
+   "when": "2021-10-14T02:50:15Z",
+   "version": "1.0.1",
+   "who": "anson8283",
+   "text": "修正本文：【人間已經過了過多少年了】改【人間已經過了多少年了】。"
+  }
+ ]
+}

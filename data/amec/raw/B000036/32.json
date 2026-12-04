@@ -1,0 +1,134 @@
+{
+ "id": "volume-23fa4809-61e5-46b3-a3aa-59d731b2fb35",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T00:40:33Z",
+ "volume": 32,
+ "work": "B000036",
+ "title": "0032　安住於相順的環境",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-0827dd84-13b3-48c0-83ae-960ebbefca10",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P32-L1 ~ P32-L8第六、各別學法……夜靜聲寂。"
+  },
+  {
+   "id": "volume-front-c533d4c2-e368-451a-9e61-ff24cd551b3e",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P346-L2 ~ P346-L7第六、各別學法……夜靜聲寂。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0032影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/M-xtAtKR83U",
+   "keywords": [],
+   "duration": 698,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0032音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/32/002bcae7-f3bd-4097-a3cb-63206a3dda1b",
+   "keywords": [],
+   "duration": 697,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-95258fc7-94b0-481b-a462-341146bfd500",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0032影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/32/528fa767-3a68-4cad-a6e8-1a48253f5d68",
+   "keywords": [],
+   "duration": 697,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-395939d0-c968-40e5-832a-cf443495b53c",
+  "duration_end": "2021-05-28",
+  "duration_start": "2021-05-22"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"32\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"32\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-6fbb757d-17a0-40be-b88f-551cda88843e\" data-toc-ids=\"[&quot;toc-4622cfa4-cbf8-4a36-bfca-7a5dec19aa13&quot;,&quot;toc-06ea3846-199f-4724-a979-39bd11c26d8c&quot;,&quot;toc-db2b216c-aa32-4edf-9039-4d2f99424d1e&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-5190ee74-ad0e-4d7b-8f67-4132641e5af0\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-a555c8b0-8f79-4ad6-8100-b1bae8e61a83\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-61433454-310f-457b-b4b2-99fbda54f490\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了。這一週大家過得還好吧？前一週學的有複習嗎？還記得前面我們學了什麼嗎？我們學完了六個科判中的前五個科判，今天我們要學第六個科判。請大家把《廣論》書打開346頁第2行，看科判。有找到吧？跟我一起看原文。<span class=\"seek-to\" id=\"seek-to-2566338e-cbad-422b-a75f-40cf3f76cec3\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"01:00\" data-time=\"60\"></span><span class=\"seek-to\" id=\"seek-to-9208c352-68eb-4287-9f66-c83cb7979119\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"01:00\" data-time=\"60\"></span><span class=\"seek-to\" id=\"seek-to-0a6129ff-580e-49bb-8b98-b7ad1d79f0fd\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"01:00\" data-time=\"60\"></span></p><blockquote><p><span class=\"scripture-outline\"><sup>第六、</sup>各別學法，分三：<sup>一、</sup>學奢摩他法；<sup>二、</sup>學毘缽舍那法；<sup>三、</sup>彼二雙運之法。初又分三：<sup>一、</sup>修止資糧；<sup>二、</sup>依止資糧修奢摩他之理；<sup>三、</sup>修已成就奢摩他量。今初：</span><span class=\"seek-to\" id=\"seek-to-00c4b965-f8a3-4411-86b0-941c2c5fb22a\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"01:28\" data-time=\"88\"></span><span class=\"seek-to\" id=\"seek-to-a46b0622-73da-43bb-8e80-143943c62d2c\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"01:28\" data-time=\"88\"></span><span class=\"seek-to\" id=\"seek-to-7e8ef8e9-4bc2-407f-89b9-40bb8e978bd1\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"01:28\" data-time=\"88\"></span></p></blockquote><p>那我們解釋一下。分別學習的方法分為了三科：第一，學習奢摩他的方法；第二，學習毗缽舍那的方法；第三，止觀二者雙運的方法。第一科又分為三科：第一個是依寂止的資糧；第二是依寂止的資糧進而修持奢摩他的方法；第三個是透過修持而成就奢摩他的量。那麼現在我們來看第一個科判，第一個科判是什麼呀？「<span class=\"scripture-outline\">修止資糧</span>」。<span class=\"seek-to\" id=\"seek-to-2aa59537-a24e-4aab-a877-3ef5a2eba2d2\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"02:16\" data-time=\"136\"></span><span class=\"seek-to\" id=\"seek-to-86026db8-2ab6-4aca-bbd3-8a195bd2ff29\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"02:16\" data-time=\"136\"></span><span class=\"seek-to\" id=\"seek-to-4643c42d-faf8-4b09-a7ac-3b6e016b5685\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"02:16\" data-time=\"136\"></span></p><p>一般來說，無論修什麼法類都是需要資糧、順緣，就像學習前需要準備很多的順緣。無論修習什麼法類都需要排除障礙、成辦順緣，這樣我們所修的法類才容易修起來。在這之上，就如同文殊菩薩對宗大師所說的「三合引導」的這個教授──精勤淨罪集資，然後要勤奮地學習諸大教典，而且還要把上師與本尊視為無二無別而祈禱加持，這樣做就能夠生起什麼呀？生起那珍貴的覺受。<span class=\"seek-to\" id=\"seek-to-5afd186d-6540-4454-bd4f-cf8169d5c599\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"03:09\" data-time=\"189\"></span><span class=\"seek-to\" id=\"seek-to-7308e0ed-dd77-40d8-ae3e-93b90dffc69f\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"03:09\" data-time=\"189\"></span><span class=\"seek-to\" id=\"seek-to-2fa09d59-cb23-4740-b7f7-336e0be4d1b7\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"03:09\" data-time=\"189\"></span></p><p>修任何法都是這樣，如果想要修奢摩他的話也是這樣──集資淨障，去除一切障礙、成辦一切順緣，修行就容易生起覺受。舉個例子來說，比如說種田，想要有好的收成，之前就要好好地耕耘。比如說春天到了，就會發現農夫把那個田耕得特別地仔細，然後再播種，並且適時地還要施肥，這些順緣都得要具備。而且在過程中，還有比如說像颳大風啊、降冰雹啊，還有莫名其妙的那個霜凍，這些都要避免、都要防止。因為沒有這些災害的話，能夠豐收是自然的道理；如果有這些災害的話，就得想辦法在災害來的時候，再保護那些正在生長著的莊稼。<span class=\"seek-to\" id=\"seek-to-c0d31700-336a-40dd-8354-f52358a67eb8\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"04:21\" data-time=\"261\"></span><span class=\"seek-to\" id=\"seek-to-ea3cd68d-314c-48fc-afa9-cf5276609813\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"04:21\" data-time=\"261\"></span><span class=\"seek-to\" id=\"seek-to-619ae8d1-6f15-43c6-9dcb-d386390bf984\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"04:21\" data-time=\"261\"></span></p><p>所以我們的心續中是否能夠生起證悟，依止資糧是非常重要的！我再說一遍：我們的心續中能否生起證悟，依止資糧是非常重要的！能夠按照三合引導而修學，集資淨障、研讀諸大教典、視上師與本尊無二無別而殷重地祈禱、而殷重地祈求，證悟就非常容易生起來。所以大家這一點要努力呀！我們接著往下看。<span class=\"seek-to\" id=\"seek-to-d4837e6f-8e17-4a73-9726-a142893e8515\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"05:03\" data-time=\"303\"></span><span class=\"seek-to\" id=\"seek-to-e22502f0-48cc-44e3-8016-a8769e70b574\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"05:03\" data-time=\"303\"></span><span class=\"seek-to\" id=\"seek-to-ea95230b-ae25-473f-9a8a-7627f2a31de2\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"05:03\" data-time=\"303\"></span></p><blockquote><p><span class=\"scripture-kai\">諸瑜伽師當依速易成止之因──寂止資糧。</span><span class=\"seek-to\" id=\"seek-to-1c1967b2-e835-48ff-99bc-8c0a8ff2a19d\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"05:12\" data-time=\"312\"></span><span class=\"seek-to\" id=\"seek-to-18156c74-5e3a-40e5-8441-b65a30a51a8e\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"05:12\" data-time=\"312\"></span><span class=\"seek-to\" id=\"seek-to-3366a6c4-370d-45c4-a694-c208c2254f45\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"05:12\" data-time=\"312\"></span></p></blockquote><p>說瑜伽師啊，最初應當依止寂止的資糧，這是「<span class=\"scripture-kai\">速易成止之因</span>」，就是能夠順利而快速地修成寂止的原因。看到這一行的時候，大家的注意力放在哪兒呢？比如說，哇！能夠迅速而容易地修成止，那到底什麼是因呢？「速易成」，為什麼這麼說呢？就是表示資糧是非常、非常重要的！我們希望很快地生起高深大法的證悟，卻不去累積生起證悟的因，這樣是不會有什麼結果的，所以首先成辦「成止之因」是非常、非常重要的！我們再往下看原文。有找到行吧？<span class=\"seek-to\" id=\"seek-to-f5c0037d-532e-49a3-bd8a-de4a802290d2\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"06:12\" data-time=\"372\"></span><span class=\"seek-to\" id=\"seek-to-529db462-d291-48d8-8138-35606d4bd265\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"06:12\" data-time=\"372\"></span><span class=\"seek-to\" id=\"seek-to-3e94d612-fd42-4d5c-85d6-7253a43dfe75\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"06:12\" data-time=\"372\"></span></p><blockquote><p><span class=\"scripture-kai\">其中有六：<sup>一、</sup>住隨順處，謂住具五德處：易於獲得，謂無大劬勞得衣食等；處所賢善，謂無猛獸等兇惡眾生，及無怨等之所居住；地土賢善，謂非引生疾病之地；伴友賢善，謂具良友戒見相同；具善妙相，謂日無多人，夜靜聲寂。</span><span class=\"seek-to\" id=\"seek-to-215c0adf-a2a2-4f5c-bca7-8327268654f6\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"06:48\" data-time=\"408\"></span><span class=\"seek-to\" id=\"seek-to-bfefb2c1-6d13-44ac-9474-864ca53944c7\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"06:48\" data-time=\"408\"></span><span class=\"seek-to\" id=\"seek-to-3f045a28-7fc4-42e3-8ec7-1d5907defedb\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"06:48\" data-time=\"408\"></span></p></blockquote><p>如果我們想要順利地、快速地修成寂止的話，就應該依止奢摩他的資糧。那止的資糧有幾個呢？答一下。對！有六個。第一個就是安住於相順的環境。那麼什麼是相順的環境呢？就是指具足五種功德的環境。那五種功德又是什麼呢？第一個功德是「<span class=\"scripture-kai\">易於獲得</span>」。那我們就會思考：易於獲得什麼呢？是不費力地獲得衣食等，這個「易於獲得」。如果不容易獲得如法的生活資具，那就必須為了生活而前往城鎮求取這些資具。注意！這裡邊的「獲得」必須是如法地獲得，透過不善的貿易、不正當的行為所謀得的利潤及飲食等等，不是此處所說的「易於獲得」。如果特意尋找美味佳餚，到處去奔波，一定會成為修定的障礙，所以此處是指易於獲得能維持生命的這樣的衣食。<span class=\"seek-to\" id=\"seek-to-4ddac42e-5189-4ff2-8885-7ab48b6a5a11\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-94342696-7ba1-4518-b399-42b60cbc36d9\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"08:19\" data-time=\"499\"></span><span class=\"seek-to\" id=\"seek-to-f012dae9-ee97-43cc-b69b-a87194851a50\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"08:19\" data-time=\"499\"></span></p><p>那麼這一條到底是要說什麼呢？大家想一想。主要是說要少欲知足吧！在後面也會說到。因為如果不知足的話，就會一而再、再而三地去求索更多的東西，所以最主要的他的心態還是要非常知足的。像密勒日巴尊者他在修行的時候，只吃少許營養的食物就能夠生起三摩地。其實吃到足夠就不用再多吃了，這是「易於獲得」主要要表達的意思。有沒有發現，它是在內心上這樣一個知足的感覺引生的「易於獲得」。<span class=\"seek-to\" id=\"seek-to-2a83f7de-744a-4009-8379-0ab577840979\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"09:18\" data-time=\"558\"></span><span class=\"seek-to\" id=\"seek-to-b79163a8-0b7e-436a-adc8-200671dcf380\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"09:18\" data-time=\"558\"></span><span class=\"seek-to\" id=\"seek-to-106e49a9-65d7-4cf0-8b94-4091d9350a36\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"09:18\" data-time=\"558\"></span></p><p>如果吃、住都要追求最好的受用，那樣的人他的內心是不穩定的，他的欲望也不會得到滿足感。即使是住在很好的住所，他還是會追求比現在的住所更好的地方，如果還有其他更好、更好的，那他又會去求索。所以有知足就容易獲得，沒有知足就難於獲得。這樣理解，大家有沒有會意到呢？<span class=\"seek-to\" id=\"seek-to-8434c039-c768-430c-aeb1-a7bcc95c79f0\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"09:51\" data-time=\"591\"></span><span class=\"seek-to\" id=\"seek-to-b17eb6ed-be87-4758-b144-71834a4322a4\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"09:51\" data-time=\"591\"></span><span class=\"seek-to\" id=\"seek-to-1f94b569-88f9-4691-80d6-0e2cda4fc761\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"09:51\" data-time=\"591\"></span></p><p>那麼我們再看第二個功德。第二個功德是「<span class=\"scripture-kai\">處所賢善</span>」。處所賢善是什麼意思呢？就是沒有猛獸等兇殘的眾生。還有什麼呀？也沒有仇敵住在那裡，所以叫「處所賢善」，就是必須要沒有危及到生命的一些惡緣哪！所以如果安住在先輩大德加持過的地方，能得到那個地方的加持，那就是太美、太美了！所以修定的人是不應該住在毀壞誓言者居住的地方，還有僧團受到擾亂的地方，或者猛獸、盜賊居住的地方，住在這些地方都不利於修定，不應該在這裡修定。<span class=\"seek-to\" id=\"seek-to-f2bd0bdb-b03a-456f-8447-2271c726074e\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"10:48\" data-time=\"648\"></span><span class=\"seek-to\" id=\"seek-to-530c86b3-0c4c-489e-9ef7-61e58c1c90a3\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"10:48\" data-time=\"648\"></span><span class=\"seek-to\" id=\"seek-to-68839136-1158-4503-a221-0855dd7ed668\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"10:48\" data-time=\"648\"></span></p><p>那麼此處的誓言，是指什麼誓言呢？就是指我們承許一定要守護的，例如：我們所受的戒律，還有我們與上師之間的誓言。如果有人破戒了、壞戒了，或者對上師退失信心，這就是毀壞誓言，我們不應該與他們共住。有聽清楚吧？<span class=\"seek-to\" id=\"seek-to-19e67004-ba21-4b87-983a-189bf3d4f7e0\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"11:22\" data-time=\"682\"></span><span class=\"seek-to\" id=\"seek-to-c5a2632d-f1e1-459d-a4e4-c8393eb1daf8\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"11:22\" data-time=\"682\"></span><span class=\"seek-to\" id=\"seek-to-fda8384d-2c4b-4ab0-871c-4e7615cb1c1d\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"11:22\" data-time=\"682\"></span></p><p>今天就先上到這裡，希望大家回去好好地複習。謝謝大家！<span class=\"seek-to\" id=\"seek-to-1300a4ae-8918-4fc7-89d1-e4f76e0a6775\" data-media-id=\"volume-media-141808e3-8d4f-4038-80c5-abd5f23d97ba\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-a85adcd9-7b2e-4703-bcb5-635aecc5b98f\" data-media-id=\"volume-media-95258fc7-94b0-481b-a462-341146bfd500\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-a65e0367-d268-478f-a841-e717ea65598c\" data-media-id=\"volume-media-69ab4121-c028-4dc8-8715-af5b4ccc2728\" data-label=\"11:31\" data-time=\"691\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">346</td><td style=\"text-align:center;\">2</td><td>學雙運法</td><td>彼二雙運之法</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">346</td><td style=\"text-align:center;\">3</td><td>奢摩他</td><td>奢摩他之理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">346</td><td style=\"text-align:center;\">4</td><td>諸瑜伽師先集資糧，即是速易成止之因</td><td>諸瑜伽師當依速易成止之因──寂止資糧</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">346</td><td style=\"text-align:center;\">4</td><td>住具五德之處</td><td>謂住具五德處</td><td>據48年版廣論改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-18b3e046-cead-4a34-b33a-cc172639437e",
+   "value": "2021-05-28",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-f8413f0b-a11c-4d44-a480-00a4adfdcdaa",
+   "value": "2021-05-22",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/32",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "e7d6bbfa-71d8-4081-937e-6090c3027dcf",
+   "type": "revisionDesc",
+   "when": "2021-06-01T21:04:08Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "d3f99469-3063-4501-83cd-64833cffab0c",
+   "type": "revisionDesc",
+   "when": "2021-06-21T03:23:13Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "ed5ef9cc-7cf6-472d-9aa5-f5b9e9f08978",
+   "type": "revisionDesc",
+   "when": "2021-06-29T13:53:21Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "e293d8ef-f857-4427-8b03-0ab9c19bdb0b",
+   "type": "revisionDesc",
+   "when": "2023-10-06T00:40:33Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n修正時間碼：05:02 改 05:03、09:16 改 09:18、10:47 改 10:48。\n修正本文：【這樣的飲食】改【這樣的衣食】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

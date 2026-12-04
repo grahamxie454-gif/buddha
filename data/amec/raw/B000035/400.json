@@ -1,0 +1,136 @@
+{
+ "id": "volume-800e4893-c8f2-40c4-a833-5efffda8a932",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.4",
+ "timestamp": "2022-02-10T03:08:22Z",
+ "volume": 400,
+ "work": "B000035",
+ "title": "0400　佛說十號經",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-a6d7e13a-41d0-442b-b3bc-ea4b8d837cd1",
+   "type": "front",
+   "title": "備註",
+   "value": "請跟隨上師一起誦《佛說十號經》"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01",
+   "type": "media",
+   "title": "廣海明月0400影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/9jGAC_5gVHk",
+   "keywords": [],
+   "duration": 571,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16",
+   "type": "media",
+   "title": "廣海明月0400音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/400/ba586456-477b-47b8-b5ac-98b9f269d1b7",
+   "keywords": [],
+   "duration": 562,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-46687527-0537-408d-a152-105e860c9f95",
+   "type": "media",
+   "title": "廣海明月0400影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/400/b2846b55-9bb9-470a-8975-e4d3bcc494d8",
+   "keywords": [],
+   "duration": 570,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-82198393-b72c-489b-81bf-bb4b2b28476c",
+  "duration_start": "2022-02-03",
+  "duration_end": "2022-02-06"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"400\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"400\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-36e58bef-6f03-45b1-96ae-81cf3f178f82\" data-toc-ids=\"[&quot;toc-b980616e-8962-4d72-8ccc-02fd3eabf402&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-2863915c-3876-41ae-9f03-e2d530591e89\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-cf0f0d8d-7832-4b60-8961-7e695f9f2d8d\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-572ea5af-157a-4fc5-b56e-72fa361c8866\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"00:00\" data-time=\"0\"></span></p><h3 class=\"title3\"><span class=\"scripture-kai\">佛說十號經</span><span class=\"seek-to\" id=\"seek-to-279b9952-4ba5-46c3-8e74-7f52d57b3fe4\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"00:03*\" data-time=\"3\"></span><span class=\"seek-to\" id=\"seek-to-afd3627d-f2b5-40da-92d1-60048f23b6dd\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"00:03*\" data-time=\"3\"></span><span class=\"seek-to\" id=\"seek-to-e931151f-6eba-4dc5-9192-60f34772b41d\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"00:03*\" data-time=\"3\"></span></h3><p class=\"text-right\"><span class=\"scripture-kai\">西天譯經三藏朝散大夫試鴻臚少卿明教大師臣天息災奉　詔譯</span><span class=\"seek-to\" id=\"seek-to-f36d50c6-72ca-46ec-9533-e32fc2c2f572\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"00:04*\" data-time=\"4\"></span><span class=\"seek-to\" id=\"seek-to-50a5caf7-402c-4030-bc1f-e54d44f02656\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"00:04*\" data-time=\"4\"></span><span class=\"seek-to\" id=\"seek-to-d444fd2f-6322-4487-a19e-fc6486585ed7\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"00:04*\" data-time=\"4\"></span></p><p>如來．應供．正等覺．明行足．善逝．世間解無上士．調御丈夫．天人師．佛．世尊。<span class=\"seek-to\" id=\"seek-to-437054a0-5d7e-48d8-8b0f-805e2aed14da\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"00:23*\" data-time=\"23\"></span><span class=\"seek-to\" id=\"seek-to-d6902be8-44f4-4149-88f4-626e72424e9f\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"00:23*\" data-time=\"23\"></span><span class=\"seek-to\" id=\"seek-to-4b59e420-2633-436b-bf4f-592b4cd04649\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"00:23*\" data-time=\"23\"></span></p><p>阿難白言：「云何如來？」<span class=\"seek-to\" id=\"seek-to-ebc74f14-d8d5-4b00-8c4a-da5874933246\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"00:27*\" data-time=\"27\"></span><span class=\"seek-to\" id=\"seek-to-01c42344-e091-4c96-88c8-bd86157bb8b6\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"00:27*\" data-time=\"27\"></span><span class=\"seek-to\" id=\"seek-to-86d8990b-d3a1-4189-80f0-3f092aa3150b\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"00:27*\" data-time=\"27\"></span></p><p>佛告：「苾芻！我昔因地為菩薩時，歷修眾行，為求無上正等正覺，今得菩提涅槃一切真實，以八聖道正見所證，名為如來；如過去正等正覺，調伏息心，得至涅槃，故名如來。」<span class=\"seek-to\" id=\"seek-to-78aed2e1-7ba5-4d09-aab6-645c52ad0e34\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"01:01*\" data-time=\"61\"></span><span class=\"seek-to\" id=\"seek-to-ff06828e-d85c-44fa-8f09-0831f245a3ef\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"01:01*\" data-time=\"61\"></span><span class=\"seek-to\" id=\"seek-to-2ec65a92-45a3-4025-b8f1-2e8857c9183f\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"01:01*\" data-time=\"61\"></span></p><p>「云何應供？」<span class=\"seek-to\" id=\"seek-to-edb314ba-49f4-4cab-aa99-0dc7394c94ff\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"01:06*\" data-time=\"66\"></span><span class=\"seek-to\" id=\"seek-to-99463fe6-2947-47d0-aa3d-8c77eeff0a5d\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"01:06*\" data-time=\"66\"></span><span class=\"seek-to\" id=\"seek-to-ae1320a5-11b8-4175-a87a-0a923e273bd5\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"01:06*\" data-time=\"66\"></span></p><p>佛言：「昔在因位所行善法威儀戒品，十善根力修令增長，如是修習圓滿至究竟位，證涅槃時斷盡一切煩惱，令身、口、意清淨無染，永害煩惱，如斷多羅樹頭，永不生芽。復次貪、瞋、癡等煩惱盡故，一切諸趣永不結生，超過四難──生、老、病、死──苦果之法，惑苦二種而永不生，立應供號。<span class=\"seek-to\" id=\"seek-to-8a0d184b-70da-4336-b2ed-8403b7403f4a\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"02:02*\" data-time=\"122\"></span><span class=\"seek-to\" id=\"seek-to-16b43f30-8e46-4ac9-a009-a89d97c07665\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"02:02*\" data-time=\"122\"></span><span class=\"seek-to\" id=\"seek-to-49c50d26-5971-4a44-b13a-b968b77728c9\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"02:02*\" data-time=\"122\"></span></p><p>復次，令彼世間所有衣服、臥具、飲食、湯藥、幢幡、寶蓋、香花、燈菓，及天上人間最上之物，供養於佛，獲得最上富貴吉祥之福，是名應供之號。」<span class=\"seek-to\" id=\"seek-to-b30a2f7d-1bca-4287-8097-485d8e75b888\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"02:34*\" data-time=\"154\"></span><span class=\"seek-to\" id=\"seek-to-a29af4bf-329c-49a1-91f5-be785b2e0f24\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"02:34*\" data-time=\"154\"></span><span class=\"seek-to\" id=\"seek-to-bcc11fc6-ddce-4452-849e-68f0185be1d6\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"02:34*\" data-time=\"154\"></span></p><p>「云何正等覺？」<span class=\"seek-to\" id=\"seek-to-c138d9ba-06d9-417d-8bea-572d6065091e\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"02:37*\" data-time=\"157\"></span><span class=\"seek-to\" id=\"seek-to-ba03786b-b246-4d6e-87ab-66f89b2c6979\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"02:37*\" data-time=\"157\"></span><span class=\"seek-to\" id=\"seek-to-6ba38337-dff5-4b33-b349-3b07c165a7fa\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"02:37*\" data-time=\"157\"></span></p><p>佛言：「如來具一切智，於一切處無不了知，以四念處、四正斷、四神足、五根、五力、七覺支、八聖道、十二緣生、四諦法等如是之法，平等開覺一切眾生，令起智斷惑，證須陀洹果、斯陀含果、阿那含果、阿羅漢，具三明、六通，復於大乘作意思求，歷修諸地，斷盡結習，成無上覺，此名正等正覺。」<span class=\"seek-to\" id=\"seek-to-3a5304a4-f510-4853-a2c0-b9bb03f0bc6f\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"03:41*\" data-time=\"221\"></span><span class=\"seek-to\" id=\"seek-to-723cbeb3-af69-46f3-baea-b95191dd1cc8\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"03:41*\" data-time=\"221\"></span><span class=\"seek-to\" id=\"seek-to-ca3f9176-4df7-44c1-88e8-81e92bafa42c\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"03:41*\" data-time=\"221\"></span></p><p>「云何明行足？」<span class=\"seek-to\" id=\"seek-to-c436837f-3ffd-4c2d-b824-ff1822767a18\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"03:45*\" data-time=\"225\"></span><span class=\"seek-to\" id=\"seek-to-e6a79688-b079-427f-b5d3-b0ca0912a3da\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"03:45*\" data-time=\"225\"></span><span class=\"seek-to\" id=\"seek-to-4eb28161-e2a1-4d46-8f01-1af236220480\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"03:45*\" data-time=\"225\"></span></p><p>佛言：「明，謂：天眼明、宿命明、漏盡明；行足者，為如來身、口、意業，善修滿足，正真清淨。如有大衣鉢等，自在觀照而無愛著，於自願力一切之行，修令滿足，號明行足。」<span class=\"seek-to\" id=\"seek-to-2711f213-e19a-4e23-a551-b872b011ecea\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"04:22*\" data-time=\"262\"></span><span class=\"seek-to\" id=\"seek-to-ff17d7a8-ffd9-44e6-b95a-580865ab80cb\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"04:22*\" data-time=\"262\"></span><span class=\"seek-to\" id=\"seek-to-8a3193a9-ce9f-414a-9d87-8151d0e27b7a\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"04:22*\" data-time=\"262\"></span></p><p>「云何善逝？」<span class=\"seek-to\" id=\"seek-to-98911d78-35be-4387-be57-c7f7518e4f11\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"04:25*\" data-time=\"265\"></span><span class=\"seek-to\" id=\"seek-to-9cc327df-14db-4616-b4a2-05bb6ef8c68e\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"04:25*\" data-time=\"265\"></span><span class=\"seek-to\" id=\"seek-to-ffa1b06e-8acf-4ce4-ac7b-527bfbecb73d\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"04:25*\" data-time=\"265\"></span></p><p>佛言：「即妙往之義，如貪、瞋、癡等引諸有情往彼惡趣，非名善逝。如來正智能斷諸惑，妙出世間，能往佛果，故名善逝。」<span class=\"seek-to\" id=\"seek-to-30162d3d-d008-4313-bafb-b2884f188b3d\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"04:50*\" data-time=\"290\"></span><span class=\"seek-to\" id=\"seek-to-b9cb8754-22b1-451d-a13b-22bfc9c8adac\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"04:50*\" data-time=\"290\"></span><span class=\"seek-to\" id=\"seek-to-2428a4cd-739d-4ff6-b804-232e1b32ab8a\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"04:50*\" data-time=\"290\"></span></p><p>「云何世間解無上士？」<span class=\"seek-to\" id=\"seek-to-76f1e38b-c668-4aa0-838c-b23869fb67b4\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"04:55*\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-39c85011-cbde-4580-9a1f-e68043ed5444\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"04:55*\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-5120496d-969c-40dc-90f7-0c107a0137d0\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"04:55*\" data-time=\"295\"></span></p><p>佛言：「世間者，謂欲界、色界、無色界。地獄、餓鬼、傍生等類，各具色蘊、受蘊、想蘊、行蘊、識蘊，眼根、耳根、鼻根、舌根、身根、意根，及彼六識所緣境等一切諸法，名曰世間。正覺正知名世間解。又彼世間所有二足、四足、多足、無足、欲色諸天、有想無想、非有想非無想、若凡若聖，一切有情之中，唯佛第一最上無等，名無上士。」<span class=\"seek-to\" id=\"seek-to-10642fb7-3120-4cd7-8ca3-beb60a30273e\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"06:08*\" data-time=\"368\"></span><span class=\"seek-to\" id=\"seek-to-ce5686c8-f9ce-467d-ba09-59aaa3855511\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"06:08*\" data-time=\"368\"></span><span class=\"seek-to\" id=\"seek-to-36306be3-c046-4e99-aefe-ccbc398df731\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"06:08*\" data-time=\"368\"></span></p><p>「云何調御丈夫？」<span class=\"seek-to\" id=\"seek-to-35477ff6-e0f4-4240-8556-8d27da2ac9e7\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"06:11*\" data-time=\"371\"></span><span class=\"seek-to\" id=\"seek-to-e2ba6899-1f9a-4257-af93-c2d1eee0fab4\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"06:11*\" data-time=\"371\"></span><span class=\"seek-to\" id=\"seek-to-e4616df3-b1a6-42e8-a009-b6dcdb23a445\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"06:11*\" data-time=\"371\"></span></p><p>佛言：「佛是大丈夫，而能調御善惡二類。惡者，起不善三業，而作諸惡，墮地獄、餓鬼、傍生而得惡報；善者，於身、口、意而修眾善，得人天福果。此之善惡皆由心作，佛以第一義善涅槃之法，顯示調御令離垢染，獲得最上寂滅涅槃，是故得名調御丈夫。」<span class=\"seek-to\" id=\"seek-to-214ab5e7-b196-46c8-8561-b6d0cf4b7a1e\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"07:00*\" data-time=\"420\"></span><span class=\"seek-to\" id=\"seek-to-00004833-714c-40e5-b4e3-c253eba9a329\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"07:00*\" data-time=\"420\"></span><span class=\"seek-to\" id=\"seek-to-4a234628-c257-4e78-ae56-8566442a6f1a\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"07:00*\" data-time=\"420\"></span></p><p>「云何天人師？」<span class=\"seek-to\" id=\"seek-to-8f6e32dd-2e55-42f2-abfa-81dcc0ab4fb4\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"07:03*\" data-time=\"423\"></span><span class=\"seek-to\" id=\"seek-to-65fcf4d9-7cff-4da5-8f23-d83c1623e4aa\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"07:03*\" data-time=\"423\"></span><span class=\"seek-to\" id=\"seek-to-2194b35b-9077-46cb-a0b9-ae408a3ae20a\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"07:03*\" data-time=\"423\"></span></p><p>佛言：「非與阿難一苾芻為師，所有苾芻、苾芻尼、烏波塞、烏波夷及天上、人間、沙門、婆羅門、魔王、外道，釋、梵、龍、天悉皆歸命，依教奉行，俱作佛子，故名天人師。」<span class=\"seek-to\" id=\"seek-to-188723a3-b101-47c4-b4f0-41d9d2a6b30e\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"07:35*\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-78a60e09-95f8-4f97-989b-343f394dd676\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"07:35*\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-8cf6301b-a611-4854-ad5e-1ee61773f49b\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"07:35*\" data-time=\"455\"></span></p><p>「云何名佛？」<span class=\"seek-to\" id=\"seek-to-87de45c0-505c-4824-ac29-e6900f39fab7\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"07:39*\" data-time=\"459\"></span><span class=\"seek-to\" id=\"seek-to-ac47f83a-29a7-466c-95f3-e81d421f2098\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"07:39*\" data-time=\"459\"></span><span class=\"seek-to\" id=\"seek-to-bd595ebc-4a61-4115-80c7-9ec528054371\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"07:39*\" data-time=\"459\"></span></p><p>「智慧具足，三覺圓明，是故名佛。」<span class=\"seek-to\" id=\"seek-to-682ca450-1bdc-404c-aa0d-29ebfe83eff5\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"07:47*\" data-time=\"467\"></span><span class=\"seek-to\" id=\"seek-to-1be2ad80-bdc9-419a-8de4-0575ce37c774\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"07:47*\" data-time=\"467\"></span><span class=\"seek-to\" id=\"seek-to-0a39ba53-bab0-46de-b840-b11780045fa9\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"07:47*\" data-time=\"467\"></span></p><p>佛告阿難：「我昔經行之次，有婆羅門而來問我：『何故汝之父母為汝立名呼為佛邪？』佛即答言：『世所知者，我能了知；世所觀者，我亦能觀；所得滅者，我亦得滅。我具一切智，一切了知。我從無數劫種種修行，遠塵離垢，今得無上菩提，故立佛號。』」<span class=\"seek-to\" id=\"seek-to-57b7bb43-1f18-49cb-bb06-8c2d892ebeb1\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"08:36*\" data-time=\"516\"></span><span class=\"seek-to\" id=\"seek-to-29e57d5d-a4e1-44b2-8865-34a692a43bea\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"08:36*\" data-time=\"516\"></span><span class=\"seek-to\" id=\"seek-to-1de0c707-a59c-4c3b-9441-5c73f2163830\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"08:36*\" data-time=\"516\"></span></p><p>「云何世尊？」<span class=\"seek-to\" id=\"seek-to-988377d4-654e-42e5-b82d-b5a6a1c4f96b\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"08:39*\" data-time=\"519\"></span><span class=\"seek-to\" id=\"seek-to-c36dff06-33b8-4f98-b86a-b92d98fc08d6\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"08:39*\" data-time=\"519\"></span><span class=\"seek-to\" id=\"seek-to-1634ebf7-955b-430e-84dc-b83669968265\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"08:39*\" data-time=\"519\"></span></p><p>佛言：「我於因地自審觀察所有善法、戒法、心法、智慧法，復觀貪等不善之法，能招諸有生、滅等苦，以無漏智破彼煩惱得無上覺，是故天人凡聖、世出世間咸皆尊重，故曰世尊。」<span class=\"seek-to\" id=\"seek-to-820565f7-d1a7-416b-a773-db3c2c62b2f0\" data-media-id=\"volume-media-b18bd38d-bed6-4c88-93a3-fe0f58e3ab01\" data-label=\"09:15\" data-time=\"555\"></span><span class=\"seek-to\" id=\"seek-to-ac359100-7195-415c-b695-c1de9aaae526\" data-media-id=\"volume-media-07ec509a-465c-49e4-a132-ac7fb12d4f16\" data-label=\"09:15\" data-time=\"555\"></span><span class=\"seek-to\" id=\"seek-to-69e790b6-0e55-4412-8c5f-b4758c680400\" data-media-id=\"volume-media-46687527-0537-408d-a152-105e860c9f95\" data-label=\"09:15\" data-time=\"555\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-0ed94604-6a7e-4f14-ad00-216aaae45577",
+   "value": "2022-02-03",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f461056f-7ea3-4ae3-a032-14103335596b",
+   "value": "2022-02-06",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/400",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "65153bd2-16d7-41cd-bf67-a2025f55a106",
+   "type": "revisionDesc",
+   "when": "2022-02-02T19:27:29Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "989ec2d5-9d00-41e5-b97b-cb34810d59a4",
+   "type": "revisionDesc",
+   "when": "2022-02-03T02:50:21Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "147406c9-5418-4550-9cb6-6936be22a0f8",
+   "type": "revisionDesc",
+   "when": "2022-02-03T03:09:44Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "eccfa092-57d0-4be2-808d-c70ff5c65883",
+   "type": "revisionDesc",
+   "when": "2022-02-05T03:29:43Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "7d751267-22ea-489a-8140-7f8d0b68c7cd",
+   "type": "revisionDesc",
+   "when": "2022-02-10T03:08:22Z",
+   "version": "1.0.4",
+   "who": "wayneljw",
+   "text": "修正資訊欄。"
+  }
+ ]
+}

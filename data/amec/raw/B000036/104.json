@@ -1,0 +1,126 @@
+{
+ "id": "volume-72438c73-0430-4749-b4f0-30a541eb2eae",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-03-23T01:01:53Z",
+ "volume": 104,
+ "work": "B000036",
+ "title": "0104　善來阿羅漢的故事（三）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-c4073734-8d14-4544-a74a-18216b8749c8",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P89-LL1 ~ P90-L5前說正定……彼二而修。"
+  },
+  {
+   "id": "volume-front-ae8fedc2-cff3-46a0-b480-38cd923c3744",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P375-L2 ~ P375-L6前說正定……二邊而修。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0104影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/LtVVNsmpkEA",
+   "keywords": [],
+   "duration": 689,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0104音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/104/9e3b9571-ff5f-481a-af2d-9c0d247c242f",
+   "keywords": [],
+   "duration": 688,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0104影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/104/bc770fe1-a6f2-4271-9c22-1da1046de2df",
+   "keywords": [],
+   "duration": 688,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-068e3980-2f65-46d6-885e-5a1534787da8",
+  "duration_end": "2022-10-14",
+  "duration_start": "2022-10-08"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"104\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"104\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-99267644-17d1-497a-ade7-0509213ee353\" data-toc-ids=\"[&quot;toc-0a8ac608-2ebe-41a4-a113-0ea703d35c47&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-45c0450b-2f5b-4cff-a38c-5f0ea2d33a6e\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-0b1fc6a2-8df4-41b6-aedc-162a4d28bd56\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-088e1eb6-f3b2-4b89-9348-64db458e811f\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"00:00\" data-time=\"0\"></span></p><p>舍衛國的給孤獨長者，也被稱為須達長者和善與長者，他具有很大的福德，富饒自在，廣積無量的財寶。那麼他的財富到底有多少呢？經典上說，他的財富跟毗沙門天王是相等的。而且不僅如此，他還能夠探知到寶藏，比如說他能夠知道有主人的寶藏、沒有主人的寶藏、水中的寶藏、陸地的寶藏，還有或遠、或近的寶藏；他不僅知道，並且還能如他所願那樣獲得。他經常喜歡布施物品給孤獨的老人和窮人、乞丐，所以其他人尊稱他為「給孤獨長者」。<span class=\"seek-to\" id=\"seek-to-21ecbe75-58a9-4f11-97f8-9fdb13d3e9ce\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"01:14\" data-time=\"74\"></span><span class=\"seek-to\" id=\"seek-to-3eda3fd2-79a4-4165-8332-505bbb1635e1\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"01:14\" data-time=\"74\"></span><span class=\"seek-to\" id=\"seek-to-017776d8-0245-49cb-a17b-faabd24ec0dd\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"01:14\" data-time=\"74\"></span></p><p>有一天，給孤獨長者就要請佛陀及僧眾來到家裡應供，所以就準備了種種上妙的美食，一心仰望著佛陀與僧眾的到來。給孤獨長者很殷勤地忙，這個時候就吩咐他的傭人們說：「聰明的人們！只要佛陀和比丘僧眾還沒有用完齋，就別讓任何乞丐進來；用完齋之後，再布施給他們吧！」所以當乞丐要進來的時候，門衛就把他們擋了回去。結果他們就說：「哎呀，家主啊！是由於我們的名字，才使善與長者的名字以『給孤獨』而聞名的，您為什麼要把我們擋回來呢？」他們又說：「聰明的人們啊！是不是那個惡來又進入我們之中了吧？趕快看一看。」結果他們就查看了一番，真的發現善來就進入其中了！他們就說：「唉呀，這就是因為那個惡來呀！」<span class=\"seek-to\" id=\"seek-to-1be62aea-9c95-4950-804c-fd81fc582942\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"02:33\" data-time=\"153\"></span><span class=\"seek-to\" id=\"seek-to-b0776648-0a8f-4043-bc7e-e7cc86262eec\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"02:33\" data-time=\"153\"></span><span class=\"seek-to\" id=\"seek-to-1c50dd38-8ba6-4c30-b7fc-08b21e057cc2\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"02:33\" data-time=\"153\"></span></p><p>於是大家可以想一想：大家會對善來尊者做什麼？他們又痛打了善來，並且用那個碗打他的頭，把他的頭都砸破了。砸破了之後，他們一起抓住他的手和腳，就把他扔到一個垃圾堆上，對他說：「惡來，你就在這兒待著吧！」扔到那兒之後，這個善來也就只能在那個垃圾堆上哭著，因為大家人多勢眾，就欺負他。<span class=\"seek-to\" id=\"seek-to-795ac988-26a3-48d8-9c73-a69aa98bf0ba\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"03:16\" data-time=\"196\"></span><span class=\"seek-to\" id=\"seek-to-ebfd1f28-b6d3-41d1-adb8-5ae8ecdaf353\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"03:16\" data-time=\"196\"></span><span class=\"seek-to\" id=\"seek-to-e3807e8a-1e98-489d-82e2-c99c68aa7bf8\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"03:16\" data-time=\"196\"></span></p><p>在給孤獨長者家的那邊，長者就派使者去迎請佛陀了。於是那天上午世尊就著好袈裟、捧持著缽，在大眾的圍繞下，準備前往長者家陳設飲食的地方去應供了。<span class=\"seek-to\" id=\"seek-to-946ac5a6-285d-43d3-847b-ed920887fe31\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-de0da4dc-52f7-49c7-af32-8cb44414eb8e\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-2ef8ec2c-433f-4daf-a3a9-8cfecfd6712c\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"03:38\" data-time=\"218\"></span></p><p>這個時候世尊就停下了腳步──<span class=\"seek-to\" id=\"seek-to-405a05ce-357b-4ff1-9e83-c4a9e54eb29d\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"03:45\" data-time=\"225\"></span><span class=\"seek-to\" id=\"seek-to-87311d66-6688-42da-ad89-646776ca4df5\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"03:45\" data-time=\"225\"></span><span class=\"seek-to\" id=\"seek-to-14d96ed6-c78a-484c-861d-36ab26c0c9b5\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"03:45\" data-time=\"225\"></span></p><p>大家可以想一想：他為什麼停下了腳步呢？<span class=\"seek-to\" id=\"seek-to-713aebdf-7306-449a-97ab-c566535f50ef\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"03:50\" data-time=\"230\"></span><span class=\"seek-to\" id=\"seek-to-a2c7ae05-e6f2-4e9d-8ce2-7e9ee5b3dc44\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"03:50\" data-time=\"230\"></span><span class=\"seek-to\" id=\"seek-to-a8f291a6-8538-442a-a305-8f23f388a246\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"03:50\" data-time=\"230\"></span></p><p>是由於大悲心牽引的力量，世尊停下了腳步，他面向著善來的方向。<span class=\"seek-to\" id=\"seek-to-7cd8a8d9-0815-4898-a5d3-7b1530f9158c\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"04:02\" data-time=\"242\"></span><span class=\"seek-to\" id=\"seek-to-3230537a-9222-4446-8793-363acf4b12e6\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"04:02\" data-time=\"242\"></span><span class=\"seek-to\" id=\"seek-to-38269794-b466-4527-aea4-e882c1038097\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"04:02\" data-time=\"242\"></span></p><p>世尊就看到了善來待在那個垃圾堆上，頭破血流，而且在痛哭。看到之後，世尊就告訴比丘們說：「你們應當對於流轉在三有無邊苦海的情況發起厭離呀！也應當厭離生死中的資財受用。你們看一看這位最後有的有情，下輩子已經不會再流轉生死了，但是他現在仍然要承受著這般的苦惱，幾乎是不能靠自己生存下去的！」說完，就告訴阿難尊者說：「請你今天應該為善來留一半的食物。」<span class=\"seek-to\" id=\"seek-to-746f61f1-5b83-48e0-ac01-7361245a1153\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"04:55\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-7eb4dd9e-6dcb-4495-b9f8-826075d8c407\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"04:55\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-b6ada678-67f9-4aa0-8e7b-b6c0fa41b8b6\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"04:55\" data-time=\"295\"></span></p><p>等世尊到了長者的家中，坐上了座位，給孤獨長者看大眾都坐好了，就奉上了種種清淨美妙的飲食，令佛陀和僧眾全部都感到飽足。長者看到世尊用完了齋、洗了手、放下了缽，便拿一個短小的座位，為了聽法就坐在世尊的面前。這個時候──注意！這個時候阿難尊者由於善來的惡業力量的影響，居然忘了剛剛答應過世尊，要留給善來一半的食物的這件事！但是阿難忘了，而世尊具有不忘念的功德，是絕對不會忘記事情的；世尊也知道阿難尊者忘了留食物，所以就從自己的缽裡留了一半，給善來留食物了。<span class=\"seek-to\" id=\"seek-to-9f4aaab4-9d24-414c-9601-8ef72770045a\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"06:00\" data-time=\"360\"></span><span class=\"seek-to\" id=\"seek-to-6203916d-af8f-4710-b084-c3072e571ca1\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"06:00\" data-time=\"360\"></span><span class=\"seek-to\" id=\"seek-to-35a788f8-38b0-46d6-806b-240bbf1a84a8\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"06:00\" data-time=\"360\"></span></p><p>等到阿難尊者用完齋了，拿到世尊缽裡的剩飯，這個時候阿難尊者才想起：「哎呀！世尊對我說要為善來留下缽裡的剩飯，我居然忘了！」所以阿難尊者很自責，就哭了！世尊說：「阿難，你為什麼要哭啊？」阿難尊者就說：「哎呀！我今天心智擾亂不安，竟然違背了世尊您的教誨。」佛陀就對阿難尊者說：「假使贍部洲四周的大海都充滿了諸佛，這些佛陀們各各都宣說甚深的佛法，你都能毫無遺漏地憶持下來，是不會忘的。今天是由於善來的福報實在是太薄了，讓你都記不得了！但是你現在可以去把那位善來叫過來了。」<span class=\"seek-to\" id=\"seek-to-330c7866-325d-4273-b2e7-8ab9b9fc0088\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"06:55\" data-time=\"415\"></span><span class=\"seek-to\" id=\"seek-to-60645c45-ffc4-4206-abe1-6870f2d898ce\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"06:55\" data-time=\"415\"></span><span class=\"seek-to\" id=\"seek-to-7e0c0421-47ab-49bb-bd69-1afe8799475d\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"06:55\" data-time=\"415\"></span></p><p>阿難尊者便去叫：「善來！善來！」大家都知道這個名字就是「歡迎你來」的意思，所以很多人就回應了：「啊！」大家在心裡想：世尊是三世間的導師，現在他在想著誰呢？這時候具壽阿難尊者回來就啟白說：「世尊，我叫了：『善來！善來！』可是很多人回應了，那我應該找誰呢？」說：「阿難，請去叫：『誰是失收摩羅山浮圖長者的兒子善來，請過來吧！』」具壽阿難尊者聽了之後就是這樣去叫了。<span class=\"seek-to\" id=\"seek-to-a7d2b1ca-6841-4eef-8c39-c1f7cc565876\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"07:35\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-f734742d-a892-48a2-8c3a-d50e1f9d3fc7\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"07:35\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-bea9b8af-a30d-457a-b11c-8b7f036f701f\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"07:35\" data-time=\"455\"></span></p><p>善來便想起了自己的名字，他想起了之後，他就說了偈頌，大家聽一下這個偈頌：「<span class=\"scripture-kai\">我忘善來名，今從何所至，豈非不善盡，而善將得生。誰人皈依汝，彼怙為遍智；誰樂汝言教，眾聖是善來。我已離福緣，親友皆棄捨，得猛暴悲處，愁痛箭所逼。</span>」這段是在說什麼呢？說：「我早已經忘記『善來』這個稱呼了，怎麼會有這個名字、名稱啊？莫非我的不善都消盡了嗎？而善妙就要來到了嗎？那些人皈依於您，他們的依怙是一切智智；那些歡喜您語教的人，以及眾聖者們，他們才是善來呀！而我是一個無福的人，所有的親友都拋棄了我，我處在猛烈的悲苦的境地，就像是中了憂愁痛苦的箭一般，身心在煎熬著呀！」<span class=\"seek-to\" id=\"seek-to-28540086-48ea-4d01-89a6-19cd36c995cd\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-0f70249c-c418-4767-b56b-80497a273f49\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-0991ae4f-cfa8-4611-9457-17e038568dcc\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"08:55\" data-time=\"535\"></span></p><p>這個時候阿難尊者就來到他面前，帶著善來到了佛陀所在的地方。然後他就向著佛陀啟白道：「大德！這就是那位善來。」善來禮拜了佛陀的雙足後，退到一邊坐了下來。大家想想：這個時候該做什麼了？對！要給他吃的。然後佛陀就吩咐阿難尊者，把剛才那半份食物送給他。世尊就說：「孩子啊！你想吃世尊缽裡的剩飯嗎？」「世尊，想吃！」那個時候善來看到那半份食物，便開始流眼淚了：「雖然世尊為我留了食物，但是這麼一點點怎麼能讓我解除飢餓呢？」世尊知道了善來的想法，用安慰的語言告訴善來說：「即使你的肚子寬廣像大海一樣，你的嘴大到張開每一口都能吃下一座須彌山，無論你吃多久，只要你還沒有飽足，如來缽裡的食物都不會被吃完的。你現在就放心地吃吧！別再傷心了！」善來就開始吃了，因為他實在是太餓了。<span class=\"seek-to\" id=\"seek-to-490641e4-cb91-44c9-94ce-34a6ab3a18d7\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"10:20\" data-time=\"620\"></span><span class=\"seek-to\" id=\"seek-to-48c214a5-3c1f-4fb3-86ad-de8646cb4dd2\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"10:20\" data-time=\"620\"></span><span class=\"seek-to\" id=\"seek-to-dc652280-6d89-475f-b47c-2884a1861d28\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"10:20\" data-time=\"620\"></span></p><p>吃完了之後，心情就高興起來了。他吃飽後凝望著世尊的容顏，世尊就問他說：「孩子善來，你飽了嗎？」「世尊，我飽了！」「那請拿最後一口吧！然後食物就會不見囉！」所以善來便拿了，然後食物真的一下子就不見了。這個時候給孤獨長者就啟白說：「世尊，這位是誰啊？」世尊說：「長者啊！這就是失收摩羅山浮圖長者的兒子呀！」「世尊，那麼他就是我從小結識的那個老朋友的兒子了！」世尊說：「長者啊！正是他。」<span class=\"seek-to\" id=\"seek-to-05984cb2-ed23-40d2-b984-289f100e3c61\" data-media-id=\"volume-media-e1d75e4e-e4e6-47da-89a7-6f3bbc02f256\" data-label=\"11:17\" data-time=\"677\"></span><span class=\"seek-to\" id=\"seek-to-8a26ae86-109f-494b-9eb8-d40dda7df794\" data-media-id=\"volume-media-ead61ef6-1a22-4f8d-be30-107e96df3b69\" data-label=\"11:17\" data-time=\"677\"></span><span class=\"seek-to\" id=\"seek-to-e87759ee-edee-4b0b-8a50-bf349ede2054\" data-media-id=\"volume-media-d56bf4be-3ecd-48f3-8266-7cbeb5e524b0\" data-label=\"11:17\" data-time=\"677\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-6f664d94-2472-4fa6-8d77-3fe668ae487e",
+   "value": "2022-10-14",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-7ef014bc-5dca-4e01-a222-1ac139c858aa",
+   "value": "2022-10-08",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/104",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "e77fa047-93ce-4ef7-a9de-62d8aa90406a",
+   "type": "revisionDesc",
+   "when": "2022-10-08T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "ccd3a2de-d6bf-4eb9-8c62-522ee1de2553",
+   "type": "revisionDesc",
+   "when": "2022-10-16T01:38:55Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "1a2701dd-29bd-406a-a2b6-15816203b664",
+   "type": "revisionDesc",
+   "when": "2023-03-23T01:01:53Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【可能是很殷勤地忙】改【很殷勤地忙】、【大悲心的牽引】改【大悲心牽引】、【所以世尊就看到了善來，待在】改【世尊就看到了善來待在】、【啟白說：「大德，我叫】改【啟白說：「世尊，我叫】。\n刪除本文：【意思就是：今天怎麼會不讓了呢？】。\n新增時間碼：03:38、03:45、03:50、04:02。"
+  }
+ ]
+}

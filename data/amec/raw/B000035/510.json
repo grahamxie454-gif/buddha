@@ -1,0 +1,110 @@
+{
+ "id": "volume-507829a9-8077-447d-ac8a-72492998b934",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-03-05T16:25:00Z",
+ "volume": 510,
+ "work": "B000035",
+ "title": "0510　佛正法有二，以教證為體",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-2fdb3a0b-f2c9-48ed-8c18-f1442ca663c1",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P13-L4 ~ P13-L6 此中聖教……而起修行。"
+  },
+  {
+   "id": "volume-front-34c9296e-d2aa-48df-ab2b-7d11e9ef8511",
+   "type": "front",
+   "title": "音檔",
+   "value": "8A 27:00 ~ 8B 02:21"
+  },
+  {
+   "id": "volume-front-f8b951cb-8a3f-455a-bab4-cb592cc4dc24",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P246-LL2 ~ P250-LL4　( 2015、2016 南普陀版 )"
+  },
+  {
+   "id": "volume-front-8db5f04c-7b3a-467f-ab7c-789db6b99dfb",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "所以說……照著去做。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d",
+   "type": "media",
+   "title": "廣海明月0510音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/510/1dd447c5-2084-4bcd-b3e3-19981d24efdc",
+   "keywords": [],
+   "duration": 637,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-0551680b-2606-4e67-a427-04d0cb552389",
+  "duration_start": "2024-10-17",
+  "duration_end": "2024-10-23"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"510\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"510\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-1e2c1a68-66d3-4288-8eeb-be5a63ad41d0\" data-toc-ids=\"[&quot;toc-a918e6cb-b09a-4a7a-89d3-fd3fe61de76b&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-7d8ba4c4-ea3e-4004-9641-1f47d8ceb526\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！我們先來一起聽師父的帶子，今天要聽的部分是「<span class=\"scripture-kai\">此中聖教，如《俱舍》云</span>」這個部分。<span class=\"seek-to\" id=\"seek-to-56cb1d33-1d6a-4553-bed3-9a8efee094ea\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:14\" data-time=\"14\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">所以說，我們繼續下去。</span><span class=\"seek-to\" id=\"seek-to-0d1f5b20-9927-4aed-a728-8d54eb1797b3\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:17*\" data-time=\"17\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">此中聖教，</span><span class=\"seek-to\" id=\"seek-to-1eba4958-e804-469d-9544-aa5adac9ed96\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:19*\" data-time=\"19\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼真正的聖人完整的教法，怎麼樣呢？他首先還是引論：</span><span class=\"seek-to\" id=\"seek-to-3f3458cd-f6fa-4b3b-aee6-39c591d84244\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:26*\" data-time=\"26\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">如《俱舍》云：「佛正法有二，以教證為體。」除其教證二聖教外，別無聖教。</span><span class=\"seek-to\" id=\"seek-to-6c7157ea-c607-4c08-99a9-43d2740491bf\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"00:33*\" data-time=\"33\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">引那個《俱舍》上面。《俱舍》，通常說──小乘聰明論，換句話說，小乘的最後的精華。那麼請問這個地方為什麼引小乘而不用大乘？這個地方說明：小乘尚且這樣，何況大乘。本來大乘是以小乘為基礎的，更說明這個基礎，直通到最上乘，沒有一個例外的。所以佛真正的正確的教法，分起來就是兩樣東西，一個教、一個證，除了這個沒別的了。那麼這兩樣東西是什麼啊？</span><span class=\"seek-to\" id=\"seek-to-2e0a9101-19fa-4f52-9818-b19783f9bdb0\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">教正法者，謂是決擇受持道理修行正軌。</span><span class=\"seek-to\" id=\"seek-to-b2d81c9e-583d-47ee-99a8-23df862f8853\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"01:12*\" data-time=\"72\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">「教」是什麼？就是來分別、說明、解釋什麼是你該做的，什麼你該捨的，怎麼樣去修行，修改你以前的凡夫的行為，變成功跟聖人相應的。你了解以前錯的，現在認識以後對的，照著去做。雖然了解了，心裡還是習性很重，那個時候你照著，這個叫作修行啊，這個才真的修行啊！那麼我們說，這樣說起來難道你這個拜佛不是修行？拜佛當然修行。為什麼拜佛？因為平常以前，你把那個我看得最大，現在曉得：哦，這個是最糟糕的事情。所以你把自己看得最低，所以要拜佛。念佛呢？因為你平常念的都是煩惱，現在這個不相應，所以你要念佛。所以我們把握住這個原則，沒有一個不是修行。</span><span class=\"seek-to\" id=\"seek-to-c007ea9c-13be-42f6-b37e-3b591f668e4e\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"02:03\" data-time=\"123\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">固然在這種狀況下，拜佛、念佛當然是修行，離開了佛堂，不拜佛、不念佛你也在修行啊！假定你把握不住這個重點的話，對不起！你現在固然不在修行，你在這拜佛、念佛也不是修行！所以這祖師給我們說：「你假如真正心裡不相應的話，你頭顱磕破也徒然哪！拜佛，這個徒然沒用啊！如果你不把握住這個原則，你去念的話，你念得喉嚨喊破也徒然哪！」不是很明白嗎？就是這個道理，就是這個道理！所以告訴我們，這個先要告訴我們，你懂得這個道理照著去做。然後呢？既然懂得了，</span><span class=\"seek-to\" id=\"seek-to-ba1728d6-e600-4d2e-b341-c0fc162f45c8\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"02:48\" data-time=\"168\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">證正法者，謂是如其前決擇時，所決擇已而起修行。</span><span class=\"seek-to\" id=\"seek-to-10164ad1-ba20-41ce-8150-7af1e3229dae\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"02:55*\" data-time=\"175\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">就照著前面告訴你的道理，然後你照著這個懂得的道理，照著去做。</span><span class=\"seek-to\" id=\"seek-to-0d366223-c3b4-4a2a-a4f0-b7976b1e3027\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"03:03\" data-time=\"183\" data-is-hide=\"false\"></span></p></blockquote><p>接著這一段文是引了《俱舍論》，比如有人問你說：「佛教裡邊有什麼內涵，怎麼分啊？」你就可以答說：「佛正法有二，是教正法和證正法。」對吧？這是哪本論上說的？是《俱舍論》。那想問大家說：為什麼要舉《俱舍論》呢？師父說：「<span class=\"scripture-fangsong\">小乘尚且這樣，何況大乘。</span>」對不對？後面師父又講到：小乘為基礎，說明這個基礎，直通到最上乘，沒有一個例外的。所以佛真正的正確的教法只有兩樣：教正法和證正法。<span class=\"seek-to\" id=\"seek-to-9bf6766f-2866-41e1-9644-62d2cb1b007e\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"03:48\" data-time=\"228\" data-is-hide=\"false\"></span></p><p>接著就到下一段，說：那什麼是教正法？什麼又是證正法呢？<span class=\"seek-to\" id=\"seek-to-dac489d1-f6f8-45bf-a9b4-afe28ca9c125\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"03:54*\" data-time=\"234\" data-is-hide=\"false\"></span></p><p>師父在解釋「教正法」的時候，出現了這幾個詞──大家可以複習一下，就是「<span class=\"scripture-fangsong\">分別</span>」、「<span class=\"scripture-fangsong\">說明</span>」、「<span class=\"scripture-fangsong\">解釋</span>」。有沒有看到「分別」、「說明」、「解釋」？那麼解釋什麼呢？就是「<span class=\"scripture-fangsong\">什麼是你該做的，什麼你該捨的</span>」。這裡邊是不是就出現了取捨？這個取捨，是由於佛的教正法來說明和解釋取捨的。<span class=\"seek-to\" id=\"seek-to-7ed0de46-27a3-4202-8a83-eda4622e59ba\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"04:31\" data-time=\"271\" data-is-hide=\"false\"></span></p><p>了解了取捨之後，就要開始修心了。那修行的時候，說：「<span class=\"scripture-fangsong\">修改你以前的凡夫的行為，變成功跟聖人相應的。</span>」所以這裡邊又出現了「凡聖」，對不對？「取捨」，很顯然就是要取聖人的身口意的行為，捨掉凡夫的這種；那我們了解了這樣的道理之後，「<span class=\"scripture-fangsong\">現在認識以後對的，照著去做</span>」。<span class=\"seek-to\" id=\"seek-to-bb03a17e-7ffe-439e-ae54-c2bd08659765\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"05:07\" data-time=\"307\" data-is-hide=\"false\"></span></p><p>那了解了之後，就能馬上做到嗎？<span class=\"seek-to\" id=\"seek-to-06085f7c-8890-4de5-8337-d55ebfb30c83\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"05:12*\" data-time=\"312\" data-is-hide=\"false\"></span></p><p>師父接著講了「心裡面習性很重」，這個「習性很重」是什麼意思呢？就像你一出門向右拐，從家門口一出，向右拐，拐習慣了，一出門就向右拐，有一天向左拐，你就非常不習慣。還有人習慣屋子裡邊擺的什麼順序，包括你書架上的第幾本書是在什麼位置，都是有一個習慣，就習氣。此處所說的習氣，是指一個凡夫的習性很重，然後那時候要去怎麼樣？要去改正，要沿著這個教正法的方向去改正，這才叫修行。對不對？<span class=\"seek-to\" id=\"seek-to-e704369c-1497-468b-ba9b-8254ea4a9d43\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"05:49\" data-time=\"349\" data-is-hide=\"false\"></span></p><p>接著師父說：這樣說起來，你這個拜佛不是修行嗎？有人問說：拜佛是修行嗎？是！那為什麼是呢？就提到了佛教非常重要的概念：把我看得最大──那個有自性的我，在十二因緣裡就是那個無明我執，輪迴最根本的那個因，就是把我看得很大。現在曉得：這是最糟糕的事情。像這都要是在教正法裡邊了解的。「<span class=\"scripture-fangsong\">所以你把自己看得最低，所以要拜佛。</span>」把自己看得最低，是一個修出來的量，它不是自卑心理，它是一個謙卑。謙卑和自卑是不一樣的喔！所以拜佛的時候是降伏我慢，是要有一個謙恭的心來向佛學習、向善知識們學習，這個是不是還有一個取、還有一個捨？<span class=\"seek-to\" id=\"seek-to-806118b6-de59-4c1f-af26-bc5f9e90eec1\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"06:43\" data-time=\"403\" data-is-hide=\"false\"></span></p><p>那「<span class=\"scripture-fangsong\">念佛呢？</span>」那念佛，師父說：「<span class=\"scripture-fangsong\">平常念的都是煩惱，現在這個不相應</span>」，和什麼不相應？和聖人法不相應啊！所以要念佛嘛，所以有淨念相續，完全是清淨的念頭，像一個完全沒有塵埃的溪流一樣，要淨念相續、一心不亂這樣念佛。<span class=\"seek-to\" id=\"seek-to-f48b8294-fde1-4be5-90aa-ee3724578a81\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"07:09\" data-time=\"429\" data-is-hide=\"false\"></span></p><p>所以接著師父說：「<span class=\"scripture-fangsong\">把握住這個原則，沒有一個不是修行。</span>」<span class=\"seek-to\" id=\"seek-to-3f600513-235f-42d2-bedb-2d4e5b3027a8\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"07:14*\" data-time=\"434\" data-is-hide=\"false\"></span></p><p>請問：「把握住這個原則」是什麼？<span class=\"seek-to\" id=\"seek-to-a48ea399-121b-4d03-bfda-e741e6391844\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"07:17*\" data-time=\"437\" data-is-hide=\"false\"></span></p><p>師父前面說的──取捨呀！對不對？任何法，它都是要分你取什麼、你捨什麼，這也是合乎戒。<span class=\"seek-to\" id=\"seek-to-9f984ef3-a257-4490-8986-7efb5492349e\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"07:28\" data-time=\"448\" data-is-hide=\"false\"></span></p><p>師父解釋這一小段，注意喔！在解釋「教正法」。有沒有發現？從一開始變成功聖人，就有點像發心啊，比如成佛作祖要發心；然後這個習氣的部分，就要知道要先降伏我慢，對吧！不要把我看得太大，然後培養謙卑的心好入道這樣去修行，清淨自己的三業。是教正法裡面講的大概的輪廓。<span class=\"seek-to\" id=\"seek-to-a1917f2c-5f1d-4913-925f-a38cd412286d\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"07:54\" data-time=\"474\" data-is-hide=\"false\"></span></p><p>師父接下來又講一段說：固然在這種狀態下，拜佛、念佛當然是修行，那離開了佛堂不拜佛、不念佛也在修行嗎？師父說：假定你把握不住這個重點的話，對不起！離開了佛堂不是在修行，那有的人最嚴重的是，在拜佛、念佛也不是修行。為什麼呢？舉祖師的話，說：「你心裡不相應的話，頭顱磕破也徒然。」像拜佛它的目標本來是懺罪的，對吧？要降伏我慢。有人拜佛就會比數字啊，就生起貢高我慢，然後越拜我慢越強，這就是錯了嘛！對不對？把握不住原則就會變成這樣。那念佛也是啊！就說要淨化煩惱。<span class=\"seek-to\" id=\"seek-to-98124bb9-95c5-49da-948d-71739e847c5d\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"08:39\" data-time=\"519\" data-is-hide=\"false\"></span></p><p>所以師父最後面總結說：「<span class=\"scripture-fangsong\">就是這個道理！</span>」說了兩遍。什麼道理呀？先告訴我們懂得這個道理，就是要捨掉不相應的、去取相應的，和什麼？和聖人的法。那聖人的法是從什麼時候開始？是從親近善知識的一個凡夫，先聽教正法，從這樣的學習過程開始的，不是說一開始上來就要成聖人，所以它的次第絕對是你自己能夠完成的。所謂你自己能夠完成的次第，就是腳下的一步絕對不會跟你現在的緣起點差太遠，你往前踏一步就可以了。不是說像懸空的梯子那樣，會飛才能飛上去，它就是一步接一步地這樣地走上去。<span class=\"seek-to\" id=\"seek-to-e2ae37b5-6955-4b06-96f8-bbd44f098126\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"09:26\" data-time=\"566\" data-is-hide=\"false\"></span></p><p>所以這個「教正法」就闡述比如說我們從一個凡夫一直到成佛，像三主要道──出離心、菩提心、空性，這所有的路都有一個善知識領著、帶著我們，就像沿路一直有燈一樣，給我們照亮腳下的取捨。那善知識用什麼引導我們呢？用教正法，還有他相續裡的證正法。那教正法就一定要聽，聽完了去了解，然後做取捨。這樣聽起來教正法是不是非常親切的？<span class=\"seek-to\" id=\"seek-to-5897df7e-937f-4ff8-a73a-4fb3870d1cdd\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"10:00\" data-time=\"600\" data-is-hide=\"false\"></span></p><p>下面關於「證正法」，就是你照著前面抉擇好的、抉擇完了起修行就可以了！就用抉擇取捨的道理，在自己的身口意三門，錯的──或者說惡因，或者說黑法的因，就把它拿掉，因為它會引生苦。那麼樂因──就是善的因，就把它好好地種。<span class=\"seek-to\" id=\"seek-to-54b562d2-f9d3-41e8-9b5b-48e2518898fd\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"10:25\" data-time=\"625\" data-is-hide=\"false\"></span></p><p>這樣的話，教正法教我們的，證正法就是要我們去實際開始在自己的身心上操作，直到非常熟練。<span class=\"seek-to\" id=\"seek-to-9bb4dc9c-6a79-4abf-8281-8ac4a7690598\" data-media-id=\"volume-media-4ce3cc31-a9d0-4d5f-b469-5141522aa93d\" data-label=\"10:35\" data-time=\"635\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-2b0f288d-66e7-4982-bafb-43e6dc2d933e",
+   "value": "2024-10-17",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-99020c09-5a81-4909-b7d1-353c90bbdc7a",
+   "value": "2024-10-23",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/510",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "7ffad96d-e153-4d29-970e-16e96035a668",
+   "type": "revisionDesc",
+   "when": "2024-10-16T14:43:35Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "1f164ae6-804e-4f2b-a621-d8e378e1cd00",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:25:00Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

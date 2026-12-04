@@ -1,0 +1,110 @@
+{
+ "id": "volume-ce9a1940-4d76-49e7-a1e5-8dfcb7d642a7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-03-04T16:56:43Z",
+ "volume": 470,
+ "work": "B000035",
+ "title": "0470　恭敬法寶慎勿毀謗",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-d3720364-ffef-43c2-b84d-c00651afe3f0",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L11 ~ P11-L12 由是因緣……無違殊勝。"
+  },
+  {
+   "id": "volume-front-f734ac02-e4b1-4b8c-96ba-3208eaec0a70",
+   "type": "front",
+   "title": "音檔",
+   "value": "7B 11:24 ~ 7B 14:29"
+  },
+  {
+   "id": "volume-front-304e4f74-1164-4cc7-852f-b6d4ae47ddc8",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P218-L8 ~ P219-LL1　( 2016 南普陀版：P218-L10 ~ P219-LL1 )"
+  },
+  {
+   "id": "volume-front-fdfc9b0c-aeac-41ff-8a66-00dd3a4b59a7",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "當然我們……第一段。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923",
+   "type": "media",
+   "title": "廣海明月0470音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/470/2ab26608-c74f-4a66-a652-dc5f017d428e",
+   "keywords": [],
+   "duration": 499,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-803c6103-e004-4e96-959b-506189f30e6c",
+  "duration_start": "2023-12-14",
+  "duration_end": "2023-12-20"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"470\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"470\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-0a04d33c-3b48-4109-b0c4-eeb735fa8167\" data-toc-ids=\"[&quot;toc-54412616-462b-41d2-bafd-0cfa4708e5ac&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-cab7a14b-a23e-4d0c-9970-f821a15a9f58\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！我們接著聽下一段師父的開示。<span class=\"seek-to\" id=\"seek-to-bcabf6ae-495e-4ccb-bbc7-6769335c2822\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"00:05\" data-time=\"5\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">當然我們現在學大乘佛法，絕對不會犯上這個毛病，儘管不犯，可是注意喔！我們因地當中，一個不小心就會走上這條路，一個不小心就會走上這條路。我們現在不會以小乘而毀謗大乘，可是我們很容易以大乘人毀謗小乘，乃至於我們以我所學的法門否定別的，這個還是謗法，還是謗法。不過這個裡邊有一點，我是覺得要注意一點：你學大乘法門你有成就的話，這障礙大，還不至於這麼嚴重，你如果學歪了的話，那一謗的話，那就完了！如果學小乘法門這樣謗的話，那一定這麼可怕！</span><span class=\"seek-to\" id=\"seek-to-a3f7d20c-9469-46fe-b81b-b25cc7a5cc62\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"00:51\" data-time=\"51\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">我為什麼有一點特別要說明一下呢？因為就眼前來說，這個教法本身，固然我們是大乘，可是這個教法本身內容已經慢慢在湮沒當中，所以能夠如理完整了解已經不太多，至於說修持的話，更是鳳毛麟角。有的！有的喔，絕對有的，只是少、只是少，這個是教部分。至於行部分，第一步是戒，這個戒法本身啊，那很糟糕，那很糟糕！我們現在北傳那個戒法，那真是支離破碎，支離破碎。北傳的也有完整的哦，也有完整的，不過對於我們中國來說的的確確不理想。</span><span class=\"seek-to\" id=\"seek-to-59edd0bc-31a6-4d71-9b46-1c66850058fb\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"01:41\" data-time=\"101\" data-is-hide=\"false\"></span></p></blockquote><p>師父說：「<span class=\"scripture-fangsong\">當然我們現在學大乘佛法，絕對不會犯上這個毛病，儘管不犯，可是注意喔！我們因地當中，一個不小心就會走上這條路</span>」，然後重複一遍：「<span class=\"scripture-fangsong\">一個不小心就會走上這條路。</span>」我認真地琢磨，這個「一個不小心」到底是指什麼呢？比如說最慘的就是跟錯老師嘛！如果你的老師公然這樣說，你看那個無垢友他學了那麼多經論，自己造成了這種悲劇，後來墮落了，自己弄到這麼慘才知道做錯了。那這個不小心，可能就是那位羅漢說的，你不能放縱自己的情緒，不能學了一點之後就認為已經學得很通了。要懷著恭敬的心，對於法、對於所有一個補特伽羅成佛的這個道次第，無論主體還是支分都要非常恭敬。所以涉及到法的時候就不能任性那種很激烈的情緒，是不是這樣的？你們也可以考慮考慮。<span class=\"seek-to\" id=\"seek-to-f8fd2f27-0e2c-464f-b372-496ce4de8f2c\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"02:52\" data-time=\"172\" data-is-hide=\"false\"></span></p><p>在這裡邊，師父說：「如果我們學大乘有成就，障礙就大。」遇到的困難越大，你的成就可能越大。「但是學歪了的話，一謗法就全完了！尤其是學小乘法門的話去謗大乘，這樣就更可怕！」<span class=\"seek-to\" id=\"seek-to-ed7bd0c1-a217-4484-b193-a08b427f938a\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"03:11\" data-time=\"191\" data-is-hide=\"false\"></span></p><p>一開始因為我們可能接觸的也不多，像師父接下來講南傳的這一段，大家可以聽一聽。師父是在35年前講的《廣論》，那個時候應該這種誹謗的現象還是有的。那麼到現在有沒有呢？也還是有的！大家可以聽一聽師父的下面一段：<span class=\"seek-to\" id=\"seek-to-f793a192-37c1-439f-a6c1-1a85ce82a889\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"03:37\" data-time=\"217\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼南傳的，它還保持完整的風格。所以在我個人我是非常仰慕，總希望借他人的，借他山之石可以攻錯，來改善我們。可是那個時候我們弄得不好的話，也往往會產生這個毛病，總覺得：欸，就是它！因為我曾經以前遇見過這樣的幾個事情，聽說這個馬來西亞不曉得是什麼地方，那麼由於中國的法師去出家，所以馬來西亞很多華僑自然跟著他師父出家。出家了以後它有兩部分，一部分呢北傳的來受戒，一部分呢南傳受戒。受完了以後，因為我們這個戒法本身目前不太完整，他們是完整的，所以回來相比之下的話就顯得不夠。於是他們南傳的就整個地否定大乘，這個非常危險，這是我特別說明一下。所以這個公案，你們有興趣的話，好好地看！然後呢在這個，除了這個《西域傳》上面有很多類似，特別是關於這個小乘謗大乘的這個可怕的結果，順便也告訴我們謗法這件事情是萬萬不可以！這個是第一段，第一段。</span><span class=\"seek-to\" id=\"seek-to-2e6e7294-4868-4779-842c-6e01a904086a\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"05:08\" data-time=\"308\" data-is-hide=\"false\"></span></p></blockquote><p>師父在這一段裡邊，注意！有個南傳的，保持完整的風格，非常仰慕；還有個北傳的。南傳裡邊據說有否定大乘的和不否定大乘的兩種。35年前師父講這部論的時候狀況是這樣的，那現在學小乘的還有誹謗大乘的嗎？是有的。像有一位格西曾經到南傳佛教的某個國家跟那裡邊的僧人交流，那裡邊的僧人聽說：「啊！你們藏地還有人在誦戒、結夏、解夏？」他們非常驚訝說：「啊！沒想到大乘佛法興盛的地方還有誦戒！」像有一些人學小乘佛法的時候，他們就會認為小乘是唯一佛說的法，接著就開始誹謗大乘──我不忍心學說他們那個話。所以如果你們將來有人這裡朝聖、那裡朝聖，碰到誹謗大乘的，千萬、千萬不能隨學喔！師父說的：「<span class=\"scripture-fangsong\">我們現在學大乘佛法，絕對不會犯上這個毛病。</span>」就是不能犯！一定要、一定要記得《大唐西域記》裡邊玄奘大師告訴我們的這個真實的公案，那個阿羅漢的嘆息，還有我們在《廣論》裡學的要通達一切聖教無違，這是第二佛陀教給我們的見解，第二佛陀！<span class=\"seek-to\" id=\"seek-to-2fd60ad2-a7c3-4bc5-b75b-aac5a73346a2\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"06:38\" data-time=\"398\" data-is-hide=\"false\"></span></p><p>如果碰到這樣的說法，我們可以想想我們學過的經論。比如說我舉幾部經論：在彌勒菩薩所著《經莊嚴論》的第二品，以及清辨論師所著的《中觀心論》與《分別熾燃論》等許多的論典裡邊都有成立大乘是佛陀所宣說的，並不像某些小乘部派所認為的那樣。所以如果以後大家遇到了，有人居然信誓旦旦他得到定解了，認為大乘不是佛說這種見解或是這種說法，千萬不能隨順！在心裡邊一個念頭都不能動，你要堅持師父教我們的宗見。不然就像裡面說的，「<span class=\"scripture-fangsong\">一謗的話</span>」，師父說：「<span class=\"scripture-fangsong\">那就完了！</span>」完了是什麼意思呢？就是誹謗大乘佛法的果報是什麼，那就會得到。<span class=\"seek-to\" id=\"seek-to-4828d4ed-601d-4b83-b345-9c56c8bfbb93\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"07:33\" data-time=\"453\" data-is-hide=\"false\"></span></p><p>這一課，我會覺得對我們這些學佛的弟子來說，具有著無限深刻的意義，所以在這裡邊我又重新把《大唐西域記》裡邊的給大家再講一遍。一定要加深這個印象，不要覺得師父只是講了一個很久遠的故事，反正也不會發生在我們時代，我不會碰到這樣的人，我也不會那樣。不一定喔！你可能就會碰到這樣的人，而且看起來可能還很有修行的喔！很嚴謹持戒，他也會學習經論，看起來各方面都很好的，也很善良，但是他的宗見就是這樣的，所以千萬不能隨學！徹底要記住！徹底要記住！<span class=\"seek-to\" id=\"seek-to-04fce388-5920-4c48-bdf8-9d6896888660\" data-media-id=\"volume-media-91a8f03a-5674-4b8b-9610-fd2bef993923\" data-label=\"08:19\" data-time=\"499\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-7b19f7fa-4dc6-4dbe-91ce-9af94e454e2a",
+   "value": "2023-12-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-dd280345-8b31-43b9-9d69-151df42b1f6c",
+   "value": "2023-12-20",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/470",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "e7aaabdd-9a9b-4cb1-9ba0-e6685b941a9a",
+   "type": "revisionDesc",
+   "when": "2023-12-13T20:34:35Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "502c43c9-d38a-49e3-9a8e-ca18543450df",
+   "type": "revisionDesc",
+   "when": "2026-03-04T16:56:43Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

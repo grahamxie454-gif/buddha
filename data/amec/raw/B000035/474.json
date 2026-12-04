@@ -1,0 +1,122 @@
+{
+ "id": "volume-f1fe6e78-a24b-4dc2-a3b7-ff96f30b6404",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.4",
+ "timestamp": "2024-02-16T16:35:22Z",
+ "volume": 474,
+ "work": "B000035",
+ "title": "0474　諸欲饒益眾生，道智成辦世間利",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-2f1f9845-c30e-4127-9eae-a4df898f42eb",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L6 ~ P9-L9 達彼一切……是相違因。"
+  },
+  {
+   "id": "volume-front-3c96e98f-d61d-40b3-94fe-ee6b25afe7d7",
+   "type": "front",
+   "title": "四家合註入門段落",
+   "value": "第1冊 P168-L1 ~ P175-L10 了知三乘……主要修持。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-eb016691-c82c-4d1b-a318-650e787b9823",
+   "type": "media",
+   "title": "廣海明月0474音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/474/be84b26f-8f12-41f2-95d4-7b0d6a9fa55a",
+   "keywords": [],
+   "duration": 797,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-33a2ec37-c2eb-4cd6-b09e-c8b39604d017",
+  "duration_end": "2024-01-17",
+  "duration_start": "2024-01-11"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"474\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"474\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-28da9c54-106e-4c97-ad61-ceeb810215d0\" data-toc-ids=\"[&quot;toc-9ef0ec93-a7ac-47ef-b6df-f9147df9c2ac&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-bd1b7f95-c065-4700-bf45-40a9797d3177\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"00:00\" data-time=\"0\"></span></p><p>請大家把書翻到168頁，跟我一起看：<span class=\"seek-to\" id=\"seek-to-1b06f1d6-f535-4355-9f9b-7731fc97aead\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"00:07\" data-time=\"7\"></span></p><blockquote><p><span class=\"scripture-kai\">了知三乘道者，即是成辦菩薩求事所有方便。</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">勝者</span><span class=\"scripture-kai\">阿逸多云：「諸</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">菩薩依身</span><span class=\"scripture-kai\">欲</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">成辦現前、究竟</span><span class=\"scripture-kai\">饒益眾生</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">者</span><span class=\"scripture-kai\">，由</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">了知聲聞、獨覺、菩薩三道之</span><span class=\"scripture-kai\">道種智</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">為方便，</span><span class=\"scripture-kai\">成辦</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">其果</span><span class=\"scripture-kai\">世間</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">三種種姓</span><span class=\"scripture-kai\">利。」《勝者母》中亦云：「以諸菩薩應當</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">於資糧、加行位時，於自相續</span><span class=\"scripture-kai\">發起一切</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">道，應當</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">於見道位時，以離分別無錯亂識現前</span><span class=\"scripture-kai\">了知一切</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">道，謂所有聲聞道</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">謂證達補特伽羅無我智</span><span class=\"scripture-kai\">、所有獨覺道</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">謂證達能取所取異質空</span><span class=\"scripture-kai\">、所有佛陀道</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">謂證達一切法無諦實</span><span class=\"scripture-kai\">。</span><span class=\"scripture-kai scripture-supannotation-ba\">非唯發起、了知，</span><span class=\"scripture-kai\">如是</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">諸道亦應</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">於修道位時由斷證種類之門而令</span><span class=\"scripture-kai\">圓滿，</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">非唯生起、了知、圓滿，</span><span class=\"scripture-kai\">亦應成辦</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">諸道所作</span><span class=\"scripture-kai scripture-supannotation-ba\">，</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">謂將有情未攝受者攝為眷屬、已攝受者令成熟、成熟者令解脫、解脫者令究竟</span><span class=\"scripture-kai\">。」故有說云：「是大乘人故，不應學習劣乘法藏」者，是相違因。</span><span class=\"seek-to\" id=\"seek-to-c1789363-57cd-47dd-8e82-de80d3daea6f\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"01:37\" data-time=\"97\"></span></p></blockquote><p>這段文字大家可以好好地看一下。<span class=\"seek-to\" id=\"seek-to-ea273dd3-b107-44bd-9f62-2109c021e88c\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"01:41\" data-time=\"101\"></span></p><p>接下來我們可以看仁波切的講記。「<span class=\"scripture-kai\">了知三乘道者，即是成辦菩薩求事所有方便。</span>」這裡邊說：所有的菩薩為了有情的利益，一定會去修學所有無學位的修行，修學三乘道這點就更不用說了。舉經典的依據，像彌勒菩薩在《現觀莊嚴論》的〈皈敬頌〉中說：「<span class=\"scripture-kai\">諸欲饒益眾生，由道種智成辦世間利。</span>」巴梭法王就註釋說：「<span class=\"scripture-kai\">諸</span><span class=\"scripture-kai scripture-supannotation-ba\">菩薩依身</span><span class=\"scripture-kai\">欲</span><span class=\"scripture-kai scripture-supannotation-ba\">成辦現前、究竟</span><span class=\"scripture-kai\">饒益眾生</span><span class=\"scripture-kai scripture-supannotation-ba\">者</span>」，這裡邊有看到嗎？菩薩想要成辦眾生的利益，分現前和究竟兩種方式利益眾生，他就要「<span class=\"scripture-kai\">由</span><span class=\"scripture-kai scripture-supannotation-ba\">了知聲聞、獨覺、菩薩三道之</span><span class=\"scripture-kai\">道種智</span><span class=\"scripture-kai scripture-supannotation-ba\">為方便</span>」，告訴你要學什麼。然後學了這個，結果呢？「<span class=\"scripture-kai\">成辦</span><span class=\"scripture-kai scripture-supannotation-ba\">其果</span><span class=\"scripture-kai\">世間</span><span class=\"scripture-kai scripture-supannotation-ba\">三種種姓</span><span class=\"scripture-kai\">利</span>」，就成辦了聲聞、獨覺、菩薩三種種姓的利益。這是什麼呀？這是果，對吧？<span class=\"seek-to\" id=\"seek-to-7c9c8adc-14e5-4fae-a416-f80bd4a180fd\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"02:47\" data-time=\"167\"></span></p><p>「<span class=\"scripture-kai\">《勝者母》中亦云：『以諸菩薩應當發起一切道，應當了知一切道，謂所有聲聞道』</span>」，聲聞所證的是什麼樣呀？前面講過，「<span class=\"scripture-kai scripture-supannotation-ba\">證達補特伽羅無我智</span>」。那麼「<span class=\"scripture-kai\">獨覺道</span>」證的是什麼？「<span class=\"scripture-kai scripture-supannotation-ba\">證達能取所取異質空</span>」，是指證能取所取異質空，那就是獨覺的所證。那「<span class=\"scripture-kai\">佛陀道</span><span class=\"scripture-kai scripture-supannotation-ba\">謂證達</span>」是什麼？「<span class=\"scripture-kai scripture-supannotation-ba\">一切法無諦實</span>」，佛陀道就是指證得一切法是沒有諦實的。這裡邊是什麼？就是菩薩要發起了知這一切。如智慧的大海一般。<span class=\"seek-to\" id=\"seek-to-670807a5-c042-41f2-a79c-9cafe863773a\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"03:29\" data-time=\"209\"></span></p><p>接下來再看，「<span class=\"scripture-kai\">以諸菩薩應當</span><span class=\"scripture-kai scripture-supannotation-ba\">於資糧、加行位時，於自相續</span><span class=\"scripture-kai\">發起一切</span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">道</span>」。「自相續」是什麼意思？這個菩薩自己要發起一切三種道，在資糧位、加行位的時候，他自己的心續中是應當發起這三種道的。就是說你要有這樣的一個本事，這個本事是在哪裡生出來的呢？是在他自己的心續裡生出來的。那麼怎麼生出來的？一定是親近善知識聞法、依法思惟，就是我們接下來要走的路，是菩薩都走過的，對不對？<span class=\"seek-to\" id=\"seek-to-6e0a323c-e357-4cb9-9ea6-23a99e5cc34c\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"04:03\" data-time=\"243\"></span></p><p>「<span class=\"scripture-kai\">應當</span><span class=\"scripture-kai scripture-supannotation-ba\">於見道位時，以離分別無錯亂識現前</span><span class=\"scripture-kai\">了知一切</span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">道</span>」，這是指什麼？在見道的時候──見道是要見什麼呀──要現證空性。一切菩薩是為什麼要證空性呢？是為了成辦利他的方便，為了攝受一切所化機而要證得這三種道。「<span class=\"scripture-kai scripture-supannotation-ba\">非唯發起、了知，</span><span class=\"scripture-kai\">如是</span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">諸道亦應</span>」，還要做什麼？「<span class=\"scripture-kai scripture-supannotation-ba\">於修道位時由斷證種類之門而令</span><span class=\"scripture-kai\">圓滿</span>」，在修道位中修習這個所有的三種道，令所斷的都斷掉，應證的都在相續中生起來了。所有斷證的種類還要繼續怎麼樣？繼續增廣令至圓滿。<span class=\"seek-to\" id=\"seek-to-5621870f-366e-43b0-887a-e9c39b7f33f2\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"04:52\" data-time=\"292\"></span></p><p>「<span class=\"scripture-kai scripture-supannotation-ba\">非唯生起、了知、圓滿</span>」，三種道全部在心中「生起」了──注意喔！沒生起的生起了。舉一個例子：菩薩要不要學出離心呢？要不要學親近善知識、視師如佛呢？那要不要學三惡趣苦呢？要不要學皈依呢？這都要學的，對吧？還有因果；發菩提心就更要學，不然就不是菩薩了。所以他不僅僅是要「生起」，在見道的時候還要現證「了知」，在修道的時候還要都令「圓滿」。有沒有想到這是一個多麼浩瀚的工程啊！對吧？<span class=\"seek-to\" id=\"seek-to-b8c7ce10-5755-4c39-8282-d3b1bd0605fc\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"05:26\" data-time=\"326\"></span></p><p>仁波切解釋說，不僅僅是三種道在自己的心中生起、了知、圓滿了，接著該做什麼了？「<span class=\"scripture-kai\">亦應成辦</span><span class=\"scripture-kai scripture-supannotation-ba\">三種</span><span class=\"scripture-kai\">諸道所作</span>」。什麼是「諸道所作」呀？就是你擁有了這些本事之後，「三種道所作」是什麼呢？就是要「<span class=\"scripture-kai scripture-supannotation-ba\">將有情未攝受者攝為眷屬、已攝受者令成熟、成熟者令解脫、解脫者令究竟</span>」。看這一系列的：「將有情未攝受者攝為眷屬、已攝受者令成熟、成熟者令解脫、解脫者令究竟」，叫什麼？排山倒海的氣魄！就是以廣大的菩提心攝受一切有情，發心利他、洶湧不斷的這樣一個菩提心的力量。或者說他後面證得所有道，在他相續裡成就絕不退轉的這種力量，用清晰的智慧去觀察一切有情的根基，然後怎麼樣去教他的這種非常善巧的力量，都是不間斷的。就像海的波浪一樣，一剎那都不間斷地在趣向於成熟有情這樣的一個義利，直到什麼時候？「令究竟」，就是直到這個有情令得一切遍智的果──讓他成佛！<span class=\"seek-to\" id=\"seek-to-28a058c5-dcc2-4b85-ba39-94c49d473f1e\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"06:40\" data-time=\"400\"></span></p><p>這段是討論「『是大乘人故，不應學習劣乘法藏』者，是相違因」，我們可以透過討論，看到一個菩薩他為了幫助別人達到最究竟的一絲絲苦都沒有、所有的快樂都圓滿的果位的時候，他自己吃了多少苦、要學多少，而且不間斷地利益有情。好像一個放大鏡或者望遠鏡一樣，透過這一句話的討論，我們可以窺見菩薩道的壯麗和宏大的氣勢，還有他極其淵博的學習，成熟自相續和成熟他相續的這種學習力。<span class=\"seek-to\" id=\"seek-to-b7f2fdf3-6f62-49b1-924f-c23ddf7abb1e\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"07:25\" data-time=\"445\"></span></p><p>所以不會一看學習就發矇，學多一點就怕，想：什麼時候可以把這幾種道全學了呢？<span class=\"seek-to\" id=\"seek-to-a387fef4-c243-4544-8d1f-e5e4c0cf1fa7\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"07:34\" data-time=\"454\"></span></p><p>心是沒有自性的，它可以透過學習，一點點擴大它的力量。透過追隨善知識，現在僧團的法師們也在廣學，在學五大論。從時間的角度，我們可以觀察自己，當初第一本《廣論》的時候有一些人就嚇到不能學了，因為就是想要找一個最簡單的辦法，達到一個最圓滿的果位，不去廣學。不去廣學的話，佛陀講的八萬四千法蘊是給誰準備的呢？那不是就是給要學的人！為什麼要學？因為不知道呀！不知道還想走一條好像非常簡單的、易行的路，可能就走上岔路了，所以一定要廣學！<span class=\"seek-to\" id=\"seek-to-4333dc85-1f4e-4baa-a5cf-5685ed5fee82\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"08:16\" data-time=\"496\"></span></p><p>前面都有說了，廣學不知道修要還不行，所以一定要了解佛陀的密意。在這裡邊就討論了這個觀點，讓我們去看到一個菩薩他所學的廣闊和甚深的這個法義。所以不是隨便發心做一個善事就是菩薩了，我們現在很多時候都稱別人為菩薩，但他菩薩的標記是非常明顯的，就是你要發菩提心才是菩薩。<span class=\"seek-to\" id=\"seek-to-ec882968-a6b0-4ad5-bdf5-76da49de83bb\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"08:42\" data-time=\"522\"></span></p><p>所以，說：「是大乘人，不應學習劣乘法藏，是相違因。」這裡邊仁波切再講一遍：有人認為自己是大乘人，不應該學習小乘的法藏，這種說法是相違因。這種人覺得自己是大乘人，所以不學習聲聞道，因此沒有完全了解聲聞道；沒有完全了解聲聞道的話，有沒有辦法證得「一切聖教無違」呢？沒有吧！他認為自己是大乘行者，所以不需要聲聞道。如果這樣的話，就反問這種人：那你怎麼利益聲聞道的有情呢？因為不學聲聞道，就不曉得什麼是聲聞道，對吧？既然這些都不懂，就算你說自己是菩薩，其實也只能說明你不是菩薩！這觀點是反的。因為你只是偏執一部分的有情，沒有成辦一切有情的利益；既然如此，你就不能通達一切聖教無違。那反過來說，你不通達一切聖教無違的話，能當一個菩薩嗎？是不能當的！所以有沒有發現：「通達一切聖教無違」這一條很重要，否則不能當一個菩薩。可不可以這樣推理？你們考慮、考慮。<span class=\"seek-to\" id=\"seek-to-8a4311b9-eccb-41c4-bd3d-07d3a528aa33\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"09:47\" data-time=\"587\"></span></p><p>後來仁波切又總結這一段，教誡我們說：主要是學習大乘的人不能忽略小乘，一切教理都要努力學習。只要生起菩提心，那他所走的路就不是聲聞道。是什麼？是大乘種姓。很多教典都這樣宣說，聲聞道和獨覺道是所斷，從一開始就應該進入大乘道，這是非常重要的！記住喔！仁波切在這裡邊說：從一開始就應該進入大乘道，這是非常重要的！我們在《廣論》裡邊，可以聽到師父幾乎在每一講都講這個問題，比如說要畫一個整體的圖，不要今天做個這個、明天那個，後天又把鐵皮屋給拆了，這些都是在講一開始就要進入大乘。<span class=\"seek-to\" id=\"seek-to-ca1630d4-a1ce-4ed8-a035-5d1afbe12ce9\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"10:34\" data-time=\"634\"></span></p><p>大乘的標誌就是觀待於心中是否生起菩提心，並不是說生起菩提心的因不需要知母、念恩等等的七因果教授，但是這些應該不是聲聞道。對不對？那菩提心要不要因？是要因的。<span class=\"seek-to\" id=\"seek-to-358186ae-9ef4-4984-a06b-ff9a66065499\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"10:51\" data-time=\"651\"></span></p><p>這裡邊強調：不能因為學大乘法而輕視小乘法，這個是非常重要的！輕視小乘法一定會造下謗法的惡業。正因為我們要學習大乘法，不是像小乘只為自己謀求寂靜，也不是主要修持小乘的出離心、念死無常、了生脫死的方便。意樂上一定要生起菩提心，生起菩提心主要不僅僅是為了個人的利益去追求寂靜安樂，而是為了一切有情的利益，去學習出離心啊、念死無常啊、了生脫死的方便，這一點差別應該是滿大的。<span class=\"seek-to\" id=\"seek-to-aaadc545-16e1-43ba-8fad-5e33271da562\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"11:33\" data-time=\"693\"></span></p><p>仁波切後來又講說：「不應該輕蔑小乘，但是也不是說因為不輕蔑小乘的，就如同小乘人將自利作為主要修持。」很顯然就是要學大乘，要把利他心作為主要的修持。像現在很多人都喜歡比如說修定啊、打坐啊，但是你有沒有發心啊？你是為了自己得到一個平靜、安樂，然後自己出離生死，以這樣的意樂去修奢摩他？還是要以利益一切有情這樣的一個大乘發心，而且是不間斷地這樣發心，去尋覓一個奢摩他生起的量？甚至證空性也是一樣的，那為什麼要了脫生死？我是只了脫我自己的？還是我自己都痛苦這樣了，以己心來比對他人？尤其是一切如母有情的痛苦不去解決的話，將在未來無窮無盡地再度地發生、再度地發生，看到這種狀況實在是無法忍受，所以一定要斷除他有情生命相續裡無明的那個禍根，為這樣的目標去學習空性。斷除了無明還不行，還要讓他成佛，所以以一個成佛的心去學習空性，和為了自己了脫生死，這個差別點也是非常清楚的！<span class=\"seek-to\" id=\"seek-to-a11a54ba-d02f-48b7-9a2d-b6c2542259c9\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"12:49\" data-time=\"769\"></span></p><p>所以前面的共道的基礎是非常非常重要的！這些不學習教典，我們是很難自己就領悟到的，對不對？越學越嚐到《菩提道次第》的滋味，你越會覺得很幸運地碰到了這本論，也就很感恩能夠宣說道次第的善知識，尤其是師父把這本論帶給我們，還有很多善知識在宣講，所以要感謝所有的善知識！<span class=\"seek-to\" id=\"seek-to-fa47fce5-a0ca-48a4-9a0a-ceb4488519b4\" data-media-id=\"volume-media-eb016691-c82c-4d1b-a318-650e787b9823\" data-label=\"13:16\" data-time=\"796\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-69bf355e-0a61-4957-bf14-0c63ee4c4403",
+   "value": "2024-01-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-72fc8bda-d0e5-4aca-8b7b-1a2c760761c6",
+   "value": "2024-01-11",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/474",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "859f1a96-4303-42bd-86d3-50e589273c47",
+   "type": "revisionDesc",
+   "when": "2024-01-10T18:04:41Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "bd8bf95f-97ae-42ab-9268-00b54f6239cd",
+   "type": "revisionDesc",
+   "when": "2024-01-10T18:20:10Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "a890fcde-f48b-46c3-9adf-8fb2e5ac9555",
+   "type": "revisionDesc",
+   "when": "2024-01-25T01:32:43Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "31c4cefb-76a9-4866-abaa-e24c6cf791f0",
+   "type": "revisionDesc",
+   "when": "2024-01-30T14:47:27Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "f405506c-7bc8-452c-96ae-5260935e7e6d",
+   "type": "revisionDesc",
+   "when": "2024-02-16T16:35:22Z",
+   "version": "1.0.4",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

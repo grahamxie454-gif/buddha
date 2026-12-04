@@ -1,0 +1,165 @@
+{
+ "id": "volume-db95808a-d10a-4a18-8667-5e3bba9cc58c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.2",
+ "timestamp": "2026-01-20T09:14:33Z",
+ "volume": 56,
+ "work": "B000211",
+ "title": "0056　說實事師問難中觀師的方式",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-e2170299-1af8-4107-b448-7367f2a5a19a",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P412-LL2 ~ P413-L6諸說實事……觀之勝法。"
+  },
+  {
+   "id": "volume-front-e901ae1c-a28c-4742-93e1-262817ed5b9a",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0056影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/P47zisk9u00",
+   "keywords": [],
+   "duration": 487,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0056音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/56/3af3b4f3-3aa8-419c-bd79-16d4d6208d51",
+   "keywords": [],
+   "duration": 486,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0056影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/56/63454f58-774d-4fcf-9a7a-b6c5ea6f477c",
+   "keywords": [],
+   "duration": 486,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-7d645903-4155-40fb-9da5-87ae2c16e6dd",
+  "duration_start": "2025-08-02",
+  "duration_end": "2025-08-08"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"56\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"56\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-2f1d3df6-10d9-4ada-8f77-6feddb7a2080\" data-toc-ids=\"[&quot;toc-df8903cb-1a7a-4220-8231-d00fcd4720dc&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-53421bea-9518-4ca3-a677-0a1df0b44d51\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-453802c3-c64b-4d7c-97ea-e85fe65a7a9f\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e8b4622d-2793-4946-b9b4-b0812a33af9e\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>請大家翻開《廣論》412頁，倒數第2行，我們一起來看原文：<span class=\"seek-to\" id=\"seek-to-32375645-6b83-423b-be5c-52e61209c170\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"00:21\" data-time=\"21\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-94c26c0b-0183-4933-a36b-7957c6e509e1\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"00:21\" data-time=\"21\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7045c78d-99ac-43d1-a22c-e39412c47a11\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"00:21\" data-time=\"21\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">諸說實事自部智者，雖已極善修習眾多明處猶不能許中觀正見，且於中觀師興諍難者，唯因此念：若一切法皆是全無自體成立自性之空，則繫縛、解脫等輪迴、涅槃一切建立皆無立處。如《中論》云：「若此悉皆空，應無生無滅，則諸四聖諦，於汝皆應無。」此說「若自性空，生滅、四諦皆不應理」。</span><span class=\"seek-to\" id=\"seek-to-855d7c94-704e-4381-9ee2-3fe472dff8e1\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ad6bccae-2d71-4453-8048-b28f747eafd8\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-888f6532-dc92-4e94-ac1a-b12871e43624\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"01:06\" data-time=\"66\" data-is-hide=\"false\"></span></p></blockquote><p>看看這一段在說什麼？自部說實事師的這些智者們──「自部」就是指內道的宗義師；與自部相對的就是「他部」，也就是外道宗義師。這是指內道宗義師分為四部宗義，大家知道吧？四部宗義師──說實事師就是指有部師，還有什麼？有部師、經部師、唯識師，最後中觀師，對吧？注意喔！這裡的宗義師是很了不起的，雖然非常了不起，他們已經精通了眾多的明處，是善巧許多明處的大德，但是卻不承許中觀正見，不僅不承許，還問難中觀師。<span class=\"seek-to\" id=\"seek-to-c8e38805-c98b-445c-a976-68c928f12c3c\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"01:52\" data-time=\"112\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3f9b95d9-e190-4fce-a95f-d6359eacf2e4\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"01:52\" data-time=\"112\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-71ce77f2-ba4a-4bd5-ae0f-beb7ce880880\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"01:52\" data-time=\"112\" data-is-hide=\"false\"></span></p><p>說實事師之所以如此問難中觀師，是因為這些說實事師智者們他在思考嘛，他想到一個問題：如果一切法都是毫無自體成立自性的這種空無，那麼繫縛、解脫等一切輪迴、涅槃這些論述就沒有安立之處了吧？《中論》就說：「如果這一切法都是空的，就會無生無滅，四聖諦對你而言將不存在。」《中論》的這段話，是陳述說實事師問難中觀師的段落。是在陳述誰的想法？是說實事師的想法。對不對？<span class=\"seek-to\" id=\"seek-to-75002833-dc4e-4500-b547-82ec3d8a642b\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"02:38\" data-time=\"158\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-aa055578-2e5f-4329-9af9-df674ba9b2d0\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"02:38\" data-time=\"158\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1cd2a923-3bfa-46af-b84e-4cfd20fb6977\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"02:38\" data-time=\"158\" data-is-hide=\"false\"></span></p><p>說實事師認為如果一切法都是自性空的話，它就沒辦法安立生滅；既然無法安立生滅，是不是就無法安立苦、集、滅、道四聖諦？連最基本的四諦也都無法安立的話，那這就是極大的過失了！說實事師對中觀師最強烈的問難就是：「如果自性空的話，生滅與四諦都會不合理。」有沒有發現這個問難也滿狠的？<span class=\"seek-to\" id=\"seek-to-bfb8cd50-4cba-4f5f-993e-99cb60fcd6bf\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"03:16\" data-time=\"196\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-22eb8ecb-0932-4179-a976-a2ec70dbd68c\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"03:16\" data-time=\"196\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e3684051-4d07-4aa6-8a97-ce554d8d3552\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"03:16\" data-time=\"196\" data-is-hide=\"false\"></span></p><p>我們往下看，接著是「<span class=\"scripture-kai\">《迴諍論》云</span>」，對吧？看文：<span class=\"seek-to\" id=\"seek-to-2c85d915-1f1d-48c6-b6b9-a2a174716074\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"03:29\" data-time=\"209\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-742bca4e-1271-486c-bfcd-d6f3a1417d0c\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"03:29\" data-time=\"209\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7b670846-1860-4752-b5ec-ad1102e2dd92\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"03:29\" data-time=\"209\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">《迴諍論》云：「設若一切事，皆非有自性，汝語亦無性，不能破自性。」此說諍論「若語無性，則不堪能破除自性、成立無性」。以念若無自性，則能生、所生、能破、能立之能所皆不應理。此明由覺破自性理，能破一切能作、所作，故相辯諍。</span><span class=\"seek-to\" id=\"seek-to-46a68f2a-7c1e-4317-bcb8-1e41e9cb37e0\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"04:02\" data-time=\"242\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-47d1cb8a-b343-4440-b70d-eae4571d44ca\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"04:02\" data-time=\"242\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-68b82d24-98c8-4588-8aac-f42620380cdc\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"04:02\" data-time=\"242\" data-is-hide=\"false\"></span></p></blockquote><p>這段是舉了《迴諍論》，《迴諍論》說：「如果一切實事的自性全部都不存在，那麼你所說的這些能破除自體成立自性的詞句也是無自性的，既然沒有自性，就不能破除自性了。」《迴諍論》的這段話在說什麼呢？它也是提到說實事師詰問中觀師的方式，都是在說他們的觀點。那說實事師說什麼了？他們說：「如果詞句沒有自性，那就不能破除自性，以及成立無自性。」這是說實事師心想，想什麼呀？想：如果無自性的話，那麼能生、所生，破除、成立，這些能作和所作就全部都不合理了！然後就去問難中觀師，對吧？透過說實事師如此問難的這樣一個方式，正可以表示說實事師認為──他們的觀點很明確對不對？他們認為什麼？認為破除自性的正理會破除一切能作、所作，就是作用什麼都沒有了，所以他才會對中觀師進行問難。<span class=\"seek-to\" id=\"seek-to-cf7435a2-a681-41c3-bcd5-d4b6687d41f9\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"05:27\" data-time=\"327\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e4805172-739a-4d1a-b0e4-254ecc58b360\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"05:27\" data-time=\"327\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-aeb01ab6-e27d-4d5c-87b0-a756c08b16e0\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"05:27\" data-time=\"327\" data-is-hide=\"false\"></span></p><p>有沒有聽到？還滿激烈的，對吧？你的心中有這樣的想法嗎？自己可以看一下自己。<span class=\"seek-to\" id=\"seek-to-fe55ff37-f277-4a31-9141-819904e63582\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"05:38\" data-time=\"338\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a7328708-0f67-4c72-b745-de293a06315c\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"05:38\" data-time=\"338\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-da1d109c-6d61-41a8-aa4c-aa241d0bd516\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"05:38\" data-time=\"338\" data-is-hide=\"false\"></span></p><p>接著看原文，往下看。找到行，「<span class=\"quoting-treatise\">是故說實事師</span>」，對吧？<span class=\"seek-to\" id=\"seek-to-f1866a2b-5432-4064-9da1-a30c93eba8c8\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"05:47\" data-time=\"347\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c4b97677-a611-44f8-8707-2ce90ac3be33\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"05:47\" data-time=\"347\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e46f7e5e-b9ad-4a38-9a0e-135f9034b626\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"05:47\" data-time=\"347\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">是故說實事師與中觀師二者諍論不共宗義，唯諍性空可否安立輪迴、涅槃一切建立。故無塵許自體成立之自性，然能許可能生、所生及破立等輪迴、涅槃一切建立，是乃中觀師之勝法。</span><span class=\"seek-to\" id=\"seek-to-59de0969-e125-4573-a94b-c24772d0e514\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"06:14\" data-time=\"374\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-d2297584-bc54-4ebf-b2d9-a163581d9aa5\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"06:14\" data-time=\"374\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-67490be6-1c57-4c45-aa83-b837e1fedbaa\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"06:14\" data-time=\"374\" data-is-hide=\"false\"></span></p></blockquote><p>因此，說實事師與中觀師雙方論辯各自不同宗義的這個時候，只是在論辯什麼？只是在論辯在自性空當中──注意喔──在自性空當中可否安立一切輪迴、涅槃呢？對不對？就在論述這一件事情。所以自體成立的自性連微塵許都不存在，卻可以承許能生、所生，與破、立等一切輪迴、涅槃的論述，這正是中觀師的特法。<span class=\"seek-to\" id=\"seek-to-642d2244-9d95-489f-82af-0aa3acead0ac\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"06:55\" data-time=\"415\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-68d4b30c-f26b-4414-9bf3-46332eabbb83\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"06:55\" data-time=\"415\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b7048893-8c3f-44bb-8b7a-e636eacaca76\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"06:55\" data-time=\"415\" data-is-hide=\"false\"></span></p><p>說實事師認為：既然你承許無自性，你就無法安立輪迴、涅槃的這個論述。但是中觀師認為：承許無自性，還是可以安立輪迴、涅槃。所以說實事師與中觀師才會產生什麼？激烈地辯論，正好是反的，觀點是反的。既然針對這一點進行辯論，就代表只有中觀師承許無自性中可以安立輪迴、涅槃，說實事師並不承許這一點。所以承許諸法無自性，又同時承許可以安立輪迴、涅槃的這種叫什麼？見解，恰恰是中觀師的不共特法。有沒有聽清？好！今天就講到這兒。<span class=\"seek-to\" id=\"seek-to-37d1b099-8452-4149-b323-c52d525539b6\" data-media-id=\"volume-media-0c770ed7-fcdd-4214-9828-caa76bfe4133\" data-label=\"07:58\" data-time=\"478\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-066781c1-32a4-445b-8598-04ffa2130faa\" data-media-id=\"volume-media-985fa1d4-4d0f-4e58-82c9-c6bf357e53f9\" data-label=\"07:58\" data-time=\"478\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-634500d5-58ef-469a-9c30-93b2c94d7590\" data-media-id=\"volume-media-a2cd396e-ca34-4d8f-be56-8221f50aaef5\" data-label=\"07:58\" data-time=\"478\" data-is-hide=\"false\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">412</td><td style=\"text-align:center;\">12</td><td>雖善修習</td><td>雖已極善修習</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">412</td><td style=\"text-align:center;\">12</td><td>故於中觀師作如是諍</td><td>且於中觀師興諍難者，唯因此念</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">412</td><td style=\"text-align:center;\">13</td><td>皆無自性自體空者</td><td>皆是全無自體成立自性之空</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">412</td><td style=\"text-align:center;\">13</td><td>解脫</td><td>解脫等</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">412</td><td style=\"text-align:center;\">13</td><td>生死</td><td>輪迴</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">2</td><td>一切法</td><td>一切事</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">3</td><td>若無自性，則能生、所生、能破、能立之作用</td><td>以念若無自性，則能生、所生、能破、能立之能所</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">3</td><td>此是</td><td>此明</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">4</td><td>故實事師</td><td>是故說實事師</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">4</td><td>諍論二宗不共之事</td><td>二者諍論不共宗義</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">5</td><td>生死</td><td>輪迴</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">5</td><td>自性之自體</td><td>自體成立之自性</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">5</td><td>生死</td><td>輪迴</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">413</td><td style=\"text-align:center;\">6</td><td>中觀</td><td>中觀師</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/56/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/56/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/56/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/56/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/56/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-c638344b-5ee7-446e-b8f9-9ea4ec5ff058",
+   "value": "2025-08-02",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-318d517c-8764-4d6c-af59-cd02d4bf4b5c",
+   "value": "2025-08-08",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/56",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "145b40a7-2d6c-4b9d-8bb1-20448cb251d1",
+   "type": "revisionDesc",
+   "when": "2025-08-01T16:59:28Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "0955a75f-0903-4a17-ad64-53f084611da3",
+   "type": "revisionDesc",
+   "when": "2025-08-02T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "d8b7047a-bffb-4aad-95ff-dc185fe97307",
+   "type": "revisionDesc",
+   "when": "2026-01-14T03:49:14Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正本文：【設若一切法】改【設若一切事】。\n修正改譯表：新增1項改譯【P413L2「一切法→一切事」】。\n修正影片字幕。"
+  },
+  {
+   "id": "3ddd8d28-534d-44cd-b1bb-6dc4a8534f99",
+   "type": "revisionDesc",
+   "when": "2026-01-20T09:14:33Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "volume-81e3c91b-569b-406e-9a4e-dbffcd0c0d3f",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2022-04-13T21:46:13Z",
+ "volume": 420,
+ "work": "B000035",
+ "title": "0420　一步步學習學處，沒有其他路",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-bc35547f-3f5c-474d-a9ec-45ef47327973",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P10-L8 ~ P10-L10 共者即是……亦無餘道故。"
+  },
+  {
+   "id": "volume-front-67f0623a-4e8a-4192-aa9b-e2c215092674",
+   "type": "front",
+   "title": "音檔",
+   "value": "6B 12:22 ~ 6B 14:38"
+  },
+  {
+   "id": "volume-front-5c542510-db32-46ba-879d-6cb3d2e175b1",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P186-L2 ~ P187-L3　( 2016 南普陀版：P186-L5 ~ P187-L7 )"
+  },
+  {
+   "id": "volume-front-6e3d876c-66c1-4621-a71d-421019d2c0e9",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "那麼共的……這我們要了解。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-0c235c43-94bb-4383-8352-ce692017df18",
+   "type": "media",
+   "title": "廣海明月0420音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/420/1ba85962-160d-4df0-8593-30d8b4cd0943",
+   "keywords": [],
+   "duration": 465,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-30ec0be4-f943-4bfa-80fd-d30b052eec88",
+  "duration_start": "2022-04-14",
+  "duration_end": "2022-04-17"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"420\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"420\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-c3f4515b-2d55-4bab-b6ed-c4e1c75c19f9\" data-toc-ids=\"[&quot;toc-2f399573-8788-4a27-9c07-4c179ff9ed88&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-553740f7-85ec-4b23-9677-28db69d39d87\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼共的什麼？菩薩律儀呀！</span></p><p><span class=\"scripture-kai\">共者即是菩薩律儀。受律儀者，即是受學三聚戒等菩薩學處。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">而這個裡邊就是什麼，一定要從下面開始，所以三聚戒即菩薩學處，就是從前面的、前面的，一步一步開始，一步一步開始，都要含攝在裡邊。從這個共聲聞的別解脫開始，然後呢菩薩戒，然後這樣地一步一步地上去。</span><span class=\"seek-to\" id=\"seek-to-a3cb9364-218f-4f03-8989-33efe3216b41\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"00:39\" data-time=\"39\"></span></p><p><span class=\"scripture-kai\">除發心已如其誓受學所學處而修學外，雖於波羅蜜多乘中，亦無餘道故。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">除了這個發心以外，這個發心卻是前面說過的，就是上面說的覺心，這個絕對共同的，絕對不能少的。還有啊，發了這個心學上去的時候，你一定要學的，「所學處而修學外」，那個學的學處你一步一步學以外，這些東西也跟波羅蜜多一樣，並沒有其他的道路。所以這個是特別針對上面說：「啊，密教跟顯教是不一樣的！」是，它不共的地方是不一樣的，但是共道是絕對一樣的。其實何止是顯教，請問我們現在那個大乘的八宗當中，念佛跟參禪共嗎？對不起，他念阿彌陀佛，要牢牢地把住；那個參禪的人，要空掉一切，對吧！他當然你參念佛是誰，多多少少好像還有一個念佛的；它有很多，「萬法歸一，一歸何處」，乃至各式各樣的怪名堂，豈不是完全不一樣？那沒關係，基礎是共同的，大家都是發菩提心，圓滿的佛果，然後呢修的六度也是一樣。那麼這個殊勝的方便，這個才是不一樣的地方，這我們要了解。</span><span class=\"seek-to\" id=\"seek-to-67ce9904-371a-4a6e-82fa-84c9c54dd12f\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"02:17\" data-time=\"137\"></span></p></blockquote><p>我提一個問題：說「<span class=\"scripture-fangsong\">除發心已</span>」，這個發心是什麼發心呢？是「<span class=\"scripture-fangsong\">覺心</span>」！那麼這個覺心，就是發菩提心這一點，跟波羅蜜多乘共的呢？還是不共的呢？是共的。所以這個發心──就是這個覺心──是共的、是共同的。然後師父在「共同的」前面加上了「<span class=\"scripture-fangsong\">絕對共同的</span>」，就是沒有其他說法。然後又加一句，說：「<span class=\"scripture-fangsong\">絕對不能少的。</span>」師父還說：「<span class=\"scripture-fangsong\">還有啊，發了這個心學上去的時候，你一定要學的</span>」，學什麼？「學處」，對不對？學所學處，要修學！<span class=\"seek-to\" id=\"seek-to-40127572-a707-4602-b829-d72c23c49441\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"03:03\" data-time=\"183\"></span></p><p>談到「學處」的時候，注意！這邊說：「<span class=\"scripture-fangsong\">一步一步學以外</span>」，一步一步學。有的同學可能會覺得：一步一步學是不是有點慢，有沒有什麼能夠飛翔的辦法？說：「<span class=\"scripture-fangsong\">這些東西也跟波羅蜜多一樣，並沒有其他的道路</span>」，所以要一步一步學。那麼到底可不可以不一步一步地學呢？就學處。比如說對於菩薩戒、別解脫律儀，或者對於很多戒律來講，我們受了戒律之後，每天晚上要檢查一下，早上還要憶念一下。那你晚上檢查的時候，比如說每天要禮敬三寶啊，要注意到不能說四眾過這些菩薩的戒；還有你要憶念空性，或者你要思惟空性的道理等等這些，其實都是重戒。<span class=\"seek-to\" id=\"seek-to-ebf9692d-0cad-4e47-857a-09bbbce203ca\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"03:50\" data-time=\"230\"></span></p><p>一開始你會發現：「哇！這麼多條。」你從熟悉菩薩戒──沒受戒前要熟悉一下菩薩戒，這個是可以看的──到你受了之後你要非常認真地檢查，這個能不能一步把這些全做到呢？你會發現你是做不到的。所以就像一個人從底層做起，一個部門、一個部門地熟悉，一個部門、一個部門的業務練，練到一定程度你就是總經理，你可以管一棟大樓，那個大樓所有的業務你都熟，只要早晨一個晨會，你就把所有的事情都知道。<span class=\"seek-to\" id=\"seek-to-6b92f03b-6046-4624-822e-9db8832f7c7a\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"04:20\" data-time=\"260\"></span></p><p>對菩薩戒的檢查也是，你能瞬間地把所有的戒律檢查到；而且因為菩薩戒的防守是念念間，這就說明你會記得你對境的時候你的念頭是什麼樣，而且不僅僅是記得，你還能當下知道我這個念頭有沒有犯、然後犯後有沒有悔。因為一個念頭下去，你第二念不防、悔可能就犯了，染犯速度太快，所以要求我們的心必須要很細。但是一個剛剛受戒的人，他的心不可能一下子變得很細，所以要一步一步訓練到什麼？很細緻！至少在對境的時候你要很冷靜，不然你這個心波濤洶湧，你怎麼樣檢查念頭？只能聽到一堆噪音、聽到你心裡的一些雜念，你並不能用一個很冷靜的、很清澈的心思，像鏡子一樣照到你自己的心在幹什麼。<span class=\"seek-to\" id=\"seek-to-90d4b6e2-1c27-41da-8f8f-0af85be21e05\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"05:11\" data-time=\"311\"></span></p><p>一天內要率爾、率爾什麼？觀察三門，你要看看、看看自己。所以這個檢查一定是要一念一念地訓練、一念一念地練習，這就是要一步一步的。因為到一念一念的，其實它這「步」已經變得，怎麼說？已經很細緻了。很多時候是特別、特別粗猛的，生半小時的氣才能知道：「哇！我在發瞋心。」要特別粗猛的才知道，一些平淡的都檢查不到，所以一定要從這個地方入手。<span class=\"seek-to\" id=\"seek-to-6663bf36-dcaf-4601-8c97-5e294747af0c\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"05:43\" data-time=\"343\"></span></p><p>師父在這裡邊說：「<span class=\"scripture-fangsong\">學的學處你一步一步學……並沒有其他的道路</span>」，就是跟波羅蜜多一樣沒有其他的道路，所以你不能拒絕這個一步一步練習的過程。就是說：想飛，還得助跑吧！你還得助跑呢！那你說天生就是飛的鳥，你看小鳥從窩裡長大之後，牠的羽毛跟大鳥長得差不多了，但你會看到牠的嘴是黃的──有一種麻雀嘛，這知道是吧？牠的嘴是黃的。對！嘴是黃的就是牠是個幼鳥。牠毛茸茸的、很大，但是牠不會飛，然後你會發現大鳥就想要把牠推到窩外面。我會常常看到在草堆裡面一團東西蹲在那兒，是什麼呢？那是鳥！你會發現牠在地上像雞一樣跳、跳、跳、跳，為什麼在跳？牠根本就不會飛！然後把牠推下去牠就掉下去。<span class=\"seek-to\" id=\"seek-to-27a4a711-42d8-4b3c-80eb-f3039f1e5b44\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"06:36\" data-time=\"396\"></span></p><p>你會發現那段時間那個鳥媽媽和爸爸一直訓練牠們飛，但是很多鳥就是笨、就是不會飛，一直掉下去。掉完了之後，你會發現過兩天那個窩空了，但那個鳥爸爸和媽媽還是回來，在那個空窩裡叫。因為肯定是有的鳥不會飛，不知掉哪兒去了。後來就會發現在那個矮樹叢後面有一隻胖墩墩的鳥，牠就學得特別慢，牠爸爸媽媽就在那地方陪著，陪了一週。然後我也去看了，因為我害怕牠被松鼠啊什麼咬了，晚上一下把牠抓住，所以我保護牠一下，直到牠會飛。所以連本來就會飛翔的鳥，小的時候都得要練。<span class=\"seek-to\" id=\"seek-to-baa45365-f04d-4e32-9c00-577e146f4f0d\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"07:12\" data-time=\"432\"></span></p><p>我的意思是說：我們持戒要有一天像大鵬鳥那樣展翅八萬里，那樣翱翔的速度，你不能脫離一步一步的這種訓練。師父這句話喔！如果有一天你著急了，你把《廣論》打開，欸！有的時候就非常奇怪，一道光照在這兒，你就看到這句話：「那個學處啊，你要一步一步學以外，這些東西跟波羅蜜多一樣，並沒有其他的道路啊！」看到這兒就突然覺得：「原來我是太急了！」然後馬上心就放下來，放下來之後，路特別寬！<span class=\"seek-to\" id=\"seek-to-e9efc00e-d4ad-43eb-9596-781be97991c0\" data-media-id=\"volume-media-0c235c43-94bb-4383-8352-ce692017df18\" data-label=\"07:44\" data-time=\"464\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-113867d3-89bd-4859-8c46-a8a1c13026ca",
+   "value": "2022-04-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-531ffd47-e9fb-4991-950e-0471ee984485",
+   "value": "2022-04-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/420",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "b7543c9b-43c2-4128-a2a4-3390600df658",
+   "type": "revisionDesc",
+   "when": "2022-04-13T20:59:17Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "bd978c1c-69b6-4df5-8274-cf6a14b0ec69",
+   "type": "revisionDesc",
+   "when": "2022-04-13T21:46:13Z",
+   "version": "1.0.1",
+   "who": "fn022star",
+   "text": "修正內文：【胖墩墩】改【胖墩墩】。"
+  }
+ ]
+}
