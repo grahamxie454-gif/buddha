@@ -38,3 +38,26 @@ npm run migrate     # 套用 migrations/
 - 測試資料庫：若設定 `TEST_DATABASE_URL` 就用它；否則測試會用本機的 PostgreSQL 16 程式（`initdb`）建立暫存叢集，結束後刪除。
 - 本機以 Docker 啟動：`cp .env.example .env`，填入 `POSTGRES_PASSWORD`、`SESSION_SECRET` 等，再 `docker compose up -d --build`；網站綁在 `127.0.0.1:3000`，`/healthz` 可檢查狀態。
 - GitHub Actions（`.github/workflows/ci.yml`）在每次推送執行 lint、build、test。
+
+## 匯入廣論資料（第 2 里程碑）
+
+把 `data/lamrim/`（科判、108 個段檔、`scripture.json` 的層與聲明設定）寫入資料庫。匯入程式冪等：重複執行不會改變既有資料列的 `id`，只更新內容有變的列；驗證有任何錯誤就一筆都不寫，並列出全部錯誤。
+
+```
+# 先啟動服務（app 啟動時會自動套用遷移）
+docker compose up -d --build
+
+# 試跑：只輸出報告，不改動資料庫
+docker compose run --rm app node dist/cli/import.js --scripture lamrim --dry-run
+
+# 正式匯入
+docker compose run --rm app node dist/cli/import.js --scripture lamrim
+
+# 科判樹在 app 啟動時載入記憶體，匯入後重啟才會生效
+docker compose restart app
+```
+
+- 來源資料取自容器內的 `DATA_DIR`：compose 把 repo 的 `data/` 唯讀掛載到 `/data`，所以改了 `data/lamrim/` 不必重建映像；映像本身也內建一份 `data/lamrim`（`data/amec/raw` 不進映像）。
+- 本機開發（`server/`）：`npm run build && DATABASE_URL=postgres://… DATA_DIR=../data npm run import -- --scripture lamrim --dry-run`。
+- 報告列出各資料表新增／更新／未變／刪除筆數，以及各層有內容的段數，可用來抽查。
+- 文本依月光藏〈智慧財產權聲明〉原樣匯入（ADR 0010）；匯入時只移除不安全的 HTML 標記（`script`、`on*` 屬性、`javascript:` 連結等），不改動任何文字。

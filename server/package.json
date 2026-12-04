@@ -12,6 +12,7 @@
     "build": "tsc -p tsconfig.build.json",
     "start": "node dist/main.js",
     "migrate": "node dist/cli/migrate.js",
+    "import": "node dist/cli/import.js",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -23,7 +24,9 @@
     "@fastify/helmet": "^13.2.1",
     "@fastify/static": "^11.0.0",
     "fastify": "^5.12.8",
+    "htmlparser2": "^12.0.0",
     "pg": "^8.23.1",
+    "sanitize-html": "^2.18.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -31,6 +34,7 @@
     "@playwright/test": "^1.65.2",
     "@types/node": "^22.20.7",
     "@types/pg": "^8.23.1",
+    "@types/sanitize-html": "^2.16.2",
     "eslint": "^10.16.0",
     "prettier": "^3.10.2",
     "tsx": "^4.23.15",

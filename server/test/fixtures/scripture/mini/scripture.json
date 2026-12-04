@@ -1,0 +1,47 @@
+{
+  "code": "mini",
+  "title": "迷你經典",
+  "shortTitle": "迷你",
+  "public": true,
+  "sortOrder": 9,
+  "notice": { "url": "https://example.org/notice", "text": "測試用聲明摘要。" },
+  "layers": [
+    {
+      "code": "yuanwen",
+      "kind": "yuanwen",
+      "label": "原文",
+      "jsonKey": "yuanwen",
+      "shape": "single",
+      "order": 1,
+      "publicDefault": true,
+      "workIds": ["W1"]
+    },
+    {
+      "code": "hezhu",
+      "kind": "hezhu",
+      "label": "合註",
+      "jsonKey": "hezhu",
+      "shape": "single",
+      "order": 2,
+      "publicDefault": true,
+      "workIds": ["W2"]
+    },
+    {
+      "code": "jiangji",
+      "kind": "lecture",
+      "label": "講記",
+      "jsonKey": "jiangji",
+      "shape": "list",
+      "order": 3,
+      "publicDefault": false,
+      "workIds": ["W3"]
+    }
+  ],
+  "sections": [
+    { "key": "a", "layers": [{ "code": "yuanwen" }, { "code": "hezhu" }, { "code": "jiangji" }] },
+    {
+      "key": "b",
+      "layers": [{ "code": "yuanwen", "label": "原文（校訂本）" }, { "code": "hezhu" }]
+    }
+  ]
+}

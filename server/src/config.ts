@@ -87,3 +87,20 @@ export function loadConfig(env: Record<string, string | undefined> = process.env
 
   return { ...c, BASE_URL: c.BASE_URL.replace(/\/+$/, '') };
 }
+
+export type ImportConfig = Pick<Config, 'DATABASE_URL' | 'DATA_DIR'>;
+
+/** 匯入等命令列工具只需要資料庫與資料目錄，不要求登入相關設定。 */
+export function loadImportConfig(
+  env: Record<string, string | undefined> = process.env,
+): ImportConfig {
+  const parsed = schema.pick({ DATABASE_URL: true, DATA_DIR: true }).safeParse(env);
+  if (!parsed.success) {
+    const lines = parsed.error.issues.map((issue) => {
+      const name = issue.path.join('.');
+      return `${name}：${(env[name] ?? '').trim() === '' ? '必須設定' : issue.message}`;
+    });
+    throw new ConfigError(`環境變數設定錯誤：\n  - ${lines.join('\n  - ')}`);
+  }
+  return parsed.data;
+}

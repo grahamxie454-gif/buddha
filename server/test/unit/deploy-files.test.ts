@@ -83,9 +83,40 @@ describe('.gitignore 與 .dockerignore', () => {
     const g = read('.gitignore').split('\n');
     for (const e of ['node_modules/', 'dist/', '.env']) expect(g).toContain(e);
   });
+  it('.dockerignore 只放行 data/lamrim，原始下載 data/amec 不進映像', () => {
+    const d = read('.dockerignore').split('\n');
+    expect(d).toContain('data/*');
+    expect(d).toContain('!data/lamrim');
+    expect(d).not.toContain('data/amec/raw');
+    expect(d.indexOf('!data/lamrim')).toBeGreaterThan(d.indexOf('data/*'));
+  });
   it('.dockerignore 排除 .env 與 node_modules', () => {
     const d = read('.dockerignore').split('\n');
     expect(d).toContain('.env');
     expect(d).toContain('**/node_modules');
+  });
+});
+
+describe('匯入資料與映像（M2）', () => {
+  it('Dockerfile 把 data/lamrim 放進映像並設定 DATA_DIR，且不複製 data/amec', () => {
+    const f = read('server/Dockerfile');
+    expect(f).toMatch(/^COPY data\/lamrim \/app\/data\/lamrim$/m);
+    expect(f).toMatch(/DATA_DIR=\/app\/data/);
+    expect(f).not.toMatch(/^COPY .*data\/amec/m);
+  });
+  it('compose 唯讀掛載 ./data 並以 DATA_DIR=/data 覆寫', () => {
+    const compose = parse(read('docker-compose.yml')) as {
+      services: Record<string, { volumes?: string[]; environment?: Record<string, string> }>;
+    };
+    expect(compose.services.app!.volumes).toContain('./data:/data:ro');
+    expect(compose.services.app!.environment!.DATA_DIR).toBe('/data');
+  });
+  it('README 說明如何以 docker compose 執行匯入', () => {
+    expect(read('README.md')).toContain(
+      'docker compose run --rm app node dist/cli/import.js --scripture lamrim',
+    );
+  });
+  it('package.json 有 import 指令', () => {
+    expect(JSON.parse(read('server/package.json')).scripts.import).toBe('node dist/cli/import.js');
   });
 });

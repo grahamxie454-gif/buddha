@@ -1,0 +1,82 @@
+import type { Plan } from './plan.js';
+import { TABLES, type TableName, type TableStats } from './upsert.js';
+
+export interface LayerCoverage {
+  code: string;
+  label: string;
+  /** 有此層內容的段數 */
+  segments: number;
+  /** 內容列數 */
+  rows: number;
+}
+
+export interface ImportReport {
+  code: string;
+  dryRun: boolean;
+  tables: Record<TableName, TableStats>;
+  coverage: LayerCoverage[];
+  warnings: string[];
+}
+
+export function layerCoverage(plan: Plan): LayerCoverage[] {
+  return plan.layers.map((l) => {
+    const rows = plan.content.filter((c) => c.layerCode === l.code);
+    return {
+      code: l.code,
+      label: l.label,
+      segments: new Set(rows.map((r) => r.segId)).size,
+      rows: rows.length,
+    };
+  });
+}
+
+export function totals(report: ImportReport): TableStats {
+  const t: TableStats = { added: 0, updated: 0, unchanged: 0, deleted: 0 };
+  for (const name of TABLES) {
+    for (const k of Object.keys(t) as (keyof TableStats)[]) t[k] += report.tables[name][k];
+  }
+  return t;
+}
+
+const NAMES: Record<TableName, string> = {
+  scriptures: '經典',
+  sections: '篇章',
+  kepan_nodes: '科判節點',
+  segments: '段',
+  layers: '層',
+  segment_layer_content: '內容',
+};
+
+/** 試跑與正式匯入使用相同格式；只有標題行不同。 */
+export function formatReport(r: ImportReport): string {
+  const lines: string[] = [];
+  lines.push(r.dryRun ? `【試跑，資料庫未變動】匯入報告：${r.code}` : `匯入報告：${r.code}`);
+  lines.push('');
+  for (const t of TABLES) {
+    const s = r.tables[t];
+    lines.push(
+      `${NAMES[t]}（${t}）：新增 ${s.added}、更新 ${s.updated}、未變 ${s.unchanged}、刪除 ${s.deleted}`,
+    );
+  }
+  const tot = totals(r);
+  lines.push(
+    `合計：新增 ${tot.added}、更新 ${tot.updated}、未變 ${tot.unchanged}、刪除 ${tot.deleted}`,
+  );
+  lines.push('');
+  lines.push('各層有內容的段數（供抽查）：');
+  for (const c of r.coverage)
+    lines.push(`  ${c.code}（${c.label}）：${c.segments} 段、${c.rows} 筆`);
+  if (r.warnings.length > 0) {
+    lines.push('');
+    lines.push(`警告（${r.warnings.length}）：`);
+    for (const w of r.warnings) lines.push(`  - ${w}`);
+  }
+  return lines.join('\n');
+}
+
+export function formatErrors(errors: string[]): string {
+  return [
+    `驗證失敗，共 ${errors.length} 個錯誤，資料庫未變動：`,
+    ...errors.map((e) => `  - ${e}`),
+  ].join('\n');
+}

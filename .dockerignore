@@ -6,7 +6,9 @@
 !.env.example
 **/node_modules
 **/dist
-data
+# 只放進 data/lamrim（匯入來源，約 11MB）；data/amec/raw（約 28MB 原始下載）不進映像
+data/*
+!data/lamrim
 docs
 lamrim
 tools

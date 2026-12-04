@@ -1,0 +1,61 @@
+{
+  "id": "1.1",
+  "section": "a",
+  "title": "第一之一",
+  "startPage": 1,
+  "endPage": 1,
+  "yuanwen": {
+    "html": "<p class=\"no-indent\"><span class=\"scripture-kai\">甲乙</span><span class=\"pg\">〔P.1〕</span>丙丁</p>",
+    "startPage": 1,
+    "endPage": 1,
+    "source": {
+      "title": "原典",
+      "work": "W1",
+      "volume": "1",
+      "version": "1",
+      "timestamp": "2023-01-01T00:00:00Z",
+      "url": "https://example.org/w1"
+    }
+  },
+  "hezhu": {
+    "html": "<p><span class=\"supannotation-ba\">註</span>文</p>",
+    "source": {
+      "title": "合註",
+      "work": "W2",
+      "volume": 2,
+      "version": "3",
+      "timestamp": "2023-01-02T00:00:00Z",
+      "url": "https://example.org/w2"
+    }
+  },
+  "jiangji": [
+    {
+      "title": "0001　第一講",
+      "range": "廣論段落：P1",
+      "audio": "https://example.org/a1.mp3",
+      "html": "<p>講一</p>",
+      "source": {
+        "title": "講記",
+        "work": "W3",
+        "volume": "1",
+        "version": "1",
+        "timestamp": "2023-01-03T00:00:00Z",
+        "url": "https://example.org/w3"
+      }
+    },
+    {
+      "title": "0002　第二講",
+      "range": "廣論段落：P1",
+      "audio": "https://example.org/a2.mp3",
+      "html": "<p>講二&amp;<sup>1</sup></p>",
+      "source": {
+        "title": "講記",
+        "work": "W3",
+        "volume": "1",
+        "version": "1",
+        "timestamp": "2023-01-03T00:00:00Z",
+        "url": "https://example.org/w3"
+      }
+    }
+  ]
+}
