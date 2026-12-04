@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>廣論逐段對讀・道前基礎</title>
+<title>廣論逐段對讀</title>
 <style>
 :root{
   --kon:#0a0f2e;--ink:#11173a;--kin:#d9b66e;--kin-hi:#f4e0b0;--gin:#c9cfe3;--mist:#8d96ba;--shu:#e3573c;
@@ -36,6 +36,9 @@ nav .n.seg:hover{background:var(--rule)}
 nav .n.cur{background:var(--accent);color:var(--paper)}
 nav .n.cur .id,nav .n.cur .pg{color:inherit}
 nav .n.grp{font-weight:600}
+nav .n.out{color:var(--soft);opacity:.7}
+nav .sec{font-family:var(--serif);color:var(--accent);font-size:1.05rem;margin:.8rem 0 .2rem;padding-left:.35rem;letter-spacing:.06em}
+nav .sec:first-child{margin-top:0}
 nav .note-dot::after{content:"●";color:var(--shu);font-size:.6em;margin-left:.3em;vertical-align:middle}
 main{padding:1.2rem clamp(1rem,4vw,3rem) 4rem;max-width:58rem}
 .crumbs{color:var(--soft);font-size:.85rem}
@@ -82,7 +85,7 @@ footer a{color:var(--accent)}
 <body>
 <header>
   <h1>廣論逐段對讀</h1>
-  <span class="sub">道前基礎・第一版</span>
+  <span class="sub">道前基礎・止觀（奢摩他・毗缽舍那上）</span>
   <button class="toggle-nav" type="button" onclick="document.querySelector('nav').classList.toggle('open')">科判目錄</button>
 </header>
 <div class="layout">
@@ -99,11 +102,11 @@ let K, order = [], byId = {}, segs = [];
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-function index(nodes, parents) {
+function index(nodes, parents, sec) {
   for (const n of nodes) {
-    n.parents = parents; byId[n.id] = n; order.push(n);
+    n.parents = parents; n.sec = sec; byId[n.id] = n; order.push(n);
     if (n.segment) segs.push(n);
-    if (n.children) index(n.children, parents.concat(n));
+    if (n.children) index(n.children, parents.concat(n), sec);
   }
 }
 
@@ -113,13 +116,17 @@ function renderTree(filter) {
   const li = n => {
     if (!show(n)) return '';
     const note = localStorage.getItem(NOTE_KEY(n.id)) ? ' note-dot' : '';
-    const label = `<span class="id">${n.id}</span>${esc(n.title)}<span class="pg">P.${n.startPage}</span>`;
+    const pg = n.startPage ? `<span class="pg">P.${n.startPage}</span>` : '';
+    const label = `<span class="id">${n.id}</span>${esc(n.title)}${n.outOfScope ? '<span class="pg">（月光藏尚未出版）</span>' : pg}`;
     const head = n.segment
       ? `<a class="n seg${note}" href="#/${n.id}" data-id="${n.id}">${label}</a>`
-      : `<span class="n grp">${label}</span>`;
+      : `<span class="n ${n.outOfScope ? 'out' : 'grp'}">${label}</span>`;
     return `<li>${head}${n.children ? '<ul>' + n.children.map(li).join('') + '</ul>' : ''}</li>`;
   };
-  document.getElementById('tree').innerHTML = '<ul>' + K.tree.map(li).join('') + '</ul>';
+  document.getElementById('tree').innerHTML = K.sections.map(sec => {
+    const items = sec.tree.map(li).join('');
+    return items ? `<div class="sec">${esc(sec.title)}</div><ul>${items}</ul>` : '';
+  }).join('');
   markCurrent();
 }
 
@@ -135,7 +142,7 @@ function sourceLine(src) {
 }
 
 function lectures(list, label) {
-  if (!list || !list.length) return `<details><summary>${label}<span class="count">（資料準備中）</span></summary><p class="empty">尚未對齊到本段。</p></details>`;
+  if (!list || !list.length) return `<details><summary>${label}<span class="count">（無）</span></summary><p class="empty">此系列沒有講到本段，或尚未對齊。</p></details>`;
   const body = list.map(l => `<div class="lect">
       <h4>${esc(l.title)}</h4>
       ${l.range ? `<div class="range">${esc(l.range)}</div>` : ''}
@@ -154,28 +161,34 @@ async function show(id) {
   let d = null;
   try { const r = await fetch(DATA + 'segments/' + id + '.json'); if (r.ok) d = await r.json(); } catch (e) {}
   const i = segs.indexOf(n), prev = segs[i - 1], next = segs[i + 1];
-  const crumbs = n.parents.map(p => `<span>${esc(p.title)}</span>`).join('');
+  const crumbs = [`<span>${esc(n.sec.title)}</span>`].concat(n.parents.map(p => `<span>${esc(p.title)}</span>`)).join('');
+  const jd = n.sec.key === 'zhiguan';
+  const sp = (d && d.startPage) || n.startPage, ep = d && d.endPage;
+  const yp = d && d.yuanwen && d.yuanwen.startPage;
   const note = localStorage.getItem(NOTE_KEY(id)) || '';
   main.innerHTML = `
     <div class="crumbs">${crumbs}</div>
     <h2 class="seg-title">${esc(n.title)}</h2>
-    <div class="meta"><span>科判 ${n.id}</span><span>原書 P.${n.startPage}${d && d.endPage && d.endPage !== n.startPage ? '–' + d.endPage : ''}</span>
+    <div class="meta"><span>科判 ${n.id}</span><span>福智版 P.${sp}${ep && ep !== sp ? '–' + ep : ''}</span>${yp ? `<span>校訂本 P.${yp}${d.yuanwen.endPage !== yp ? '–' + d.yuanwen.endPage : ''}</span>` : ''}
       <button type="button" id="copy">複製本段連結</button></div>
-    <details class="yuanwen" open><summary>廣論原文</summary>
+    <details class="yuanwen" open><summary>${jd ? '廣論原文（月光藏校訂本）' : '廣論原文'}</summary>
       ${d && d.yuanwen ? `<div class="text">${d.yuanwen.html}</div>${sourceLine(d.yuanwen.source)}` : '<p class="empty">資料準備中。</p>'}
     </details>
+    ${jd ? `<details><summary>法尊法師原譯（福智版廣論）</summary>
+      ${d && d.fazun ? `<div class="text">${d.fazun.html}</div>${sourceLine(d.fazun.source)}` : '<p class="empty">尚未對齊到本段。</p>'}
+    </details>` : ''}
     <details><summary>四家合註</summary>
-      ${d && d.hezhu ? `<div class="legend"><b style="color:var(--ba)">巴梭法王</b><b style="color:var(--yu)">語王堅穩尊者</b><b style="color:var(--miao)">妙音笑大師</b>黑字為廣論原文</div><div class="text">${d.hezhu.html}</div>${sourceLine(d.hezhu.source)}` : '<p class="empty">資料準備中。</p>'}
+      ${d && d.hezhu ? `<div class="legend"><b style="color:var(--ba)">巴梭法王</b><b style="color:var(--yu)">語王堅穩尊者</b><b style="color:var(--miao)">妙音笑大師</b>黑字為廣論原文</div><div class="text">${d.hezhu.html}</div>${sourceLine(d.hezhu.source)}` : `<p class="empty">${jd ? '月光藏目前只出版到奢摩他章的合註，毗缽舍那章尚未出版。' : '資料準備中。'}</p>`}
     </details>
     ${lectures(d && d.jiangji, '日常老和尚講記（手抄稿）')}
-    ${lectures(d && d.ghmy, '廣海明月')}
+    ${jd ? lectures(d && d.zhenru, '真如老師講記（廣論止觀初探）') : lectures(d && d.ghmy, '廣海明月')}
     <details open><summary>我的筆記</summary>
       <textarea id="note" placeholder="寫下本段的心得、疑問、研討重點…">${esc(note)}</textarea>
       <div class="hint">筆記只存在這個瀏覽器，不會上傳。</div>
     </details>
     <div class="pager">${prev ? `<a href="#/${prev.id}">‹ ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#/${next.id}">${esc(next.title)} ›</a>` : ''}</div>
     <footer>
-      本站為非營利自修與研討之用。原文、四家合註、講記、廣海明月取自
+      本站為非營利自修與研討之用。原文（含奢摩他、毗缽舍那校訂本）、四家合註、講記、廣海明月、廣論止觀初探取自
       <a href="https://amec.amrtf.org/" target="_blank" rel="noopener">大慈恩月光藏</a>，內容未經增刪，著作權屬大慈恩譯經基金會或其授權人，依其
       <a href="https://amec.amrtf.org/copyright" target="_blank" rel="noopener">智慧財產權聲明</a>使用；各文本版本資訊見其出處行。
       科判依《菩提道次第引導科判》（月光藏 B000158 v${esc(K.source.version)}）。
@@ -194,7 +207,7 @@ async function show(id) {
 
 (async () => {
   K = await (await fetch(DATA + 'kepan.json')).json();
-  index(K.tree, []);
+  for (const sec of K.sections) index(sec.tree, [], sec);
   renderTree();
   document.getElementById('q').addEventListener('input', e => renderTree(e.target.value));
   const route = () => show(location.hash.replace(/^#\//, '') || segs[0].id);
