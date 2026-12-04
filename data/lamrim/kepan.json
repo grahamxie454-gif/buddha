@@ -9,6 +9,16 @@
  "scope": "道前基礎",
  "tree": [
   {
+   "id": "0",
+   "title": "皈敬頌・立誓造論・敦囑勵聽",
+   "level": 1,
+   "startPage": 1,
+   "startOffset": 0,
+   "startPhrase": null,
+   "segment": true,
+   "note": "論首偈頌與總標，引導科判未列為科"
+  },
+  {
    "id": "1",
    "title": "為顯其法根源淨故開示造者殊勝",
    "children": [
@@ -18,7 +28,8 @@
      "level": 2,
      "startPage": 2,
      "startOffset": 673,
-     "segment": true
+     "segment": true,
+     "startPhrase": "今初如拏錯"
     },
     {
      "id": "1.2",
@@ -30,7 +41,8 @@
        "level": 3,
        "startPage": 3,
        "startOffset": 856,
-       "segment": true
+       "segment": true,
+       "startPhrase": "今初如讚云‧「二十一歲"
       },
       {
        "id": "1.2.2",
@@ -46,7 +58,8 @@
            "level": 5,
            "startPage": 4,
            "startOffset": 1405,
-           "segment": true
+           "segment": true,
+           "startPhrase": "成就最勝別解脫律儀事理者"
           },
           {
            "id": "1.2.2.1.2",
@@ -54,7 +67,8 @@
            "level": 5,
            "startPage": 4,
            "startOffset": 1538,
-           "segment": true
+           "segment": true,
+           "startPhrase": "成就菩薩律儀者"
           },
           {
            "id": "1.2.2.1.3",
@@ -62,12 +76,14 @@
            "level": 5,
            "startPage": 5,
            "startOffset": 1718,
-           "segment": true
+           "segment": true,
+           "startPhrase": "成就金剛乘律儀者"
           }
          ],
          "level": 4,
          "startPage": 4,
-         "startOffset": 1325
+         "startOffset": 1325,
+         "startPhrase": "獲得證德事理者"
         },
         {
          "id": "1.2.2.2",
@@ -79,7 +95,8 @@
            "level": 5,
            "startPage": 5,
            "startOffset": 1936,
-           "segment": true
+           "segment": true,
+           "startPhrase": "共者‧謂由奢摩他門"
           },
           {
            "id": "1.2.2.2.2",
@@ -87,12 +104,14 @@
            "level": 5,
            "startPage": 5,
            "startOffset": 1951,
-           "segment": true
+           "segment": true,
+           "startPhrase": "不共定學者"
           }
          ],
          "level": 4,
          "startPage": 5,
-         "startOffset": 1929
+         "startOffset": 1929,
+         "startPhrase": "成就定學分二"
         },
         {
          "id": "1.2.2.3",
@@ -104,7 +123,8 @@
            "level": 5,
            "startPage": 5,
            "startOffset": 2015,
-           "segment": true
+           "segment": true,
+           "startPhrase": "共者‧謂得止觀雙運"
           },
           {
            "id": "1.2.2.3.2",
@@ -112,22 +132,26 @@
            "level": 5,
            "startPage": 5,
            "startOffset": 2032,
-           "segment": true
+           "segment": true,
+           "startPhrase": "不共者‧謂得圓滿次第"
           }
          ],
          "level": 4,
          "startPage": 5,
-         "startOffset": 2009
+         "startOffset": 2009,
+         "startPhrase": "成就慧學中"
         }
        ],
        "level": 3,
        "startPage": 4,
-       "startOffset": 1325
+       "startOffset": 1325,
+       "startPhrase": "獲得證德事理者"
       }
      ],
      "level": 2,
      "startPage": 3,
-     "startOffset": 822
+     "startOffset": 822,
+     "startPhrase": "獲得功德事理分二"
     },
     {
      "id": "1.3",
@@ -139,7 +163,8 @@
        "level": 3,
        "startPage": 6,
        "startOffset": 2095,
-       "segment": true
+       "segment": true,
+       "startPhrase": "今初於勝金剛座"
       },
       {
        "id": "1.3.2",
@@ -147,17 +172,20 @@
        "level": 3,
        "startPage": 6,
        "startOffset": 2299,
-       "segment": true
+       "segment": true,
+       "startPhrase": "藏中所作事理者"
       }
      ],
      "level": 2,
      "startPage": 6,
-     "startOffset": 2067
+     "startOffset": 2067,
+     "startPhrase": "於聖教所作事中分二"
     }
    ],
    "level": 1,
    "startPage": 2,
-   "startOffset": 563
+   "startOffset": 563,
+   "startPhrase": "今初總此教授"
   },
   {
    "id": "2",
@@ -169,7 +197,8 @@
      "level": 2,
      "startPage": 8,
      "startOffset": 3429,
-     "segment": true
+     "segment": true,
+     "startPhrase": "今初聖教者"
     },
     {
      "id": "2.2",
@@ -177,7 +206,8 @@
      "level": 2,
      "startPage": 11,
      "startOffset": 4845,
-     "segment": true
+     "segment": true,
+     "startPhrase": "一切聖言現為教授者"
     },
     {
      "id": "2.3",
@@ -185,7 +215,8 @@
      "level": 2,
      "startPage": 14,
      "startOffset": 6017,
-     "segment": true
+     "segment": true,
+     "startPhrase": "易於獲得勝者密意者"
     },
     {
      "id": "2.4",
@@ -193,12 +224,14 @@
      "level": 2,
      "startPage": 14,
      "startOffset": 6140,
-     "segment": true
+     "segment": true,
+     "startPhrase": "極大惡行自行消滅者"
     }
    ],
    "level": 1,
    "startPage": 8,
-   "startOffset": 3272
+   "startOffset": 3272,
+   "startPhrase": "顯示法殊勝中"
   },
   {
    "id": "3",
@@ -214,7 +247,8 @@
        "level": 3,
        "startPage": 15,
        "startOffset": 6643,
-       "segment": true
+       "segment": true,
+       "startPhrase": "今初聽聞集云"
       },
       {
        "id": "3.1.2",
@@ -222,7 +256,8 @@
        "level": 3,
        "startPage": 16,
        "startOffset": 7048,
-       "segment": true
+       "segment": true,
+       "startPhrase": "於法法師發起承事者"
       },
       {
        "id": "3.1.3",
@@ -234,7 +269,8 @@
          "level": 4,
          "startPage": 17,
          "startOffset": 7329,
-         "segment": true
+         "segment": true,
+         "startPhrase": "正聞軌理分二"
         },
         {
          "id": "3.1.3.2",
@@ -246,7 +282,8 @@
            "level": 5,
            "startPage": 17,
            "startOffset": 7571,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於自安住如病想者"
           },
           {
            "id": "3.1.3.2.2",
@@ -254,7 +291,8 @@
            "level": 5,
            "startPage": 17,
            "startOffset": 7697,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於說法師住如醫想者"
           },
           {
            "id": "3.1.3.2.3",
@@ -262,7 +300,8 @@
            "level": 5,
            "startPage": 18,
            "startOffset": 7827,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於所教誡起藥品想者"
           },
           {
            "id": "3.1.3.2.4",
@@ -270,7 +309,8 @@
            "level": 5,
            "startPage": 18,
            "startOffset": 7900,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於殷重修起療病想者"
           },
           {
            "id": "3.1.3.2.5",
@@ -278,7 +318,8 @@
            "level": 5,
            "startPage": 20,
            "startOffset": 8820,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於如來所住善士想者"
           },
           {
            "id": "3.1.3.2.6",
@@ -286,22 +327,26 @@
            "level": 5,
            "startPage": 20,
            "startOffset": 8844,
-           "segment": true
+           "segment": true,
+           "startPhrase": "於正法理起久住想者"
           }
          ],
          "level": 4,
          "startPage": 17,
-         "startOffset": 7566
+         "startOffset": 7566,
+         "startPhrase": "依六想中"
         }
        ],
        "level": 3,
        "startPage": 17,
-       "startOffset": 7329
+       "startOffset": 7329,
+       "startPhrase": "正聞軌理分二"
       }
      ],
      "level": 2,
      "startPage": 15,
-     "startOffset": 6573
+     "startOffset": 6573,
+     "startPhrase": "如何講聽二種殊勝相應法中分三"
     },
     {
      "id": "3.2",
@@ -313,7 +358,8 @@
        "level": 3,
        "startPage": 20,
        "startOffset": 9203,
-       "segment": true
+       "segment": true,
+       "startPhrase": "今初若不顧慮"
       },
       {
        "id": "3.2.2",
@@ -321,7 +367,8 @@
        "level": 3,
        "startPage": 21,
        "startOffset": 9463,
-       "segment": true
+       "segment": true,
+       "startPhrase": "發起承事大師及法者"
       },
       {
        "id": "3.2.3",
@@ -329,7 +376,8 @@
        "level": 3,
        "startPage": 21,
        "startOffset": 9527,
-       "segment": true
+       "segment": true,
+       "startPhrase": "以何意樂加行而說中"
       },
       {
        "id": "3.2.4",
@@ -337,12 +385,14 @@
        "level": 3,
        "startPage": 22,
        "startOffset": 9939,
-       "segment": true
+       "segment": true,
+       "startPhrase": "於何等境應說不說‧所有差別者"
       }
      ],
      "level": 2,
      "startPage": 20,
-     "startOffset": 9149
+     "startOffset": 9149,
+     "startPhrase": "第二說法軌理分四"
     },
     {
      "id": "3.3",
@@ -350,12 +400,14 @@
      "level": 2,
      "startPage": 23,
      "startOffset": 10249,
-     "segment": true
+     "segment": true,
+     "startPhrase": "於完結時共作軌理者"
     }
    ],
    "level": 1,
    "startPage": 15,
-   "startOffset": 6573
+   "startOffset": 6573,
+   "startPhrase": "如何講聽二種殊勝相應法中分三"
   },
   {
    "id": "4",
@@ -375,7 +427,8 @@
          "level": 4,
          "startPage": 24,
          "startOffset": 10962,
-         "segment": true
+         "segment": true,
+         "startPhrase": "今初總諸至言"
         },
         {
          "id": "4.1.1.2",
@@ -383,7 +436,8 @@
          "level": 4,
          "startPage": 28,
          "startOffset": 12571,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第二能依學者"
         },
         {
          "id": "4.1.1.3",
@@ -399,7 +453,8 @@
              "level": 6,
              "startPage": 29,
              "startOffset": 13444,
-             "segment": true
+             "segment": true,
+             "startPhrase": "今初華嚴經說"
             },
             {
              "id": "4.1.1.3.1.2",
@@ -407,7 +462,8 @@
              "level": 6,
              "startPage": 31,
              "startOffset": 14250,
-             "segment": true
+             "segment": true,
+             "startPhrase": "第二修信為根本者"
             },
             {
              "id": "4.1.1.3.1.3",
@@ -415,12 +471,14 @@
              "level": 6,
              "startPage": 34,
              "startOffset": 15467,
-             "segment": true
+             "segment": true,
+             "startPhrase": "第三隨念恩者"
             }
            ],
            "level": 5,
            "startPage": 29,
-           "startOffset": 13444
+           "startOffset": 13444,
+           "startPhrase": "今初華嚴經說"
           },
           {
            "id": "4.1.1.3.2",
@@ -428,12 +486,14 @@
            "level": 5,
            "startPage": 35,
            "startOffset": 15997,
-           "segment": true
+           "segment": true,
+           "startPhrase": "第二加行親近軌理者"
           }
          ],
          "level": 4,
          "startPage": 29,
-         "startOffset": 13138
+         "startOffset": 13138,
+         "startPhrase": "第三彼應如何依師軌理者"
         },
         {
          "id": "4.1.1.4",
@@ -441,7 +501,8 @@
          "level": 4,
          "startPage": 37,
          "startOffset": 16814,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第四親近勝利者"
         },
         {
          "id": "4.1.1.5",
@@ -449,7 +510,8 @@
          "level": 4,
          "startPage": 39,
          "startOffset": 17639,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第五不依過患者"
         },
         {
          "id": "4.1.1.6",
@@ -457,12 +519,14 @@
          "level": 4,
          "startPage": 40,
          "startOffset": 18422,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第六攝彼等義者"
         }
        ],
        "level": 3,
        "startPage": 23,
-       "startOffset": 10635
+       "startOffset": 10635,
+       "startPhrase": "今初攝決定心"
       },
       {
        "id": "4.1.2",
@@ -482,7 +546,8 @@
              "level": 6,
              "startPage": 41,
              "startOffset": 18855,
-             "segment": true
+             "segment": true,
+             "startPhrase": "今初初加行法有六"
             },
             {
              "id": "4.1.2.1.1.2",
@@ -494,7 +559,8 @@
                "level": 7,
                "startPage": 45,
                "startOffset": 20476,
-               "segment": true
+               "segment": true,
+               "startPhrase": "今初所言修者"
               },
               {
                "id": "4.1.2.1.1.2.2",
@@ -502,12 +568,14 @@
                "level": 7,
                "startPage": 45,
                "startOffset": 20708,
-               "segment": true
+               "segment": true,
+               "startPhrase": "此處修法者"
               }
              ],
              "level": 6,
              "startPage": 45,
-             "startOffset": 20458
+             "startOffset": 20458,
+             "startPhrase": "正行分二"
             },
             {
              "id": "4.1.2.1.1.3",
@@ -515,12 +583,14 @@
              "level": 6,
              "startPage": 46,
              "startOffset": 20836,
-             "segment": true
+             "segment": true,
+             "startPhrase": "後時如何行者"
             }
            ],
            "level": 5,
            "startPage": 41,
-           "startOffset": 18855
+           "startOffset": 18855,
+           "startPhrase": "今初初加行法有六"
           },
           {
            "id": "4.1.2.1.2",
@@ -528,12 +598,14 @@
            "level": 5,
            "startPage": 46,
            "startOffset": 21023,
-           "segment": true
+           "segment": true,
+           "startPhrase": "未修中間如何行者"
           }
          ],
          "level": 4,
          "startPage": 41,
-         "startOffset": 18788
+         "startOffset": 18788,
+         "startPhrase": "略說修習軌理分二"
         },
         {
          "id": "4.1.2.2",
@@ -541,17 +613,20 @@
          "level": 4,
          "startPage": 52,
          "startOffset": 24094,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第二破除於此修軌邪執分別者"
         }
        ],
        "level": 3,
        "startPage": 41,
-       "startOffset": 18788
+       "startOffset": 18788,
+       "startPhrase": "略說修習軌理分二"
       }
      ],
      "level": 2,
      "startPage": 23,
-     "startOffset": 10565
+     "startOffset": 10565,
+     "startPhrase": "第四如何正以教授"
     },
     {
      "id": "4.2",
@@ -571,7 +646,8 @@
            "level": 5,
            "startPage": 59,
            "startOffset": 27262,
-           "segment": true
+           "segment": true,
+           "startPhrase": "今初如攝功德寶云"
           },
           {
            "id": "4.2.1.1.2",
@@ -583,7 +659,8 @@
              "level": 6,
              "startPage": 60,
              "startOffset": 27679,
-             "segment": true
+             "segment": true,
+             "startPhrase": "五自圓滿者"
             },
             {
              "id": "4.2.1.1.2.2",
@@ -591,17 +668,20 @@
              "level": 6,
              "startPage": 60,
              "startOffset": 27812,
-             "segment": true
+             "segment": true,
+             "startPhrase": "五他圓滿者"
             }
            ],
            "level": 5,
            "startPage": 60,
-           "startOffset": 27679
+           "startOffset": 27679,
+           "startPhrase": "五自圓滿者"
           }
          ],
          "level": 4,
          "startPage": 59,
-         "startOffset": 27262
+         "startOffset": 27262,
+         "startPhrase": "今初如攝功德寶云"
         },
         {
          "id": "4.2.1.2",
@@ -609,7 +689,8 @@
          "level": 4,
          "startPage": 60,
          "startOffset": 28047,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第二思惟暇滿利大者"
         },
         {
          "id": "4.2.1.3",
@@ -617,12 +698,14 @@
          "level": 4,
          "startPage": 62,
          "startOffset": 29123,
-         "segment": true
+         "segment": true,
+         "startPhrase": "第三思惟極難得者"
         }
        ],
        "level": 3,
        "startPage": 59,
-       "startOffset": 27189
+       "startOffset": 27189,
+       "startPhrase": "第二依已如何修心之次第分二"
       },
       {
        "id": "4.2.2",
@@ -638,7 +721,8 @@
            "level": 5,
            "startPage": 66,
            "startOffset": 30464,
-           "segment": true
+           "segment": true,
+           "startPhrase": "第二如何取心要之理分二"
           },
           {
            "id": "4.2.2.1.2",
@@ -650,7 +734,8 @@
              "level": 6,
              "startPage": 67,
              "startOffset": 31164,
-             "segment": true
+             "segment": true,
+             "startPhrase": "如次引導之因相分二"
             },
             {
              "id": "4.2.2.1.2.2",
@@ -662,7 +747,8 @@
                "level": 7,
                "startPage": 68,
                "startOffset": 31615,
-               "segment": true
+               "segment": true,
+               "startPhrase": "第二如是次第引導之因相分二"
               },
               {
                "id": "4.2.2.1.2.2.2",
@@ -670,44 +756,52 @@
                "level": 7,
                "startPage": 72,
                "startOffset": 33615,
-               "segment": true
+               "segment": true,
+               "startPhrase": "第二所為義"
               }
              ],
              "level": 6,
              "startPage": 68,
-             "startOffset": 31615
+             "startOffset": 31615,
+             "startPhrase": "第二如是次第引導之因相分二"
             }
            ],
            "level": 5,
            "startPage": 67,
-           "startOffset": 31164
+           "startOffset": 31164,
+           "startPhrase": "如次引導之因相分二"
           }
          ],
          "level": 4,
          "startPage": 66,
-         "startOffset": 30464
+         "startOffset": 30464,
+         "startPhrase": "第二如何取心要之理分二"
         },
         {
          "id": "4.2.2.2",
          "title": "正於彼道取心要之理",
          "level": 4,
          "startPage": 74,
-         "startOffset": 34265
+         "startOffset": 34265,
+         "startPhrase": "第二正取心要分三"
         }
        ],
        "level": 3,
        "startPage": 66,
-       "startOffset": 30464
+       "startOffset": 30464,
+       "startPhrase": "第二如何取心要之理分二"
       }
      ],
      "level": 2,
      "startPage": 59,
-     "startOffset": 27189
+     "startOffset": 27189,
+     "startPhrase": "第二依已如何修心之次第分二"
     }
    ],
    "level": 1,
    "startPage": 23,
-   "startOffset": 10565
+   "startOffset": 10565,
+   "startPhrase": "第四如何正以教授"
   }
  ],
  "textBase": {
