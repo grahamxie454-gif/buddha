@@ -1,12 +1,12 @@
 import { html } from './html.js';
 import { renderPage } from './layout.js';
 
-export function notFoundPage(): string {
+export function notFoundPage(opts: { backHref?: string; backLabel?: string } = {}): string {
   return renderPage({
     title: '找不到頁面',
     body: html`<h1>找不到這個頁面</h1>
       <p>網址可能打錯了，或這個頁面不存在。</p>
-      <p><a href="/">回到首頁</a></p>`,
+      <p><a href="${opts.backHref ?? '/'}">${opts.backLabel ?? '回到首頁'}</a></p>`,
   });
 }
 

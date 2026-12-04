@@ -460,7 +460,7 @@ CREATE TABLE replies (
 
 ## 7. 頁面渲染要點（細節見規格第 3 里程碑）
 
-- 段落頁一次輸出所有「該使用者可見的層」的內容，右欄分頁以 JS 切換（`#layer=hezhu` 記在網址 hash，並以 localStorage 記住上次所選層）；不另設分層載入 API。講記層內每講以 `<details>` 或標題分隔，附該講出處與音檔連結。
+- 段落頁一次輸出所有「該使用者可見的層」的內容，右欄分頁以 JS 切換（`#layer=hezhu` 記在網址 hash，並以 localStorage 記住上次所選層）。單層在該段超過 48 KB（如廣海明月段 0 有 264 則）時不內嵌，改於第一次開啟分頁時由 `GET /{code}/{segId}/layer/{layer}/?fragment=1` 取得 HTML 片段（M3 實作，見 `docs/specs/m3-ui.md` §3）。講記層內每講以 `<details>` 或標題分隔，附該講出處與音檔連結。
 - 內容 HTML 內的 class 由 `public/css/site.css` 定義樣式：`scripture-kai`（楷體，ADR 0031）、`scripture-fangsong`、`scripture-outline`、`supannotation-ba/yu/miao`（合註三家顏色）、`pg`（頁碼標記）、`title1–3`、`indent`、`no-indent`、`table`、`super_`、`sub_` 等（取自現有 segments 資料）。
 - 科判樹與抽屜共用同一元件（ADR 0016）；整棵樹（約 180 節點）於 app 啟動時載入記憶體快取；匯入後需重啟 app（見 §9.4）。
 - 每段頁 `<title>`、`og:*`、`<link rel=canonical>` 由伺服器輸出（ADR 0019、0024）。

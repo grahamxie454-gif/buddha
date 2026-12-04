@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { MEDIA_HOSTS } from './services/format.js';
 
 const sha256 = (s: string) => `'sha256-${createHash('sha256').update(s, 'utf8').digest('base64')}'`;
 
@@ -11,6 +12,8 @@ export const DEFAULT_CSP_DIRECTIVES: Record<string, string[]> = {
   'style-src': ["'self'"],
   'img-src': ["'self'", 'data:'],
   'font-src': ["'self'"],
+  // 講記音檔來自月光藏 CDN；不開放其他主機
+  'media-src': ["'self'", ...MEDIA_HOSTS.map((h) => `https://${h}`)],
   'connect-src': ["'self'"],
   'object-src': ["'none'"],
   'base-uri': ["'self'"],

@@ -21,6 +21,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
+    "@fastify/compress": "^9.3.1",
     "@fastify/helmet": "^13.2.1",
     "@fastify/static": "^11.0.0",
     "fastify": "^5.12.8",
@@ -30,12 +31,15 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.2",
     "@types/node": "^22.20.7",
     "@types/pg": "^8.23.1",
     "@types/sanitize-html": "^2.16.2",
+    "axe-core": "^4.14.1",
     "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",

@@ -23,6 +23,8 @@ export async function createTestDatabase(opts: { migrate?: boolean } = {}): Prom
   u.pathname = `/${name}`;
   const url = u.toString();
   const pool = new pg.Pool({ connectionString: url, max: 5 });
+  // 刪除資料庫時（WITH FORCE）連線被伺服器中斷，不應變成未處理的例外
+  pool.on('error', () => {});
   if (opts.migrate ?? true) await migrate(pool, MIGRATIONS_DIR);
 
   return {

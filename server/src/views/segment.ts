@@ -1,0 +1,253 @@
+import type { ContentRow, LayerRow } from '../db/queries/books.js';
+import type { Viewer } from '../services/access.js';
+import {
+  ancestorsOf,
+  neighbors,
+  type ScriptureCatalog,
+  type SegmentInfo,
+} from '../services/catalog.js';
+import { descriptionFromHtml, pageLabel, segmentTitle } from '../services/format.js';
+import { tocDrawer } from './components/drawer.js';
+import { kepanTree } from './components/kepanTree.js';
+import { emptyPanelBody, layerPanelBody } from './components/layerPanel.js';
+import { layerNotice, sourceLine } from './components/sourceBlock.js';
+import { html, raw, type Raw } from './html.js';
+import { renderPage } from './layout.js';
+
+/** 一個右欄分頁（M5「我的筆記」也用同一型別加入）。 */
+export interface PaneTab {
+  code: string;
+  label: string;
+  /** 有內容的筆數（0＝淡色分頁） */
+  count: number;
+  /** 面板內容；null 表示延後載入（用 lazySrc 取得） */
+  panel: Raw | null;
+  lazySrc?: string;
+  /** 講記類（分頁上顯示則數） */
+  lecture?: boolean;
+}
+
+export interface SegmentPageData {
+  catalog: ScriptureCatalog;
+  seg: SegmentInfo;
+  viewer: Viewer | null;
+  baseUrl: string;
+  yuanwenLayer: LayerRow;
+  yuanwen: ContentRow;
+  /** 右欄各層（已依可見規則過濾與排序） */
+  tabs: PaneTab[];
+  /** 此人看得到、且為講記類的層代號（科判樹「有講記」標記用） */
+  lectureLayers: ReadonlySet<string>;
+  /** 右欄末尾：訪客為「登入以寫筆記」連結；M5 起登入者為筆記元件 */
+  paneFooter: Raw;
+  /** 預設顯示的分頁（第一個有內容者） */
+  defaultTab: string | null;
+}
+
+export function layerTabId(code: string): string {
+  return `tab-${code}`;
+}
+export function layerPanelId(code: string): string {
+  return `panel-${code}`;
+}
+
+function crumbs(catalog: ScriptureCatalog, seg: SegmentInfo): Raw {
+  const code = catalog.scripture.code;
+  return html`<nav class="crumbs" aria-label="麵包屑">
+    <ol>
+      <li><a href="/${code}/">${catalog.scripture.title}</a></li>
+      <li><a href="/${code}/#sec-${seg.section.key}">${seg.section.title}</a></li>
+      ${ancestorsOf(seg.node).map(
+        (n) =>
+          html`<li>
+            <a href="/${code}/#n-${n.nodeId}"><span class="kp-id">${n.nodeId}</span> ${n.title}</a>
+          </li>`,
+      )}
+      <li><span aria-current="page">${seg.title}</span></li>
+    </ol>
+  </nav>`;
+}
+
+function stepLink(
+  catalog: ScriptureCatalog,
+  target: SegmentInfo | null,
+  dir: 'prev' | 'next',
+): Raw {
+  const text = dir === 'prev' ? '上一段' : '下一段';
+  const arrow = dir === 'prev' ? '‹' : '›';
+  const inner =
+    dir === 'prev'
+      ? html`<span aria-hidden="true">${arrow}</span> ${text}`
+      : html`${text} <span aria-hidden="true">${arrow}</span>`;
+  if (!target) {
+    return html`<span class="btn nav-btn is-disabled"
+      >${inner}<span class="visually-hidden"
+        >（已是${dir === 'prev' ? '第一' : '最後'}段）</span
+      ></span
+    >`;
+  }
+  return html`<a
+    class="btn nav-btn"
+    rel="${dir}"
+    href="/${catalog.scripture.code}/${target.segId}/"
+    aria-label="${text}：${target.title}"
+    >${inner}</a
+  >`;
+}
+
+function tabButton(t: PaneTab, active: boolean): Raw {
+  return html`<button
+    type="button"
+    role="tab"
+    class="tab${t.count === 0 ? ' is-empty' : ''}"
+    id="${layerTabId(t.code)}"
+    aria-controls="${layerPanelId(t.code)}"
+    aria-selected="${active ? 'true' : 'false'}"
+    tabindex="${active ? '0' : '-1'}"
+    data-layer="${t.code}"
+  >
+    ${t.label}${
+      t.lecture && t.count > 0
+        ? html`<span class="tab-count"
+            ><span class="visually-hidden">，共 </span>${t.count}<span class="visually-hidden"
+              >則</span
+            ></span
+          >`
+        : ''
+    }
+  </button>`;
+}
+
+function tabPanel(t: PaneTab, active: boolean): Raw {
+  return html`<div
+    role="tabpanel"
+    class="tabpanel"
+    id="${layerPanelId(t.code)}"
+    aria-labelledby="${layerTabId(t.code)}"
+    data-layer="${t.code}"
+    ${t.lazySrc ? html`data-src="${t.lazySrc}"` : ''}
+    ${active ? '' : html`hidden`}
+  >
+    ${
+      t.panel ??
+      html`<p class="loading" role="status">載入中…</p>
+        <p class="js-fallback"><a href="${t.lazySrc ?? '#'}">開啟「${t.label}」全文</a></p>`
+    }
+  </div>`;
+}
+
+/** 段落頁（M3）。右欄分頁與筆記分頁的擴充點：tabs、paneFooter。 */
+export function segmentPage(d: SegmentPageData): string {
+  const { catalog, seg, baseUrl } = d;
+  const code = catalog.scripture.code;
+  const { prev, next } = neighbors(catalog, seg);
+  const url = `${baseUrl}/${code}/${seg.segId}/`;
+  const title = segmentTitle({
+    title: seg.title,
+    sectionTitle: seg.section.title,
+    startPage: seg.startPage,
+    scriptureTitle: catalog.scripture.title,
+  });
+  const description = descriptionFromHtml(d.yuanwen.html);
+  const pages = pageLabel(seg.startPage, seg.endPage);
+  const yuanwenLabel = seg.section.layerLabels[d.yuanwenLayer.code] ?? d.yuanwenLayer.label;
+
+  const head = html`<link rel="canonical" href="${url}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="福智研討班" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content="${title}｜福智研討班" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${url}" />`;
+
+  const tree = kepanTree(
+    { catalog, mode: 'drawer', current: seg.node, lectureLayers: d.lectureLayers },
+    3,
+  );
+
+  const active = d.defaultTab ?? d.tabs[0]?.code ?? null;
+  const body = html`<div
+      class="reader"
+      data-scripture="${code}"
+      data-seg-id="${seg.segId}"
+      data-seg-title="${seg.title}"
+      data-default-layer="${active ?? ''}"
+    >
+      <div class="reader-head">
+        ${crumbs(catalog, seg)}
+        <div class="reader-title-row">
+          <div class="reader-title">
+            <h1>${seg.title}</h1>
+            <p class="reader-meta">
+              <span>${seg.section.title}</span>
+              <span>科判 ${seg.segId}</span>${pages ? html`<span>${pages}</span>` : ''}
+            </p>
+          </div>
+          <nav class="reader-actions" aria-label="段落導覽">
+            ${stepLink(catalog, prev, 'prev')}
+            <button
+              type="button"
+              class="btn nav-btn js-only"
+              id="toc-open"
+              aria-haspopup="dialog"
+              aria-controls="toc-drawer"
+            >
+              科判目錄
+            </button>
+            <a class="btn nav-btn nojs-only" href="/${code}/#n-${seg.segId}">科判目錄</a>
+            ${stepLink(catalog, next, 'next')}
+          </nav>
+        </div>
+      </div>
+      <div class="reader-cols">
+        <section class="pane pane-left" aria-labelledby="h-yuanwen">
+          <h2 class="pane-title" id="h-yuanwen">${yuanwenLabel}</h2>
+          <div class="pane-scroll" tabindex="0">
+            <div class="content prose scripture-kai-block layer-yuanwen" id="yuanwen-content">
+              ${raw(d.yuanwen.html)}
+            </div>
+            ${sourceLine(d.yuanwen.source)}${layerNotice(d.yuanwenLayer)}
+          </div>
+        </section>
+        <section class="pane pane-right" aria-labelledby="h-layers">
+          <h2 class="visually-hidden" id="h-layers">對照層</h2>
+          ${
+            d.tabs.length > 0
+              ? html`<div class="tabs-wrap">
+                    <div class="tabs" role="tablist" aria-label="對照層">
+                      ${d.tabs.map((t) => tabButton(t, t.code === active))}
+                    </div>
+                  </div>
+                  <div class="pane-scroll" tabindex="0" id="right-scroll">
+                    ${d.tabs.map((t) => tabPanel(t, t.code === active))}
+                  </div>`
+              : html`<div class="pane-scroll" tabindex="0">
+                  <p class="empty">目前沒有開放對照的層。</p>
+                </div>`
+          }
+          ${d.paneFooter}
+        </section>
+      </div>
+    </div>
+    ${tocDrawer(tree)}`;
+
+  return renderPage({
+    title,
+    description,
+    viewer: d.viewer,
+    path: `/${code}/${seg.segId}/`,
+    head,
+    styles: ['reader.css'],
+    scripts: ['segment.js'],
+    bodyClass: 'page-segment',
+    wide: true,
+    body,
+  });
+}
+
+/** 延後載入的層（片段或獨立頁）。 */
+export function layerFragment(layer: LayerRow, items: ContentRow[]): Raw {
+  return layerPanelBody(layer, items);
+}
+
+export { emptyPanelBody };

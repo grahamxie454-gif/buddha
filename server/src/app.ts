@@ -1,3 +1,4 @@
+import compress from '@fastify/compress';
 import helmet from '@fastify/helmet';
 import fastifyStatic from '@fastify/static';
 import Fastify, { type FastifyError, type FastifyInstance } from 'fastify';
@@ -7,13 +8,27 @@ import { DEFAULT_CSP_DIRECTIVES, heartsutraCsp } from './csp.js';
 import { HEARTSUTRA_DIR, PUBLIC_DIR } from './db/paths.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
+import { robotsRoutes } from './routes/robots.js';
+import { scriptureRoutes } from './routes/scripture.js';
+import { segmentRoutes } from './routes/segment.js';
+import { getViewer as defaultGetViewer, type GetViewer } from './services/access.js';
+import { CatalogStore } from './services/catalogStore.js';
 import { errorPage, notFoundPage } from './views/errors.js';
+
+declare module 'fastify' {
+  interface FastifyInstance {
+    /** 經典目錄快取（測試與匯入後可呼叫 clear()） */
+    catalog: CatalogStore;
+  }
+}
 
 export interface AppDeps {
   config: Config;
   pool: Pick<pg.Pool, 'query'>;
   publicDir?: string;
   heartsutraDir?: string;
+  /** 取得目前登入者；M3 預設一律為訪客，M4 換成 session 實作 */
+  getViewer?: GetViewer;
 }
 
 /** 建立 Fastify 實例（不監聽連接埠）；測試以 app.inject() 共用。 */
@@ -60,8 +75,24 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
 
   app.get('/heartsutra', (_req, reply) => reply.redirect('/heartsutra/', 301));
 
+  // 文字回應壓縮（講記層片段可達 MB 級，壓縮後約 1/4）
+  await app.register(compress, { threshold: 1024 });
+
+  const catalog = new CatalogStore(pool);
+  const routeDeps = {
+    pool,
+    catalog,
+    getViewer: deps.getViewer ?? defaultGetViewer,
+    baseUrl: config.BASE_URL,
+  };
+  app.decorate('catalog', catalog);
+
   await app.register(healthRoutes, { pool });
-  await app.register(homeRoutes);
+  await app.register(robotsRoutes);
+  await app.register(homeRoutes, routeDeps);
+  // 書本頁（/:code/、/:code/:segId/）放在固定路徑之後；固定路徑在路由器中優先於參數路徑
+  await app.register(scriptureRoutes, routeDeps);
+  await app.register(segmentRoutes, routeDeps);
 
   app.setNotFoundHandler((_req, reply) => {
     reply.code(404).type('text/html; charset=utf-8').send(notFoundPage());
