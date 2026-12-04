@@ -473,7 +473,7 @@ NODE_ENV=production                 # production | development | test
 PORT=3000
 BASE_URL=https://pc-name.tailnet-name.ts.net   # 對外網址；決定 Google 回呼與 cookie Secure
 LOG_LEVEL=info
-TRUST_PROXY=true                    # 位於 Funnel 後
+TRUST_PROXY=1                       # 位於 Funnel 後（信任最後 1 層代理）；直連請設 false
 
 # --- 資料庫 ---
 POSTGRES_USER=buddha

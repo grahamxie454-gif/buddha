@@ -1,4 +1,5 @@
 import compress from '@fastify/compress';
+import cookie from '@fastify/cookie';
 import helmet from '@fastify/helmet';
 import fastifyStatic from '@fastify/static';
 import Fastify, { type FastifyError, type FastifyInstance } from 'fastify';
@@ -6,12 +7,18 @@ import type pg from 'pg';
 import type { Config } from './config.js';
 import { DEFAULT_CSP_DIRECTIVES, heartsutraCsp } from './csp.js';
 import { HEARTSUTRA_DIR, PUBLIC_DIR } from './db/paths.js';
+import { registerCsrf } from './auth/csrf.js';
+import { createOidcClient, type OidcClient } from './auth/oidc.js';
+import { createSessionGetViewer, memoizeViewer, registerSessionRefresh } from './auth/viewer.js';
+import { adminRoutes } from './routes/admin.js';
+import { authRoutes } from './routes/auth.js';
+import { meRoutes } from './routes/me.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
 import { robotsRoutes } from './routes/robots.js';
 import { scriptureRoutes } from './routes/scripture.js';
 import { segmentRoutes } from './routes/segment.js';
-import { getViewer as defaultGetViewer, type GetViewer } from './services/access.js';
+import type { GetViewer } from './services/access.js';
 import { CatalogStore } from './services/catalogStore.js';
 import { errorPage, notFoundPage } from './views/errors.js';
 
@@ -27,8 +34,14 @@ export interface AppDeps {
   pool: Pick<pg.Pool, 'query'>;
   publicDir?: string;
   heartsutraDir?: string;
-  /** 取得目前登入者；M3 預設一律為訪客，M4 換成 session 實作 */
+  /** 取得目前登入者；預設依 session cookie。測試可注入固定身分。 */
   getViewer?: GetViewer;
+  /** 覆寫 OIDC 用戶端（預設依 GOOGLE_CLIENT_ID／SECRET 建立） */
+  oidc?: OidcClient | null;
+  /** 覆寫 OIDC 發行者（預設 Google）；非 https 只在非 production 允許，供本機假提供者測試 */
+  oidcIssuer?: string;
+  /** /auth/* 速率限制（預設每來源每分鐘 60 次）；測試調低 */
+  authRateLimit?: { max: number; timeWindowMs: number };
 }
 
 /** 建立 Fastify 實例（不監聽連接埠）；測試以 app.inject() 共用。 */
@@ -38,8 +51,27 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   const heartsutraDir = deps.heartsutraDir ?? HEARTSUTRA_DIR;
 
   const app = Fastify({
-    logger: { level: config.LOG_LEVEL },
-    trustProxy: config.TRUST_PROXY,
+    logger: {
+      level: config.LOG_LEVEL,
+      serializers: {
+        // 不把 OAuth 的 code／state 寫進日誌
+        req(req) {
+          const url = String(req.url ?? '');
+          const path = url.split('?')[0]!;
+          return {
+            method: req.method,
+            url: path.startsWith('/auth/') ? path : url,
+            host: req.host,
+            remoteAddress: req.ip,
+          };
+        },
+      },
+    },
+    // 整數＝信任最後 n 層代理（proxy-addr 的 hop 計數）；其餘照原樣傳入
+    trustProxy:
+      typeof config.TRUST_PROXY === 'number'
+        ? (_addr: string, hop: number) => hop < (config.TRUST_PROXY as number)
+        : config.TRUST_PROXY,
   });
 
   const isHttps = config.BASE_URL.startsWith('https://');
@@ -54,12 +86,30 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
 
   // 心經頁（原樣提供）使用專屬 CSP，見 csp.ts
   const heartsutraPolicy = await heartsutraCsp(heartsutraDir);
+  // 內容會隨登入者而異的 HTML（含 CSRF meta、顯示名稱）不得被共用快取；各路由自訂者不動
+  app.addHook('onSend', async (_req, reply) => {
+    const ct = String(reply.getHeader('content-type') ?? '');
+    if (ct.startsWith('text/html') && !reply.hasHeader('cache-control')) {
+      reply.header('cache-control', 'private, no-cache');
+    }
+  });
   app.addHook('onSend', async (req, reply) => {
     const path = req.url.split('?')[0]!;
     if (path === '/heartsutra/' || path.startsWith('/heartsutra/')) {
       reply.header('content-security-policy', heartsutraPolicy);
     }
   });
+
+  await app.register(cookie, { secret: config.SESSION_SECRET });
+
+  // 表單（application/x-www-form-urlencoded）：登出、後台表單用；解析成純物件
+  app.addContentTypeParser(
+    'application/x-www-form-urlencoded',
+    { parseAs: 'string', bodyLimit: 100 * 1024 },
+    (_req, body, done) => {
+      done(null, Object.fromEntries(new URLSearchParams(body as string)));
+    },
+  );
 
   // 文字回應壓縮（講記層片段可達 MB 級，壓縮後約 1/4）；須在靜態檔之前註冊才會套用
   await app.register(compress, { threshold: 1024 });
@@ -79,40 +129,80 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   app.get('/heartsutra', (_req, reply) => reply.redirect('/heartsutra/', 301));
 
   const catalog = new CatalogStore(pool);
-  const routeDeps = {
-    pool,
-    catalog,
-    getViewer: deps.getViewer ?? defaultGetViewer,
-    baseUrl: config.BASE_URL,
-  };
+  const getViewer = memoizeViewer(deps.getViewer ?? createSessionGetViewer(pool, config));
+  if (!deps.getViewer) registerSessionRefresh(app, config);
+  const routeDeps = { pool, catalog, getViewer, baseUrl: config.BASE_URL };
   app.decorate('catalog', catalog);
+
+  // CSRF：所有寫入型請求（架構 §5.4）；測試登入只在測試環境才有，不檢查
+  registerCsrf(app, {
+    baseUrl: config.BASE_URL,
+    getViewer,
+    exemptPaths:
+      config.TEST_LOGIN_ENABLED && config.NODE_ENV !== 'production' ? ['/auth/test-login'] : [],
+  });
+
+  let oidc: OidcClient | null = null;
+  if (deps.oidc !== undefined) {
+    oidc = deps.oidc;
+  } else if (config.GOOGLE_CLIENT_ID && config.GOOGLE_CLIENT_SECRET) {
+    if (deps.oidcIssuer?.startsWith('http:') && config.NODE_ENV === 'production') {
+      throw new Error('production 環境的 OIDC 發行者必須是 https');
+    }
+    oidc = createOidcClient({
+      clientId: config.GOOGLE_CLIENT_ID,
+      clientSecret: config.GOOGLE_CLIENT_SECRET,
+      baseUrl: config.BASE_URL,
+      ...(deps.oidcIssuer ? { issuer: deps.oidcIssuer } : {}),
+    });
+  } else {
+    app.log.warn('未設定 GOOGLE_CLIENT_ID／GOOGLE_CLIENT_SECRET：Google 登入不可用');
+  }
+
+  // 須在註冊路由外掛之前設定，子範圍（含 /auth 的速率限制錯誤）才會沿用。
+  // 錯誤頁也要顯示登入狀態；取得登入者失敗（例如資料庫掛了）就當訪客，不能讓錯誤頁再出錯
+  const viewerOrNull = (req: Parameters<GetViewer>[0]) => getViewer(req).catch(() => null);
+
+  app.setNotFoundHandler(async (req, reply) => {
+    const isApi = req.url.startsWith('/api/');
+    if (isApi) return reply.code(404).send({ error: '找不到' });
+    reply
+      .code(404)
+      .type('text/html; charset=utf-8')
+      .send(notFoundPage({ viewer: await viewerOrNull(req) }));
+  });
+
+  app.setErrorHandler(async (err: FastifyError, req, reply) => {
+    const status = err.statusCode && err.statusCode >= 400 ? err.statusCode : 500;
+    const isApi = req.url.startsWith('/api/');
+    if (status >= 500) req.log.error({ err }, '未處理的錯誤');
+    const message =
+      status >= 500
+        ? '伺服器發生錯誤，請稍後再試。若持續發生，請聯絡班長。'
+        : status === 429
+          ? '操作太頻繁，請稍後再試。'
+          : '無法處理這個請求，請檢查網址或內容。';
+    if (isApi) return reply.code(status >= 500 ? 500 : status).send({ error: message });
+    reply
+      .code(status >= 500 ? 500 : status)
+      .type('text/html; charset=utf-8')
+      .send(errorPage(status >= 500 ? 500 : status, message, await viewerOrNull(req)));
+  });
 
   await app.register(healthRoutes, { pool });
   await app.register(robotsRoutes);
+  await app.register(authRoutes, {
+    ...routeDeps,
+    config,
+    oidc,
+    rateLimit: deps.authRateLimit ?? { max: 60, timeWindowMs: 60_000 },
+  });
+  await app.register(meRoutes, routeDeps);
+  await app.register(adminRoutes, routeDeps);
   await app.register(homeRoutes, routeDeps);
   // 書本頁（/:code/、/:code/:segId/）放在固定路徑之後；固定路徑在路由器中優先於參數路徑
   await app.register(scriptureRoutes, routeDeps);
   await app.register(segmentRoutes, routeDeps);
-
-  app.setNotFoundHandler((_req, reply) => {
-    reply.code(404).type('text/html; charset=utf-8').send(notFoundPage());
-  });
-
-  app.setErrorHandler((err: FastifyError, req, reply) => {
-    const status = err.statusCode && err.statusCode >= 400 ? err.statusCode : 500;
-    if (status >= 500) {
-      req.log.error({ err }, '未處理的錯誤');
-      reply
-        .code(500)
-        .type('text/html; charset=utf-8')
-        .send(errorPage(500, '伺服器發生錯誤，請稍後再試。若持續發生，請聯絡班長。'));
-      return;
-    }
-    reply
-      .code(status)
-      .type('text/html; charset=utf-8')
-      .send(errorPage(status, '無法處理這個請求，請檢查網址或內容。'));
-  });
 
   return app;
 }

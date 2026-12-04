@@ -42,7 +42,15 @@ const config = loadConfig({
   BASE_URL: `http://127.0.0.1:${port}`,
   SESSION_SECRET: 'e'.repeat(40),
   LOG_LEVEL: 'warn',
+  // 端到端測試以測試登入繞過 Google（只在非 production 才可能啟用）
+  TEST_LOGIN_ENABLED: '1',
 });
+await pool.query(
+  `INSERT INTO users (email, display_name, is_owner) VALUES ('owner@example.com','站主小明', true)`,
+);
+await pool.query(
+  `INSERT INTO users (email, display_name) VALUES ('member@example.com','同學小華')`,
+);
 const app = await buildApp({ config, pool });
 await app.listen({ host: '127.0.0.1', port });
 console.log(`e2e 站台已啟動：http://127.0.0.1:${port}`);

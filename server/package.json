@@ -13,6 +13,7 @@
     "start": "node dist/main.js",
     "migrate": "node dist/cli/migrate.js",
     "import": "node dist/cli/import.js",
+    "add-user": "node dist/cli/add-user.js",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -22,10 +23,14 @@
   },
   "dependencies": {
     "@fastify/compress": "^9.3.1",
+    "@fastify/cookie": "^11.1.5",
     "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^11.0.0",
     "fastify": "^5.12.8",
     "htmlparser2": "^12.0.0",
+    "jose": "^6.2.19",
+    "openid-client": "^6.9.1",
     "pg": "^8.23.1",
     "sanitize-html": "^2.18.2",
     "zod": "^4.6.7"

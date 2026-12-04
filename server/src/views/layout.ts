@@ -1,6 +1,7 @@
 import type { Viewer } from '../services/access.js';
 import { SITE_NAME } from '../services/format.js';
 import { footer } from './components/footer.js';
+import { loginHref } from '../auth/next.js';
 import { html, raw, type Raw } from './html.js';
 
 export { SITE_NAME };
@@ -9,7 +10,7 @@ export interface PageOptions {
   title: string;
   body: Raw;
   description?: string;
-  /** 目前登入者；M3 一律為 null（訪客） */
+  /** 目前登入者；訪客為 null */
   viewer?: Viewer | null;
   /** 目前頁面路徑（登入後要回來的位置） */
   path?: string;
@@ -27,9 +28,7 @@ export interface PageOptions {
 
 function accountNav(viewer: Viewer | null, path: string): Raw {
   if (!viewer) {
-    return html`<a class="btn btn-gold" href="/auth/login?next=${encodeURIComponent(path)}"
-      >登入</a
-    >`;
+    return html`<a class="btn btn-gold" href="${loginHref(path)}">登入</a>`;
   }
   return html`<span class="who">${viewer.displayName}</span>
     ${viewer.isOwner || viewer.isLeader ? html`<a href="/admin">後台</a>` : ''}
@@ -61,6 +60,7 @@ export function renderPage({
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>${fullTitle}</title>
         ${description ? html`<meta name="description" content="${description}" />` : ''}
+        ${viewer?.csrfToken ? html`<meta name="csrf-token" content="${viewer.csrfToken}" />` : ''}
         <meta name="color-scheme" content="light dark" />
         <meta name="theme-color" content="#0a0f2e" />
         <link rel="icon" href="data:," />

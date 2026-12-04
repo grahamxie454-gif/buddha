@@ -27,9 +27,20 @@ const schema = z.object({
     emptyToUndefined,
     z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
   ),
+  // false＝不信任代理；整數＝信任最後幾層代理（Funnel 後用 1）；'true' 視為 1；
+  // 也可寫逗號分隔的 IP／CIDR 名單。不接受「全部信任」，避免 X-Forwarded-For 被偽造。
   TRUST_PROXY: z
-    .preprocess(emptyToUndefined, z.enum(['true', 'false']).default('false'))
-    .transform((v) => v === 'true'),
+    .preprocess(emptyToUndefined, z.string().default('false'))
+    .transform((v, ctx): boolean | number | string[] => {
+      const t = v.trim().toLowerCase();
+      if (t === 'false' || t === '0') return false;
+      if (t === 'true') return 1;
+      if (/^\d+$/.test(t)) return Number(t);
+      const list = t.split(',').map((x) => x.trim());
+      if (list.every((x) => /^[0-9a-f:.]+(\/\d{1,3})?$/.test(x))) return list;
+      ctx.addIssue({ code: 'custom', message: '必須是 false、層數（如 1）或 IP/CIDR 名單' });
+      return z.NEVER;
+    }),
 
   DATABASE_URL: req(
     z

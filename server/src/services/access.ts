@@ -1,27 +1,25 @@
 import type { FastifyRequest } from 'fastify';
 import type pg from 'pg';
 import { listLayers, type LayerRow } from '../db/queries/books.js';
+import type { PortalClass } from '../db/queries/portal.js';
 
 type Db = Pick<pg.Pool, 'query'>;
 
-/** 登入者（M4 起才會有值）。M3 只有訪客。 */
+/** 登入者；訪客為 null。 */
 export interface Viewer {
   id: number;
+  email?: string;
   displayName: string;
   isOwner: boolean;
   /** 至少是一個未封存班級的班長（後台入口） */
   isLeader: boolean;
   /** 表單與 fetch 用的 CSRF 權杖 */
   csrfToken?: string;
+  /** 所屬、未封存的班級與角色（/api/me 與後台守衛使用） */
+  classes?: PortalClass[];
 }
 
 export type GetViewer = (req: FastifyRequest) => Promise<Viewer | null>;
-
-/**
- * 取得目前使用者。M3 尚無登入，一律為訪客（null）。
- * M4 會以 session 取代這個預設實作；路由與畫面只依賴 GetViewer，不必修改。
- */
-export const getViewer: GetViewer = async () => null;
 
 /** 經典是否可被此人閱讀（架構 §5.2；M3 只需處理「公開」與站主）。 */
 export function canReadScripture(scripture: { isPublic: boolean }, viewer: Viewer | null): boolean {
