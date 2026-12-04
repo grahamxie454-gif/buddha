@@ -26,7 +26,7 @@ body{
   font:400 1rem/1.85 var(--sans);-webkit-font-smoothing:antialiased;
   --ui-accent:var(--kin);--ui-soft:var(--mist);--ui-rule:rgba(217,182,110,.42);--ui-bg:var(--kon);
 }
-body.dawn{--ui-accent:#7c5e17;--ui-soft:#5d658c;--ui-rule:rgba(17,23,58,.3);--ui-bg:var(--paper)}
+body.at-dawn{--ui-accent:#7c5e17;--ui-soft:#5d658c;--ui-rule:rgba(17,23,58,.3);--ui-bg:var(--paper)}
 body::before{
   content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
@@ -767,7 +767,8 @@ function measure(){
     railBtns.forEach((b,k)=>b.setAttribute('aria-current',k===cur?'true':'false'));
     $('#now').textContent=cur?s.dataset.title:'';
     $('#cur').textContent=cur?han(cur):'序';
-    document.body.classList.toggle('dawn',s.classList.contains('dawn'));
+    /* not 'dawn': that class on body would make every `.dawn .stage` rule match all scenes and reflow the deck mid-scroll */
+    document.body.classList.toggle('at-dawn',s.classList.contains('dawn'));
     $('#prev').disabled=cur===0;$('#next').disabled=cur===scenes.length-1;
   }
 }
@@ -821,7 +822,7 @@ function asButton(g,fn){
   }
   new ResizeObserver(size).observe(c);size();
   tick.push({f(t){
-    if(document.body.classList.contains('dawn'))return;
+    if(document.body.classList.contains('at-dawn'))return;
     g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
     for(const p of P){
       const y=(((p.y-t*p.v)%1)+1)%1, x=p.x+Math.sin(t*.2+p.ph)*.012;
