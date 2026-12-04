@@ -1,0 +1,149 @@
+{
+ "id": "volume-bd33fe40-03f0-432a-aa25-81a2929577cf",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2025-04-19T00:35:00Z",
+ "volume": 41,
+ "work": "B000211",
+ "title": "0041　複習：解釋龍猛意趣之理為何",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-e8124938-c02c-4f1f-93b7-4e0525810d05",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P404-L3 ~ P406-L1如何解釋……所有密意。"
+  },
+  {
+   "id": "volume-front-c6cf74b7-e224-45a7-aac9-b216ca1fe29b",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0041影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/1iE2ZBhJJ0o",
+   "keywords": [],
+   "duration": 932,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0041音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/41/8565bd9b-a887-453b-ae50-e12c5d4f1093",
+   "keywords": [],
+   "duration": 931,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0041影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/41/b4c5be4a-9a10-44af-b062-199cc6818a95",
+   "keywords": [],
+   "duration": 931,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-512e5600-912e-4207-ba6a-12661700a6c0",
+  "duration_start": "2025-04-19",
+  "duration_end": "2025-04-25"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"41\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"41\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-73167e1f-0347-48d8-b9f9-e9265fca17b9\" data-toc-ids=\"[&quot;toc-b2b0445c-3da2-46bd-96a6-660fbf87c216&quot;,&quot;toc-f45a74d0-0ae5-4d27-85db-e17ad193b6da&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-248dc217-5a01-4ada-b977-4d0f0a792031\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-ca18ffaa-a7c2-4599-b368-a658d4ca331c\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7afd2469-0a8c-4605-a779-64da1839d6b0\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"00:00\" data-time=\"0\"></span></p><p>這一週大家過得還好吧？今天又到了我們段落複習的部分。因為害怕一直往下講你們都一塊、一塊的，稍微把沒有串起來的科判今天我們再串講一下，希望大家能夠專注地聽。我們是從「<span class=\"scripture-outline\">第二、解釋龍猛意趣之理為何</span>」這個科判開始複習，很簡要地複習一下《廣論》原文的內涵。<span class=\"seek-to\" id=\"seek-to-5e9d569a-e696-4abe-b1dc-a519bcabe6dc\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-48494f84-e674-4d63-81ac-69530a8c9ae9\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-a6ef37cf-2968-4247-af66-cf2f2ea608f5\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"00:51\" data-time=\"51\"></span></p><p>接著就是第二科：是以什麼樣的方式解釋龍樹菩薩的意趣呢？大師提出了一個問題，說：《般若經》等至言開示一切諸法都毫無自性生滅等，能無顛倒地解釋《般若經》等至言密意的人就是龍樹菩薩。那麼，解釋龍樹菩薩意趣的順序到底是如何產生的呢？大師回答說：其中，佛護論師、清辨論師、月稱論師，以及靜命論師等大中觀師，都公認聖天菩薩與龍樹菩薩相當，堪為定量，所以龍樹菩薩與聖天菩薩──他們被稱為父子二人──都作為其他中觀師的依據。因此，先輩祖師稱呼他們二位為「根本教典中觀師」，而其他的中觀師就稱為「隨持中觀師」。還記得吧？對！隨持中觀師。<span class=\"seek-to\" id=\"seek-to-b4828dbd-f256-4028-8bab-664d61c144fc\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"02:04\" data-time=\"124\"></span><span class=\"seek-to\" id=\"seek-to-d240b2b0-1f6b-405c-b265-8cf01551ca4b\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"02:04\" data-time=\"124\"></span><span class=\"seek-to\" id=\"seek-to-f263edf9-dd3c-466c-a401-60b8a1cef7f5\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"02:04\" data-time=\"124\"></span></p><p>對此，有些先輩的善知識說：透過安立名言的這個方式而命名的中觀師有兩種，是哪種呢？就是承許名言中有外境的，是經部行中觀師；承許在名言中沒有外境的，就是瑜伽行中觀師。經部行中觀師與瑜伽行中觀師，不是從安立空性的角度來區分的，是從安立空性以外的世俗法的角度來區分的。<span class=\"seek-to\" id=\"seek-to-d97ae30f-a2d8-4c64-8420-119a8bfa5b44\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"02:39\" data-time=\"159\"></span><span class=\"seek-to\" id=\"seek-to-6aa6b3b7-01a3-495a-abcd-a580143dbec7\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"02:39\" data-time=\"159\"></span><span class=\"seek-to\" id=\"seek-to-d39573bf-9c98-4032-919c-338bfd3b0150\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"02:39\" data-time=\"159\"></span></p><p>透過承許勝義的方式命名的中觀師也有兩種：將現空雙聚承許為勝義諦的，名為什麼？記得吧？理成如幻。「現空雙聚」就是顯現與空兩者聚合，這裡的「顯現」是指顯現有法，比如說顯現瓶子、顯現補特伽羅，在所顯現的有法之上，透過正理破除諦實成立，顯現的那一分與諦實空的那一分聚合，就是現空雙聚。承許現空雙聚是勝義諦、是空性的，就稱之為理成如幻中觀師。<span class=\"seek-to\" id=\"seek-to-85db51c4-2164-4fd9-8f08-8259435de1f3\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"03:29\" data-time=\"209\"></span><span class=\"seek-to\" id=\"seek-to-a123fd82-ca20-4cec-83f2-61bd05149c5c\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"03:29\" data-time=\"209\"></span><span class=\"seek-to\" id=\"seek-to-20d38780-62f7-403c-ab36-6a82343dd1b5\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"03:29\" data-time=\"209\"></span></p><p>在顯現分上，僅僅遮斷諦實的戲論的無遮，就是勝義諦。這裡邊的「戲論」，就是指有諦實；遮止諦實，就是這裡的「斷絕戲論」。承許在顯現上僅僅斷絕戲論，除了遮止諦實的戲論以外，不會引申出其他法，所以稱之為「唯於現境斷絕戲論」，承許這就是勝義諦，就稱之為極無所住的中觀師。這兩種中觀師，是從安立勝義的角度來分類，也就是從「承許什麼是勝義諦」的角度來分類的。<span class=\"seek-to\" id=\"seek-to-fee1f682-3a5f-4a3c-8663-ea1e696eca89\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-8241a44d-41c5-40da-90e9-336119b9698a\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-cabdb741-495a-4b3f-ad60-471633c37a56\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"04:18\" data-time=\"258\"></span></p><p>在這兩種當中，承許前者理成如幻的就是靜命論師與蓮花戒論師。不只是藏地的論師，有些印度論師也承許理成如幻與極無所住的名稱，所以這兩個名稱不是藏地的先覺自己開創的，在印度就已經有論師這樣承許了。一般自許為中觀師的印度、西藏的論師當中，也有少數人如此承許，但是在這裡邊應當要抉擇的是追隨龍樹菩薩的中觀師有哪些宗派，至於哪些細支的流派到底有誰能夠解說呢？意思就是沒有辦法全部都一一列舉出來。<span class=\"seek-to\" id=\"seek-to-54947b4e-5b1e-4182-bba3-5af033b97702\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"05:12\" data-time=\"312\"></span><span class=\"seek-to\" id=\"seek-to-0a7554e6-8eec-4167-84a7-1c3ac9117c06\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"05:12\" data-time=\"312\"></span><span class=\"seek-to\" id=\"seek-to-9c6ec281-0219-4074-9437-9a745eaee152\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"05:12\" data-time=\"312\"></span></p><p>另外，覺慧大譯師曾經說：「從承許勝義的方式的角度，安立為理成如幻與極無所住兩種，其實這是令愚昧的人感到驚奇的論述。」覺慧大譯師的說法正不正確呢？宗大師說覺慧大譯師的這種說法是極其善妙的！為什麼呢？因為見到他們的主張是承許理智比量所量之義理本身即是勝義諦，由於理智的所量是勝義諦的隨順品，所以名為「勝義」，這在《中觀莊嚴論》還有《光明論》中都有宣說。<span class=\"seek-to\" id=\"seek-to-304d915b-29c5-4c07-b63d-ab59968a523d\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"05:58\" data-time=\"358\"></span><span class=\"seek-to\" id=\"seek-to-0f5053fb-68f1-45e0-a0c1-e42b55c87ba4\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"05:58\" data-time=\"358\"></span><span class=\"seek-to\" id=\"seek-to-c88aff5e-7e48-4d76-80cb-36582fc42e35\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"05:58\" data-time=\"358\"></span></p><p>先覺認為：理成如幻的中觀師承許只在理智比量所證達的內涵上安立勝義諦。理智比量證達了什麼內涵呢？就是證達現空雙聚，也就是「有法與無諦實的差別法聚合的內涵」，例如瓶子與瓶子無諦實聚合的內涵，就是瓶子之上的「現空雙聚」，他們承許只有這樣的內涵是勝義諦。理智比量所證達的如幻的內涵包含兩個部分：一個就是顯現有法，第二個是破除諦實，這兩個部分合起來才會成為「如幻」。<span class=\"seek-to\" id=\"seek-to-07c57752-f358-4a4e-8419-ab27b808a0b4\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-3127231a-f967-41ee-b97c-ed533ab98b6b\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-79aaa8df-3cad-4ca4-ac46-fe591ffe0a2c\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"06:52\" data-time=\"412\"></span></p><p>但是宗大師認為：靜命論師與蓮花戒論師的著作並沒有說現空雙聚是勝義諦，只有說現空雙聚從破除諦實的角度來說是隨順勝義諦，所以假名安立為勝義，並不是真正的勝義諦。這點在靜命論師所寫的《中觀莊嚴論》，以及蓮花戒論師所寫的《中觀光明論》中都有說到，是因為這樣的緣故。就是看他們的論，其實並沒有出現前面的人承許的那種觀點。<span class=\"seek-to\" id=\"seek-to-74c90a23-783f-4123-aaf7-6fa165c41493\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"07:35\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-f80f79e5-8be7-4f73-aa32-b4284268e578\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"07:35\" data-time=\"455\"></span><span class=\"seek-to\" id=\"seek-to-9f8f183f-5c97-4bdc-bae4-502801ea31fc\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"07:35\" data-time=\"455\"></span></p><p>這是誰抉擇的？宗大師抉擇的，對不對？那其他諸位大中觀師也不承許只用正理斷除戲論的意涵就是勝義諦，所以先覺的說法並非善妙的說法。<span class=\"seek-to\" id=\"seek-to-cd0cae97-9200-433c-ac62-46e3e83d0bea\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"07:51\" data-time=\"471\"></span><span class=\"seek-to\" id=\"seek-to-f2c78e9a-da79-4214-911d-1a6b3b0a354a\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"07:51\" data-time=\"471\"></span><span class=\"seek-to\" id=\"seek-to-81f01d7d-fdea-42d4-9ae7-123ffca7413c\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"07:51\" data-time=\"471\"></span></p><p>對於解釋龍樹菩薩意趣出現次序，智軍論師曾經說：「龍樹菩薩與聖天菩薩父子所著的中觀論典當中，沒有明確提及外境存在與否的道理。在這之後，清辨論師破斥唯識宗而論述名言中有外境的宗派。接著靜命論師依著瑜伽行的教典，也就是什麼？唯識的教典，闡釋名言中無外境與勝義中心無自性，創立與清辨論師的想法不同的中觀學派。所以出現了兩種中觀師──前者，就是清辨論師及他的隨學者，這個被命名為『經部行中觀師』；後者，也就是靜命論師及他的隨學者，被命名為什麼？記得吧？『瑜伽行中觀師』。」<span class=\"seek-to\" id=\"seek-to-633e4fd2-0769-4584-9b87-8c46a836bf16\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"08:54\" data-time=\"534\"></span><span class=\"seek-to\" id=\"seek-to-a6d3b133-bf5d-43ec-88d1-4e13977e32dc\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"08:54\" data-time=\"534\"></span><span class=\"seek-to\" id=\"seek-to-07ba76be-f69f-4862-b56f-00f329ad8980\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"08:54\" data-time=\"534\"></span></p><p>月稱論師雖然承許在名言中有外境，但是與有部師、經部師，還有唯識師其他宗義的論師是不是都一樣呢？他們的途徑是不相契合的，所以不可以將月稱論師稱為「經部行師」。意思就是：中觀師不一定是經部行中觀師或瑜伽行中觀師其中的一種。例如月稱論師雖然是中觀師，但不是經部行中觀師，也不是瑜伽行中觀師任何一種中觀師。所以承許月稱論師與有部師相同，這合理否？這也是極其不合理的。因為月稱論師承許──注意喔──月稱論師承許外境，但是不承許實質成立，這一點與有部師相同嗎？這一點與有部師是完全不相同的！<span class=\"seek-to\" id=\"seek-to-ebf8e53d-06e9-4ce1-9e2c-a25649ca4165\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"10:01\" data-time=\"601\"></span><span class=\"seek-to\" id=\"seek-to-a0ade680-c55e-4d92-896c-33fbffff47c8\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"10:01\" data-time=\"601\"></span><span class=\"seek-to\" id=\"seek-to-690557c1-2db0-41f6-8fc9-8f3d21c8dd61\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"10:01\" data-time=\"601\"></span></p><p>藏地後弘期的智者們，對於中觀師安立應成師及自續師這兩種名稱。為什麼稱之為應成師呢？就是由於承許僅僅透過應成論式，就可以直接生起證達所立的比量，所以稱之為「應成師」。我再說一遍：承許僅僅透過應成論式，就可以直接生起證達所立的比量。這是什麼意思？透過應成論式推導出他直接生起證達所立的那個比量，所以他這是一個什麼？證達量的一個方式，所以稱之為「應成師」。那為什麼還有一個自續師呢？承許僅僅透過應成論式無法直接生起證達所立的比量，而是必須要什麼？必定需要依靠自續正因，注意！自續正因，所以稱之為「自續師」。<span class=\"seek-to\" id=\"seek-to-5fd6123e-c0d0-4d44-9b58-7b657c03c96e\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"11:14\" data-time=\"674\"></span><span class=\"seek-to\" id=\"seek-to-396bf98e-08b5-48f8-a504-95053ae81a30\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"11:14\" data-time=\"674\"></span><span class=\"seek-to\" id=\"seek-to-febd4795-7641-4e8b-ab7d-cc874ed57271\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"11:14\" data-time=\"674\"></span></p><p>宗大師說：藏地智者們的這種說法與月稱論師所著的《明顯句論》是一拍即合、相符順的，所以切莫認為是私自杜撰的。什麼意思啊？就是這些說法有清淨依據的。<span class=\"seek-to\" id=\"seek-to-ecde09cb-6670-49ea-b110-877021a6d6b0\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-e5fde12c-fc9b-4d57-85e9-03290f4720f1\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-c0621f5e-bee0-4b97-b09b-fb817eb1be10\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"11:32\" data-time=\"692\"></span></p><p>所以從承許名言方式的這個角度，中觀師確定為名言中承許外境的中觀師，以及不承許外境的中觀師這兩種。如果就相續中引發定解勝義空性的正見的方式而命名，也決定為應成師與自續師這兩種。<span class=\"seek-to\" id=\"seek-to-4d752a41-3f8a-48a7-ad2f-014037e43b91\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"11:59\" data-time=\"719\"></span><span class=\"seek-to\" id=\"seek-to-869cd833-2076-4983-bad1-171573e8ae49\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"11:59\" data-time=\"719\"></span><span class=\"seek-to\" id=\"seek-to-7f37d08e-21aa-4617-8f15-6aa07aad8a19\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"11:59\" data-time=\"719\"></span></p><p>如果心裡想：啊，過去出現了這麼多解釋龍樹菩薩父子意趣的論師，要隨學這些論師中的哪一位論師來尋求龍樹父子的意趣呢？現在就有問題來了！解釋《般若經》要依靠龍樹父子對不對？龍樹父子的論典可能也看得不清楚，那還要有論師來解釋龍樹父子的論典，那個論師又是哪一位論師呢？宗大師回答說：大依怙尊阿底峽尊者是宗於月稱論師派，隨學月稱論師奉為定量。於是此菩提道次第教授的諸位噶當派的先輩大上師，也是將月稱論師這一派奉為主要，宗月稱論師的什麼派？應成派。注意！月稱論師在《中論》的諸多解釋當中，見到佛護論師──注意喔──佛護論師圓滿地解釋了龍樹菩薩的意趣，於是以佛護論師的說法為基礎，也採用了清辨論師的眾多善妙說法，並對於所見到些許不合理的部分，運用正理破斥，闡釋誰的意趣啊？闡釋了聖者龍樹菩薩的意趣。有在聽嗎？不要睡著了喔，不要走神！<span class=\"seek-to\" id=\"seek-to-2c98c46f-cbe4-4cc4-915d-fafe2f0dc975\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"13:41\" data-time=\"821\"></span><span class=\"seek-to\" id=\"seek-to-2d468952-5852-4bac-8e10-131d23edaa05\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"13:41\" data-time=\"821\"></span><span class=\"seek-to\" id=\"seek-to-e800e1a1-6169-4045-88fc-169b699b0665\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"13:41\" data-time=\"821\"></span></p><p>所以最後大師說：見到佛護論師與月稱論師這兩位論師的眾多釋論，在解釋聖龍樹父子的論著方面是非常非常殊勝的，所以在抉擇正見的時候，就要隨學佛護論師與具德月稱論師，他們無顛倒地抉擇聖者龍樹的意趣。<span class=\"seek-to\" id=\"seek-to-512ee8c2-9b29-44b2-b482-243f8faea7d8\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"14:05\" data-time=\"845\"></span><span class=\"seek-to\" id=\"seek-to-80216bae-8694-426b-af10-e0fae45dbc86\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"14:05\" data-time=\"845\"></span><span class=\"seek-to\" id=\"seek-to-d86aac0f-eb91-4a4a-826d-6a080f27055f\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"14:05\" data-time=\"845\"></span></p><p>有沒有捋清楚？這樣一捋，然後大家可以反覆地──比如說這一講是攝要這樣串一遍，你看一看就會了解一個大概的脈絡。是不是在介紹傳承？對不對？這種說法是哪來的，誰依著誰、誰依著誰，怎麼解釋、哪位祖師、誰抉擇的、依哪部論，都非常清楚！這樣的話，你自己會清楚你是跟誰學的中觀正見，哪一派、源流是什麼、為什麼是這樣的，都有根有據。<span class=\"seek-to\" id=\"seek-to-3fbc6241-6435-411c-94a3-3cb5ebb5c26d\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"14:43\" data-time=\"883\"></span><span class=\"seek-to\" id=\"seek-to-87e75334-beae-42f2-a1b7-fb6cedf8c621\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"14:43\" data-time=\"883\"></span><span class=\"seek-to\" id=\"seek-to-8d49060f-095f-4193-81f7-ae680b074d71\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"14:43\" data-time=\"883\"></span></p><p>今天以上我們就複習完了「解釋龍猛意趣之理為何」，再說一遍，「解釋龍猛意趣為何」這個科判了。你們全程有注意聽嗎？希望大家能夠緊緊地跟隨著攝要複習這樣的一個講解，把過去學的再串一遍。你們要好好用功喔！能夠聽聞空性的機會是千載難逢的，我們一起好好地學習！今天就複習到這兒，下一講繼續複習。謝謝！<span class=\"seek-to\" id=\"seek-to-5cb87770-da62-482a-891b-9711637b1119\" data-media-id=\"volume-media-056fd99d-49c2-4da8-a5e4-6c53324a7e2f\" data-label=\"15:21\" data-time=\"921\"></span><span class=\"seek-to\" id=\"seek-to-f45aeb82-06b6-46b2-a9a5-9c57c9847a1b\" data-media-id=\"volume-media-67326233-2baa-4acd-be3e-6baa05a77ed6\" data-label=\"15:21\" data-time=\"921\"></span><span class=\"seek-to\" id=\"seek-to-591260e6-96d8-42a0-ad95-04bfaf7b26b9\" data-media-id=\"volume-media-0e5c2d6f-c2c7-4d4a-bf4f-4826c0b424dd\" data-label=\"15:21\" data-time=\"921\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/41/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/41/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/41/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/41/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/41/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-c2ea4e16-b329-42a4-ac0b-a8052294e72b",
+   "value": "2025-04-19",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-4858c905-7d87-4f5c-a9ed-896092950774",
+   "value": "2025-04-25",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/41",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "c9b574bf-c923-4626-9594-d3dd8a93f5e4",
+   "type": "revisionDesc",
+   "when": "2025-04-18T18:51:54Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "aefe388a-66c6-4f67-aa69-274d68959eba",
+   "type": "revisionDesc",
+   "when": "2025-04-19T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

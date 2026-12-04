@@ -1,0 +1,141 @@
+{
+ "id": "volume-0cfff6f5-2fd0-4cba-bce1-a2bfbb4ec885",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2024-10-26T00:35:00Z",
+ "volume": 25,
+ "work": "B000211",
+ "title": "0025　中觀師的分類方式",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-46e8349a-14da-452f-a843-4e31fac7370d",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P405-L3 ~ P405-LL5智軍論師……自續之二。"
+  },
+  {
+   "id": "volume-front-91a1c9fe-1817-41fd-9ea5-3ac67c4df65f",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0025影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/r_ddH_JMDoU",
+   "keywords": [],
+   "duration": 500,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-dacfac47-7a51-4a41-9964-3765f65df589",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0025音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/25/5acf1d8e-89a7-4fa3-b601-d9669dc9005d",
+   "keywords": [],
+   "duration": 499,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-b820514b-b497-440e-93f9-01be9dcdca37",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0025影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/25/c81e4436-d7a7-42cd-ac25-70e1b9223891",
+   "keywords": [],
+   "duration": 499,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-14cdddd9-9157-440f-845f-6d655f2dbe6b",
+  "duration_start": "2024-10-26",
+  "duration_end": "2024-11-01"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"25\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"25\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-9183329a-e238-4c72-957f-f6e8904afc4d\" data-toc-ids=\"[&quot;toc-d8ad1848-34b4-404b-9e71-4bc73542548e&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-7b0e0840-b8e8-4fd0-8ad1-5bdc569ab748\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-c2152236-b74f-435c-8f47-f4563840a119\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-c786b9f4-e117-4af3-8d80-9854f1031449\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！我們又要開始學習毗缽舍那了，請準備好你的大乘發心，還有專注。今天我們學習《廣論》第405頁第3行。準備好了？我們一起要看原文。<span class=\"seek-to\" id=\"seek-to-520f3035-76d7-4f0a-a434-c0e485e38b07\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-11683f36-f7c8-4f06-9b78-58da55fea46a\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-36edc05b-cf88-4dd0-8a61-d9d6daab59e2\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"00:33\" data-time=\"33\"></span></p><blockquote><p><span class=\"scripture-kai\">於此，智軍論師云：「聖父子所造中觀論中，未明外境有無之理。其後清辨論師破唯識宗，於名言中建立許有外境之宗。次靜命論師依瑜伽行教，於名言中說無外境，於勝義中說心無性，別立中觀之理。故出二種中觀論師，前者名為『經部行中觀師』，後者名為『瑜伽行中觀師』。」形成次第顯為如此。</span><span class=\"seek-to\" id=\"seek-to-35100724-14cd-4dfa-bd8e-5d945e0eb8c6\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"01:24\" data-time=\"84\"></span><span class=\"seek-to\" id=\"seek-to-516cbce9-25ba-47d8-a94e-f32fed03cd01\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"01:24\" data-time=\"84\"></span><span class=\"seek-to\" id=\"seek-to-9ab23880-f82e-4b26-b559-330f2cbb9e7d\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"01:24\" data-time=\"84\"></span></p></blockquote><p>這段話是在講什麼呢？「對此，智軍論師曾說」──這裡的「<span class=\"scripture-kai\">此</span>」是指什麼呀？就是指解釋龍樹菩薩意趣的這個出現的次序。智軍論師曾說：龍樹菩薩與聖天菩薩師徒被稱為「<span class=\"scripture-kai\">聖父子</span>」，「父」就是指龍樹菩薩，「子」是指聖天菩薩。在聖父子所著的中觀論典中，沒有明確地提及有無外境的道理。在這之後，清辨論師就破斥唯識宗，而論述名言中是有外境的這個宗派。在其後，靜命論師依著瑜伽行的教典，也就是唯識的教典，開示名言中無外境與勝義中心無自性，創立了與清辨論師的想法不同的中觀學派。所以就出現了兩種中觀論師，前者，也就是清辨論師還有他的追隨者、隨學的人，被命名為什麼？「<span class=\"scripture-kai\">經部行中觀師</span>」。後者，也就是靜命論師及他的隨學者，被命名為「<span class=\"scripture-kai\">瑜伽行中觀師</span>」。<span class=\"seek-to\" id=\"seek-to-27e43474-436f-49f6-aa5f-c0861f9322f2\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"02:49\" data-time=\"169\"></span><span class=\"seek-to\" id=\"seek-to-1a51bc9e-6a76-4ecb-898d-929e23f6e8da\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"02:49\" data-time=\"169\"></span><span class=\"seek-to\" id=\"seek-to-ac8eccbb-5632-443d-8361-f66411ff03e6\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"02:49\" data-time=\"169\"></span></p><p>宗大師引完智軍論師的這段話之後，大師就自己總結說：形成的順序確實是如此的。<span class=\"seek-to\" id=\"seek-to-810571a8-3860-4c80-a9ab-eccdad488a72\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"02:59\" data-time=\"179\"></span><span class=\"seek-to\" id=\"seek-to-0a0928a9-e2d5-48b2-91da-022472b6f09f\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"02:59\" data-time=\"179\"></span><span class=\"seek-to\" id=\"seek-to-0a454343-19cc-424a-86e6-26f0fb7060e5\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"02:59\" data-time=\"179\"></span></p><p>好！接著我們再往下看。<span class=\"seek-to\" id=\"seek-to-877557cd-d8a0-46a2-8a36-e54d3e6c99cf\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"03:04\" data-time=\"184\"></span><span class=\"seek-to\" id=\"seek-to-2a34bdc0-e8bc-4bf3-ab91-a47546b71491\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"03:04\" data-time=\"184\"></span><span class=\"seek-to\" id=\"seek-to-a220d59d-e8a1-4e87-8357-264d1757bb70\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"03:04\" data-time=\"184\"></span></p><blockquote><p><span class=\"scripture-kai\">然月稱論師，雖於名言許外境有，然不隨順餘宗義師門徑，故不可名「經部行者」。如是有說同婆沙師，亦極非理。</span><span class=\"seek-to\" id=\"seek-to-9921fc7c-93e9-4c14-a162-f1955a708763\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"03:23\" data-time=\"203\"></span><span class=\"seek-to\" id=\"seek-to-243a4e4c-5c0b-40e7-8488-fa5250784d1c\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"03:23\" data-time=\"203\"></span><span class=\"seek-to\" id=\"seek-to-2a84c9b0-4d17-43d0-99b5-64222d05c1db\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"03:23\" data-time=\"203\"></span></p></blockquote><p>說月稱論師雖然承許在名言中有外境，但是與有部師和經部師、唯識師還有其他宗義論師的門徑是不相契合的，就是不一樣，所以不可以將月稱論師稱為「經部行師」。意思就是，中觀師不一定是經部行中觀師或瑜伽行中觀師其中的一種。例如月稱論師雖然承許在名言中有外境，但會不會因為承許有外境，就說是經部行中觀師呢？是不會的。因為月稱論師雖然承許有外境，但他所承許的外境存在的方式，與其他宗義師是完全不一樣的。同樣地，有一些藏地的智者由於月稱論師在名言中承許外境，又不承許自證分，所以承許月稱論師與有部師是相同的，這也是極不合理的！因為月稱論師承許外境，但不承許實質成立，這一點與有部師是完全不同的。而且月稱論師之所以不承許自證分，根本原因是因為不承許諸法有自性，而有部師承許一切法皆有自性，這一點也是完全地不一樣，完全不同！<span class=\"seek-to\" id=\"seek-to-e152a339-40e7-41cf-9239-afedc12035b7\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"04:41\" data-time=\"281\"></span><span class=\"seek-to\" id=\"seek-to-355f8a8b-b0b5-4a3a-83bb-1a7da2e98ebc\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"04:41\" data-time=\"281\"></span><span class=\"seek-to\" id=\"seek-to-61eb103b-03bf-4a80-a981-ec9c1bdb654a\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"04:41\" data-time=\"281\"></span></p><p>好！我們接著再往下看。看原文：<span class=\"seek-to\" id=\"seek-to-98519e0d-f975-42f8-b89b-a5e296727d70\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"04:48\" data-time=\"288\"></span><span class=\"seek-to\" id=\"seek-to-d007a7b4-7ce5-499b-b785-c5a14b2a7f7b\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"04:48\" data-time=\"288\"></span><span class=\"seek-to\" id=\"seek-to-b5dae8b4-1315-4534-b2e3-dc71b3d8799a\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"04:48\" data-time=\"288\"></span></p><blockquote><p><span class=\"scripture-kai\">雪山聚中後弘智者，於中觀師安立二名，曰應成師及自續師。此順《明顯句論》故，莫謂杜撰。</span><span class=\"seek-to\" id=\"seek-to-e347a6ab-a4f5-420f-97c8-c1bc92219b2f\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"05:03\" data-time=\"303\"></span><span class=\"seek-to\" id=\"seek-to-4c87d0e3-8294-46da-9f5f-cac9b021ece0\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"05:03\" data-time=\"303\"></span><span class=\"seek-to\" id=\"seek-to-21c238ac-4492-4a1f-8d15-e0f10768924b\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"05:03\" data-time=\"303\"></span></p></blockquote><p>這裡的「<span class=\"scripture-kai\">雪山聚</span>」是指雪域，就是藏地。因為藏地被雪山環抱，所以稱為「雪山聚」或「雪域」。藏地後弘期的智者們，對於中觀師安立「應成師」及「自續師」這兩種名稱。那為什麼稱之為「<span class=\"scripture-kai\">應成師</span>」呢？由於承許僅僅透過應成論式，就可以直接生起證達所立的比量，所以稱之為「應成師」。那為什麼又稱之為「<span class=\"scripture-kai\">自續師</span>」呢？承許僅僅透過應成論式無法直接生起證達所立的比量，而是必須要依靠自續正因，所以稱之為「自續師」。<span class=\"seek-to\" id=\"seek-to-537b2ab1-519e-43d1-95f0-3daeab69ad9b\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"05:55\" data-time=\"355\"></span><span class=\"seek-to\" id=\"seek-to-e0ed9435-87d8-42b0-adf2-e67c271eb167\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"05:55\" data-time=\"355\"></span><span class=\"seek-to\" id=\"seek-to-7337f693-33d4-4992-b755-a99a8b84d490\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"05:55\" data-time=\"355\"></span></p><p>中觀師分為應成師及自續師這兩種，這是後弘期的智者們對於中觀師的分類。宗大師說：藏地智者們的這種說法，與月稱論師所著的《明顯句論》相符順，所以切莫認為這是私自杜撰的。意思就是這是有清淨依據的。有聽清嗎？<span class=\"seek-to\" id=\"seek-to-e724105f-2f32-4347-875d-1d40be3c7983\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"06:19\" data-time=\"379\"></span><span class=\"seek-to\" id=\"seek-to-cf53e27b-5952-40b8-bed1-1bccac3b86c1\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"06:19\" data-time=\"379\"></span><span class=\"seek-to\" id=\"seek-to-d04d85e9-aaf8-42ba-b1a3-687031a71b3c\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"06:19\" data-time=\"379\"></span></p><p>好！我們再往下看。<span class=\"seek-to\" id=\"seek-to-8b532c0d-2d6d-4f3e-8c99-595342277f71\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"06:22\" data-time=\"382\"></span><span class=\"seek-to\" id=\"seek-to-59c8675d-6224-4f31-bb5a-4f2aae42b494\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"06:22\" data-time=\"382\"></span><span class=\"seek-to\" id=\"seek-to-b7a1e1e0-eaf0-4da2-a511-919a35b9614b\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"06:22\" data-time=\"382\"></span></p><blockquote><p><span class=\"scripture-kai\">故就名言許不許外境定為二類。若就相續引發定解勝義空性之正見道理而立名，亦定為應成自續之二。</span><span class=\"seek-to\" id=\"seek-to-8ef5c605-7bdf-496a-ab3c-5ecd3a81d155\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-e0900296-7ca2-4c7e-88a7-cd93741969ee\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-3806aabc-6961-4c1c-9985-a20f3b6c9487\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"06:39\" data-time=\"399\"></span></p></blockquote><p>說中觀師的命名方式，雖然不是只有前面講到的隨順經部的經部行中觀師，以及隨順唯識的瑜伽行中觀師這兩種。但是總體而言，確定只有承許外境與不承許外境這兩種，所以從承許名言方式的角度，決定為名言中承許外境的中觀師，以及不承許外境的中觀師這兩種。<span class=\"seek-to\" id=\"seek-to-5a725c98-1436-48dc-ac09-5d7a85519a15\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"07:09\" data-time=\"429\"></span><span class=\"seek-to\" id=\"seek-to-1d415673-4f0e-4909-a47d-08bf05c539f0\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"07:09\" data-time=\"429\"></span><span class=\"seek-to\" id=\"seek-to-53c2d0d0-04a0-4399-b932-438a03a8c30c\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"07:09\" data-time=\"429\"></span></p><p>如果就相續中引發定解勝義空性的這個正見的方式而命名的話，也決定為應成與自續兩種。應成師就是承許：僅僅透過應成論式，就能夠直接在心中生起空正見。那麼自續師承許什麼呢？他們承許說：只有用應成論式是無法直接在心中生起空正見的，必須要依靠自續正因才能在心中生起空正見。<span class=\"seek-to\" id=\"seek-to-29449a80-5e20-49c1-ade6-ab6f73d9cdd2\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-1f72d022-48e3-46ac-b64b-a0e8c6389a69\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-9f25af28-9298-40b1-8161-fe4ca29a4e67\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"07:43\" data-time=\"463\"></span></p><p>很顯然這兩派都是要生起空正見，對不對？中觀宗分為什麼？應成派與自續派，是從心中生起空正見的方式來命名的，對不對？這種分類方式，也是流傳至今最為普遍的分類方式了。<span class=\"seek-to\" id=\"seek-to-97b17901-3a09-4daa-8767-ad483957949b\" data-media-id=\"volume-media-385d2bc5-7312-4eb9-8a0c-a55e5a385297\" data-label=\"08:11\" data-time=\"491\"></span><span class=\"seek-to\" id=\"seek-to-b1e153c8-f5f1-4d8f-81ba-131f0cef1814\" data-media-id=\"volume-media-dacfac47-7a51-4a41-9964-3765f65df589\" data-label=\"08:11\" data-time=\"491\"></span><span class=\"seek-to\" id=\"seek-to-c5393c05-dd83-4a18-822a-767f4f2c02ee\" data-media-id=\"volume-media-b820514b-b497-440e-93f9-01be9dcdca37\" data-label=\"08:11\" data-time=\"491\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">3</td><td>智軍論師云</td><td>於此，智軍論師云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">6</td><td>次第實爾</td><td>形成次第顯為如此</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">6</td><td>宗</td><td>宗義師</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">7</td><td>後宏教時，有諸智者</td><td>後弘智者</td><td>配合箋註改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">8</td><td>此順《明顯句論》</td><td>此順《明顯句論》故</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">8</td><td>非出杜撰</td><td>莫謂杜撰</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">8</td><td>自心</td><td>相續</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">405</td><td style=\"text-align:center;\">9</td><td>正見</td><td>正見道理</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/25/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/25/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/25/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/25/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/25/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3286ce6d-d21e-4d3c-b9ce-8618436e250e",
+   "value": "2024-10-26",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-98696a0c-0ee5-4391-80dc-e42e722e04dd",
+   "value": "2024-11-01",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/25",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "7fd9b94f-3a3c-4efd-bef5-52155fb598d7",
+   "type": "revisionDesc",
+   "when": "2024-10-26T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

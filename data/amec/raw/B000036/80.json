@@ -1,0 +1,126 @@
+{
+ "id": "volume-c3fbd680-b92b-47ee-a3c8-47332d0e964a",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T17:19:26Z",
+ "volume": 80,
+ "work": "B000036",
+ "title": "0080　滅除沉沒的方法（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-74a1660c-5880-4dd2-955a-08aabafd3063",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P77-L10 ~ P78-L4若爾，如是……取相而修。"
+  },
+  {
+   "id": "volume-front-36b4f69b-b16c-44c6-9f2d-58075d42119c",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P369-L4 ~ P369-L6為斷沈掉……所緣而修。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0080影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/4ukQrf0KoA8",
+   "keywords": [],
+   "duration": 807,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0080音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/80/1234f392-3d1b-4058-adfb-529ad9e915d9",
+   "keywords": [],
+   "duration": 807,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0080影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/80/6ed0370d-b821-46d8-ad24-d418ecade6ec",
+   "keywords": [],
+   "duration": 806,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-34d11159-0cc0-49a4-8670-9c6efd58d492",
+  "duration_start": "2022-04-23",
+  "duration_end": "2022-04-29"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"80\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"80\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-cc9f03d4-5769-43af-9f65-22a56c9e4f91\" data-toc-ids=\"[&quot;toc-cdda159f-92c7-4584-b4b2-fca03455cc86&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-c9ea8e11-88dd-41dd-b4fd-91c34313b097\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-8667a638-202d-4de0-91c0-6623fe75dd10\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-60187b1c-f570-4970-9805-9e8785581e4d\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了，你們準備好了嗎？要記得殊勝的發心。請大家把書翻到《廣論》第369頁第4行，在《廣論》的校訂版裡邊是77頁最後一行。<span class=\"seek-to\" id=\"seek-to-39d4a66a-6492-470b-bfcd-58457d64c33d\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"00:36\" data-time=\"36\"></span><span class=\"seek-to\" id=\"seek-to-b294d942-7a5c-43cf-af8b-aab707b689d5\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"00:36\" data-time=\"36\"></span><span class=\"seek-to\" id=\"seek-to-ebb0deca-ca24-4ab6-bedb-bb7322b66e0c\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"00:36\" data-time=\"36\"></span></p><p>在《廣論》中提了一個問題，那我們看：<span class=\"seek-to\" id=\"seek-to-6b3cf904-0c49-4879-b105-68f71d3b9597\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"00:41\" data-time=\"41\"></span><span class=\"seek-to\" id=\"seek-to-44cd582a-921d-41a0-bc56-ce454ac3523b\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"00:41\" data-time=\"41\"></span><span class=\"seek-to\" id=\"seek-to-df5eef4f-dfc5-47df-9594-06007c94dc60\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"00:41\" data-time=\"41\"></span></p><blockquote><p><span class=\"scripture-kai\">若爾，如是為斷沈掉，發動心已，當如何修滅沈掉理？</span><span class=\"seek-to\" id=\"seek-to-9315848d-9b0e-4ba5-9f20-301c028d4e82\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"00:53\" data-time=\"53\"></span><span class=\"seek-to\" id=\"seek-to-35c02a2c-1da4-425c-bfcd-3e30f436d074\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"00:53\" data-time=\"53\"></span><span class=\"seek-to\" id=\"seek-to-46e617a1-4288-4d2a-ab09-deb828280e9a\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"00:53\" data-time=\"53\"></span></p></blockquote><p>這個問題是什麼呢？為了斷除沉掉而如此策動內心之後，要以哪一種方式來遮除沉掉呢？注意！這裡邊有「<span class=\"scripture-kai\">發動</span>」兩個字，提到發動，可以認為原來是沒有發動的嗎？對吧！至少沒有朝著我們想要的方向去發動。所以這個「發動」二字是挺耐人尋味的，大家可以琢磨琢磨。而且發動後面有一個「<span class=\"scripture-kai\">心</span>」字──發動心，比如說當我們想發動一輛車子的時候，一定有某種目的然後你才去發動，那個能發動的力量對於這一輛車子來說，可能是要發動它的引擎對吧？那麼對於轉動心的、發動心的那個力量是什麼？那是思！思負責推動心，就是心力。<span class=\"seek-to\" id=\"seek-to-e72eaba3-5c45-4087-9765-8e89ebe1aab7\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"02:12\" data-time=\"132\"></span><span class=\"seek-to\" id=\"seek-to-c41e68e1-dc4c-4714-989a-f02328074fed\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"02:12\" data-time=\"132\"></span><span class=\"seek-to\" id=\"seek-to-b0842036-f77c-4cdf-93b0-e1c7766f7377\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"02:12\" data-time=\"132\"></span></p><p>那麼請問這顆心為什麼而策動呢？在這一講裡是為什麼？是目的，就是為了斷除沉掉，對吧？要斷除沉掉的時候它要有一個發動，就是已經準備向前衝了，準備向前衝，所以這是一個整裝待發的狀態，是很振作的一個狀態。它的目的要去哪裡呢？做什麼？當下去斷除沉掉！<span class=\"seek-to\" id=\"seek-to-d10a92ff-be13-4e1a-962a-ecd294f311e0\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"02:48\" data-time=\"168\"></span><span class=\"seek-to\" id=\"seek-to-801ea5e2-f093-4db4-a884-df871f4726ad\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"02:48\" data-time=\"168\"></span><span class=\"seek-to\" id=\"seek-to-7540ead1-13d2-4780-bf57-d8bedfcb0d89\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"02:48\" data-time=\"168\"></span></p><p>接下來要怎麼去消滅沉掉呢？就再往下看：<span class=\"seek-to\" id=\"seek-to-f9ea2d33-59a6-4689-99c8-90a7eab8ea0e\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"02:55\" data-time=\"175\"></span><span class=\"seek-to\" id=\"seek-to-9ca95e08-ec44-4d6a-8cba-76b2033d0792\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"02:55\" data-time=\"175\"></span><span class=\"seek-to\" id=\"seek-to-4dd52b7a-742c-43f6-8a00-ee0e431beb44\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"02:55\" data-time=\"175\"></span></p><blockquote><p><span class=\"scripture-kai\">心沈沒者，由太向內攝，失所緣之執取相，故應於彼作意諸可欣事，能令心意向外之因。此復如極端嚴佛像，非生煩惱可欣樂法。又可作意日光等諸光明相狀。沈沒除已，即應無間堅持所緣執取相而修。</span><span class=\"seek-to\" id=\"seek-to-e820fd64-58b6-477b-9beb-e8be569584cb\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-a48343c4-0af1-4adf-89ed-362d638afaaa\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-4262dfd1-2add-44c2-ba1e-719c854e1769\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"03:32\" data-time=\"212\"></span></p></blockquote><p>如何滅除沉掉呢？宗大師就回答說：此處所指的──先分析了──此處所指的內心沉沒，是由於過度向內收攝，而喪失了所緣的這個執取相。看到這兒的時候，大家會不會有一個問題，說：如果發現內心散亂，向內收攝，讓我們的心收回到原本的善所緣上，這為什麼過度向內收攝，還反而喪失了所緣的執取相呢？<span class=\"seek-to\" id=\"seek-to-611f6035-7c7b-4283-b0fe-8e383537fac8\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"04:01\" data-time=\"241\"></span><span class=\"seek-to\" id=\"seek-to-f17669dc-6638-426b-bd63-4f1c7eaf5161\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"04:01\" data-time=\"241\"></span><span class=\"seek-to\" id=\"seek-to-3c94ce29-7aff-4f84-ad97-9b19fc1dea33\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"04:01\" data-time=\"241\"></span></p><p>格西拉解釋說：修定的時候有一個度是修行者要特別注意的，就是這個心不能太緊，也不能太鬆，如果用力過猛，比如說太向內攝的話，就有可能會失去執取所緣的力量。這裡邊的「<span class=\"scripture-kai\">執取相</span>」，這個「相」，藏文直譯過來就是執取的方式，它不是指我們那個所緣行相的意思。那麼失去所緣的執取方式了，可以理解為失去執取所緣的這個力量或者力道，無法非常有力地執取所緣。所以當我們無法非常恰到好處地、有力地執取所緣的時候，會發生什麼事？對！出現了沉沒。<span class=\"seek-to\" id=\"seek-to-1b1db868-6d4c-4845-97ed-34c9d6ca392a\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"05:04\" data-time=\"304\"></span><span class=\"seek-to\" id=\"seek-to-cadac049-295f-40c0-a3c7-c5851707d8d0\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"05:04\" data-time=\"304\"></span><span class=\"seek-to\" id=\"seek-to-dc19253e-ceaa-4f0e-9cb4-344a960e4d0b\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"05:04\" data-time=\"304\"></span></p><p>所以這就可以解釋為什麼說沉沒是由於過度向內收攝，而喪失了所緣的執取相。這時候應該怎麼辦呢？這個修行者他必須已經覺察到這種狀況，怎麼辦呢？太向內攝的話，就要作意「使心向外流散的因所屬的這個歡喜的事情」。換句話說，這個時候應當作意可欣事，也就是值得內心非常高興、非常歡喜的事情。<span class=\"seek-to\" id=\"seek-to-118bb305-0e44-4c24-a0ca-50c0061a7d94\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"05:40\" data-time=\"340\"></span><span class=\"seek-to\" id=\"seek-to-b0c62aea-7393-410f-9e57-f0a6028e38aa\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"05:40\" data-time=\"340\"></span><span class=\"seek-to\" id=\"seek-to-058df44e-ca5f-4a1f-af51-0d6335c3e563\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"05:40\" data-time=\"340\"></span></p><p>那麼這裡邊歡喜的事情是什麼因？是令心向外流散的因。因為原來不是太向內攝了嗎？所以要向外流散。那這樣的歡喜的所緣，是不是想什麼都行？說：「啊，這個真不錯啊！可以想一個歡喜的事情，還可以對治這種問題。」是不是什麼歡喜的都行呢？並不是！此處大師說：是指極其端嚴的佛像，並不是指能產生煩惱的這種歡喜，所以不是所有令內心歡喜的所緣都可以拿來在這個時候用的。有聽清吧？<span class=\"seek-to\" id=\"seek-to-fd22de94-8815-41c7-b38b-1f6c1490d86a\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"06:32\" data-time=\"392\"></span><span class=\"seek-to\" id=\"seek-to-d6256d32-215b-4907-814c-0193117fba0e\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"06:32\" data-time=\"392\"></span><span class=\"seek-to\" id=\"seek-to-1471f0a9-79bc-4962-a8a0-6125f37fbe17\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"06:32\" data-time=\"392\"></span></p><p>有沒有注意到這裡的界定？不是所有令內心歡喜的所緣都是能緣，在這個時候都可以成為對治品的，這裡邊的限制就是要善法，比如說極其端嚴的佛像。<span class=\"seek-to\" id=\"seek-to-fced4b97-dac0-4739-9a4e-c3725afd0130\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"06:50\" data-time=\"410\"></span><span class=\"seek-to\" id=\"seek-to-e6916e89-35d3-4af4-9b6d-478be857f8c6\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"06:50\" data-time=\"410\"></span><span class=\"seek-to\" id=\"seek-to-105f77ca-11e0-46fc-905f-66ffed045e3b\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"06:50\" data-time=\"410\"></span></p><p>那麼這裡邊就有個問題：平常我們很歡喜的事情，會不會有生煩惱的？是有的。因為這個時候自己的持戒呀，各方面的力量還不足的時候，比如說有的時候像見作隨喜這個事情，別人做了一個錯事你卻隨喜了；還有比如說有的人用一個非常奇怪的方式跌倒了之後，有的人就會笑，但是實際上他是非常痛的，有可能膝蓋都流血了，但是有人因為那個非常奇怪的方式就會笑出來，沒有考慮到跌倒的那個人的痛苦。所以很多時候能夠引生內心歡喜的所緣，有可能是煩惱。但此處在座上修的時候，你要能令心意向外流散的這個歡喜的因，絕對不是生起煩惱的那種歡喜，這個界定還是非常清晰有力的，大家要記得！<span class=\"seek-to\" id=\"seek-to-799fd0ba-7167-4259-8f61-becee574b8f2\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-461bf6e4-c6e5-4b65-8f36-ab419c3353e8\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-f792becb-6ad1-4346-87e6-69f5c58e7eb0\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"07:50\" data-time=\"470\"></span></p><p>所以我們上座的時候就不能隨便，一舉一動、內心怎麼朝什麼地方去操作，都要看著經典怎麼說。不能說：我的心太向內了、好沉重。那好！我就想一個什麼打球啊、什麼遊山玩水呀，自己直接就散亂掉。你的沉沒還沒對治，然後就開始放逸了，這個也是出現了由一個違品引起了另一個違品，這樣就災難級的障礙又出現了。所以在用心的時候，嚴格地按著經典所許的這樣一個方式不容易出錯，而且這樣才能成功啊！<span class=\"seek-to\" id=\"seek-to-f28b7fc6-22cd-49fd-8f44-67341d107471\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-389309d3-66ae-4156-b0be-ba2d2b729d77\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-479b70a5-1f4b-4888-8fc9-d73d93fc4099\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"08:30\" data-time=\"510\"></span></p><p>下面問題出現了，說：那除了緣著極其端嚴的佛像之外，有沒有其他的方法？問這個問題，是想要多了解一些其他的方法呢？還是覺得他不願意緣極其端嚴的佛像呢？為什麼會有這個問題呢？方法是有的！比如說也可以作意日光等光明的相狀。注意喔！原來是可以緣極其端嚴的佛像，那個相好莊嚴的佛像，接著還可以作意日光的光明。<span class=\"seek-to\" id=\"seek-to-1463b6f5-6ab7-4089-a5fd-93d31d101dd0\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"09:11\" data-time=\"551\"></span><span class=\"seek-to\" id=\"seek-to-aaa2547b-82ff-4289-a9eb-8ed7b728d892\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"09:11\" data-time=\"551\"></span><span class=\"seek-to\" id=\"seek-to-31282fbb-d685-4d92-b63e-fb5762a215d6\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"09:11\" data-time=\"551\"></span></p><p>比如說緣著極其端嚴的佛像的時候，我們都是應該有這樣的一個體會，比如說有一尊度母或者有一尊文殊，哇！太莊嚴了！大家看到的時候就目不暫捨，一直看下去，然後生大歡喜心。我們生命中都會遇到這樣的佛像。甚至我們去朝聖的時候，在那尊佛像面前久久地看著，都不能離開的樣子。像那樣的所緣，它是強有力地，一下子把我們內心的專注力和歡喜力全部調動起來，而且它會在我們的記憶裡，只要一想到我們就會很開心！所以那種極其莊嚴的佛像緣到了之後，在這個時候你就可以請佛菩薩加持，我們就可以度過這個沉沒的問題。<span class=\"seek-to\" id=\"seek-to-89aa6272-5562-432e-93a4-a6fa9b272d74\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"10:07\" data-time=\"607\"></span><span class=\"seek-to\" id=\"seek-to-cf74cf35-e237-4859-a6ea-8e97708c192b\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"10:07\" data-time=\"607\"></span><span class=\"seek-to\" id=\"seek-to-866924df-d884-4265-9a9d-825d011440e8\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"10:07\" data-time=\"607\"></span></p><p>作意日光的光明，可能就要認真觀察一下，比如說日出。日出的光，很有力地照射大地，把沉悶的黑夜都驅走了，光明萬丈！晨曦的光明，希望、振奮、很聖潔。比如說那種光灑在那個小草上，草上有露珠的時候，每一顆露珠都很晶瑩、很璀璨，好像鑽石一樣，每棵草都頂了一個鑽石。那是日光照在露珠上，產生了那種璀璨，很聖潔！很多時候我是用來觀想的。所以這個光明能不能在我們的心中，引起歡喜的覺受、引起振奮的覺受，這也是觀待於比如說你用這個光明，那個光明在你心中引起什麼樣的樣子，這也要勝解作意的。<span class=\"seek-to\" id=\"seek-to-0d7faa8b-70f8-40ee-b0f2-f5b22310f4ac\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"11:20\" data-time=\"680\"></span><span class=\"seek-to\" id=\"seek-to-f906110f-e60a-4b3e-bf54-4b5f0e1b8be8\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"11:20\" data-time=\"680\"></span><span class=\"seek-to\" id=\"seek-to-8945077c-2bef-40fe-8f12-31652dfb3778\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"11:20\" data-time=\"680\"></span></p><p>有沒有發現日光可以拿來修行的？而且它是光明的相狀。這個日光是每天、每天──如果不是陰天──我們都可以看到，我們從小看到大，一直一直地會看到日出日落，所以這個世界是有這樣的光明。這樣的光明，居然在我們修定的時候還可以拿來對治沉沒，是不是很美的一件事情？你看！不用花一分錢，也不用特別費力氣，你只要去觀察，把它那個光明的相狀記在心裡邊，你座上修的時候就可以用了，是不是很簡單呢？<span class=\"seek-to\" id=\"seek-to-50481447-cf65-434d-891f-a90cb72403a6\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"12:08\" data-time=\"728\"></span><span class=\"seek-to\" id=\"seek-to-f44e644d-c14a-4372-a2da-35f9595b2f03\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"12:08\" data-time=\"728\"></span><span class=\"seek-to\" id=\"seek-to-ee7b417e-4168-42d6-a0d2-44ab42989d30\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"12:08\" data-time=\"728\"></span></p><p>接下來，緣著極其端嚴的佛像，還有作意日光等光明的相狀，之後──我們不是對治沉沒嗎？如果沉沒去除了之後已經不沉沒了，怎麼辦呢？那你還是要馬上再穩固地維繫所緣的執取相，你要再回到你的所緣執取相，穩固地維繫，再回來！<span class=\"seek-to\" id=\"seek-to-c38b3a9d-2e08-4039-afd9-d403b53b54b5\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"12:40\" data-time=\"760\"></span><span class=\"seek-to\" id=\"seek-to-8077ac6a-50cd-4fe7-8d12-fdd0c0a75bcb\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"12:40\" data-time=\"760\"></span><span class=\"seek-to\" id=\"seek-to-adecbc4b-f5d7-4e2e-8328-3fcbccf1860c\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"12:40\" data-time=\"760\"></span></p><p>有沒有聽清楚？有沒有很歡喜啊？請大家留意生命中那種善的、很美的光明、很端嚴的佛像，留意自己當下的覺受，這個是可以在座上修的時候成為我們手中的武器──對治沉沒的武器，也可以說成為我們心中的一道光。謝謝！<span class=\"seek-to\" id=\"seek-to-4cda02ae-e86b-411b-94e4-93cfeaaccb82\" data-media-id=\"volume-media-4706b762-87e5-4407-a564-3d3f0e3685b8\" data-label=\"13:20\" data-time=\"800\"></span><span class=\"seek-to\" id=\"seek-to-7de2fb5b-1ae4-4233-b339-69312d48c272\" data-media-id=\"volume-media-477d8fdc-f127-43fa-8be1-d3b334fce107\" data-label=\"13:20\" data-time=\"800\"></span><span class=\"seek-to\" id=\"seek-to-f929db16-1376-449d-a2ae-5523883a4e12\" data-media-id=\"volume-media-c3c1132d-c26b-48ec-ab0e-f55359aec5e8\" data-label=\"13:20\" data-time=\"800\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">4</td><td>為斷</td><td>若爾，如是為斷</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">4</td><td>復應如何除沈掉耶</td><td>當如何修滅沈掉理</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">4</td><td>失攀緣力</td><td>失所緣之執取相</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">4</td><td>故應</td><td>故應於彼</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">5</td><td>能令心意向外流散，謂佛像等極殊妙事</td><td>能令心意向外之因。此復如極端嚴佛像</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">5</td><td>日月光等諸光明相</td><td>日光等諸光明相狀</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">369</td><td style=\"text-align:center;\">6</td><td>所緣</td><td>所緣執取相</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-587ffb8b-9439-4ff1-91f0-bdbce3928a3f",
+   "value": "2022-04-23",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f0453b79-7934-450e-9c57-e33274776534",
+   "value": "2022-04-29",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/80",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "0a3f808d-8ce5-4368-b265-665cb16aa5b1",
+   "type": "revisionDesc",
+   "when": "2022-04-23T03:50:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "12ee7388-d7d0-45a8-bf6a-b4d744bbf710",
+   "type": "revisionDesc",
+   "when": "2022-04-23T05:00:06Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正影片檔：影片版本更新。"
+  },
+  {
+   "id": "e1edd636-78b7-419d-8267-2ae10ff32f59",
+   "type": "revisionDesc",
+   "when": "2023-10-06T17:19:26Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "刪除段落標題。\n修正本文：【就是當下去】改【當下去】、【就是這個修行者】改【這個修行者】、【就是你的沉沒】改【你的沉沒】、【比如說日出的光，日出的光它是很有力地照射這個大地，有一種好像把沉悶的黑夜都驅走了、光明萬丈的感覺，所以晨曦的那種光明，給人一種希望、振奮，還有一種很聖潔的光芒。】改【比如說日出。日出的光，很有力地照射大地，把沉悶的黑夜都驅走了，光明萬丈！晨曦的光明，希望、振奮、很聖潔。】、【然後產生了那種璀璨的感覺】改【產生了那種璀璨】、【在那個時候其實很多時候】改【很多時候】、【就是再回來】改【再回來】。\n修正時間碼：00:35 改 00:36、05:39 改 05:40、07:49 改 07:50、09:10 改 09:11、10:06 改 10:07。\n修正影片：影片版本更新。"
+  }
+ ]
+}

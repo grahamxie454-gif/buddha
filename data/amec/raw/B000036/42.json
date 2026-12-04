@@ -1,0 +1,134 @@
+{
+ "id": "volume-82362c4a-982f-4337-b2b5-9349c5811fde",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T02:37:01Z",
+ "volume": 42,
+ "work": "B000036",
+ "title": "0042　周遍所緣",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-f542ed39-8f1e-4651-9f06-0feb28599bd6",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P41-L1 ~ P42-L8第二、注所緣時……而得轉依。"
+  },
+  {
+   "id": "volume-front-27108976-ba46-4961-9186-5bf1ec5b06b3",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P350-L7 ~ P351-L6第二住所緣時……而得轉依。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0042影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/oaqnbM2cz3Q",
+   "keywords": [],
+   "duration": 658,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0042音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/42/e49f11fe-db69-4d17-b466-9b06b8a74645",
+   "keywords": [],
+   "duration": 656,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0042影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/42/750b2c38-12d9-4afd-a6db-adf593ec9c01",
+   "keywords": [],
+   "duration": 657,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-6cef6c32-15c2-4621-acd0-b33847c5f52a",
+  "duration_end": "2021-08-06",
+  "duration_start": "2021-07-31"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"42\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"42\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-9f578a25-4021-420e-ae91-0a1c649286d9\" data-toc-ids=\"[&quot;toc-bd13a7db-21cf-4414-a53d-36fe01e949a7&quot;,&quot;toc-bb043d9a-7c72-425a-bbbe-2549cee9733d&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-5646f83e-464a-4327-be13-3fc5cdf18448\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-dde2affc-b2e1-4d52-839b-0bff01a8641a\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-38623a9d-48bf-4e72-995c-f2b6195a102a\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了。之前我們學完了「<span class=\"scripture-outline\">心注所緣先如何修</span>」這個科判，也就是內心投注於所緣之前應當如何做，那麼今天我們要學習「<span class=\"scripture-outline\">注所緣時應如何修</span>」。請大家翻開《廣論》350頁第7行，先看科判：<span class=\"seek-to\" id=\"seek-to-dca23045-f9aa-4a96-b3f2-48a8aa9171c3\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-f0d77992-a496-4dda-8679-86846816d994\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-8946bb04-0969-47aa-b02f-9923efa6420a\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"00:50\" data-time=\"50\"></span></p><blockquote><p><span class=\"scripture-outline\">第二、注所緣時應如何修，分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">明心住之事──所緣；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">如何心注所緣之理。初又分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">總建立所緣；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">明此處之所緣。初又分三：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">明正所緣；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">顯示何等補特伽羅應緣何境；</span><span class=\"scripture-outline super_\">三、</span><span class=\"scripture-outline\">顯示所緣異門。今初：</span><span class=\"seek-to\" id=\"seek-to-18a39c09-8070-4099-8a87-b417747314d5\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"01:23\" data-time=\"83\"></span><span class=\"seek-to\" id=\"seek-to-ec263312-9142-4d3a-a9af-3ccd07a644ba\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"01:23\" data-time=\"83\"></span><span class=\"seek-to\" id=\"seek-to-54f01fbd-31ee-4600-ac7b-75f1121192f9\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"01:23\" data-time=\"83\"></span></p></blockquote><p>第二科注所緣時應如何修，它分為兩科：第一就是辨識內心安住之事，安住之事就是所緣；第二個是內心如何投注於所緣的方法。然後第一科分為兩科：一、所緣的總體論述，這裡邊的「<span class=\"scripture-outline\">建立</span>」就是論述的意思；第二是辨識當前此時的所緣。第一科又分三科：第一、顯示主要所緣；二、顯示哪一種補特伽羅應當緣什麼所緣；第三、是顯示所緣的異門。那麼我們先來看第一個科判，看原文：<span class=\"seek-to\" id=\"seek-to-05b08361-f66d-475a-b919-2fa20f1c8525\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"02:15\" data-time=\"135\"></span><span class=\"seek-to\" id=\"seek-to-7885451e-dca9-41fe-8cdf-db9c920e66fb\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"02:15\" data-time=\"135\"></span><span class=\"seek-to\" id=\"seek-to-2514e478-ebe5-4495-b345-8c7bda63b881\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"02:15\" data-time=\"135\"></span></p><blockquote><p><span class=\"scripture-kai\">如世尊言，修瑜伽師有四所緣，謂周遍所緣、淨行所緣、善巧所緣、淨惑所緣。周遍所緣復有四種，謂有分別影像、無分別影像、事邊際性、所作成辦。就能緣心立二影像，初是毘缽舍那所緣，二是奢摩他所緣。</span><span class=\"seek-to\" id=\"seek-to-dbd6936d-364e-48c0-96c0-4ebe28f369b4\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"02:44\" data-time=\"164\"></span><span class=\"seek-to\" id=\"seek-to-c53dfc72-b0c4-4991-81a4-2bc16e7711e3\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"02:44\" data-time=\"164\"></span><span class=\"seek-to\" id=\"seek-to-c6b8f9cc-8f34-4a33-bc53-12366bf607d4\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"02:44\" data-time=\"164\"></span></p></blockquote><p>世尊宣說了瑜伽師的四種所緣，是哪四種所緣呢？「周遍所緣、淨行所緣、善巧所緣」，還有什麼？「淨惑所緣」。那麼在四種所緣當中，周遍所緣還有四種，是哪四種周遍所緣呢？對！「有分別影像、無分別影像、事邊際性、所作成辦」。那麼其中從能緣的角度安立的就是什麼呀？兩種影像，因為第一個是毗缽舍那的所緣，第二個是奢摩他的所緣，所以是從能緣的角度來安立的。我們再往下看：<span class=\"seek-to\" id=\"seek-to-eeaf2bee-8791-4e4e-b3f6-6ab59f4daaa3\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-e84da466-0bef-4e14-a9dc-b25cd5b4772a\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"03:32\" data-time=\"212\"></span><span class=\"seek-to\" id=\"seek-to-497b4a08-364e-4d90-84a3-e02e6a96db3a\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"03:32\" data-time=\"212\"></span></p><blockquote><p><span class=\"scripture-kai\">言影像者，謂非實所緣自相，唯是內心所現彼相。由緣彼相正思擇時，有思擇分別故，名有分別影像。若心緣彼不思擇而住心時，無思擇分別故，名無分別影像。又此影像為何所緣之影像耶？謂是五種淨行所緣、五種善巧所緣、二種淨惑所緣之影像或行相。</span><span class=\"seek-to\" id=\"seek-to-5036ef15-3bf8-4c2e-bfd7-fb7ba974decc\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-dcaea8c2-46c1-4183-8e53-e19effecc7bd\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-f5713556-2eb5-4444-96b3-8656bcea46cc\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"04:18\" data-time=\"258\"></span></p></blockquote><p>所謂的「<span class=\"scripture-kai\">影像</span>」是什麼意思呢？注意哦！現在這裡要談到影像，影像並不是真正所緣取的所緣自相，這裡的「自相」就是實際、真實的意思。所謂的「影像」，它不是真正的實際的那個所緣，那是什麼呢？是在心中現起它的行相。<span class=\"seek-to\" id=\"seek-to-38323168-9542-4c91-86c5-4e51dd421a20\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"04:47\" data-time=\"287\"></span><span class=\"seek-to\" id=\"seek-to-2725246e-73f0-48ce-9f1f-2c765617dc28\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"04:47\" data-time=\"287\"></span><span class=\"seek-to\" id=\"seek-to-f0b94019-7201-440c-a68d-e3f38a8f3bcc\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"04:47\" data-time=\"287\"></span></p><p>緣著這個行相而進行思擇的時候，由於有思擇的分別，所以是「<span class=\"scripture-kai\">有分別影像</span>」。<span class=\"seek-to\" id=\"seek-to-75210cfc-9b9e-44cc-b592-67b144076973\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"04:56\" data-time=\"296\"></span><span class=\"seek-to\" id=\"seek-to-b5a8c61e-f158-4f37-9839-d02825893bb3\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"04:56\" data-time=\"296\"></span><span class=\"seek-to\" id=\"seek-to-4dc140d5-5d06-46fc-8063-0478922fb7b2\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"04:56\" data-time=\"296\"></span></p><p>緣著這個行相不作思擇的時候，內心止住的時候，由於沒有思擇的這個分別，所以它就稱為「<span class=\"scripture-kai\">無分別影像</span>」。<span class=\"seek-to\" id=\"seek-to-c5b7d38f-2dec-4a38-8df6-38165ff17fb7\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"05:08\" data-time=\"308\"></span><span class=\"seek-to\" id=\"seek-to-15580cd3-811b-478b-899c-0f46843ecb47\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"05:08\" data-time=\"308\"></span><span class=\"seek-to\" id=\"seek-to-0c92fbb8-b8bf-4ad5-a905-c7ad8896ffd3\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"05:08\" data-time=\"308\"></span></p><p>如果舉個例子來說，比如說舉一個瓶子，那麼緣著這個瓶子不作任何觀察抉擇，只想「這是瓶子」，那麼就是無分別；緣著這個瓶子思考「這什麼顏色呀、大小啊，乃至產地是哪兒的？」做各種角度的抉擇的時候，就是有分別。<span class=\"seek-to\" id=\"seek-to-8c4f6078-973e-4fe8-a8f8-0b4caf877e08\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"05:34\" data-time=\"334\"></span><span class=\"seek-to\" id=\"seek-to-c119a2d8-52e8-4da8-bb88-f0e1db86a82a\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"05:34\" data-time=\"334\"></span><span class=\"seek-to\" id=\"seek-to-f4dfe7b9-5e8a-4516-b0b1-17270067ece3\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"05:34\" data-time=\"334\"></span></p><p>那麼，這個影像是什麼所緣的影像呢？進一步了！是五種淨行所緣、五種善巧所緣，還有兩種淨惑所緣的影像或者這些所緣的行相。有分別影像與無分別影像是從能緣的角度來安立的。有聽清楚吧？那我們接著再往下看，看原文：<span class=\"seek-to\" id=\"seek-to-078baab8-0004-44fd-b13b-18375e9041ce\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"06:04\" data-time=\"364\"></span><span class=\"seek-to\" id=\"seek-to-44f621ce-9fd6-4196-b075-0e1262349bfd\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"06:04\" data-time=\"364\"></span><span class=\"seek-to\" id=\"seek-to-148cf495-426b-416b-b068-855656a1689e\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"06:04\" data-time=\"364\"></span></p><blockquote><p><span class=\"scripture-kai\">就所緣境立事邊際，此有二種，如云「唯爾更無餘事」，是盡所有事邊際性；如云「實爾非住餘性」，是如所有事邊際性。其盡所有性者，謂如於五蘊攝諸有為，於十八界及十二處攝一切法，四諦盡攝所應知事，過此無餘。如所有性者，謂彼所緣實性、真如理所成義。</span><span class=\"seek-to\" id=\"seek-to-51e0e0af-5dcc-4262-9507-30bc8abfca2e\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"06:43\" data-time=\"403\"></span><span class=\"seek-to\" id=\"seek-to-057f1abd-39d0-4f44-a4cb-c8d529bbb93e\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"06:43\" data-time=\"403\"></span><span class=\"seek-to\" id=\"seek-to-abe1be8a-af37-4a98-a964-6bb95804bb21\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"06:43\" data-time=\"403\"></span></p></blockquote><p>那麼從所緣境的角度安立的，就是「<span class=\"scripture-kai\">事邊際性</span>」，也就是事物的邊際。<span class=\"seek-to\" id=\"seek-to-4fc4f00f-bb4e-4ae1-985a-a1cab7a88c92\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-b967fdd1-3292-403a-8731-7a618c5f4552\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"06:54\" data-time=\"414\"></span><span class=\"seek-to\" id=\"seek-to-eec05ac1-7fc0-46b1-82eb-efe5d1ae1583\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"06:54\" data-time=\"414\"></span></p><p>「<span class=\"scripture-kai\">事邊際</span>」有兩種：<span class=\"seek-to\" id=\"seek-to-f1ba5d53-2caf-43d5-823c-57fc4fc6cad7\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"06:56\" data-time=\"416\"></span><span class=\"seek-to\" id=\"seek-to-83f40b06-2d26-4337-af2b-bed84ccb7c9b\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"06:56\" data-time=\"416\"></span><span class=\"seek-to\" id=\"seek-to-9e7f66a6-275f-4308-8d45-4978572d7110\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"06:56\" data-time=\"416\"></span></p><p>第一種是：「僅止於此，沒有其他的」，就是盡所有性的事邊際性；<span class=\"seek-to\" id=\"seek-to-e52e08bd-1891-49d5-b7ed-b463e86743f3\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"07:01\" data-time=\"421\"></span><span class=\"seek-to\" id=\"seek-to-0999bc2a-9db2-4fa6-9e49-13110e6bf10c\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"07:01\" data-time=\"421\"></span><span class=\"seek-to\" id=\"seek-to-c3c10145-40e6-4cd6-8fa4-3e8e63a62954\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"07:01\" data-time=\"421\"></span></p><p>第二種是：「只會如此地存在，不安住於其他本性」，這是如所有性的事邊際性。<span class=\"seek-to\" id=\"seek-to-45670fa2-7552-43fc-a6cd-5e66ed09fa3e\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"07:09\" data-time=\"429\"></span><span class=\"seek-to\" id=\"seek-to-379b362d-c112-47ea-8ffc-ef76145fc64b\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"07:09\" data-time=\"429\"></span><span class=\"seek-to\" id=\"seek-to-62b21955-8110-4014-9310-bde9e8580ca1\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"07:09\" data-time=\"429\"></span></p><p>那麼其中的「<span class=\"scripture-kai\">盡所有性</span>」是指什麼？就是指五蘊中所含攝的一切有為法，像十八界、十二處中所含攝的一切法，四諦中含攝的一切所知的事物，除此之外，就沒有其他事物了。<span class=\"seek-to\" id=\"seek-to-9ea6b906-2be1-4158-92ad-535736c0cc7a\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"07:28\" data-time=\"448\"></span><span class=\"seek-to\" id=\"seek-to-4671aff7-2ba2-414a-bba6-2fa4b2fb94a0\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"07:28\" data-time=\"448\"></span><span class=\"seek-to\" id=\"seek-to-36bbe101-b20e-4d93-b449-d4603a0e9b70\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"07:28\" data-time=\"448\"></span></p><p>那麼「<span class=\"scripture-kai\">如所有性</span>」就是指這些所緣的真實性與真如，由正理所成立的這個意涵。<span class=\"seek-to\" id=\"seek-to-6f378516-eb64-45f2-8eaf-332bca7450ae\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"07:40\" data-time=\"460\"></span><span class=\"seek-to\" id=\"seek-to-d20b5e62-d72d-4c56-b4ee-80e8f24761d3\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"07:40\" data-time=\"460\"></span><span class=\"seek-to\" id=\"seek-to-8553fda2-5d41-494c-ad33-fb77ca0ed8b4\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"07:40\" data-time=\"460\"></span></p><p>好！我們接著再往下看：<span class=\"seek-to\" id=\"seek-to-c00ee3dc-b2b2-43a2-8dbb-bf8ea287d196\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-0d7f8c14-0d31-47f1-9469-b063289785a8\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"07:43\" data-time=\"463\"></span><span class=\"seek-to\" id=\"seek-to-57c9e546-7824-464b-a416-c2587b5b8fb1\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"07:43\" data-time=\"463\"></span></p><blockquote><p><span class=\"scripture-kai\">就果安立所作成辦，謂於如是所緣影像，由奢摩他、毘缽舍那緣彼作意，若修若習若多修習，由是之力遠離各自粗重而得轉依。</span><span class=\"seek-to\" id=\"seek-to-0dd8e51d-b8e5-4cc7-bfb1-2a5a654fea86\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"08:02\" data-time=\"482\"></span><span class=\"seek-to\" id=\"seek-to-eab03f9b-552c-4c18-bd3a-91dcd24e996f\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"08:02\" data-time=\"482\"></span><span class=\"seek-to\" id=\"seek-to-bd5b905d-13ae-4bd3-af98-ee0c8dd8df4c\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"08:02\" data-time=\"482\"></span></p></blockquote><p>從果的角度安立的就是「<span class=\"scripture-kai\">所作成辦</span>」，也就是成辦了目的。這裡的「所作」，就是目的的意思。那麼什麼是「所作成辦」呢？以奢摩他或毗缽舍那緣著這些所緣影像的作意，透過修習、串習、多次地熟習的這個力量，得以脫離了各自的粗重，然後完成了轉變。<span class=\"seek-to\" id=\"seek-to-c7dc6de2-3c67-4f46-badf-cfc9110639fd\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"08:34\" data-time=\"514\"></span><span class=\"seek-to\" id=\"seek-to-f8f6dc72-7319-4f91-9607-ff6b1b3b937e\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"08:34\" data-time=\"514\"></span><span class=\"seek-to\" id=\"seek-to-d1c48f59-94d8-4910-af2c-32b2d212c861\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"08:34\" data-time=\"514\"></span></p><p>一般而言，「<span class=\"scripture-kai\">轉依</span>」就是指轉化自身的狀態或改變自身的狀態。像月格西曾經解釋說，將不好的轉變為好的就是「轉依」，比如說從九住心的第一住心到第二住心，就是從第一住心轉依到第二住心。這裡的轉依，是指從粗重的狀態轉換成遠離粗重。<span class=\"seek-to\" id=\"seek-to-9b57b1bd-23eb-41c6-8bee-4535503bd6e5\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"09:05\" data-time=\"545\"></span><span class=\"seek-to\" id=\"seek-to-c0d184e9-5795-4d02-b3db-11c6c806e8bd\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"09:05\" data-time=\"545\"></span><span class=\"seek-to\" id=\"seek-to-e8feede3-5f87-455e-8741-58e58df84214\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"09:05\" data-time=\"545\"></span></p><p>在《四家合註》裡邊，語王大師也有解釋說：「所作成辦」是指透過串習所緣而生起了什麼？輕安。那麼從成辦果的角度來安立的話，四種周遍所緣不是超出後面提到的所緣之外，並且涵蓋了一切所緣。<span class=\"seek-to\" id=\"seek-to-af4cf0c7-37e5-49ab-b521-f1ff2700b6d2\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-c0f48650-5800-4adc-9105-0893ccf52bbe\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"09:27\" data-time=\"567\"></span><span class=\"seek-to\" id=\"seek-to-f9b05be5-9f62-4b84-8cda-be85d2c99e5b\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"09:27\" data-time=\"567\"></span></p><p>以上我們就學完了四種所緣當中的第一種所緣，就是「周遍所緣」。周遍所緣有四種：有分別影像、無分別影像、事邊際性、所作成辦。前兩者是從能緣的角度安立，事邊際性是從所緣境的角度安立，而所作成辦是從果的角度安立的。會覺得複雜嗎？<span class=\"seek-to\" id=\"seek-to-1cbb0872-076c-4eed-bd59-4b075e75c032\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"09:55\" data-time=\"595\"></span><span class=\"seek-to\" id=\"seek-to-7522be0f-8ef2-496a-a64b-660633c6ee0a\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"09:55\" data-time=\"595\"></span><span class=\"seek-to\" id=\"seek-to-3dce40ea-1c05-4ac2-b341-cb5b5ad6a2af\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"09:55\" data-time=\"595\"></span></p><p>其實會有一些新的、我們沒有聽過的一些詞，我們為了修定要去了解這些。因為我們有能學習的能力，所以對於經論不要覺得害怕，一看到很多陌生的詞就害怕了。一遍一遍地熟、一遍一遍地熟，就像交朋友一樣，它是一個可親可敬的會給我們帶來很大利益的好友，那我們就多去熟悉、多去熟悉，久了之後，就自然變得親切，變得沒有那麼陌生，然後就變得總在眼裡、總在心裡。所以對於這些，大家好好地努力。謝謝！<span class=\"seek-to\" id=\"seek-to-7a0159c8-154d-4982-ab2c-37a77e6818ab\" data-media-id=\"volume-media-ecc13738-0186-43ce-b6eb-9d470925d39e\" data-label=\"10:45\" data-time=\"645\"></span><span class=\"seek-to\" id=\"seek-to-739f3c6c-75fc-46b9-a87d-4e8d0b7980af\" data-media-id=\"volume-media-8b32b543-0a84-4d2c-85a3-5d246a333852\" data-label=\"10:45\" data-time=\"645\"></span><span class=\"seek-to\" id=\"seek-to-e8617430-72af-498a-8fc2-cd6d24712b7b\" data-media-id=\"volume-media-b40ff0eb-4882-40d4-b004-2b35ab66b4f7\" data-label=\"10:45\" data-time=\"645\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">350</td><td style=\"text-align:center;\">7</td><td>住所緣</td><td>注所緣</td><td>據前藏文科文改譯。</td></tr><tr><td style=\"text-align:center;\">350</td><td style=\"text-align:center;\">7</td><td>明心住之所緣</td><td>明心住之事──所緣</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">350</td><td style=\"text-align:center;\">7</td><td>心於所緣如何安住</td><td>如何心注所緣之理</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">350</td><td style=\"text-align:center;\">8</td><td>正明所緣</td><td>明正所緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">350</td><td style=\"text-align:center;\">13</td><td>住</td><td>而住心時</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">351</td><td style=\"text-align:center;\">1</td><td>影像</td><td>影像或行相</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">351</td><td style=\"text-align:center;\">5</td><td>作意所緣</td><td>緣彼作意</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">351</td><td style=\"text-align:center;\">5</td><td>遠離粗重</td><td>由是之力遠離各自粗重</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-afdfce61-fa0b-49b1-8054-52c78263ae55",
+   "value": "2021-08-06",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-c7aea954-6731-4a18-b650-a664c1e5c926",
+   "value": "2021-07-31",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/42",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "6c92692f-08b1-40b3-8e43-34ee4214259f",
+   "type": "revisionDesc",
+   "when": "2021-07-31T03:50:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "2a6df38b-b95b-409d-bd72-eeac84ec47be",
+   "type": "revisionDesc",
+   "when": "2021-08-05T21:32:10Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正正文：「或者這些所緣的影像」改「或者這些所緣的行相」\n修正影片"
+  },
+  {
+   "id": "cb5fe1c9-42fe-4dc2-a153-5721654fbd8c",
+   "type": "revisionDesc",
+   "when": "2021-08-05T21:50:35Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正時間碼"
+  },
+  {
+   "id": "adae45c6-47a3-4474-9355-05c89bf6e788",
+   "type": "revisionDesc",
+   "when": "2023-10-06T02:37:01Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n刪除段落標題。\n新增時間碼：04:47、04:56、05:08、06:54、06:56、07:01、07:09、07:28、08:34、09:05。\n修正時間碼：00:48 改 00:50、01:21 改 01:23、02:14 改 02:15、07:42 改 07:43。\n修正本文：【是在這個心中現起它的行相。】改【是在心中現起它的行相。】、【大家不要感到複雜，好好地努力】改【大家好好地努力】。\n修正格式。\n修正影片：影片版本更新。"
+  }
+ ]
+}

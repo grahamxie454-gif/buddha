@@ -1,0 +1,210 @@
+{
+ "toc": [
+  {
+   "id": "toc-10101251-f909-4bfc-894c-6f3d5d871e30",
+   "nodeType": "node",
+   "label": "譯場成員",
+   "work": "B000364",
+   "volume": 1,
+   "anchor": "toc-anchor-5d28750b-d4b4-4c72-926d-3d3e4d29479a",
+   "children": [],
+   "meta": {
+    "version": "1.0.2",
+    "timestamp": "2026-09-07T13:59:46Z"
+   }
+  },
+  {
+   "id": "toc-4ec66370-6185-4abd-9f38-eaac5488fc8d",
+   "nodeType": "node",
+   "label": "出版說明",
+   "work": "B000364",
+   "volume": 1,
+   "anchor": "toc-anchor-a9307d83-db25-48dd-bab1-34359a4bd2bb",
+   "children": [],
+   "meta": {
+    "version": "1.0.2",
+    "timestamp": "2026-09-07T13:59:46Z"
+   }
+  },
+  {
+   "id": "toc-23a4dcc5-2012-467f-8085-5e35d409df42",
+   "nodeType": "node",
+   "label": "前言、明了不了義經",
+   "work": "B000364",
+   "volume": 2,
+   "anchor": "toc-anchor-faea41ea-7fe7-468c-9c2d-8954fb14066e",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-afc06bf9-f8e1-4795-bc4b-3ad08bd80375",
+   "nodeType": "node",
+   "label": "解龍猛意趣之理",
+   "work": "B000364",
+   "volume": 2,
+   "anchor": "toc-anchor-b0b7731c-4e61-46b6-a7f0-5d74e3a68ecd",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-118cbfaa-3095-4912-b062-0f159dea6e78",
+   "nodeType": "node",
+   "label": "悟入真實之次第",
+   "work": "B000364",
+   "volume": 2,
+   "anchor": "toc-anchor-bbd549bd-4b3c-41a2-8a1f-b66f8c4f2588",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-e264973a-c0c2-4955-a15d-2bd81ee0cb8d",
+   "nodeType": "node",
+   "label": "必須善明所破、破太過者所許",
+   "work": "B000364",
+   "volume": 2,
+   "anchor": "toc-anchor-5e810b2f-415c-4937-b3b5-18d7b612c470",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-11c8f3a3-3670-4d6b-b441-21884d4a972c",
+   "nodeType": "node",
+   "label": "中觀師勝法、破太過者如何壞彼勝法",
+   "work": "B000364",
+   "volume": 2,
+   "anchor": "toc-anchor-e833c52c-6564-4c2b-856c-b4f63c49e55d",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-bf4e5ac5-20cd-48c4-af30-7164bc018717",
+   "nodeType": "node",
+   "label": "中觀師如何答覆",
+   "work": "B000364",
+   "volume": 3,
+   "anchor": "toc-anchor-c4d7c03b-9fcc-4854-a4e5-fb5a9b339dea",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:14Z"
+   }
+  },
+  {
+   "id": "toc-2fd9b4be-44f9-49a3-be10-26c2dd56811a",
+   "nodeType": "node",
+   "label": "觀察堪不堪忍正理思擇不能破",
+   "work": "B000364",
+   "volume": 3,
+   "anchor": "toc-anchor-9fe94cd7-ff62-4a85-8c67-bb6d186be813",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:14Z"
+   }
+  },
+  {
+   "id": "toc-f99f0ed4-bcfc-44f8-a1d7-500587f3b2a5",
+   "nodeType": "node",
+   "label": "觀察量成不成立不能破",
+   "work": "B000364",
+   "volume": 3,
+   "anchor": "toc-anchor-e7cb883d-cbc0-4188-8fbd-87000ee50728",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:14Z"
+   }
+  },
+  {
+   "id": "toc-90920967-0ef5-48c7-a737-340484545d6a",
+   "nodeType": "node",
+   "label": "觀察是否四句所生不能破",
+   "work": "B000364",
+   "volume": 4,
+   "anchor": "toc-anchor-59463c16-460a-4070-a81a-78787480df1c",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:21Z"
+   }
+  },
+  {
+   "id": "toc-e8528596-28b1-403c-bbc6-63a295054f73",
+   "nodeType": "node",
+   "label": "破除有事無事等不成違害",
+   "work": "B000364",
+   "volume": 4,
+   "anchor": "toc-anchor-339c21b7-566a-4207-9fa3-ceddb1b72b46",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:21Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-75538191-eac8-45f6-ab98-98a1bd95bd11",
+   "nodeType": "node",
+   "label": "前言",
+   "work": "B000364",
+   "volume": 1,
+   "children": [],
+   "meta": {
+    "version": "1.0.2",
+    "timestamp": "2026-09-07T13:59:46Z"
+   }
+  },
+  {
+   "id": "toc-6fc18417-6d5c-4ab0-ab5b-420e00509481",
+   "nodeType": "node",
+   "label": "卷十七",
+   "work": "B000364",
+   "volume": 2,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:06Z"
+   }
+  },
+  {
+   "id": "toc-11ff6a9a-79b0-4908-97fe-553e2d61d271",
+   "nodeType": "node",
+   "label": "卷十八",
+   "work": "B000364",
+   "volume": 3,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:14Z"
+   }
+  },
+  {
+   "id": "toc-3c7c34f2-b7a9-4694-bd55-00ede6847f5d",
+   "nodeType": "node",
+   "label": "卷十九",
+   "work": "B000364",
+   "volume": 4,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-03-29T13:26:21Z"
+   }
+  }
+ ]
+}

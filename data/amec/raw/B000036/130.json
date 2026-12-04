@@ -1,0 +1,110 @@
+{
+ "id": "volume-22d35bdb-a810-4578-8be1-24bf7a6952a0",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2023-05-06T00:35:00Z",
+ "volume": 130,
+ "work": "B000036",
+ "title": "0130　獲得寂止的象徵（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-c04263be-b14e-440a-a1e1-67e0cec49967",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P108-LL4 ~ P109-L5第二中……諸蓋現行。」"
+  },
+  {
+   "id": "volume-front-1ae2bfa2-859f-4a6c-a975-ffa6f82fb2e2",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P385-L1 ~ P385-L7第二分二……諸蓋現行。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0130影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/0vuEIjJ2AYI",
+   "keywords": [],
+   "duration": 811,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0130音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/130/76ae3a21-2a98-4452-964b-ea7bb809243f",
+   "keywords": [],
+   "duration": 810,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0130影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/130/c012da2c-7e5c-4887-9e17-b71f2d922019",
+   "keywords": [],
+   "duration": 810,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-2ef4b1eb-0c77-4fd8-9f75-191cf57fc41d",
+  "duration_start": "2023-05-06",
+  "duration_end": "2023-05-12"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"130\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"130\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b997eb51-c487-47b1-a7b1-9f8750fed04d\" data-toc-ids=\"[&quot;toc-e45d30b5-6244-4109-825f-8e6d952f4dfd&quot;,&quot;toc-352cbd4b-df61-4455-b58f-b214a9379307&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-57982ca9-c5f9-4d23-817e-e70e44a80523\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-96a151f8-988b-4c5d-abbe-f356aefe734e\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-a7c138a9-6497-417e-a2b0-ac4c34e52749\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興又到了我們一起學習《廣論》的時間了。今天我們會繼續學習《廣論》385頁第1行。有注意聽吧？校訂本是108頁倒數第4行。好！請大家跟我一起看原文：「<span class=\"scripture-outline\">第二中</span>」，有看到吧？「<span class=\"scripture-outline\">第二中</span>」。<span class=\"seek-to\" id=\"seek-to-ad04be54-3219-4f52-b7cf-0b73d182ae76\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"00:43\" data-time=\"43\"></span><span class=\"seek-to\" id=\"seek-to-6b917045-39ce-4d9c-b6a4-6e0dcf1ba7cf\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"00:43\" data-time=\"43\"></span><span class=\"seek-to\" id=\"seek-to-6a8cec09-c8d4-43ce-b53d-034be268088a\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"00:43\" data-time=\"43\"></span></p><blockquote><p><span class=\"scripture-outline\">第二中，</span><span class=\"scripture-kai\">有作意相者：言「已得作意」所具自他所能明了相、狀者，謂由獲得如是作意，則得少分色地攝心、身心輕安、心一境性四者；有力能修粗靜相道或諦相道，淨治煩惱；內等引時，身心輕安疾疾生起；貪欲等五蓋多不現行；出等引時，亦有少分身心輕安。</span><span class=\"seek-to\" id=\"seek-to-72e74547-f0e2-49f6-9c64-290265402965\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-0819ae90-73af-4239-8419-fdd4540f81c6\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-abc79398-5ed6-44ff-bd8d-1d9bf87a7b80\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"01:27\" data-time=\"87\"></span></p></blockquote><p>我們解釋這一段：第二科當中，具有作意的象徵：提到「獲得作意」所具有的，令自他能了知的象徵和相狀是什麼呢？就是指透過獲得如此的作意，會獲得下品的色界地所含攝的心──注意！會獲得下品的色界地所含攝的心，以及身輕安，與心輕安，還有一心專注四者；將會具足以具有粗靜行相或具有諦實行相的道淨化煩惱的能力；向內等引時，會迅疾生起身心的輕安；貪欲等五種蓋障在大多數情況下不會再現行。善慧摩尼大師的著作中，在這裡邊有加一個說：「現起一切情器世間融入自身的體驗」，這種體驗看起來是很不可思議的；出等引的時候，仍然會具有少許的身心輕安。<span class=\"seek-to\" id=\"seek-to-479398a1-bf3d-427f-8ec4-d48060b5d556\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"02:58\" data-time=\"178\"></span><span class=\"seek-to\" id=\"seek-to-1d8b6e34-4348-4fb5-8098-6dc032342ec6\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"02:58\" data-time=\"178\"></span><span class=\"seek-to\" id=\"seek-to-9098bced-1be4-4133-8dd7-685a10da7bd7\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"02:58\" data-time=\"178\"></span></p><p>接著我們就談到「<span class=\"scripture-kai\">貪欲等五蓋</span>」，這裡邊有提到「貪欲五蓋」對吧？哪五蓋？貪欲蓋、瞋恚蓋、昏眠蓋、掉悔蓋、疑蓋──懷疑的疑。請問五蓋存在於三界裡的哪一個界？還是你們認為三界都有五蓋？五蓋只存在於欲界，不存在於色界或無色界。那麼蓋障是指什麼呢？就是指障蔽靜慮等至，這叫蓋障。<span class=\"seek-to\" id=\"seek-to-365bf74b-7efe-455f-85ad-0204fc1b28db\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-e432a529-032f-402a-b320-06ee3631df48\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-e265da22-f7cb-430c-8593-c70d7c5199c4\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"03:38\" data-time=\"218\"></span></p><p>五蓋當中，貪欲蓋、瞋恚蓋都是單獨一種煩惱就稱為蓋了。但是昏沉與睡眠二者，它之所以合起來算為一種蓋，是因為這兩者的食物──就是它的來源，這兩者的食物、對治，還有作用，這三者是相同的。那分析一下，這兩者的食物是什麼呢？就是什麼行為會導致這兩個蓋呢？比如說心性不定，還有不樂──就是不歡喜，哈欠，飲食過量──吃得太多了，內心退弱──就是比較不積極，對吧？<span class=\"seek-to\" id=\"seek-to-14f5eb3b-2ee2-4d7d-b996-82ca757e7069\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"04:32\" data-time=\"272\"></span><span class=\"seek-to\" id=\"seek-to-a82a9502-2a79-4009-8cb2-eccda533a153\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"04:32\" data-time=\"272\"></span><span class=\"seek-to\" id=\"seek-to-7180d312-f849-4490-9661-9eb961f7945c\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"04:32\" data-time=\"272\"></span></p><p>「心性不定」，可能是情緒起伏太大，是不是？處在不穩定的狀態。格西拉解釋這個「心性不定」，就是內心平時處在不穩定的一個狀態，情緒很波動，是吧？「不樂」，就是不喜。像「飲食過量」這個問題，為什麼會過量呢？自己就考慮一下，因為它會導致兩種蓋。有的人不高興了就是喜歡用吃來讓自己的心情好一點，還有的人可能是受什麼打擊，或者怎麼樣了，也選擇吃，就會吃多。這個會導致一種結果：心性不定、不樂、哈欠、飲食過量、內心退弱這五個能滋養，注意！能夠滋養昏沉與睡眠，所以它就是昏沉和睡眠的什麼？食物。就是昏沉、睡眠的食物。<span class=\"seek-to\" id=\"seek-to-8c1ff403-83ec-4987-863c-4be9ee4123a4\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"05:39\" data-time=\"339\"></span><span class=\"seek-to\" id=\"seek-to-07281b0e-6668-47a2-acd5-0063a0e3dff7\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"05:39\" data-time=\"339\"></span><span class=\"seek-to\" id=\"seek-to-a49f6e50-40de-4600-80da-ccc4c05d0a48\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"05:39\" data-time=\"339\"></span></p><p>其中的「心性不定」，我剛才說了，就是內心平時處在不穩定的狀態。那我問大家，昏沉與睡眠二者的對治是什麼？能不能想出來？光明想。光明想是昏沉與睡眠二者的對治。令心退弱，是昏沉與睡眠二者的作用；就是長處在昏沉與睡眠的狀態心力就不猛，所以它就令心退弱。那麼由於昏沉與睡眠二者的這個食物，還有對治──光明，對吧？它的作用就是心性退弱。這個三者都是一樣的，所以就把昏沉和睡眠合在一塊成為一種蓋，它們都是一夥的。<span class=\"seek-to\" id=\"seek-to-b124b453-3095-4c18-a582-120d3c5cadcb\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"06:25\" data-time=\"385\"></span><span class=\"seek-to\" id=\"seek-to-32584f04-e82f-4f38-9238-0c168c140114\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"06:25\" data-time=\"385\"></span><span class=\"seek-to\" id=\"seek-to-bf277b85-08ce-4fae-bbd6-379c7568cfe6\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"06:25\" data-time=\"385\"></span></p><p>掉舉、後悔二者之所以也合算為一種蓋，也是因為它們的食物、對治、作用三者是相同的。比如說「思慮親友」，就是想親人了；「思慮國土」，像很遠的時候就會想家鄉；「思慮不死」，就是不想接受死亡；還有「回憶過去的種種戲笑、歡娛還有承奉等等」這樣的事情，這四個能夠滋養掉舉與後悔，所以是掉舉、後悔二者的食物。那請問掉舉與後悔，兩者的對治是什麼？居然是奢摩他！奢摩他是掉舉與後悔二者的對治。那麼掉舉與後悔的這個作用是什麼呢？它就令心不寂靜。這要看看想那些事情：思慮親人、思慮國土、思慮過去種種高興的事情，就心裡不寂靜。由於掉舉與後悔的食物、對治、作用三者相同的，所以又把掉舉與後悔兩個合為一個蓋了。<span class=\"seek-to\" id=\"seek-to-dca7b776-782e-41e9-b3c3-cda6d91aaeb3\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"07:55\" data-time=\"475\"></span><span class=\"seek-to\" id=\"seek-to-742b3021-5dcd-416b-aa06-b5439c42ab73\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"07:55\" data-time=\"475\"></span><span class=\"seek-to\" id=\"seek-to-19ed7c5d-3cf2-4755-9336-6638d23def51\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"07:55\" data-time=\"475\"></span></p><p>「有作意之相」這到底在說什麼？就是指生起了奢摩他之後會呈現出來的相狀。呈現出來相狀能做什麼？就是透過這些相狀你就能明白了，明白什麼？明白自己或者別人到底有沒有獲得真實的奢摩他呀？就可以判斷了！就像看到比如說山腰上有煙，你就可以推測當地有火、那山腰上的人家他們在煮飯。所以這是一種能夠做出判斷的相狀。<span class=\"seek-to\" id=\"seek-to-5a16730b-4867-43b4-88e2-00e3b66fa153\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"08:47\" data-time=\"527\"></span><span class=\"seek-to\" id=\"seek-to-fca6992d-6c2e-4605-ab1d-9f02b3a6b9eb\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"08:47\" data-time=\"527\"></span><span class=\"seek-to\" id=\"seek-to-915aae87-ba2f-4282-baef-707e74d961b4\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"08:47\" data-time=\"527\"></span></p><p>《聲聞地》說：獲得了奢摩他，等同得到下品的色界地所含攝的什麼？心、身心輕安、一心專注四者──那個身、心輕安，一心專注，加起來四者。藉此能夠修學什麼？粗靜相道，暫時調伏現行煩惱。暫時調伏現行煩惱是什麼意思？煩惱不現行嘛！對不對？調伏了！或者修持四諦十六行相，連根斷除一切煩惱。如果將心向內收攝，就能迅速地生起身心輕安；貪欲明顯地減弱，睡眠時間少。然後如果出定會怎麼樣呢？身心依然能夠保持舒適的輕安狀態，比如很輕盈、很自在。那一定是我們很多人所嚮往的一個生命的狀態，沒想到透過修奢摩他就可以變成這樣了！是不是值得嚮往、值得期待、值得實踐？<span class=\"seek-to\" id=\"seek-to-b4af68b2-4e7e-4a5b-adea-be4d43109eec\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"09:59\" data-time=\"599\"></span><span class=\"seek-to\" id=\"seek-to-18594295-f3ae-493c-ad55-29713b81d848\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"09:59\" data-time=\"599\"></span><span class=\"seek-to\" id=\"seek-to-7ea1fdbe-99ad-4c78-9c31-ced637a4af6a\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"09:59\" data-time=\"599\"></span></p><p>好！我們再往下看。看書，「<span class=\"scripture-kai\">如是亦如《聲聞地》云</span>」，有看到吧？<span class=\"seek-to\" id=\"seek-to-a489a88d-d668-40d1-a6a6-01af27c50d9a\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"10:09\" data-time=\"609\"></span><span class=\"seek-to\" id=\"seek-to-d688f41b-3007-4076-acfb-4b86911c651d\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"10:09\" data-time=\"609\"></span><span class=\"seek-to\" id=\"seek-to-5444a1d6-6784-4a38-9bdb-37b2b510a34a\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"10:09\" data-time=\"609\"></span></p><blockquote><p><span class=\"scripture-kai\">如是亦如《聲聞地》云：「得此作意初修業者有是相狀，謂已得色界少分定心，已得少分身心輕安、心一境性，有力有能善修淨惑所緣加行，其心相續滋潤而轉，為奢摩他之所攝護。」</span><span class=\"seek-to\" id=\"seek-to-89dff332-f36d-4a81-a069-4773cf87327e\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"10:36\" data-time=\"636\"></span><span class=\"seek-to\" id=\"seek-to-ccbfa2e5-afb5-411c-925e-eeeae400653a\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"10:36\" data-time=\"636\"></span><span class=\"seek-to\" id=\"seek-to-bf6543ba-f8b5-41ed-8ffb-db725e8fb6ed\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"10:36\" data-time=\"636\"></span></p></blockquote><p>又是《聲聞地》，對吧？這也如《聲聞地》中所說的：「具有初修業作意的象徵如下，就列舉：由此獲得了下品的色界之心、獲得了下品的身輕安、心輕安，與一心專注；具有條件並且有能力修行什麼？淨惑所緣；內心相續轉為柔軟，被奢摩他所攝護。」就是被守護一樣。這裡邊的「滋潤」，是玄奘大師根據梵文譯的，藏文直譯就是「調柔」。<span class=\"seek-to\" id=\"seek-to-57037cc4-0780-463b-98ae-51703da93ad4\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"11:25\" data-time=\"685\"></span><span class=\"seek-to\" id=\"seek-to-eb338215-c575-4c59-8ba1-0f76415aa5b6\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"11:25\" data-time=\"685\"></span><span class=\"seek-to\" id=\"seek-to-2c5ffdc3-314a-455b-a011-7af6f31a381e\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"11:25\" data-time=\"685\"></span></p><p>好！那接著，看書。<span class=\"seek-to\" id=\"seek-to-cac52f31-ff77-4fe5-8c36-444e8b5dd7e1\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-31a18e1d-320b-4e04-a73b-91802aed154f\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-4632385a-9057-4687-bf51-e7b405b8eea1\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"11:31\" data-time=\"691\"></span></p><blockquote><p><span class=\"scripture-kai\">又云：「於內正住而坐，投注心時，身心輕安疾疾生起，不極為諸身粗重性之所逼惱，不極數起諸蓋現行。」</span><span class=\"seek-to\" id=\"seek-to-0a715b69-abf6-4d9d-967b-99a9f4757ec2\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"11:45\" data-time=\"705\"></span><span class=\"seek-to\" id=\"seek-to-1d1d6037-a998-4b41-9ac3-a347026d908f\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"11:45\" data-time=\"705\"></span><span class=\"seek-to\" id=\"seek-to-5cd194a2-1d3d-4ae4-b693-d3057ac5c233\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"11:45\" data-time=\"705\"></span></p></blockquote><p>這一段又是在講什麼呢？《聲聞地》又說了：「當向內正確地安住而端坐，內心投注的時候，將會迅速地形成身心輕安，不會被種種身粗重極度地損害，蓋障在大多數的情況下都不會現行。」<span class=\"seek-to\" id=\"seek-to-9d315cd3-c938-4df3-bc1a-d7d7fd6dac92\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"12:15\" data-time=\"735\"></span><span class=\"seek-to\" id=\"seek-to-1abec72a-944a-4cc3-a6c7-0fa82f01733d\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"12:15\" data-time=\"735\"></span><span class=\"seek-to\" id=\"seek-to-e96f9f58-d2bd-442c-876b-cf101461e5af\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"12:15\" data-time=\"735\"></span></p><p>看一看得到奢摩他之後我們身心的狀況，應該有心的人都想要這樣生活吧？都想要這樣度諸晝夜吧？所以我們常常期待一種生命的理想，有的時候把這種理想的重擔都要求別人，比如說：你怎麼做我就會幸福、你怎麼做我就會身心安樂；實際上你有沒有看到，我們用自心的能力、用種種條件，聽法之後去修學奢摩他，生命就達到了這種高度？種種身粗重極度的損害都已經遠離了，種種蓋在大多數情況下都不會現行，甚至出定之後還有輕安相隨。幸福吧？很喜樂！是修奢摩他得到的，透過有力地訓練我們這顆心，可以達到的生命的高度。希望我們一起努力，謝謝大家！<span class=\"seek-to\" id=\"seek-to-0d2cf186-79cc-4c9a-bca9-a77048e4d0a9\" data-media-id=\"volume-media-b572d3a2-fb9f-4694-bcc4-29fa51dcef82\" data-label=\"13:20\" data-time=\"800\"></span><span class=\"seek-to\" id=\"seek-to-55e26f96-df27-48be-b2d6-e338bb85d5cc\" data-media-id=\"volume-media-0b4eb8e8-529a-4967-9385-6bf71ff0840d\" data-label=\"13:20\" data-time=\"800\"></span><span class=\"seek-to\" id=\"seek-to-e526098c-d8e8-4f8d-8cb7-370e0fa5c0ee\" data-media-id=\"volume-media-9c55ead6-0902-4e0d-8451-66c505ec6bb2\" data-label=\"13:20\" data-time=\"800\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">1</td><td>第二，分二，初有作意相</td><td>第二中，有作意相者</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">1</td><td>具何相、狀能令自他了知是為已「得作意」</td><td>言「已得作意」所具自他所能明了相、狀者</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">2</td><td>則得色地所攝少分定心、身心輕安、心一境性</td><td>則得少分色地攝心、身心輕安、心一境性四者</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">3</td><td>暫持心</td><td>等引時</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">3</td><td>欲等</td><td>貪欲等</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">3</td><td>從定起時</td><td>出等引時</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">3</td><td>輕安隨順而轉</td><td>輕安</td><td>據藏文刪之。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">4</td><td>如</td><td>如是亦如</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">385</td><td style=\"text-align:center;\">6</td><td>於內正住暫持其心</td><td>於內正住而坐，投注心時</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-d7a9b973-9cbe-4119-be77-ddfbee8e4629",
+   "value": "2023-05-06",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f1a82804-f9d7-4c08-b8c7-c63bcfb7ea33",
+   "value": "2023-05-12",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/130",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "61ecec70-e7c2-4151-8a24-275f2665dae5",
+   "type": "revisionDesc",
+   "when": "2023-05-06T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

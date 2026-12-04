@@ -1,0 +1,5060 @@
+{
+ "toc": [
+  {
+   "id": "toc-97a49efd-9aa6-4e76-a038-94a2cb4ceb14",
+   "nodeType": "folder",
+   "label": "第一卷　止觀總說",
+   "work": "B000036",
+   "volume": 1,
+   "anchor": "toc-anchor-7bdcb2b1-f87e-40c7-9ea3-16f4a440b13b",
+   "children": [
+    {
+     "id": "toc-1cc95c94-d86d-4d94-8955-218949f044fb",
+     "nodeType": "folder",
+     "label": "止觀總說",
+     "work": "B000036",
+     "volume": 1,
+     "anchor": "toc-anchor-7bdcb2b1-f87e-40c7-9ea3-16f4a440b13b",
+     "children": [
+      {
+       "id": "toc-c583edb5-07bd-447d-bf87-256a39a900fa",
+       "nodeType": "node",
+       "label": "0001　止觀要旨總說",
+       "work": "B000036",
+       "volume": 1,
+       "anchor": "toc-anchor-7bdcb2b1-f87e-40c7-9ea3-16f4a440b13b",
+       "children": [],
+       "meta": {
+        "duration_start": "2020-10-15",
+        "duration_end": "2020-10-21",
+        "version": "1.1",
+        "timestamp": "2024-05-14T15:11:20Z"
+       }
+      },
+      {
+       "id": "toc-41427184-aba1-4ace-afb5-6edba1d74423",
+       "nodeType": "node",
+       "label": "0002　止觀修持次第概要",
+       "work": "B000036",
+       "volume": 2,
+       "anchor": "toc-anchor-4b3ce744-a07f-4050-a561-8853e7f6f393",
+       "children": [],
+       "meta": {
+        "duration_start": "2020-10-22",
+        "duration_end": "2020-10-28",
+        "version": "1.1",
+        "timestamp": "2021-12-15T16:14:35Z"
+       }
+      },
+      {
+       "id": "toc-6c8340be-8881-4004-92f1-760a5ab908ed",
+       "nodeType": "node",
+       "label": "0003　發起精進已，意當住禪定",
+       "work": "B000036",
+       "volume": 3,
+       "anchor": "toc-anchor-df1cf00a-f6f2-4c88-b742-cd7782dd684c",
+       "children": [],
+       "meta": {
+        "duration_start": "2020-10-29",
+        "duration_end": "2020-11-06",
+        "version": "1.1.3",
+        "timestamp": "2024-02-29T13:39:16Z"
+       }
+      },
+      {
+       "id": "toc-1bf3a6aa-f460-4068-8993-32988deaa6f3",
+       "nodeType": "node",
+       "label": "0004　別學後二波羅蜜多",
+       "work": "B000036",
+       "volume": 4,
+       "anchor": "toc-anchor-a3742bfa-2872-4d7a-ab3d-e57f1b72f03b",
+       "children": [],
+       "meta": {
+        "duration_end": "2020-11-13",
+        "duration_start": "2020-11-07",
+        "version": "1.1.1",
+        "timestamp": "2021-12-06T22:57:45Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2020-10-15",
+      "duration_end": "2020-10-21",
+      "version": "1.1",
+      "timestamp": "2024-05-14T15:11:20Z"
+     }
+    },
+    {
+     "id": "toc-4cccf1c2-832c-4c16-b70b-fcc80c310aba",
+     "nodeType": "folder",
+     "label": "修習止觀之勝利",
+     "work": "B000036",
+     "volume": 5,
+     "anchor": "toc-anchor-3d6b1bca-01f0-4aa5-a522-ef7b62f0f76a",
+     "children": [
+      {
+       "id": "toc-eb65c65a-00b0-4750-93b8-2f54d432b8aa",
+       "nodeType": "node",
+       "label": "0005　三乘功德皆止觀之果",
+       "work": "B000036",
+       "volume": 5,
+       "anchor": "toc-anchor-3d6b1bca-01f0-4aa5-a522-ef7b62f0f76a",
+       "children": [],
+       "meta": {
+        "duration_end": "2020-11-20",
+        "duration_start": "2020-11-14",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:47:59Z"
+       }
+      },
+      {
+       "id": "toc-64041497-ffd8-4ae0-beda-f01c5cb91151",
+       "nodeType": "node",
+       "label": "0006　無散亂心正思法義",
+       "work": "B000036",
+       "volume": 6,
+       "anchor": "toc-anchor-4a2e94c9-7b2f-47e9-8446-f1a356809d2e",
+       "children": [],
+       "meta": {
+        "duration_start": "2020-11-21",
+        "duration_end": "2020-11-27",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:36:44Z"
+       }
+      },
+      {
+       "id": "toc-3fee3ba9-9774-4f8b-880d-cd146161aa85",
+       "nodeType": "node",
+       "label": "0007　解脫繫縛應修止觀",
+       "work": "B000036",
+       "volume": 7,
+       "anchor": "toc-anchor-8bb467cc-1381-466b-a7ad-6f73e1a5197e",
+       "children": [],
+       "meta": {
+        "duration_start": "2020-11-28",
+        "duration_end": "2020-12-04",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:30:49Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2020-11-20",
+      "duration_start": "2020-11-14",
+      "version": "1.1",
+      "timestamp": "2021-12-29T13:47:59Z"
+     }
+    },
+    {
+     "id": "toc-e71e17b9-993c-4be9-b6ff-a289594b32a8",
+     "nodeType": "folder",
+     "label": "顯示此二攝一切定",
+     "work": "B000036",
+     "volume": 8,
+     "anchor": "toc-anchor-e5655692-69fb-4068-ab4c-dfddb925d009",
+     "children": [
+      {
+       "id": "toc-b3d2fd31-1bb7-47c0-85fc-68e2a90e7ebb",
+       "nodeType": "node",
+       "label": "0008　止觀能攝一切定",
+       "work": "B000036",
+       "volume": 8,
+       "anchor": "toc-anchor-e5655692-69fb-4068-ab4c-dfddb925d009",
+       "children": [],
+       "meta": {
+        "duration_end": "2020-12-11",
+        "duration_start": "2020-12-05",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:23:34Z"
+       }
+      },
+      {
+       "id": "toc-218c8c8c-3ee2-4cc4-a936-623deb258af9",
+       "nodeType": "node",
+       "label": "0009　一切時中應學止觀",
+       "work": "B000036",
+       "volume": 9,
+       "anchor": "toc-anchor-b73a48af-5987-4e22-96cc-664ccae25a64",
+       "children": [],
+       "meta": {
+        "duration_end": "2020-12-18",
+        "duration_start": "2020-12-12",
+        "version": "1.1.1",
+        "timestamp": "2021-12-04T00:51:00Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2020-12-11",
+      "duration_start": "2020-12-05",
+      "version": "1.1",
+      "timestamp": "2021-12-29T13:23:34Z"
+     }
+    },
+    {
+     "id": "toc-c1c4460b-6168-4c62-85fe-1af6acfbd939",
+     "nodeType": "folder",
+     "label": "止觀自性",
+     "work": "B000036",
+     "volume": 10,
+     "anchor": "toc-anchor-7025f188-9000-40f0-b631-560fdc3dc671",
+     "children": [
+      {
+       "id": "toc-2290246e-0f58-49bc-bad7-f6306e22cf6a",
+       "nodeType": "node",
+       "label": "0010　奢摩他的體性（一）",
+       "work": "B000036",
+       "volume": 10,
+       "anchor": "toc-anchor-7025f188-9000-40f0-b631-560fdc3dc671",
+       "children": [],
+       "meta": {
+        "duration_end": "2020-12-25",
+        "duration_start": "2020-12-19",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:16:43Z"
+       }
+      },
+      {
+       "id": "toc-8bff465f-f5fa-4f12-9827-acef414dfd5d",
+       "nodeType": "node",
+       "label": "0011　奢摩他的體性（二）",
+       "work": "B000036",
+       "volume": 11,
+       "anchor": "toc-anchor-a449ea80-2285-4345-af17-b606040223ac",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-01-01",
+        "duration_start": "2020-12-26",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:11:41Z"
+       }
+      },
+      {
+       "id": "toc-635939b8-07fc-49c2-b282-2435681ef15c",
+       "nodeType": "node",
+       "label": "0012　毗缽舍那的體性",
+       "work": "B000036",
+       "volume": 12,
+       "anchor": "toc-anchor-d52844e0-5bdf-45fd-a552-6970895e5bc1",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-01-08",
+        "duration_start": "2021-01-02",
+        "version": "1.1",
+        "timestamp": "2021-12-29T13:05:14Z"
+       }
+      },
+      {
+       "id": "toc-a3dd1e6d-605a-4536-9fd4-8757340fd987",
+       "nodeType": "node",
+       "label": "0013　依照經論認識止觀的體性（一）",
+       "work": "B000036",
+       "volume": 13,
+       "anchor": "toc-anchor-d84539b2-240f-4bc2-9cec-ec2a089ce847",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-01-09",
+        "duration_end": "2021-01-15",
+        "version": "1.1",
+        "timestamp": "2021-12-16T00:49:50Z"
+       }
+      },
+      {
+       "id": "toc-cc483b79-4efd-45a0-80b7-d1f8e0ff0389",
+       "nodeType": "node",
+       "label": "0014　依照經論認識止觀的體性（二）",
+       "work": "B000036",
+       "volume": 14,
+       "anchor": "toc-anchor-fe56433d-7d50-4373-8135-b5fe2f6bdcdb",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-01-16",
+        "duration_end": "2021-01-22",
+        "version": "1.1",
+        "timestamp": "2021-12-16T00:45:38Z"
+       }
+      },
+      {
+       "id": "toc-a7fbb0d0-a37d-46c9-b5a3-0b4e61e3d548",
+       "nodeType": "node",
+       "label": "0015　依照經論認識止觀的體性（三）",
+       "work": "B000036",
+       "volume": 15,
+       "anchor": "toc-anchor-c14a3256-0a17-4d8a-a3b6-9192b19b01ef",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-01-23",
+        "duration_end": "2021-01-29",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:17:33Z"
+       }
+      },
+      {
+       "id": "toc-49bbf2ea-4829-4e6e-a647-395d776d6938",
+       "nodeType": "node",
+       "label": "0016　依照經論認識止觀的體性（四）",
+       "work": "B000036",
+       "volume": 16,
+       "anchor": "toc-anchor-b3d09937-1f18-49fb-b6a5-32f02b416622",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-01-30",
+        "duration_end": "2021-02-05",
+        "version": "1.1",
+        "timestamp": "2021-12-16T00:38:55Z"
+       }
+      },
+      {
+       "id": "toc-6227feb2-b497-42d2-b154-3df0e3e3632a",
+       "nodeType": "node",
+       "label": "0017　依照經論認識止觀的體性（五）",
+       "work": "B000036",
+       "volume": 17,
+       "anchor": "toc-anchor-f58a11e8-5c06-4ce0-b7af-760992f4a144",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-02-06",
+        "duration_end": "2021-02-12",
+        "version": "1.1.1",
+        "timestamp": "2021-12-04T01:31:28Z"
+       }
+      },
+      {
+       "id": "toc-e47af59f-0236-4b18-8ab4-ac3868094709",
+       "nodeType": "node",
+       "label": "0018　依照經論認識止觀的體性（六）",
+       "work": "B000036",
+       "volume": 18,
+       "anchor": "toc-anchor-3c217a7a-3901-4ae6-9aba-465ccf722ab6",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-02-19",
+        "duration_start": "2021-02-13",
+        "version": "1.1",
+        "timestamp": "2021-12-15T16:58:15Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2020-12-25",
+      "duration_start": "2020-12-19",
+      "version": "1.1",
+      "timestamp": "2021-12-29T13:16:43Z"
+     }
+    },
+    {
+     "id": "toc-ec7ddc73-b82f-4969-8bd8-2b49f56dbfed",
+     "nodeType": "folder",
+     "label": "須雙修之因相",
+     "work": "B000036",
+     "volume": 19,
+     "anchor": "toc-anchor-fdd2f197-8cdf-4475-ba57-e64e0045a4fa",
+     "children": [
+      {
+       "id": "toc-3bf05501-08ee-4cc5-bc96-44127fff8072",
+       "nodeType": "node",
+       "label": "0019　雙修止觀的原因",
+       "work": "B000036",
+       "volume": 19,
+       "anchor": "toc-anchor-fdd2f197-8cdf-4475-ba57-e64e0045a4fa",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-02-26",
+        "duration_start": "2021-02-20",
+        "version": "1.1.1",
+        "timestamp": "2023-08-31T17:45:24Z"
+       }
+      },
+      {
+       "id": "toc-fffe6461-078b-4d70-806a-6e5ae5df304f",
+       "nodeType": "node",
+       "label": "0020　由止力無動，由觀故如山",
+       "work": "B000036",
+       "volume": 20,
+       "anchor": "toc-anchor-8aea2371-fd9a-4292-845a-d03822dc9186",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-03-05",
+        "duration_start": "2021-02-27",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:25:24Z"
+       }
+      },
+      {
+       "id": "toc-4ee77dbb-0c3e-4d9f-8917-d74f55251f50",
+       "nodeType": "node",
+       "label": "0021　由止無動，乃能修成勝觀",
+       "work": "B000036",
+       "volume": 21,
+       "anchor": "toc-anchor-6707b917-cd22-4b75-8cbe-785580fae63c",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-03-12",
+        "duration_start": "2021-03-06",
+        "version": "1.1.1",
+        "timestamp": "2021-12-07T01:33:26Z"
+       }
+      },
+      {
+       "id": "toc-c5b6f417-c996-409a-8ca3-f03afde06dc2",
+       "nodeType": "node",
+       "label": "0022　修止是為了修觀",
+       "work": "B000036",
+       "volume": 22,
+       "anchor": "toc-anchor-77aeed70-f70b-4b71-b775-73516c2fa17a",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-03-13",
+        "duration_end": "2021-03-19",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:30:36Z"
+       }
+      },
+      {
+       "id": "toc-4f9b56e0-bbf1-456e-8b31-482594429f43",
+       "nodeType": "node",
+       "label": "0023　靜慮壓伏煩惱，智慧摧滅隨眠",
+       "work": "B000036",
+       "volume": 23,
+       "anchor": "toc-anchor-c74c5595-b537-4a99-b9d1-f14cb3bc683d",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-03-26",
+        "duration_start": "2021-03-20",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:39:04Z"
+       }
+      },
+      {
+       "id": "toc-a9b3f076-3d4f-452f-91da-fba33d8157d6",
+       "nodeType": "node",
+       "label": "0024　依師多聞正修止觀",
+       "work": "B000036",
+       "volume": 24,
+       "anchor": "toc-anchor-d4a1d84f-c7f9-4f21-95db-f9b9651ce799",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-04-02",
+        "duration_start": "2021-03-27",
+        "version": "1.1.1",
+        "timestamp": "2021-12-29T13:08:18Z"
+       }
+      },
+      {
+       "id": "toc-65f27ba5-6e4f-49a1-9e53-3fd789e94ad1",
+       "nodeType": "node",
+       "label": "0025　總攝須雙修之因相",
+       "work": "B000036",
+       "volume": 25,
+       "anchor": "toc-anchor-43e8a654-1c5a-4a66-b811-6f961684d021",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-04-03",
+        "duration_end": "2021-04-09",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:46:28Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-02-26",
+      "duration_start": "2021-02-20",
+      "version": "1.1.1",
+      "timestamp": "2023-08-31T17:45:24Z"
+     }
+    },
+    {
+     "id": "toc-142f38ab-94bf-4f9f-8e6f-92d3515feb91",
+     "nodeType": "folder",
+     "label": "次第決定之理",
+     "work": "B000036",
+     "volume": 26,
+     "anchor": "toc-anchor-5a4e1e91-48b7-4fd0-a4bb-f1e49e789404",
+     "children": [
+      {
+       "id": "toc-c1d5e003-30ae-49bf-bbaf-bac779daea2a",
+       "nodeType": "node",
+       "label": "0026　先修寂止，後修勝觀",
+       "work": "B000036",
+       "volume": 26,
+       "anchor": "toc-anchor-5a4e1e91-48b7-4fd0-a4bb-f1e49e789404",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-04-16",
+        "duration_start": "2021-04-10",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:50:59Z"
+       }
+      },
+      {
+       "id": "toc-d07d85f3-af9b-4739-8cbd-2f41178455c4",
+       "nodeType": "node",
+       "label": "0027　勝觀必須以寂止為因",
+       "work": "B000036",
+       "volume": 27,
+       "anchor": "toc-anchor-4fe2d312-360d-4ddf-851c-ed7042f588a7",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-04-17",
+        "duration_end": "2021-04-23",
+        "version": "1.1",
+        "timestamp": "2021-12-08T20:23:49Z"
+       }
+      },
+      {
+       "id": "toc-615ff50f-5a7e-4de0-baaa-3ba731b82f89",
+       "nodeType": "node",
+       "label": "0028　修成寂止與勝觀的不同方法",
+       "work": "B000036",
+       "volume": 28,
+       "anchor": "toc-anchor-79d8124a-c077-4bc7-8bd3-bce75c19ef6b",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-04-30",
+        "duration_start": "2021-04-24",
+        "version": "1.1",
+        "timestamp": "2021-12-10T01:54:48Z"
+       }
+      },
+      {
+       "id": "toc-99dab03e-f099-4feb-82de-348598385e8d",
+       "nodeType": "node",
+       "label": "0029　依照清淨經論決擇止觀的次第",
+       "work": "B000036",
+       "volume": 29,
+       "anchor": "toc-anchor-9692281e-3d44-419f-b740-b06cc06a9ca1",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-05-07",
+        "duration_start": "2021-05-01",
+        "version": "1.1",
+        "timestamp": "2021-12-10T02:00:21Z"
+       }
+      },
+      {
+       "id": "toc-6145ac90-d639-453b-8275-7dd6bec94c46",
+       "nodeType": "node",
+       "label": "0030　集論所說依觀修止之義",
+       "work": "B000036",
+       "volume": 30,
+       "anchor": "toc-anchor-70280e0d-85ce-4acc-8119-1145360abd5b",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-05-14",
+        "duration_start": "2021-05-08",
+        "version": "1.1",
+        "timestamp": "2021-12-10T02:04:56Z"
+       }
+      },
+      {
+       "id": "toc-13c980b7-bcda-4ef9-8717-08a963511860",
+       "nodeType": "node",
+       "label": "0031　總攝止觀次第決定之理",
+       "work": "B000036",
+       "volume": 31,
+       "anchor": "toc-anchor-b6aca1d3-610f-4b55-a4ec-78a77491c57d",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-05-15",
+        "duration_end": "2021-05-21",
+        "version": "1.1",
+        "timestamp": "2021-12-10T02:11:54Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-04-16",
+      "duration_start": "2021-04-10",
+      "version": "1.1",
+      "timestamp": "2021-12-10T01:50:59Z"
+     }
+    }
+   ],
+   "meta": {
+    "duration_start": "2020-10-15",
+    "duration_end": "2020-10-21",
+    "version": "1.1",
+    "timestamp": "2024-05-14T15:11:20Z"
+   }
+  },
+  {
+   "id": "toc-4622cfa4-cbf8-4a36-bfca-7a5dec19aa13",
+   "nodeType": "folder",
+   "label": "第二卷　學奢摩他法一",
+   "work": "B000036",
+   "volume": 32,
+   "anchor": "toc-anchor-6fbb757d-17a0-40be-b88f-551cda88843e",
+   "children": [
+    {
+     "id": "toc-06ea3846-199f-4724-a979-39bd11c26d8c",
+     "nodeType": "folder",
+     "label": "修止資糧",
+     "work": "B000036",
+     "volume": 32,
+     "anchor": "toc-anchor-6fbb757d-17a0-40be-b88f-551cda88843e",
+     "children": [
+      {
+       "id": "toc-db2b216c-aa32-4edf-9039-4d2f99424d1e",
+       "nodeType": "node",
+       "label": "0032　安住於相順的環境",
+       "work": "B000036",
+       "volume": 32,
+       "anchor": "toc-anchor-6fbb757d-17a0-40be-b88f-551cda88843e",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-05-28",
+        "duration_start": "2021-05-22",
+        "version": "1.1",
+        "timestamp": "2023-10-06T00:40:33Z"
+       }
+      },
+      {
+       "id": "toc-d947ee86-409c-4c01-8f7b-615df65658c2",
+       "nodeType": "node",
+       "label": "0033　少欲、知足、捨棄眾多事務",
+       "work": "B000036",
+       "volume": 33,
+       "anchor": "toc-anchor-b19f2679-d048-4ae0-98dc-9ed9b5b6188c",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-06-04",
+        "duration_start": "2021-05-29",
+        "version": "1.1",
+        "timestamp": "2023-10-06T00:42:41Z"
+       }
+      },
+      {
+       "id": "toc-b3e4e856-c0d8-4b26-8537-84342a4abaa7",
+       "nodeType": "node",
+       "label": "0034　戒律清淨、捨棄欲求等分別",
+       "work": "B000036",
+       "volume": 34,
+       "anchor": "toc-anchor-e584aaf3-9279-4bcd-b079-a9f636ae7e20",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-06-11",
+        "duration_start": "2021-06-05",
+        "version": "1.1",
+        "timestamp": "2023-10-06T00:44:49Z"
+       }
+      },
+      {
+       "id": "toc-97ed8665-64b3-4609-ae84-549de918500c",
+       "nodeType": "node",
+       "label": "0035　修止資糧極為重要",
+       "work": "B000036",
+       "volume": 35,
+       "anchor": "toc-anchor-b5454cc7-3a12-4b38-acff-621ea7b32982",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-06-12",
+        "duration_end": "2021-06-18",
+        "version": "1.1",
+        "timestamp": "2023-10-06T00:46:42Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-05-28",
+      "duration_start": "2021-05-22",
+      "version": "1.1",
+      "timestamp": "2023-10-06T00:40:33Z"
+     }
+    },
+    {
+     "id": "toc-0ea3e740-2c0c-4e88-b1b1-92d4d743f995",
+     "nodeType": "folder",
+     "label": "身何威儀而修",
+     "work": "B000036",
+     "volume": 36,
+     "anchor": "toc-anchor-6d88d449-0a1c-4d95-8a1e-00f1ad654993",
+     "children": [
+      {
+       "id": "toc-39b6198f-b68d-41bf-9293-c4704b085ae9",
+       "nodeType": "node",
+       "label": "0036　修止的身威儀（一）",
+       "work": "B000036",
+       "volume": 36,
+       "anchor": "toc-anchor-6d88d449-0a1c-4d95-8a1e-00f1ad654993",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-06-19",
+        "duration_end": "2021-06-25",
+        "version": "1.1",
+        "timestamp": "2023-10-06T00:48:29Z"
+       }
+      },
+      {
+       "id": "toc-09f23adb-c2fd-46f4-acc7-f41ac166f2b2",
+       "nodeType": "node",
+       "label": "0037　修止的身威儀（二）",
+       "work": "B000036",
+       "volume": 37,
+       "anchor": "toc-anchor-54347806-5a85-4ab9-a0a2-3471618eee9f",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-07-02",
+        "duration_start": "2021-06-26",
+        "version": "1.1.1",
+        "timestamp": "2023-10-06T14:46:25Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2021-06-19",
+      "duration_end": "2021-06-25",
+      "version": "1.1",
+      "timestamp": "2023-10-06T00:48:29Z"
+     }
+    },
+    {
+     "id": "toc-58678635-32b4-46e5-b0dd-071867c2a75a",
+     "nodeType": "folder",
+     "label": "正釋修習之次第",
+     "work": "B000036",
+     "volume": 38,
+     "anchor": "toc-anchor-93996a72-490d-463f-87c6-8b3e889b0a72",
+     "children": [
+      {
+       "id": "toc-3225cb83-0c82-4652-accf-17d3fd42352c",
+       "nodeType": "node",
+       "label": "0038　諸大教典中的修定方法（一）",
+       "work": "B000036",
+       "volume": 38,
+       "anchor": "toc-anchor-93996a72-490d-463f-87c6-8b3e889b0a72",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-07-03",
+        "duration_end": "2021-07-09",
+        "version": "1.1",
+        "timestamp": "2023-10-06T01:07:52Z"
+       }
+      },
+      {
+       "id": "toc-7331768f-5ce3-45ac-899d-9ceeab4a46ac",
+       "nodeType": "node",
+       "label": "0039　諸大教典中的修定方法（二）",
+       "work": "B000036",
+       "volume": 39,
+       "anchor": "toc-anchor-856c79c3-cb49-4130-a345-b7158f0db21e",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-07-10",
+        "duration_end": "2021-07-16",
+        "version": "1.1",
+        "timestamp": "2023-10-06T14:11:30Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2021-07-03",
+      "duration_end": "2021-07-09",
+      "version": "1.1",
+      "timestamp": "2023-10-06T01:07:52Z"
+     }
+    },
+    {
+     "id": "toc-8320826a-45c8-4559-9233-d171848104b2",
+     "nodeType": "folder",
+     "label": "心注所緣先如何修",
+     "work": "B000036",
+     "volume": 40,
+     "anchor": "toc-anchor-a75c7c1c-8909-44c1-9bab-09aa09ebbaa0",
+     "children": [
+      {
+       "id": "toc-7f9a9ad0-eba7-45eb-8f2f-1b0b7f143e9a",
+       "nodeType": "node",
+       "label": "0040　思惟正定功德引動心意",
+       "work": "B000036",
+       "volume": 40,
+       "anchor": "toc-anchor-a75c7c1c-8909-44c1-9bab-09aa09ebbaa0",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-07-23",
+        "duration_start": "2021-07-17",
+        "version": "1.1",
+        "timestamp": "2023-10-06T01:39:49Z"
+       }
+      },
+      {
+       "id": "toc-36e3b74d-d61d-4e03-ad1d-e9041770c994",
+       "nodeType": "node",
+       "label": "0041　增強修定的勇悍心力",
+       "work": "B000036",
+       "volume": 41,
+       "anchor": "toc-anchor-69f5becd-bb12-4a4f-9419-096e00926d39",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-07-24",
+        "duration_end": "2021-07-30",
+        "version": "1.2",
+        "timestamp": "2023-10-06T01:53:27Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-07-23",
+      "duration_start": "2021-07-17",
+      "version": "1.1",
+      "timestamp": "2023-10-06T01:39:49Z"
+     }
+    },
+    {
+     "id": "toc-bd13a7db-21cf-4414-a53d-36fe01e949a7",
+     "nodeType": "folder",
+     "label": "明正所緣",
+     "work": "B000036",
+     "volume": 42,
+     "anchor": "toc-anchor-9f578a25-4021-420e-ae91-0a1c649286d9",
+     "children": [
+      {
+       "id": "toc-bb043d9a-7c72-425a-bbbe-2549cee9733d",
+       "nodeType": "node",
+       "label": "0042　周遍所緣",
+       "work": "B000036",
+       "volume": 42,
+       "anchor": "toc-anchor-9f578a25-4021-420e-ae91-0a1c649286d9",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-08-06",
+        "duration_start": "2021-07-31",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:37:01Z"
+       }
+      },
+      {
+       "id": "toc-38f55140-bd85-4507-b93d-8562c8cf8974",
+       "nodeType": "node",
+       "label": "0043　淨行所緣（一）",
+       "work": "B000036",
+       "volume": 43,
+       "anchor": "toc-anchor-20729cb4-ce67-4b1e-836d-3ce359304666",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-08-13",
+        "duration_start": "2021-08-07",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:38:40Z"
+       }
+      },
+      {
+       "id": "toc-69c8409c-c5fa-4aa3-af9e-c44f2df8dfd1",
+       "nodeType": "node",
+       "label": "0044　淨行所緣（二）",
+       "work": "B000036",
+       "volume": 44,
+       "anchor": "toc-anchor-c638c7c1-04f9-4eea-abe9-40f7e362bc3b",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-08-20",
+        "duration_start": "2021-08-14",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:39:50Z"
+       }
+      },
+      {
+       "id": "toc-96db545b-58fc-47f4-a70d-cb600ba1e256",
+       "nodeType": "node",
+       "label": "0045　善巧所緣",
+       "work": "B000036",
+       "volume": 45,
+       "anchor": "toc-anchor-cce73587-a80a-4772-844a-06f9a20f011b",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-08-27",
+        "duration_start": "2021-08-21",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:40:42Z"
+       }
+      },
+      {
+       "id": "toc-977810c5-06f3-4015-b24d-6f0867d9c150",
+       "nodeType": "node",
+       "label": "0046　淨惑所緣",
+       "work": "B000036",
+       "volume": 46,
+       "anchor": "toc-anchor-a7a335e0-47d6-4416-83ef-bae3bfc6e615",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-08-28",
+        "duration_end": "2021-09-03",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:44:49Z"
+       }
+      },
+      {
+       "id": "toc-eefd208b-f5c4-4b36-a92c-9842440ee6c3",
+       "nodeType": "node",
+       "label": "0047　依靠具足殊勝目的所緣",
+       "work": "B000036",
+       "volume": 47,
+       "anchor": "toc-anchor-1f42f8cf-1b82-4a19-a101-b72b9a44af6d",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-09-04",
+        "duration_end": "2021-09-10",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:46:08Z"
+       }
+      },
+      {
+       "id": "toc-e17282db-88f9-4ab8-86de-ea251157cf1b",
+       "nodeType": "node",
+       "label": "0048　破除修空性不應有所緣的見解",
+       "work": "B000036",
+       "volume": 48,
+       "anchor": "toc-anchor-aab93d84-b447-4e8e-b7a6-fddb0b26d0b3",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-09-11",
+        "duration_end": "2021-09-17",
+        "version": "1.1",
+        "timestamp": "2023-10-06T02:47:20Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-08-06",
+      "duration_start": "2021-07-31",
+      "version": "1.1",
+      "timestamp": "2023-10-06T02:37:01Z"
+     }
+    },
+    {
+     "id": "toc-1e5f0d6c-8082-4b99-aef9-701c1ad70002",
+     "nodeType": "folder",
+     "label": "顯示何等補特伽羅應緣何境",
+     "work": "B000036",
+     "volume": 49,
+     "anchor": "toc-anchor-58fcfe0c-9d69-4b21-8faa-56a3082a2816",
+     "children": [
+      {
+       "id": "toc-bed800aa-1c85-4f17-b759-2cb2c84fe0f2",
+       "nodeType": "node",
+       "label": "0049　哪種補特伽羅應緣的淨行所緣（一）",
+       "work": "B000036",
+       "volume": 49,
+       "anchor": "toc-anchor-58fcfe0c-9d69-4b21-8faa-56a3082a2816",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-09-24",
+        "duration_start": "2021-09-18",
+        "version": "1.1",
+        "timestamp": "2023-10-06T14:47:30Z"
+       }
+      },
+      {
+       "id": "toc-20fb30d5-1c65-484d-ae61-a6c160a88107",
+       "nodeType": "node",
+       "label": "0050　哪種補特伽羅應緣的淨行所緣（二）",
+       "work": "B000036",
+       "volume": 50,
+       "anchor": "toc-anchor-537bfccd-0f34-4992-9b09-18ddfe167746",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-09-25",
+        "duration_end": "2021-10-01",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:17:13Z"
+       }
+      },
+      {
+       "id": "toc-26dda45a-5aa8-4bb7-a451-64b5e3266d7f",
+       "nodeType": "node",
+       "label": "0051　哪種補特伽羅應緣的善巧所緣",
+       "work": "B000036",
+       "volume": 51,
+       "anchor": "toc-anchor-c51a6dad-6713-48af-9992-0452b74d1f68",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-10-08",
+        "duration_start": "2021-10-02",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:15:55Z"
+       }
+      },
+      {
+       "id": "toc-c742f2da-794d-45ce-bab5-4190159bf124",
+       "nodeType": "node",
+       "label": "0052　哪種補特伽羅應緣的淨惑所緣",
+       "work": "B000036",
+       "volume": 52,
+       "anchor": "toc-anchor-b0dfd9ca-5951-479b-a332-fafc3da114ad",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-10-09",
+        "duration_end": "2021-10-15",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:15:13Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2021-09-24",
+      "duration_start": "2021-09-18",
+      "version": "1.1",
+      "timestamp": "2023-10-06T14:47:30Z"
+     }
+    },
+    {
+     "id": "toc-c5928cf3-3d85-4ad0-a45c-a77403a3ff8b",
+     "nodeType": "folder",
+     "label": "明此處所緣",
+     "work": "B000036",
+     "volume": 53,
+     "anchor": "toc-anchor-d7fbe7d9-6c9a-4b1d-965d-afa1caabef2c",
+     "children": [
+      {
+       "id": "toc-6269602f-bd2e-4637-b123-4450977bcaa8",
+       "nodeType": "node",
+       "label": "0053　辨明當前此處的所緣",
+       "work": "B000036",
+       "volume": 53,
+       "anchor": "toc-anchor-d7fbe7d9-6c9a-4b1d-965d-afa1caabef2c",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-10-16",
+        "duration_end": "2021-10-22",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:14:37Z"
+       }
+      },
+      {
+       "id": "toc-e9a65b35-d15b-4a05-ab23-7df759a3ff34",
+       "nodeType": "node",
+       "label": "0054　緣佛像修三摩地",
+       "work": "B000036",
+       "volume": 54,
+       "anchor": "toc-anchor-84d6df11-376e-43a2-8bca-7198f141a9fa",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-10-23",
+        "duration_end": "2021-10-29",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:13:48Z"
+       }
+      },
+      {
+       "id": "toc-f2f9c21c-a84d-4b2d-a510-cd9a2323f0b7",
+       "nodeType": "node",
+       "label": "0055　緣著什麼樣的佛像來修定",
+       "work": "B000036",
+       "volume": 55,
+       "anchor": "toc-anchor-500f02bc-0e8e-437f-b258-64f86d980b22",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-10-30",
+        "duration_end": "2021-11-05",
+        "version": "1.1",
+        "timestamp": "2023-10-06T15:13:13Z"
+       }
+      },
+      {
+       "id": "toc-f05cf9a4-a89b-46db-9622-6d8376dff0cf",
+       "nodeType": "node",
+       "label": "0056　觀想佛像為所緣的要點（一）",
+       "work": "B000036",
+       "volume": 56,
+       "anchor": "toc-anchor-736e29df-63c4-450a-9dac-2693108755a8",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-11-06",
+        "duration_end": "2021-11-12",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:03:56Z"
+       }
+      },
+      {
+       "id": "toc-ec8d166b-cad2-404e-8478-aa00768d014f",
+       "nodeType": "node",
+       "label": "0057　觀想佛像為所緣的要點（二）",
+       "work": "B000036",
+       "volume": 57,
+       "anchor": "toc-anchor-9be7b011-ec1b-453c-8245-61767af63ab1",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-11-13",
+        "duration_end": "2021-11-19",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:04:43Z"
+       }
+      },
+      {
+       "id": "toc-5a10f1cc-a6d4-4d1e-ae0e-b8aa8d500d67",
+       "nodeType": "node",
+       "label": "0058　觀想佛像為所緣的要點（三）",
+       "work": "B000036",
+       "volume": 58,
+       "anchor": "toc-anchor-6b70e1c2-c694-42be-87f1-2b648ff2bf81",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-11-26",
+        "duration_start": "2021-11-20",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:06:16Z"
+       }
+      },
+      {
+       "id": "toc-82d60192-8441-46a4-a4fc-d1210f4b2f12",
+       "nodeType": "node",
+       "label": "0059　觀想佛像為所緣的要點（四）",
+       "work": "B000036",
+       "volume": 59,
+       "anchor": "toc-anchor-7127eb8c-e0fa-4c5d-b3f3-49893d38214b",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-11-27",
+        "duration_end": "2021-12-03",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:07:42Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2021-10-16",
+      "duration_end": "2021-10-22",
+      "version": "1.1",
+      "timestamp": "2023-10-06T15:14:37Z"
+     }
+    },
+    {
+     "id": "toc-a80fc49b-ac8c-48ab-980b-424a57f5b143",
+     "nodeType": "folder",
+     "label": "如何注心之理",
+     "work": "B000036",
+     "volume": 60,
+     "anchor": "toc-anchor-5def5464-77ef-4d7b-a9ca-e431ca8c4ecf",
+     "children": [
+      {
+       "id": "toc-334f0cf8-f06e-46a5-b757-65af8c71c528",
+       "nodeType": "node",
+       "label": "0060　此處所修三摩地的二種殊勝",
+       "work": "B000036",
+       "volume": 60,
+       "anchor": "toc-anchor-5def5464-77ef-4d7b-a9ca-e431ca8c4ecf",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-12-04",
+        "duration_end": "2021-12-10",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:08:58Z"
+       }
+      },
+      {
+       "id": "toc-14900b5d-253a-4b40-a348-d964719ea91b",
+       "nodeType": "node",
+       "label": "0061　修止的違緣與順緣",
+       "work": "B000036",
+       "volume": 61,
+       "anchor": "toc-anchor-bcc3ab6d-f2a4-462a-84f0-f80fdffb0933",
+       "children": [],
+       "meta": {
+        "duration_start": "2021-12-11",
+        "duration_end": "2021-12-17",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:55:01Z"
+       }
+      },
+      {
+       "id": "toc-b66e9259-42c8-4bd7-b206-fb1063e28c21",
+       "nodeType": "node",
+       "label": "0062　修學正念（一）",
+       "work": "B000036",
+       "volume": 62,
+       "anchor": "toc-anchor-fbab97de-b77f-4b3b-a59c-e71fd8cdf1ef",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-12-24",
+        "duration_start": "2021-12-18",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:53:49Z"
+       }
+      },
+      {
+       "id": "toc-0dafb099-e8bd-4099-98aa-54bb70f613b6",
+       "nodeType": "node",
+       "label": "0063　修學正念（二）",
+       "work": "B000036",
+       "volume": 63,
+       "anchor": "toc-anchor-929fb507-9b1a-4805-9b49-44912e8c7103",
+       "children": [],
+       "meta": {
+        "duration_end": "2021-12-31",
+        "duration_start": "2021-12-25",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:15:23Z"
+       }
+      },
+      {
+       "id": "toc-07de2c03-207d-4a8a-8286-d2d1010f2ad3",
+       "nodeType": "node",
+       "label": "0064　修學正念（三）",
+       "work": "B000036",
+       "volume": 64,
+       "anchor": "toc-anchor-76bf2a02-bee3-4716-8658-d3b2b6b7932d",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-01-01",
+        "duration_end": "2022-01-07",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:15:28Z"
+       }
+      },
+      {
+       "id": "toc-a5c1b675-2590-4cb3-9855-5e0765b4f7df",
+       "nodeType": "node",
+       "label": "0065　破斥「善緩即善修」之說",
+       "work": "B000036",
+       "volume": 65,
+       "anchor": "toc-anchor-ae3f1c61-0503-4b3c-a9d7-90bd832919f0",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-01-14",
+        "duration_start": "2022-01-08",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:52:20Z"
+       }
+      },
+      {
+       "id": "toc-1642351a-4893-4d11-85fd-dcad6362a026",
+       "nodeType": "node",
+       "label": "0066　太急太緩難生無過三摩地（一）",
+       "work": "B000036",
+       "volume": 66,
+       "anchor": "toc-anchor-07b00f67-ca76-4e6a-af07-98cfd9ea21e1",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-01-15",
+        "duration_end": "2022-01-21",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:51:18Z"
+       }
+      },
+      {
+       "id": "toc-892c5771-e6e0-4366-b5c1-a7d96a07fc57",
+       "nodeType": "node",
+       "label": "0067　太急太緩難生無過三摩地（二）",
+       "work": "B000036",
+       "volume": 67,
+       "anchor": "toc-anchor-3828d3bc-e88c-4dbc-b27f-de62506eb902",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-01-22",
+        "duration_end": "2022-01-28",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:49:44Z"
+       }
+      },
+      {
+       "id": "toc-97405864-6e1e-4322-b53c-fd44da6b2107",
+       "nodeType": "node",
+       "label": "0068　堅固有力的正念極為重要",
+       "work": "B000036",
+       "volume": 68,
+       "anchor": "toc-anchor-a3808ff5-7430-46f1-b10b-073685e18dce",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-02-04",
+        "duration_start": "2022-01-29",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:48:17Z"
+       }
+      },
+      {
+       "id": "toc-46926061-0015-441b-afe3-18ee924a72ea",
+       "nodeType": "node",
+       "label": "0069　觀察安住所緣的修正念法",
+       "work": "B000036",
+       "volume": 69,
+       "anchor": "toc-anchor-4f5f86e9-d5e9-469d-8e1b-dc25a4dc8927",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-02-11",
+        "duration_start": "2022-02-05",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:46:33Z"
+       }
+      },
+      {
+       "id": "toc-75f3c588-aada-403a-84d3-7ba75e098573",
+       "nodeType": "node",
+       "label": "0070　上座的時長（一）",
+       "work": "B000036",
+       "volume": 70,
+       "anchor": "toc-anchor-8d3871f2-b062-4ca3-b2af-b367c73bb376",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-02-18",
+        "duration_start": "2022-02-12",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:44:28Z"
+       }
+      },
+      {
+       "id": "toc-16ca3ffb-fe6c-4037-9b79-19e91063b045",
+       "nodeType": "node",
+       "label": "0071　上座的時長（二）",
+       "work": "B000036",
+       "volume": 71,
+       "anchor": "toc-anchor-679147e7-b793-408b-9671-d7afb5bc5f2a",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-02-25",
+        "duration_start": "2022-02-19",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:17:21Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2021-12-04",
+      "duration_end": "2021-12-10",
+      "version": "1.1",
+      "timestamp": "2023-10-06T16:08:58Z"
+     }
+    }
+   ],
+   "meta": {
+    "duration_end": "2021-05-28",
+    "duration_start": "2021-05-22",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:40:33Z"
+   }
+  },
+  {
+   "id": "toc-321f58d7-0f18-4de2-b883-50fc7c361a7d",
+   "nodeType": "folder",
+   "label": "第三卷　學奢摩他法二",
+   "work": "B000036",
+   "volume": 72,
+   "anchor": "toc-anchor-b2283ac2-483d-48f8-8a82-a885000a8d7e",
+   "children": [
+    {
+     "id": "toc-355e8d13-c73f-492c-8d89-9bf56690c9aa",
+     "nodeType": "folder",
+     "label": "修習對治不知沉掉",
+     "work": "B000036",
+     "volume": 72,
+     "anchor": "toc-anchor-b2283ac2-483d-48f8-8a82-a885000a8d7e",
+     "children": [
+      {
+       "id": "toc-b06908e4-75ca-4f2b-adae-c3ca8cb0fd7e",
+       "nodeType": "node",
+       "label": "0072　認識掉舉",
+       "work": "B000036",
+       "volume": 72,
+       "anchor": "toc-anchor-b2283ac2-483d-48f8-8a82-a885000a8d7e",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-03-04",
+        "duration_start": "2022-02-26",
+        "version": "1.1",
+        "timestamp": "2023-03-27T23:01:00Z"
+       }
+      },
+      {
+       "id": "toc-6868e346-e587-46c1-a881-46995b268825",
+       "nodeType": "node",
+       "label": "0073　辨明昏沉與沉沒",
+       "work": "B000036",
+       "volume": 73,
+       "anchor": "toc-anchor-5918c44d-5552-4fb0-85a4-435af8b2c86f",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-03-11",
+        "duration_start": "2022-03-05",
+        "version": "1.1",
+        "timestamp": "2023-03-27T23:51:56Z"
+       }
+      },
+      {
+       "id": "toc-532227ab-55a0-4e83-add8-e87b820497e4",
+       "nodeType": "node",
+       "label": "0074　認識沉沒",
+       "work": "B000036",
+       "volume": 74,
+       "anchor": "toc-anchor-2bcf72ff-9b56-417e-a291-3df78c23046d",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-03-18",
+        "duration_start": "2022-03-12",
+        "version": "1.1",
+        "timestamp": "2023-03-28T18:20:58Z"
+       }
+      },
+      {
+       "id": "toc-600a6f78-8555-4623-aa35-7cd42143f249",
+       "nodeType": "node",
+       "label": "0075　從體驗上細心覺察沉掉",
+       "work": "B000036",
+       "volume": 75,
+       "anchor": "toc-anchor-18d17a87-527d-4f93-9b30-63c780467258",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-03-25",
+        "duration_start": "2022-03-19",
+        "version": "1.1",
+        "timestamp": "2023-03-29T01:12:26Z"
+       }
+      },
+      {
+       "id": "toc-826a2015-8499-4c05-9728-d554855c8525",
+       "nodeType": "node",
+       "label": "0076　沒有正知則無法覺察沉掉",
+       "work": "B000036",
+       "volume": 76,
+       "anchor": "toc-anchor-c641e28a-707b-4f26-9d95-b56418b75333",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-03-26",
+        "duration_end": "2022-04-01",
+        "version": "1.1",
+        "timestamp": "2023-03-29T22:36:42Z"
+       }
+      },
+      {
+       "id": "toc-2882170a-0cca-4206-b8c2-048bab3cfb7b",
+       "nodeType": "node",
+       "label": "0077　生起正知的二種方法",
+       "work": "B000036",
+       "volume": 77,
+       "anchor": "toc-anchor-bde58c90-aaac-45c3-9c57-577a1754b049",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-04-08",
+        "duration_start": "2022-04-02",
+        "version": "1.1",
+        "timestamp": "2023-03-29T23:05:13Z"
+       }
+      },
+      {
+       "id": "toc-de4520c7-cc52-437c-b2f4-1433180b5ccc",
+       "nodeType": "node",
+       "label": "0078　善加辨別正念與正知的作用",
+       "work": "B000036",
+       "volume": 78,
+       "anchor": "toc-anchor-f04653d8-a528-4884-add6-dd8ace226f33",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-04-09",
+        "duration_end": "2022-04-15",
+        "version": "1.1",
+        "timestamp": "2023-10-06T17:22:13Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2022-03-04",
+      "duration_start": "2022-02-26",
+      "version": "1.1",
+      "timestamp": "2023-03-27T23:01:00Z"
+     }
+    },
+    {
+     "id": "toc-f1136606-55b3-41b5-bafc-0403c24f2556",
+     "nodeType": "folder",
+     "label": "修習對治知已不為斷彼勤加功用",
+     "work": "B000036",
+     "volume": 79,
+     "anchor": "toc-anchor-3a102a7a-cd12-435b-b3a9-cfed08dfe676",
+     "children": [
+      {
+       "id": "toc-b29fdd17-bc98-4b15-ba36-74f099c31c2c",
+       "nodeType": "node",
+       "label": "0079　思心所的作用",
+       "work": "B000036",
+       "volume": 79,
+       "anchor": "toc-anchor-3a102a7a-cd12-435b-b3a9-cfed08dfe676",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-04-22",
+        "duration_start": "2022-04-16",
+        "version": "1.1",
+        "timestamp": "2023-10-06T17:20:42Z"
+       }
+      },
+      {
+       "id": "toc-cdda159f-92c7-4584-b4b2-fca03455cc86",
+       "nodeType": "node",
+       "label": "0080　滅除沉沒的方法（一）",
+       "work": "B000036",
+       "volume": 80,
+       "anchor": "toc-anchor-cc9f03d4-5769-43af-9f65-22a56c9e4f91",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-04-23",
+        "duration_end": "2022-04-29",
+        "version": "1.1",
+        "timestamp": "2023-10-06T17:19:26Z"
+       }
+      },
+      {
+       "id": "toc-4329ce5a-6bc6-4d19-8191-1ef05725664e",
+       "nodeType": "node",
+       "label": "0081　滅除沉沒的方法（二）",
+       "work": "B000036",
+       "volume": 81,
+       "anchor": "toc-anchor-e5250a71-c416-4939-874e-ef29bdde3c2d",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-04-30",
+        "duration_end": "2022-05-06",
+        "version": "1.1",
+        "timestamp": "2023-10-06T17:17:49Z"
+       }
+      },
+      {
+       "id": "toc-5dd0be6b-3b7f-4e7a-85dc-4598af3c7380",
+       "nodeType": "node",
+       "label": "0082　滅除沉沒的方法（三）",
+       "work": "B000036",
+       "volume": 82,
+       "anchor": "toc-anchor-b49d94b5-3187-481c-a04c-2eaf0fe0d13b",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-05-07",
+        "duration_end": "2022-05-13",
+        "version": "1.1",
+        "timestamp": "2023-10-06T17:14:19Z"
+       }
+      },
+      {
+       "id": "toc-4d25798b-672a-4e39-b4f9-aa71822e306a",
+       "nodeType": "node",
+       "label": "0083　滅除沉沒的方法（四）",
+       "work": "B000036",
+       "volume": 83,
+       "anchor": "toc-anchor-e2a0badc-720c-44b0-aa91-c8f1a208ad8c",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-05-20",
+        "duration_start": "2022-05-14",
+        "version": "1.1",
+        "timestamp": "2023-10-06T16:18:15Z"
+       }
+      },
+      {
+       "id": "toc-b23044b0-99c9-42d9-b631-6777ca72f5be",
+       "nodeType": "node",
+       "label": "0084　滅除沉沒的方法（五）",
+       "work": "B000036",
+       "volume": 84,
+       "anchor": "toc-anchor-c347a3ea-6dca-4df4-86fe-1a854b5d5351",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-05-21",
+        "duration_end": "2022-05-27",
+        "version": "1.1.1",
+        "timestamp": "2024-10-23T13:41:04Z"
+       }
+      },
+      {
+       "id": "toc-e4b0d673-18b0-4cf5-aa61-b2566e825ec0",
+       "nodeType": "node",
+       "label": "0085　滅除沉沒的方法（六）",
+       "work": "B000036",
+       "volume": 85,
+       "anchor": "toc-anchor-c513397b-7082-42fb-b15a-75b6b24da066",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-06-03",
+        "duration_start": "2022-05-28",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:31:30Z"
+       }
+      },
+      {
+       "id": "toc-ebcbdbd9-ad92-4bb0-8974-f2384029a244",
+       "nodeType": "node",
+       "label": "0086　滅除掉舉的方法（一）",
+       "work": "B000036",
+       "volume": 86,
+       "anchor": "toc-anchor-23b94f39-7686-478c-9ee3-60f5fb7b8b65",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-06-04",
+        "duration_end": "2022-06-10",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:30:23Z"
+       }
+      },
+      {
+       "id": "toc-d4802267-6b01-4f62-bfcd-c8ba2ba2e5cb",
+       "nodeType": "node",
+       "label": "0087　滅除掉舉的方法（二）",
+       "work": "B000036",
+       "volume": 87,
+       "anchor": "toc-anchor-64d9caba-8b8e-4589-9862-02053f20b7ff",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-06-11",
+        "duration_end": "2022-06-17",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:29:05Z"
+       }
+      },
+      {
+       "id": "toc-11d0a841-f1eb-466f-857c-7da3547ba15f",
+       "nodeType": "node",
+       "label": "0088　辨識產生沉掉的因（一）",
+       "work": "B000036",
+       "volume": 88,
+       "anchor": "toc-anchor-8128d8ce-ac69-4aef-8544-3f6b3d8cb552",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-06-18",
+        "duration_end": "2022-06-24",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:26:20Z"
+       }
+      },
+      {
+       "id": "toc-519244d3-b4f3-41cf-b4a8-0ad8d12acbe8",
+       "nodeType": "node",
+       "label": "0089　辨識產生沉掉的因（二）",
+       "work": "B000036",
+       "volume": 89,
+       "anchor": "toc-anchor-4b98db18-e00a-4147-a574-cd0d4ec914bc",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-06-25",
+        "duration_end": "2022-07-01",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:25:11Z"
+       }
+      },
+      {
+       "id": "toc-ac0b73d0-d15a-48d1-b5a1-70d6a85d4565",
+       "nodeType": "node",
+       "label": "0090　辨識產生沉掉的因（三）",
+       "work": "B000036",
+       "volume": 90,
+       "anchor": "toc-anchor-843e8e22-f1d3-4c62-9b8d-5b5045638adf",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-07-08",
+        "duration_start": "2022-07-02",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:23:55Z"
+       }
+      },
+      {
+       "id": "toc-4005174d-8b50-47e1-9902-1e49eaa0f097",
+       "nodeType": "node",
+       "label": "0091　不作行的過失",
+       "work": "B000036",
+       "volume": 91,
+       "anchor": "toc-anchor-81f121b6-87d9-47f4-ad13-26486dc56b21",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-07-15",
+        "duration_start": "2022-07-09",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:55:42Z"
+       }
+      },
+      {
+       "id": "toc-bf5ec028-8799-4999-be6d-2f2204db756a",
+       "nodeType": "node",
+       "label": "0092　交替修習住分及明分力",
+       "work": "B000036",
+       "volume": 92,
+       "anchor": "toc-anchor-b87fdf51-1e6c-42ae-834c-3d141eddf467",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-07-16",
+        "duration_end": "2022-07-22",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:54:19Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2022-04-22",
+      "duration_start": "2022-04-16",
+      "version": "1.1",
+      "timestamp": "2023-10-06T17:20:42Z"
+     }
+    },
+    {
+     "id": "toc-39ef6dd2-a4a2-41f8-9223-fbcc8132f2e5",
+     "nodeType": "folder",
+     "label": "離沉掉時應如何修",
+     "work": "B000036",
+     "volume": 93,
+     "anchor": "toc-anchor-4a9e4a97-a608-47d1-8c9b-bfbf4008d0b3",
+     "children": [
+      {
+       "id": "toc-ff49ef44-e9dd-4efa-9283-f048dfb2b729",
+       "nodeType": "node",
+       "label": "0093　離沉掉時勤奮是過失",
+       "work": "B000036",
+       "volume": 93,
+       "anchor": "toc-anchor-4a9e4a97-a608-47d1-8c9b-bfbf4008d0b3",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-07-29",
+        "duration_start": "2022-07-23",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:53:00Z"
+       }
+      },
+      {
+       "id": "toc-5a38bd15-32b1-416a-8bf4-6595620bf45c",
+       "nodeType": "node",
+       "label": "0094　修持令心放緩的等捨",
+       "work": "B000036",
+       "volume": 94,
+       "anchor": "toc-anchor-b18df4b3-2cb0-4dfa-af53-1fb09ec5650f",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-08-05",
+        "duration_start": "2022-07-30",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:52:15Z"
+       }
+      },
+      {
+       "id": "toc-f8259f73-c7b8-4ab4-abb7-c7e84844717c",
+       "nodeType": "node",
+       "label": "0095　「正斷」與「神足」的意涵",
+       "work": "B000036",
+       "volume": 95,
+       "anchor": "toc-anchor-4ed1a300-d234-4737-833c-f35c034bd4bc",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-08-06",
+        "duration_end": "2022-08-12",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:49:06Z"
+       }
+      },
+      {
+       "id": "toc-f57c677e-0e3b-4714-9538-594845a8ec17",
+       "nodeType": "node",
+       "label": "0096　五眼與六神通的意涵",
+       "work": "B000036",
+       "volume": 96,
+       "anchor": "toc-anchor-4d223514-d924-4deb-9ba1-26e711cb90c9",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-08-13",
+        "duration_end": "2022-08-19",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:47:17Z"
+       }
+      },
+      {
+       "id": "toc-50b18290-4aaf-4b5e-b423-2ba98d355640",
+       "nodeType": "node",
+       "label": "0097　五過失與八斷行（一）",
+       "work": "B000036",
+       "volume": 97,
+       "anchor": "toc-anchor-9d368e58-eed9-441f-904b-0efe28a0f71d",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-08-20",
+        "duration_end": "2022-08-26",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:45:58Z"
+       }
+      },
+      {
+       "id": "toc-e9918e10-5741-420a-bfed-961de15d557a",
+       "nodeType": "node",
+       "label": "0098　五過失與八斷行（二）",
+       "work": "B000036",
+       "volume": 98,
+       "anchor": "toc-anchor-d88b973c-9df0-4a10-8690-d85bbfa31988",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-08-27",
+        "duration_end": "2022-09-02",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:44:58Z"
+       }
+      },
+      {
+       "id": "toc-1e7ba0d3-bd55-4446-9d61-8417e41f2c0c",
+       "nodeType": "node",
+       "label": "0099　五過失與八斷行（三）",
+       "work": "B000036",
+       "volume": 99,
+       "anchor": "toc-anchor-d9977d05-f7fa-403e-ad5f-1632e5a8d096",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-09-03",
+        "duration_end": "2022-09-09",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:44:10Z"
+       }
+      },
+      {
+       "id": "toc-66b4d5e8-c4ec-4fbf-aa07-4051aa63b8e8",
+       "nodeType": "node",
+       "label": "0100　修習四神足的方法（一）",
+       "work": "B000036",
+       "volume": 100,
+       "anchor": "toc-anchor-dd1705e6-5ac2-4d4e-8689-50d251e86c16",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-09-16",
+        "duration_start": "2022-09-10",
+        "version": "1.1",
+        "timestamp": "2023-10-11T16:43:07Z"
+       }
+      },
+      {
+       "id": "toc-6aa57f86-7d0c-4250-8bed-200e71b52bad",
+       "nodeType": "node",
+       "label": "0101　修習四神足的方法（二）",
+       "work": "B000036",
+       "volume": 101,
+       "anchor": "toc-anchor-bec72b91-26d9-442b-89ec-833fe87b9ce4",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-09-17",
+        "duration_end": "2022-09-23",
+        "version": "1.1",
+        "timestamp": "2023-10-11T15:36:22Z"
+       }
+      },
+      {
+       "id": "toc-fce8a1e0-655c-45bc-81ac-3f2f836ac17c",
+       "nodeType": "node",
+       "label": "0102　善來阿羅漢的故事（一）",
+       "work": "B000036",
+       "volume": 102,
+       "anchor": "toc-anchor-81ff853e-3cf9-46aa-8870-ac12ea3f16a2",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-09-30",
+        "duration_start": "2022-09-24",
+        "version": "1.1",
+        "timestamp": "2023-03-22T13:22:48Z"
+       }
+      },
+      {
+       "id": "toc-2a99552c-d83e-44e4-8001-92c5cdde85bb",
+       "nodeType": "node",
+       "label": "0103　善來阿羅漢的故事（二）",
+       "work": "B000036",
+       "volume": 103,
+       "anchor": "toc-anchor-c29d9230-b233-4b55-abe3-d707dc8d9d72",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-10-01",
+        "duration_end": "2022-10-07",
+        "version": "1.1",
+        "timestamp": "2023-03-22T17:53:54Z"
+       }
+      },
+      {
+       "id": "toc-0a8ac608-2ebe-41a4-a113-0ea703d35c47",
+       "nodeType": "node",
+       "label": "0104　善來阿羅漢的故事（三）",
+       "work": "B000036",
+       "volume": 104,
+       "anchor": "toc-anchor-99267644-17d1-497a-ade7-0509213ee353",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-10-14",
+        "duration_start": "2022-10-08",
+        "version": "1.1",
+        "timestamp": "2023-03-23T01:01:53Z"
+       }
+      },
+      {
+       "id": "toc-a3f0f07d-f699-4933-8e53-e6a4de9b8217",
+       "nodeType": "node",
+       "label": "0105　善來阿羅漢的故事（四）",
+       "work": "B000036",
+       "volume": 105,
+       "anchor": "toc-anchor-d24b7752-63c4-478e-9299-10875a89cdea",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-10-21",
+        "duration_start": "2022-10-15",
+        "version": "1.1",
+        "timestamp": "2023-03-21T00:54:16Z"
+       }
+      },
+      {
+       "id": "toc-ac671866-dabf-4409-93f6-4b4f060910c8",
+       "nodeType": "node",
+       "label": "0106　善來阿羅漢的故事（五）",
+       "work": "B000036",
+       "volume": 106,
+       "anchor": "toc-anchor-6af9bf23-cb38-4ca1-98ab-6b3cbee5732d",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-11-04",
+        "duration_start": "2022-10-29",
+        "version": "1.1",
+        "timestamp": "2023-03-23T12:02:41Z"
+       }
+      },
+      {
+       "id": "toc-e1c0aba2-2127-4a9a-b363-1cd80de2fdd4",
+       "nodeType": "node",
+       "label": "0107　善來阿羅漢的故事（六）",
+       "work": "B000036",
+       "volume": 107,
+       "anchor": "toc-anchor-a1cad3a5-6816-4560-90d5-4553e889f4c0",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-11-11",
+        "duration_start": "2022-11-05",
+        "version": "1.1.1",
+        "timestamp": "2023-03-23T22:57:01Z"
+       }
+      },
+      {
+       "id": "toc-4ef0d7d0-c0d6-4842-80df-5c11018dce16",
+       "nodeType": "node",
+       "label": "0108　善來阿羅漢的故事（七）",
+       "work": "B000036",
+       "volume": 108,
+       "anchor": "toc-anchor-f981d66f-3234-4fb1-8841-fa927b4b956c",
+       "children": [],
+       "meta": {
+        "duration_end": "2022-11-18",
+        "duration_start": "2022-11-12",
+        "version": "1.1",
+        "timestamp": "2023-03-23T23:30:32Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2022-07-29",
+      "duration_start": "2022-07-23",
+      "version": "1.1",
+      "timestamp": "2023-10-11T16:53:00Z"
+     }
+    }
+   ],
+   "meta": {
+    "duration_end": "2022-03-04",
+    "duration_start": "2022-02-26",
+    "version": "1.1",
+    "timestamp": "2023-03-27T23:01:00Z"
+   }
+  },
+  {
+   "id": "toc-a5f80502-413a-4456-a4de-3dff4e3e8b07",
+   "nodeType": "folder",
+   "label": "第四卷　學奢摩他法三",
+   "work": "B000036",
+   "volume": 109,
+   "anchor": "toc-anchor-86c68713-5c17-401b-a9c0-ed6162c71aff",
+   "children": [
+    {
+     "id": "toc-e7819011-e4b0-4fcb-9039-83f050bc72e1",
+     "nodeType": "folder",
+     "label": "正明引生住心次第",
+     "work": "B000036",
+     "volume": 109,
+     "anchor": "toc-anchor-86c68713-5c17-401b-a9c0-ed6162c71aff",
+     "children": [
+      {
+       "id": "toc-a4d7d684-5686-4b6a-90c4-3e465cfea440",
+       "nodeType": "node",
+       "label": "0109　九住心（一）",
+       "work": "B000036",
+       "volume": 109,
+       "anchor": "toc-anchor-86c68713-5c17-401b-a9c0-ed6162c71aff",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-11-19",
+        "duration_end": "2022-11-25",
+        "version": "1.0",
+        "timestamp": "2022-11-19T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-9521d52c-d1d6-4a8b-bb93-5df3d8de0e1e",
+       "nodeType": "node",
+       "label": "0110　九住心（二）",
+       "work": "B000036",
+       "volume": 110,
+       "anchor": "toc-anchor-08cffd90-9aa2-4d7a-9dc3-d6a6f6c25f73",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-11-26",
+        "duration_end": "2022-12-02",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:07:12Z"
+       }
+      },
+      {
+       "id": "toc-aa9730f8-16bd-4141-ae20-eb8dc0941554",
+       "nodeType": "node",
+       "label": "0111　九住心（三）",
+       "work": "B000036",
+       "volume": 111,
+       "anchor": "toc-anchor-4d7550ed-1151-41f5-8e2f-b10f9b945bc8",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-12-03",
+        "duration_end": "2022-12-09",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:07:50Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2022-11-19",
+      "duration_end": "2022-11-25",
+      "version": "1.0",
+      "timestamp": "2022-11-19T00:35:00Z"
+     }
+    },
+    {
+     "id": "toc-c42247e9-cdb2-4055-920d-f2b228b8dc7e",
+     "nodeType": "folder",
+     "label": "由六力成彼之法",
+     "work": "B000036",
+     "volume": 112,
+     "anchor": "toc-anchor-7d5068fa-5ec5-4891-9bff-d603c149d4f9",
+     "children": [
+      {
+       "id": "toc-cda208bb-9f0a-43a5-b221-817d8a5cdca0",
+       "nodeType": "node",
+       "label": "0112　六力成就九住心",
+       "work": "B000036",
+       "volume": 112,
+       "anchor": "toc-anchor-7d5068fa-5ec5-4891-9bff-d603c149d4f9",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-12-10",
+        "duration_end": "2022-12-16",
+        "version": "1.0.1",
+        "timestamp": "2022-12-10T14:30:12Z"
+       }
+      },
+      {
+       "id": "toc-bb848163-0c75-4e2f-9f43-299d4a034994",
+       "nodeType": "node",
+       "label": "0113　九住心先後次第的理由（一）",
+       "work": "B000036",
+       "volume": 113,
+       "anchor": "toc-anchor-07f939df-85ad-431f-b461-09a5765e6e6b",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-12-17",
+        "duration_end": "2022-12-23",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:12:42Z"
+       }
+      },
+      {
+       "id": "toc-88c9ba3a-36af-4b89-8e03-65049e6e2ad2",
+       "nodeType": "node",
+       "label": "0114　九住心先後次第的理由（二）",
+       "work": "B000036",
+       "volume": 114,
+       "anchor": "toc-anchor-946af50e-1218-4c20-8b1a-193a59c938b0",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-12-24",
+        "duration_end": "2022-12-30",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:12:47Z"
+       }
+      },
+      {
+       "id": "toc-59f29d0d-9054-463a-8a73-b4b06f9e6818",
+       "nodeType": "node",
+       "label": "0115　總結九住心的次第",
+       "work": "B000036",
+       "volume": 115,
+       "anchor": "toc-anchor-077d5113-f84a-42d8-baf3-28e6fc0bdc5b",
+       "children": [],
+       "meta": {
+        "duration_start": "2022-12-31",
+        "duration_end": "2023-01-06",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:12:52Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2022-12-10",
+      "duration_end": "2022-12-16",
+      "version": "1.0.1",
+      "timestamp": "2022-12-10T14:30:12Z"
+     }
+    },
+    {
+     "id": "toc-dd7ae90e-0a6f-4aba-9812-9e08d4ba54da",
+     "nodeType": "folder",
+     "label": "彼具四作意之理",
+     "work": "B000036",
+     "volume": 116,
+     "anchor": "toc-anchor-92ba845a-a3ac-4de9-82d0-4a503025b1e8",
+     "children": [
+      {
+       "id": "toc-7c5fba6f-2734-4801-a200-1b518d3c466b",
+       "nodeType": "node",
+       "label": "0116　四種作意（一）",
+       "work": "B000036",
+       "volume": 116,
+       "anchor": "toc-anchor-92ba845a-a3ac-4de9-82d0-4a503025b1e8",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-01-13",
+        "duration_start": "2023-01-07",
+        "version": "1.0",
+        "timestamp": "2023-01-07T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-c95040b5-32ea-4fc6-a023-6425e6a4150f",
+       "nodeType": "node",
+       "label": "0117　四種作意（二）",
+       "work": "B000036",
+       "volume": 117,
+       "anchor": "toc-anchor-f8a5cf68-47f9-4263-94c6-49dfcae2829b",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-01-14",
+        "duration_end": "2023-01-20",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:12:38Z"
+       }
+      },
+      {
+       "id": "toc-dbdae463-3846-4a7c-a108-c98fdf08ac57",
+       "nodeType": "node",
+       "label": "0118　總攝九住心（一）",
+       "work": "B000036",
+       "volume": 118,
+       "anchor": "toc-anchor-d0b79459-f0a2-495d-8683-9d21cc061506",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-02-17",
+        "duration_start": "2023-02-11",
+        "version": "1.0",
+        "timestamp": "2023-02-11T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-b4184b0c-ee47-4e1e-80a6-2b532938dd66",
+       "nodeType": "node",
+       "label": "0119　總攝九住心（二）",
+       "work": "B000036",
+       "volume": 119,
+       "anchor": "toc-anchor-bf0a78d0-133f-46a4-bb81-aaf7ef4d2b67",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-02-24",
+        "duration_start": "2023-02-18",
+        "version": "1.0",
+        "timestamp": "2023-02-18T00:35:00Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2023-01-13",
+      "duration_start": "2023-01-07",
+      "version": "1.0",
+      "timestamp": "2023-01-07T00:35:00Z"
+     }
+    },
+    {
+     "id": "toc-d8c97350-7bb0-4acf-bb68-6520a9a27851",
+     "nodeType": "folder",
+     "label": "顯示奢摩他成與未成之界限",
+     "work": "B000036",
+     "volume": 120,
+     "anchor": "toc-anchor-c7b75c23-5e30-4211-b3f4-e4b523c7d08f",
+     "children": [
+      {
+       "id": "toc-82700193-b88c-4503-9822-36786d4b485a",
+       "nodeType": "node",
+       "label": "0120　成就寂止的標準（一）",
+       "work": "B000036",
+       "volume": 120,
+       "anchor": "toc-anchor-c7b75c23-5e30-4211-b3f4-e4b523c7d08f",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-02-25",
+        "duration_end": "2023-03-03",
+        "version": "1.0",
+        "timestamp": "2023-02-25T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-9da9d8e6-e567-43ca-932a-9f522722d283",
+       "nodeType": "node",
+       "label": "0121　成就寂止的標準（二）",
+       "work": "B000036",
+       "volume": 121,
+       "anchor": "toc-anchor-10d0a9ea-829d-4b36-8508-400e1f0f933c",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-03-04",
+        "duration_end": "2023-03-10",
+        "version": "1.0",
+        "timestamp": "2023-03-04T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-c3ccda02-6bd2-4a09-9127-9040dcd97d09",
+       "nodeType": "node",
+       "label": "0122　成就寂止的標準（三）",
+       "work": "B000036",
+       "volume": 122,
+       "anchor": "toc-anchor-fdfb2c6f-1a1e-4da0-9815-f0e12f602dcc",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-03-17",
+        "duration_start": "2023-03-11",
+        "version": "1.0",
+        "timestamp": "2023-03-11T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-3621f5de-d0c0-4ef3-89b0-eb0504b70407",
+       "nodeType": "node",
+       "label": "0123　成就寂止的標準（四）",
+       "work": "B000036",
+       "volume": 123,
+       "anchor": "toc-anchor-16742d0c-28ff-4760-bbcb-e1aae387c714",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-03-18",
+        "duration_end": "2023-03-24",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:13:20Z"
+       }
+      },
+      {
+       "id": "toc-e1947c09-f959-4b39-970a-42e41e47b204",
+       "nodeType": "node",
+       "label": "0124　成就寂止的標準（五）",
+       "work": "B000036",
+       "volume": 124,
+       "anchor": "toc-anchor-f0df38b8-0989-4b8c-b614-2ee0c8b9606b",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-03-25",
+        "duration_end": "2023-03-31",
+        "version": "1.0",
+        "timestamp": "2023-03-25T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-b97e633b-422e-4ca6-bdad-3c525bf8f581",
+       "nodeType": "node",
+       "label": "0125　成就寂止的標準（六）",
+       "work": "B000036",
+       "volume": 125,
+       "anchor": "toc-anchor-299b19e9-5514-41a9-b0a3-64e4a1354bca",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-04-01",
+        "duration_end": "2023-04-07",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:13:22Z"
+       }
+      },
+      {
+       "id": "toc-2bd358ae-9744-4534-8491-f60c53f18aa6",
+       "nodeType": "node",
+       "label": "0126　成就寂止的標準（七）",
+       "work": "B000036",
+       "volume": 126,
+       "anchor": "toc-anchor-c5ba092d-79a6-4ff1-82e7-082da0519d90",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-04-08",
+        "duration_end": "2023-04-14",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:13:25Z"
+       }
+      },
+      {
+       "id": "toc-d081a1d3-fb31-472d-9c8c-34dc2b93b87b",
+       "nodeType": "node",
+       "label": "0127　成就寂止的標準（八）",
+       "work": "B000036",
+       "volume": 127,
+       "anchor": "toc-anchor-f97041e2-ae4c-429b-9e6c-bd2a7a7fb865",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-04-15",
+        "duration_end": "2023-04-21",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:13:28Z"
+       }
+      },
+      {
+       "id": "toc-b367e722-4a75-4e70-b8df-eecb2b073da9",
+       "nodeType": "node",
+       "label": "0128　成就寂止的標準（九）",
+       "work": "B000036",
+       "volume": 128,
+       "anchor": "toc-anchor-241bbd2e-f188-46ea-a271-6871822351da",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-04-22",
+        "duration_end": "2023-04-28",
+        "version": "1.0",
+        "timestamp": "2023-04-22T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-8b0c11b0-64ed-4353-bd6c-734fba7d6523",
+       "nodeType": "node",
+       "label": "0129　成就寂止的標準（十）",
+       "work": "B000036",
+       "volume": 129,
+       "anchor": "toc-anchor-9ccee57b-3778-416a-8589-4f038b748e5d",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-04-29",
+        "duration_end": "2023-05-05",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:13:58Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2023-02-25",
+      "duration_end": "2023-03-03",
+      "version": "1.0",
+      "timestamp": "2023-02-25T00:35:00Z"
+     }
+    },
+    {
+     "id": "toc-e45d30b5-6244-4109-825f-8e6d952f4dfd",
+     "nodeType": "folder",
+     "label": "有作意相及斷疑",
+     "work": "B000036",
+     "volume": 130,
+     "anchor": "toc-anchor-b997eb51-c487-47b1-a7b1-9f8750fed04d",
+     "children": [
+      {
+       "id": "toc-352cbd4b-df61-4455-b58f-b214a9379307",
+       "nodeType": "node",
+       "label": "0130　獲得寂止的象徵（一）",
+       "work": "B000036",
+       "volume": 130,
+       "anchor": "toc-anchor-b997eb51-c487-47b1-a7b1-9f8750fed04d",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-05-06",
+        "duration_end": "2023-05-12",
+        "version": "1.0",
+        "timestamp": "2023-05-06T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-d5d733f8-02ce-4706-b921-9080e48b767d",
+       "nodeType": "node",
+       "label": "0131　獲得寂止的象徵（二）",
+       "work": "B000036",
+       "volume": 131,
+       "anchor": "toc-anchor-fa8255b0-4fe6-4ec7-963b-49d79731d39f",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-05-13",
+        "duration_end": "2023-05-19",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:14:00Z"
+       }
+      },
+      {
+       "id": "toc-29e37817-4893-4ffd-b8db-ec898205e814",
+       "nodeType": "node",
+       "label": "0132　獲得寂止象徵的釋疑（一）",
+       "work": "B000036",
+       "volume": 132,
+       "anchor": "toc-anchor-c003b78b-259c-485d-9c53-9c2416758785",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-05-20",
+        "duration_end": "2023-05-26",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:14:04Z"
+       }
+      },
+      {
+       "id": "toc-8e5e17c9-8f07-40b3-aa38-4b0029d874f1",
+       "nodeType": "node",
+       "label": "0133　獲得寂止象徵的釋疑（二）",
+       "work": "B000036",
+       "volume": 133,
+       "anchor": "toc-anchor-09ef9b9b-e480-4fcc-859e-665ff65fef33",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-05-27",
+        "duration_end": "2023-06-02",
+        "version": "1.0",
+        "timestamp": "2023-05-27T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-8a7c6acb-f5ea-4d97-b95f-aa3613297c41",
+       "nodeType": "node",
+       "label": "0134　獲得寂止象徵的釋疑（三）",
+       "work": "B000036",
+       "volume": 134,
+       "anchor": "toc-anchor-68e64f0b-a30a-4342-ac02-9911e47c84f9",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-06-03",
+        "duration_end": "2023-06-09",
+        "version": "1.0",
+        "timestamp": "2023-06-03T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-3c98b04d-72ee-42f4-8fa9-71a09969b8ee",
+       "nodeType": "node",
+       "label": "0135　獲得寂止象徵的釋疑（四）",
+       "work": "B000036",
+       "volume": 135,
+       "anchor": "toc-anchor-30fbce95-ffb3-49a0-9aa0-1e227929e092",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-06-10",
+        "duration_end": "2023-06-16",
+        "version": "1.0.1",
+        "timestamp": "2023-06-12T17:14:29Z"
+       }
+      },
+      {
+       "id": "toc-1b8e56cc-51e9-4347-a6c1-a9b75d3ad256",
+       "nodeType": "node",
+       "label": "0136　獲得寂止象徵的釋疑（五）",
+       "work": "B000036",
+       "volume": 136,
+       "anchor": "toc-anchor-70e555e3-90c3-4154-8946-b7b4f43bd5b9",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-06-17",
+        "duration_end": "2023-06-23",
+        "version": "1.0",
+        "timestamp": "2023-06-17T00:35:00Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2023-05-06",
+      "duration_end": "2023-05-12",
+      "version": "1.0",
+      "timestamp": "2023-05-06T00:35:00Z"
+     }
+    },
+    {
+     "id": "toc-94eed3c8-0a29-47c1-b99e-c4cca52aaae5",
+     "nodeType": "folder",
+     "label": "總示依奢摩他趣道軌理",
+     "work": "B000036",
+     "volume": 137,
+     "anchor": "toc-anchor-f28601e5-59e7-4228-bb61-88f3539702ae",
+     "children": [
+      {
+       "id": "toc-26a2dc0c-a6ed-469c-a20a-8bedba8e5ccd",
+       "nodeType": "node",
+       "label": "0137　依靠寂止行進於勝觀",
+       "work": "B000036",
+       "volume": 137,
+       "anchor": "toc-anchor-f28601e5-59e7-4228-bb61-88f3539702ae",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-06-30",
+        "duration_start": "2023-06-24",
+        "version": "1.0",
+        "timestamp": "2023-06-24T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-aa91bc1a-6d24-48e1-b181-99619abe64fd",
+       "nodeType": "node",
+       "label": "0138　世間道與出世間道的勝觀",
+       "work": "B000036",
+       "volume": 138,
+       "anchor": "toc-anchor-063e1a23-8ffa-4b5e-8152-844b9f6f04ea",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-07-01",
+        "duration_end": "2023-07-07",
+        "version": "1.1",
+        "timestamp": "2025-05-12T18:41:14Z"
+       }
+      },
+      {
+       "id": "toc-26d0db20-4399-4ecf-b57d-3bb62eb73ee5",
+       "nodeType": "node",
+       "label": "0139　今生以世間道前行的四種補特伽羅（一）",
+       "work": "B000036",
+       "volume": 139,
+       "anchor": "toc-anchor-d5746dcf-8575-4e0a-ad92-93899762af02",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-07-08",
+        "duration_end": "2023-07-14",
+        "version": "1.1",
+        "timestamp": "2025-05-12T18:50:29Z"
+       }
+      },
+      {
+       "id": "toc-361897a5-4688-4a95-929a-e71c886ea62f",
+       "nodeType": "node",
+       "label": "0140　今生以世間道前行的四種補特伽羅（二）",
+       "work": "B000036",
+       "volume": 140,
+       "anchor": "toc-anchor-2d7ed6ac-852a-405e-9d29-091e9e1d0c22",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-07-21",
+        "duration_start": "2023-07-15",
+        "version": "1.0",
+        "timestamp": "2023-07-15T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-3c1ea15c-c25a-4a7b-951b-cadccf2fa0c1",
+       "nodeType": "node",
+       "label": "0141　奢摩他是內外道共通的基礎",
+       "work": "B000036",
+       "volume": 141,
+       "anchor": "toc-anchor-b3ad3758-d6b9-421d-87da-4fbe6c28a0f8",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-07-28",
+        "duration_start": "2023-07-22",
+        "version": "1.0",
+        "timestamp": "2023-07-22T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-4ee7ea08-2485-4359-b7b2-234f27f05498",
+       "nodeType": "node",
+       "label": "0142　生起寂止的目的（一）",
+       "work": "B000036",
+       "volume": 142,
+       "anchor": "toc-anchor-3017992d-3997-4aac-94a0-06ddaf9b9caf",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-07-29",
+        "duration_end": "2023-08-04",
+        "version": "1.0",
+        "timestamp": "2023-07-29T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-67e38f91-8c10-444a-889f-4b68a93d432d",
+       "nodeType": "node",
+       "label": "0143　生起寂止的目的（二）",
+       "work": "B000036",
+       "volume": 143,
+       "anchor": "toc-anchor-0edb7f41-4c23-406c-9e05-5d6f9cc2899e",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-08-11",
+        "duration_start": "2023-08-05",
+        "version": "1.0.2",
+        "timestamp": "2023-11-21T14:51:21Z"
+       }
+      },
+      {
+       "id": "toc-5985b13b-7de5-4a0c-b34a-65a82b42b61f",
+       "nodeType": "node",
+       "label": "0144　生起寂止的目的（三）",
+       "work": "B000036",
+       "volume": 144,
+       "anchor": "toc-anchor-708f29b5-f039-4d80-8a4c-daba8d11709d",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-08-12",
+        "duration_end": "2023-08-18",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:14:55Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_end": "2023-06-30",
+      "duration_start": "2023-06-24",
+      "version": "1.0",
+      "timestamp": "2023-06-24T00:35:00Z"
+     }
+    },
+    {
+     "id": "toc-5a48bcf1-ce74-4252-b16d-d7145af454a6",
+     "nodeType": "folder",
+     "label": "別顯往趣世間道軌",
+     "work": "B000036",
+     "volume": 145,
+     "anchor": "toc-anchor-95178540-7d67-4323-92b5-62373f37dbcd",
+     "children": [
+      {
+       "id": "toc-9e3d0106-5c65-4db9-bee8-33f835bc9c8b",
+       "nodeType": "node",
+       "label": "0145　修粗靜為相之道前須獲得寂止",
+       "work": "B000036",
+       "volume": 145,
+       "anchor": "toc-anchor-95178540-7d67-4323-92b5-62373f37dbcd",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-08-19",
+        "duration_end": "2023-08-25",
+        "version": "1.1",
+        "timestamp": "2025-05-12T19:17:24Z"
+       }
+      },
+      {
+       "id": "toc-c005975c-0ca3-43c7-b485-51e338d2befe",
+       "nodeType": "node",
+       "label": "0146　了相作意並非第一靜慮近分定之首",
+       "work": "B000036",
+       "volume": 146,
+       "anchor": "toc-anchor-9ac3c907-dedb-45e6-98b1-6c5e0d6bf300",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-08-26",
+        "duration_end": "2023-09-01",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:14:59Z"
+       }
+      },
+      {
+       "id": "toc-b2101d87-2d51-4651-b56d-62e63592e9a0",
+       "nodeType": "node",
+       "label": "0147　依靠寂止而對欲界離欲的方法",
+       "work": "B000036",
+       "volume": 147,
+       "anchor": "toc-anchor-f1d8b324-e578-43ed-9c93-bafa8c1f4a23",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-09-08",
+        "duration_start": "2023-09-02",
+        "version": "1.0.1",
+        "timestamp": "2023-11-21T14:54:13Z"
+       }
+      },
+      {
+       "id": "toc-3ab4959c-1103-45f7-b03f-213d1eed6d80",
+       "nodeType": "node",
+       "label": "0148　七種作意的內涵",
+       "work": "B000036",
+       "volume": 148,
+       "anchor": "toc-anchor-5e05b397-818b-4eb4-9195-b0067239070b",
+       "children": [],
+       "meta": {
+        "duration_end": "2023-09-15",
+        "duration_start": "2023-09-09",
+        "version": "1.0",
+        "timestamp": "2023-09-09T00:35:00Z"
+       }
+      },
+      {
+       "id": "toc-8183affa-7a69-45a6-bbbe-49527a643bff",
+       "nodeType": "node",
+       "label": "0149　雙修止觀方能斷除煩惱",
+       "work": "B000036",
+       "volume": 149,
+       "anchor": "toc-anchor-af7c81b7-abbb-4c4f-8cd0-492e5af1b8dd",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-09-16",
+        "duration_end": "2023-09-22",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:15:22Z"
+       }
+      },
+      {
+       "id": "toc-406c8ee0-aefa-4188-a879-001a7a7436ac",
+       "nodeType": "node",
+       "label": "0150　七種作意漸次摧壞煩惱",
+       "work": "B000036",
+       "volume": 150,
+       "anchor": "toc-anchor-f7f7239d-8f30-4bf2-9d6a-7fdadc907371",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-09-23",
+        "duration_end": "2023-09-29",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:15:14Z"
+       }
+      },
+      {
+       "id": "toc-b81c749a-5b35-4764-9c49-c72df1a51251",
+       "nodeType": "node",
+       "label": "0151　僅修粗靜相道不能度脫生死",
+       "work": "B000036",
+       "volume": 151,
+       "anchor": "toc-anchor-dff466a7-f6f8-4fc7-b2db-bd7bf61599d3",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-09-30",
+        "duration_end": "2023-10-06",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:15:09Z"
+       }
+      },
+      {
+       "id": "toc-bdef7b26-338d-4161-a670-1cd68edac27b",
+       "nodeType": "node",
+       "label": "0152　修奢摩他法的經論依據",
+       "work": "B000036",
+       "volume": 152,
+       "anchor": "toc-anchor-7877e749-1a24-43e0-ad20-f098c7f90f9b",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-10-07",
+        "duration_end": "2023-10-13",
+        "version": "1.0.1",
+        "timestamp": "2023-10-07T00:59:53Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2023-08-19",
+      "duration_end": "2023-08-25",
+      "version": "1.1",
+      "timestamp": "2025-05-12T19:17:24Z"
+     }
+    },
+    {
+     "id": "toc-25193f09-3bed-4eb3-b3a4-f3f697c7a1a6",
+     "nodeType": "folder",
+     "label": "結頌",
+     "work": "B000036",
+     "volume": 153,
+     "anchor": "toc-anchor-a3151186-e3c7-4f49-aa9f-e46bd95510fa",
+     "children": [
+      {
+       "id": "toc-da34ac89-bf77-4553-83d7-6535b8c4d6eb",
+       "nodeType": "node",
+       "label": "0153　奢摩他章結頌",
+       "work": "B000036",
+       "volume": 153,
+       "anchor": "toc-anchor-a3151186-e3c7-4f49-aa9f-e46bd95510fa",
+       "children": [],
+       "meta": {
+        "duration_start": "2023-10-14",
+        "duration_end": "2023-10-20",
+        "version": "1.1",
+        "timestamp": "2025-05-19T15:15:04Z"
+       }
+      }
+     ],
+     "meta": {
+      "duration_start": "2023-10-14",
+      "duration_end": "2023-10-20",
+      "version": "1.1",
+      "timestamp": "2025-05-19T15:15:04Z"
+     }
+    }
+   ],
+   "meta": {
+    "duration_start": "2022-11-19",
+    "duration_end": "2022-11-25",
+    "version": "1.0",
+    "timestamp": "2022-11-19T00:35:00Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-67dbe681-16cd-47f5-be97-43f47fce54d3",
+   "nodeType": "node",
+   "label": "0001　止觀要旨總說",
+   "work": "B000036",
+   "volume": 1,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2020-10-15",
+    "duration_end": "2020-10-21",
+    "version": "1.1",
+    "timestamp": "2024-05-14T15:11:20Z"
+   }
+  },
+  {
+   "id": "toc-8c971519-935e-448e-94bf-932c7afd1628",
+   "nodeType": "node",
+   "label": "0002　止觀修持次第概要",
+   "work": "B000036",
+   "volume": 2,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2020-10-22",
+    "duration_end": "2020-10-28",
+    "version": "1.1",
+    "timestamp": "2021-12-15T16:14:35Z"
+   }
+  },
+  {
+   "id": "toc-08df372f-9099-4493-a408-80fe11976e50",
+   "nodeType": "node",
+   "label": "0003　發起精進已，意當住禪定",
+   "work": "B000036",
+   "volume": 3,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2020-10-29",
+    "duration_end": "2020-11-06",
+    "version": "1.1.3",
+    "timestamp": "2024-02-29T13:39:16Z"
+   }
+  },
+  {
+   "id": "toc-eb348657-1d8a-4f21-945f-6cb1b0585d81",
+   "nodeType": "node",
+   "label": "0004　別學後二波羅蜜多",
+   "work": "B000036",
+   "volume": 4,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2020-11-13",
+    "duration_start": "2020-11-07",
+    "version": "1.1.1",
+    "timestamp": "2021-12-06T22:57:45Z"
+   }
+  },
+  {
+   "id": "toc-da8882f8-180a-4c13-a6ab-e8b619e3e4cd",
+   "nodeType": "node",
+   "label": "0005　三乘功德皆止觀之果",
+   "work": "B000036",
+   "volume": 5,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2020-11-20",
+    "duration_start": "2020-11-14",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:47:59Z"
+   }
+  },
+  {
+   "id": "toc-567d6c00-d848-4314-9c11-a0d78008c1ea",
+   "nodeType": "node",
+   "label": "0006　無散亂心正思法義",
+   "work": "B000036",
+   "volume": 6,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2020-11-21",
+    "duration_end": "2020-11-27",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:36:44Z"
+   }
+  },
+  {
+   "id": "toc-7f5734e2-0bbf-4c96-89db-d99ac1270467",
+   "nodeType": "node",
+   "label": "0007　解脫繫縛應修止觀",
+   "work": "B000036",
+   "volume": 7,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2020-11-28",
+    "duration_end": "2020-12-04",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:30:49Z"
+   }
+  },
+  {
+   "id": "toc-ad573b29-7cc1-4c95-99f8-42eec848064d",
+   "nodeType": "node",
+   "label": "0008　止觀能攝一切定",
+   "work": "B000036",
+   "volume": 8,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2020-12-11",
+    "duration_start": "2020-12-05",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:23:34Z"
+   }
+  },
+  {
+   "id": "toc-bcb215c2-0b65-4a3c-b6d8-2e59fb0ba2fb",
+   "nodeType": "node",
+   "label": "0009　一切時中應學止觀",
+   "work": "B000036",
+   "volume": 9,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2020-12-18",
+    "duration_start": "2020-12-12",
+    "version": "1.1.1",
+    "timestamp": "2021-12-04T00:51:00Z"
+   }
+  },
+  {
+   "id": "toc-abcf2ba3-c351-49f1-b5ef-326d1612fcb5",
+   "nodeType": "node",
+   "label": "0010　奢摩他的體性（一）",
+   "work": "B000036",
+   "volume": 10,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2020-12-25",
+    "duration_start": "2020-12-19",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:16:43Z"
+   }
+  },
+  {
+   "id": "toc-de74311c-df3c-4353-a3f8-eff1ee439910",
+   "nodeType": "node",
+   "label": "0011　奢摩他的體性（二）",
+   "work": "B000036",
+   "volume": 11,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-01-01",
+    "duration_start": "2020-12-26",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:11:41Z"
+   }
+  },
+  {
+   "id": "toc-4a8981cf-77cc-4c49-8d43-da6281966ff8",
+   "nodeType": "node",
+   "label": "0012　毗缽舍那的體性",
+   "work": "B000036",
+   "volume": 12,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-01-08",
+    "duration_start": "2021-01-02",
+    "version": "1.1",
+    "timestamp": "2021-12-29T13:05:14Z"
+   }
+  },
+  {
+   "id": "toc-0fb2f88d-8bef-4560-ae61-63b742fd2ad1",
+   "nodeType": "node",
+   "label": "0013　依照經論認識止觀的體性（一）",
+   "work": "B000036",
+   "volume": 13,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-01-09",
+    "duration_end": "2021-01-15",
+    "version": "1.1",
+    "timestamp": "2021-12-16T00:49:50Z"
+   }
+  },
+  {
+   "id": "toc-a0aa17ae-1123-4a9c-b617-65cac219fab3",
+   "nodeType": "node",
+   "label": "0014　依照經論認識止觀的體性（二）",
+   "work": "B000036",
+   "volume": 14,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-01-16",
+    "duration_end": "2021-01-22",
+    "version": "1.1",
+    "timestamp": "2021-12-16T00:45:38Z"
+   }
+  },
+  {
+   "id": "toc-3c4d1cb5-1cb3-4ed5-9334-14afe4ba9057",
+   "nodeType": "node",
+   "label": "0015　依照經論認識止觀的體性（三）",
+   "work": "B000036",
+   "volume": 15,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-01-23",
+    "duration_end": "2021-01-29",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:17:33Z"
+   }
+  },
+  {
+   "id": "toc-7c15cf46-37dc-434d-9305-6599ca0b396b",
+   "nodeType": "node",
+   "label": "0016　依照經論認識止觀的體性（四）",
+   "work": "B000036",
+   "volume": 16,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-01-30",
+    "duration_end": "2021-02-05",
+    "version": "1.1",
+    "timestamp": "2021-12-16T00:38:55Z"
+   }
+  },
+  {
+   "id": "toc-961278f6-6cdb-4e4e-8dc5-495b7b578c85",
+   "nodeType": "node",
+   "label": "0017　依照經論認識止觀的體性（五）",
+   "work": "B000036",
+   "volume": 17,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-02-06",
+    "duration_end": "2021-02-12",
+    "version": "1.1.1",
+    "timestamp": "2021-12-04T01:31:28Z"
+   }
+  },
+  {
+   "id": "toc-27fdc037-f902-4d0c-9cf6-50479b6ce07e",
+   "nodeType": "node",
+   "label": "0018　依照經論認識止觀的體性（六）",
+   "work": "B000036",
+   "volume": 18,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-02-19",
+    "duration_start": "2021-02-13",
+    "version": "1.1",
+    "timestamp": "2021-12-15T16:58:15Z"
+   }
+  },
+  {
+   "id": "toc-b802cc4c-81ad-4720-a360-6c4d479e4487",
+   "nodeType": "node",
+   "label": "0019　雙修止觀的原因",
+   "work": "B000036",
+   "volume": 19,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-02-26",
+    "duration_start": "2021-02-20",
+    "version": "1.1.1",
+    "timestamp": "2023-08-31T17:45:24Z"
+   }
+  },
+  {
+   "id": "toc-6aaad548-7e47-47ad-92c0-ebd6b8890a50",
+   "nodeType": "node",
+   "label": "0020　由止力無動，由觀故如山",
+   "work": "B000036",
+   "volume": 20,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-03-05",
+    "duration_start": "2021-02-27",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:25:24Z"
+   }
+  },
+  {
+   "id": "toc-e81c7c34-8af6-4cfe-b545-5244a495b623",
+   "nodeType": "node",
+   "label": "0021　由止無動，乃能修成勝觀",
+   "work": "B000036",
+   "volume": 21,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-03-12",
+    "duration_start": "2021-03-06",
+    "version": "1.1.1",
+    "timestamp": "2021-12-07T01:33:26Z"
+   }
+  },
+  {
+   "id": "toc-2a225aef-57f2-412f-8c64-2cf3aab4403e",
+   "nodeType": "node",
+   "label": "0022　修止是為了修觀",
+   "work": "B000036",
+   "volume": 22,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-03-13",
+    "duration_end": "2021-03-19",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:30:36Z"
+   }
+  },
+  {
+   "id": "toc-6f1c9b4c-2534-4b2f-8ab8-a6f3e196909d",
+   "nodeType": "node",
+   "label": "0023　靜慮壓伏煩惱，智慧摧滅隨眠",
+   "work": "B000036",
+   "volume": 23,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-03-26",
+    "duration_start": "2021-03-20",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:39:04Z"
+   }
+  },
+  {
+   "id": "toc-62da909f-5372-4154-a4d9-2af8a572b7ab",
+   "nodeType": "node",
+   "label": "0024　依師多聞正修止觀",
+   "work": "B000036",
+   "volume": 24,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-04-02",
+    "duration_start": "2021-03-27",
+    "version": "1.1.1",
+    "timestamp": "2021-12-29T13:08:18Z"
+   }
+  },
+  {
+   "id": "toc-b60a9d14-76a0-4456-aa28-e67dfb084808",
+   "nodeType": "node",
+   "label": "0025　總攝須雙修之因相",
+   "work": "B000036",
+   "volume": 25,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-04-03",
+    "duration_end": "2021-04-09",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:46:28Z"
+   }
+  },
+  {
+   "id": "toc-e277cc05-6dfe-4b52-b21d-bec020ac06c5",
+   "nodeType": "node",
+   "label": "0026　先修寂止，後修勝觀",
+   "work": "B000036",
+   "volume": 26,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-04-16",
+    "duration_start": "2021-04-10",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:50:59Z"
+   }
+  },
+  {
+   "id": "toc-0c831525-a4d3-48b1-8473-cb5d5f6e7d45",
+   "nodeType": "node",
+   "label": "0027　勝觀必須以寂止為因",
+   "work": "B000036",
+   "volume": 27,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-04-17",
+    "duration_end": "2021-04-23",
+    "version": "1.1",
+    "timestamp": "2021-12-08T20:23:49Z"
+   }
+  },
+  {
+   "id": "toc-4f00b9f0-388f-488d-86a6-ccde3ce8ea86",
+   "nodeType": "node",
+   "label": "0028　修成寂止與勝觀的不同方法",
+   "work": "B000036",
+   "volume": 28,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-04-30",
+    "duration_start": "2021-04-24",
+    "version": "1.1",
+    "timestamp": "2021-12-10T01:54:48Z"
+   }
+  },
+  {
+   "id": "toc-5071d8b6-566c-4559-927c-8466155085b0",
+   "nodeType": "node",
+   "label": "0029　依照清淨經論決擇止觀的次第",
+   "work": "B000036",
+   "volume": 29,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-05-07",
+    "duration_start": "2021-05-01",
+    "version": "1.1",
+    "timestamp": "2021-12-10T02:00:21Z"
+   }
+  },
+  {
+   "id": "toc-83d4e00b-1722-4b9d-8987-d7caf40ba558",
+   "nodeType": "node",
+   "label": "0030　集論所說依觀修止之義",
+   "work": "B000036",
+   "volume": 30,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-05-14",
+    "duration_start": "2021-05-08",
+    "version": "1.1",
+    "timestamp": "2021-12-10T02:04:56Z"
+   }
+  },
+  {
+   "id": "toc-536111f6-9bbd-4919-8ad0-600953170494",
+   "nodeType": "node",
+   "label": "0031　總攝止觀次第決定之理",
+   "work": "B000036",
+   "volume": 31,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-05-15",
+    "duration_end": "2021-05-21",
+    "version": "1.1",
+    "timestamp": "2021-12-10T02:11:54Z"
+   }
+  },
+  {
+   "id": "toc-2ccdb730-5e90-4994-81c3-e456efc146c7",
+   "nodeType": "node",
+   "label": "0032　安住於相順的環境",
+   "work": "B000036",
+   "volume": 32,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-05-28",
+    "duration_start": "2021-05-22",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:40:33Z"
+   }
+  },
+  {
+   "id": "toc-ffa920e3-62fe-4ab3-bcef-723b919336b7",
+   "nodeType": "node",
+   "label": "0033　少欲、知足、捨棄眾多事務",
+   "work": "B000036",
+   "volume": 33,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-06-04",
+    "duration_start": "2021-05-29",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:42:41Z"
+   }
+  },
+  {
+   "id": "toc-0a11f0df-787b-4372-afeb-e652fdc97f16",
+   "nodeType": "node",
+   "label": "0034　戒律清淨、捨棄欲求等分別",
+   "work": "B000036",
+   "volume": 34,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-06-11",
+    "duration_start": "2021-06-05",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:44:49Z"
+   }
+  },
+  {
+   "id": "toc-c75950ad-9d26-496d-ad25-e70fb897395f",
+   "nodeType": "node",
+   "label": "0035　修止資糧極為重要",
+   "work": "B000036",
+   "volume": 35,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-06-12",
+    "duration_end": "2021-06-18",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:46:42Z"
+   }
+  },
+  {
+   "id": "toc-2aa54323-6be2-4e98-9167-f8b0d4df8841",
+   "nodeType": "node",
+   "label": "0036　修止的身威儀（一）",
+   "work": "B000036",
+   "volume": 36,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-06-19",
+    "duration_end": "2021-06-25",
+    "version": "1.1",
+    "timestamp": "2023-10-06T00:48:29Z"
+   }
+  },
+  {
+   "id": "toc-b218d2df-7e7e-421b-a774-194aaff55a40",
+   "nodeType": "node",
+   "label": "0037　修止的身威儀（二）",
+   "work": "B000036",
+   "volume": 37,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-07-02",
+    "duration_start": "2021-06-26",
+    "version": "1.1.1",
+    "timestamp": "2023-10-06T14:46:25Z"
+   }
+  },
+  {
+   "id": "toc-25ddb82d-9c31-40ef-8ab2-939a97ad9ae1",
+   "nodeType": "node",
+   "label": "0038　諸大教典中的修定方法（一）",
+   "work": "B000036",
+   "volume": 38,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-07-03",
+    "duration_end": "2021-07-09",
+    "version": "1.1",
+    "timestamp": "2023-10-06T01:07:52Z"
+   }
+  },
+  {
+   "id": "toc-aa52387d-c81f-442c-b48e-d7939f8a88fd",
+   "nodeType": "node",
+   "label": "0039　諸大教典中的修定方法（二）",
+   "work": "B000036",
+   "volume": 39,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-07-10",
+    "duration_end": "2021-07-16",
+    "version": "1.1",
+    "timestamp": "2023-10-06T14:11:30Z"
+   }
+  },
+  {
+   "id": "toc-f1357aaa-f441-431b-948e-63c76f7f6119",
+   "nodeType": "node",
+   "label": "0040　思惟正定功德引動心意",
+   "work": "B000036",
+   "volume": 40,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-07-23",
+    "duration_start": "2021-07-17",
+    "version": "1.1",
+    "timestamp": "2023-10-06T01:39:49Z"
+   }
+  },
+  {
+   "id": "toc-66765154-1489-4d78-80e8-58e7e9f2998d",
+   "nodeType": "node",
+   "label": "0041　增強修定的勇悍心力",
+   "work": "B000036",
+   "volume": 41,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-07-24",
+    "duration_end": "2021-07-30",
+    "version": "1.2",
+    "timestamp": "2023-10-06T01:53:27Z"
+   }
+  },
+  {
+   "id": "toc-50ec76c0-9cf0-4d50-a04a-f28f9f5b67f7",
+   "nodeType": "node",
+   "label": "0042　周遍所緣",
+   "work": "B000036",
+   "volume": 42,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-08-06",
+    "duration_start": "2021-07-31",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:37:01Z"
+   }
+  },
+  {
+   "id": "toc-39a54c76-79e9-404a-b81c-c807326a484e",
+   "nodeType": "node",
+   "label": "0043　淨行所緣（一）",
+   "work": "B000036",
+   "volume": 43,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-08-13",
+    "duration_start": "2021-08-07",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:38:40Z"
+   }
+  },
+  {
+   "id": "toc-6d9216c5-09f4-49b3-b5c6-c79ab56057b2",
+   "nodeType": "node",
+   "label": "0044　淨行所緣（二）",
+   "work": "B000036",
+   "volume": 44,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-08-20",
+    "duration_start": "2021-08-14",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:39:50Z"
+   }
+  },
+  {
+   "id": "toc-0f236c1f-adf7-4399-b34a-ed78e90864f3",
+   "nodeType": "node",
+   "label": "0045　善巧所緣",
+   "work": "B000036",
+   "volume": 45,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-08-27",
+    "duration_start": "2021-08-21",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:40:42Z"
+   }
+  },
+  {
+   "id": "toc-a57eb805-8df5-4247-a801-43e22c120fee",
+   "nodeType": "node",
+   "label": "0046　淨惑所緣",
+   "work": "B000036",
+   "volume": 46,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-08-28",
+    "duration_end": "2021-09-03",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:44:49Z"
+   }
+  },
+  {
+   "id": "toc-f77715c4-4602-4169-bd12-667625eb5ebd",
+   "nodeType": "node",
+   "label": "0047　依靠具足殊勝目的所緣",
+   "work": "B000036",
+   "volume": 47,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-09-04",
+    "duration_end": "2021-09-10",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:46:08Z"
+   }
+  },
+  {
+   "id": "toc-c9051669-bbde-4916-8af4-7191bf16fb68",
+   "nodeType": "node",
+   "label": "0048　破除修空性不應有所緣的見解",
+   "work": "B000036",
+   "volume": 48,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-09-11",
+    "duration_end": "2021-09-17",
+    "version": "1.1",
+    "timestamp": "2023-10-06T02:47:20Z"
+   }
+  },
+  {
+   "id": "toc-efeb3b89-3698-4d89-9896-87799d3befbe",
+   "nodeType": "node",
+   "label": "0049　哪種補特伽羅應緣的淨行所緣（一）",
+   "work": "B000036",
+   "volume": 49,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-09-24",
+    "duration_start": "2021-09-18",
+    "version": "1.1",
+    "timestamp": "2023-10-06T14:47:30Z"
+   }
+  },
+  {
+   "id": "toc-60f28921-317a-4e47-a6d0-f9df696d8163",
+   "nodeType": "node",
+   "label": "0050　哪種補特伽羅應緣的淨行所緣（二）",
+   "work": "B000036",
+   "volume": 50,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-09-25",
+    "duration_end": "2021-10-01",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:17:13Z"
+   }
+  },
+  {
+   "id": "toc-8a1fcd36-21ab-4309-afc1-691e02d24fe0",
+   "nodeType": "node",
+   "label": "0051　哪種補特伽羅應緣的善巧所緣",
+   "work": "B000036",
+   "volume": 51,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-10-08",
+    "duration_start": "2021-10-02",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:15:55Z"
+   }
+  },
+  {
+   "id": "toc-78a88dfa-e931-4c9d-b88b-bb6392b203a2",
+   "nodeType": "node",
+   "label": "0052　哪種補特伽羅應緣的淨惑所緣",
+   "work": "B000036",
+   "volume": 52,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-10-09",
+    "duration_end": "2021-10-15",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:15:13Z"
+   }
+  },
+  {
+   "id": "toc-cddc0444-3403-45b7-a0cb-7a08bff11d55",
+   "nodeType": "node",
+   "label": "0053　辨明當前此處的所緣",
+   "work": "B000036",
+   "volume": 53,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-10-16",
+    "duration_end": "2021-10-22",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:14:37Z"
+   }
+  },
+  {
+   "id": "toc-4dec9493-3d4a-49f4-a73c-f4c7426fedbd",
+   "nodeType": "node",
+   "label": "0054　緣佛像修三摩地",
+   "work": "B000036",
+   "volume": 54,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-10-23",
+    "duration_end": "2021-10-29",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:13:48Z"
+   }
+  },
+  {
+   "id": "toc-2af92a59-bf8a-43c8-9f6c-4ab902419f10",
+   "nodeType": "node",
+   "label": "0055　緣著什麼樣的佛像來修定",
+   "work": "B000036",
+   "volume": 55,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-10-30",
+    "duration_end": "2021-11-05",
+    "version": "1.1",
+    "timestamp": "2023-10-06T15:13:13Z"
+   }
+  },
+  {
+   "id": "toc-2a72f3eb-3665-460b-918d-3c712c8fffe0",
+   "nodeType": "node",
+   "label": "0056　觀想佛像為所緣的要點（一）",
+   "work": "B000036",
+   "volume": 56,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-11-06",
+    "duration_end": "2021-11-12",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:03:56Z"
+   }
+  },
+  {
+   "id": "toc-5b186a57-7cd3-41d5-a201-28798b8e69b8",
+   "nodeType": "node",
+   "label": "0057　觀想佛像為所緣的要點（二）",
+   "work": "B000036",
+   "volume": 57,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-11-13",
+    "duration_end": "2021-11-19",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:04:43Z"
+   }
+  },
+  {
+   "id": "toc-44a3e344-ee65-49fa-8473-5c34cbb3ec1b",
+   "nodeType": "node",
+   "label": "0058　觀想佛像為所緣的要點（三）",
+   "work": "B000036",
+   "volume": 58,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-11-26",
+    "duration_start": "2021-11-20",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:06:16Z"
+   }
+  },
+  {
+   "id": "toc-c3d115df-bf98-4664-9f26-664c247c4be6",
+   "nodeType": "node",
+   "label": "0059　觀想佛像為所緣的要點（四）",
+   "work": "B000036",
+   "volume": 59,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-11-27",
+    "duration_end": "2021-12-03",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:07:42Z"
+   }
+  },
+  {
+   "id": "toc-e9e1ac27-a9b1-4cf9-bedc-bb12ecc7b25c",
+   "nodeType": "node",
+   "label": "0060　此處所修三摩地的二種殊勝",
+   "work": "B000036",
+   "volume": 60,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-12-04",
+    "duration_end": "2021-12-10",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:08:58Z"
+   }
+  },
+  {
+   "id": "toc-0be7fc8f-f961-4c9b-be1c-550794fedfd4",
+   "nodeType": "node",
+   "label": "0061　修止的違緣與順緣",
+   "work": "B000036",
+   "volume": 61,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2021-12-11",
+    "duration_end": "2021-12-17",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:55:01Z"
+   }
+  },
+  {
+   "id": "toc-d189bfe9-d144-4c5e-9e73-85844e1d64b8",
+   "nodeType": "node",
+   "label": "0062　修學正念（一）",
+   "work": "B000036",
+   "volume": 62,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-12-24",
+    "duration_start": "2021-12-18",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:53:49Z"
+   }
+  },
+  {
+   "id": "toc-c5cfccd2-d0fe-4d42-8db2-1191f29e1af6",
+   "nodeType": "node",
+   "label": "0063　修學正念（二）",
+   "work": "B000036",
+   "volume": 63,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2021-12-31",
+    "duration_start": "2021-12-25",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:15:23Z"
+   }
+  },
+  {
+   "id": "toc-e6ded34a-64d7-4f2c-b7d9-b621dfd373ce",
+   "nodeType": "node",
+   "label": "0064　修學正念（三）",
+   "work": "B000036",
+   "volume": 64,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-01-01",
+    "duration_end": "2022-01-07",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:15:28Z"
+   }
+  },
+  {
+   "id": "toc-8b98328e-a5fc-4539-89c0-05d28d873f4c",
+   "nodeType": "node",
+   "label": "0065　破斥「善緩即善修」之說",
+   "work": "B000036",
+   "volume": 65,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-01-14",
+    "duration_start": "2022-01-08",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:52:20Z"
+   }
+  },
+  {
+   "id": "toc-ad628366-9367-4c7f-a3d0-e519a282a127",
+   "nodeType": "node",
+   "label": "0066　太急太緩難生無過三摩地（一）",
+   "work": "B000036",
+   "volume": 66,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-01-15",
+    "duration_end": "2022-01-21",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:51:18Z"
+   }
+  },
+  {
+   "id": "toc-a5d63b0a-534e-4164-8703-c4f2c5832df0",
+   "nodeType": "node",
+   "label": "0067　太急太緩難生無過三摩地（二）",
+   "work": "B000036",
+   "volume": 67,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-01-22",
+    "duration_end": "2022-01-28",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:49:44Z"
+   }
+  },
+  {
+   "id": "toc-d1f35943-18d1-4ba2-bb45-3b03ffa9ceb9",
+   "nodeType": "node",
+   "label": "0068　堅固有力的正念極為重要",
+   "work": "B000036",
+   "volume": 68,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-02-04",
+    "duration_start": "2022-01-29",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:48:17Z"
+   }
+  },
+  {
+   "id": "toc-6e31a7df-c818-4687-9db8-85cb11f9bab9",
+   "nodeType": "node",
+   "label": "0069　觀察安住所緣的修正念法",
+   "work": "B000036",
+   "volume": 69,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-02-11",
+    "duration_start": "2022-02-05",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:46:33Z"
+   }
+  },
+  {
+   "id": "toc-67d57893-d520-4f51-91af-561470f28ed1",
+   "nodeType": "node",
+   "label": "0070　上座的時長（一）",
+   "work": "B000036",
+   "volume": 70,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-02-18",
+    "duration_start": "2022-02-12",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:44:28Z"
+   }
+  },
+  {
+   "id": "toc-045a203a-f9a2-454f-bfcf-6c3637ad5d7e",
+   "nodeType": "node",
+   "label": "0071　上座的時長（二）",
+   "work": "B000036",
+   "volume": 71,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-02-25",
+    "duration_start": "2022-02-19",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:17:21Z"
+   }
+  },
+  {
+   "id": "toc-6d243d80-69ef-45ff-a204-a9205d8e07d0",
+   "nodeType": "node",
+   "label": "0072　認識掉舉",
+   "work": "B000036",
+   "volume": 72,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-03-04",
+    "duration_start": "2022-02-26",
+    "version": "1.1",
+    "timestamp": "2023-03-27T23:01:00Z"
+   }
+  },
+  {
+   "id": "toc-899dac24-5e06-45cc-838e-1e2103a82765",
+   "nodeType": "node",
+   "label": "0073　辨明昏沉與沉沒",
+   "work": "B000036",
+   "volume": 73,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-03-11",
+    "duration_start": "2022-03-05",
+    "version": "1.1",
+    "timestamp": "2023-03-27T23:51:56Z"
+   }
+  },
+  {
+   "id": "toc-697b33ac-a02d-4d6b-82ce-1cf84fa65b6e",
+   "nodeType": "node",
+   "label": "0074　認識沉沒",
+   "work": "B000036",
+   "volume": 74,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-03-18",
+    "duration_start": "2022-03-12",
+    "version": "1.1",
+    "timestamp": "2023-03-28T18:20:58Z"
+   }
+  },
+  {
+   "id": "toc-1219f6cf-d3f8-44b8-baa9-3a7faa5ac504",
+   "nodeType": "node",
+   "label": "0075　從體驗上細心覺察沉掉",
+   "work": "B000036",
+   "volume": 75,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-03-25",
+    "duration_start": "2022-03-19",
+    "version": "1.1",
+    "timestamp": "2023-03-29T01:12:26Z"
+   }
+  },
+  {
+   "id": "toc-48c0f8b7-57d5-4a48-b4e4-4e3ad00887eb",
+   "nodeType": "node",
+   "label": "0076　沒有正知則無法覺察沉掉",
+   "work": "B000036",
+   "volume": 76,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-03-26",
+    "duration_end": "2022-04-01",
+    "version": "1.1",
+    "timestamp": "2023-03-29T22:36:42Z"
+   }
+  },
+  {
+   "id": "toc-2e20aeb9-18cc-43e3-aaa1-b79f44627599",
+   "nodeType": "node",
+   "label": "0077　生起正知的二種方法",
+   "work": "B000036",
+   "volume": 77,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-04-08",
+    "duration_start": "2022-04-02",
+    "version": "1.1",
+    "timestamp": "2023-03-29T23:05:13Z"
+   }
+  },
+  {
+   "id": "toc-bbb1609f-5c13-459b-9dcf-ba131db4d22f",
+   "nodeType": "node",
+   "label": "0078　善加辨別正念與正知的作用",
+   "work": "B000036",
+   "volume": 78,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-04-09",
+    "duration_end": "2022-04-15",
+    "version": "1.1",
+    "timestamp": "2023-10-06T17:22:13Z"
+   }
+  },
+  {
+   "id": "toc-0f2ed4bc-d18b-4deb-bcf1-115767cca323",
+   "nodeType": "node",
+   "label": "0079　思心所的作用",
+   "work": "B000036",
+   "volume": 79,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-04-22",
+    "duration_start": "2022-04-16",
+    "version": "1.1",
+    "timestamp": "2023-10-06T17:20:42Z"
+   }
+  },
+  {
+   "id": "toc-5816c6ce-5f49-4121-aa61-21b24061cc74",
+   "nodeType": "node",
+   "label": "0080　滅除沉沒的方法（一）",
+   "work": "B000036",
+   "volume": 80,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-04-23",
+    "duration_end": "2022-04-29",
+    "version": "1.1",
+    "timestamp": "2023-10-06T17:19:26Z"
+   }
+  },
+  {
+   "id": "toc-71d5695f-6130-4392-b82c-f30d96ab48cd",
+   "nodeType": "node",
+   "label": "0081　滅除沉沒的方法（二）",
+   "work": "B000036",
+   "volume": 81,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-04-30",
+    "duration_end": "2022-05-06",
+    "version": "1.1",
+    "timestamp": "2023-10-06T17:17:49Z"
+   }
+  },
+  {
+   "id": "toc-786001c1-9082-4bb8-8a7f-e53cf20e02f4",
+   "nodeType": "node",
+   "label": "0082　滅除沉沒的方法（三）",
+   "work": "B000036",
+   "volume": 82,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-05-07",
+    "duration_end": "2022-05-13",
+    "version": "1.1",
+    "timestamp": "2023-10-06T17:14:19Z"
+   }
+  },
+  {
+   "id": "toc-b894a36e-651b-4829-99f4-7917d898b0dd",
+   "nodeType": "node",
+   "label": "0083　滅除沉沒的方法（四）",
+   "work": "B000036",
+   "volume": 83,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-05-20",
+    "duration_start": "2022-05-14",
+    "version": "1.1",
+    "timestamp": "2023-10-06T16:18:15Z"
+   }
+  },
+  {
+   "id": "toc-b304303d-8896-4b3d-b1fa-0a83df1d3bc4",
+   "nodeType": "node",
+   "label": "0084　滅除沉沒的方法（五）",
+   "work": "B000036",
+   "volume": 84,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-05-21",
+    "duration_end": "2022-05-27",
+    "version": "1.1.1",
+    "timestamp": "2024-10-23T13:41:04Z"
+   }
+  },
+  {
+   "id": "toc-50541a13-4756-463d-93d2-a49b25fc7b0a",
+   "nodeType": "node",
+   "label": "0085　滅除沉沒的方法（六）",
+   "work": "B000036",
+   "volume": 85,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-06-03",
+    "duration_start": "2022-05-28",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:31:30Z"
+   }
+  },
+  {
+   "id": "toc-aed91d00-c42c-410f-aa22-97513b1aa4d0",
+   "nodeType": "node",
+   "label": "0086　滅除掉舉的方法（一）",
+   "work": "B000036",
+   "volume": 86,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-06-04",
+    "duration_end": "2022-06-10",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:30:23Z"
+   }
+  },
+  {
+   "id": "toc-98f1c0fa-a196-46b0-98b2-98bfd4b237f0",
+   "nodeType": "node",
+   "label": "0087　滅除掉舉的方法（二）",
+   "work": "B000036",
+   "volume": 87,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-06-11",
+    "duration_end": "2022-06-17",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:29:05Z"
+   }
+  },
+  {
+   "id": "toc-4de159d0-3bf0-4dfe-89ad-db85f3ddd613",
+   "nodeType": "node",
+   "label": "0088　辨識產生沉掉的因（一）",
+   "work": "B000036",
+   "volume": 88,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-06-18",
+    "duration_end": "2022-06-24",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:26:20Z"
+   }
+  },
+  {
+   "id": "toc-ed034fcc-6443-4457-869b-0b4768e9ae3e",
+   "nodeType": "node",
+   "label": "0089　辨識產生沉掉的因（二）",
+   "work": "B000036",
+   "volume": 89,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-06-25",
+    "duration_end": "2022-07-01",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:25:11Z"
+   }
+  },
+  {
+   "id": "toc-f4583e1f-9ae4-41c5-bc20-3906bd5e333d",
+   "nodeType": "node",
+   "label": "0090　辨識產生沉掉的因（三）",
+   "work": "B000036",
+   "volume": 90,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-07-08",
+    "duration_start": "2022-07-02",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:23:55Z"
+   }
+  },
+  {
+   "id": "toc-4c12e650-d1ac-4560-9d26-ad528904d016",
+   "nodeType": "node",
+   "label": "0091　不作行的過失",
+   "work": "B000036",
+   "volume": 91,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-07-15",
+    "duration_start": "2022-07-09",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:55:42Z"
+   }
+  },
+  {
+   "id": "toc-bd4543b9-cae3-43ec-98fb-6947f83055fd",
+   "nodeType": "node",
+   "label": "0092　交替修習住分及明分力",
+   "work": "B000036",
+   "volume": 92,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-07-16",
+    "duration_end": "2022-07-22",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:54:19Z"
+   }
+  },
+  {
+   "id": "toc-ca8dd309-485a-42b5-a2a7-36d090d0fe56",
+   "nodeType": "node",
+   "label": "0093　離沉掉時勤奮是過失",
+   "work": "B000036",
+   "volume": 93,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-07-29",
+    "duration_start": "2022-07-23",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:53:00Z"
+   }
+  },
+  {
+   "id": "toc-b3d7772c-6889-4065-9259-7186f6f1b5ba",
+   "nodeType": "node",
+   "label": "0094　修持令心放緩的等捨",
+   "work": "B000036",
+   "volume": 94,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-08-05",
+    "duration_start": "2022-07-30",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:52:15Z"
+   }
+  },
+  {
+   "id": "toc-9f136084-1070-47bd-90de-fadec309a669",
+   "nodeType": "node",
+   "label": "0095　「正斷」與「神足」的意涵",
+   "work": "B000036",
+   "volume": 95,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-08-06",
+    "duration_end": "2022-08-12",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:49:06Z"
+   }
+  },
+  {
+   "id": "toc-e4a99449-7a3b-4dbe-ba51-73a82d81a557",
+   "nodeType": "node",
+   "label": "0096　五眼與六神通的意涵",
+   "work": "B000036",
+   "volume": 96,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-08-13",
+    "duration_end": "2022-08-19",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:47:17Z"
+   }
+  },
+  {
+   "id": "toc-bb053ece-35dc-4008-8e42-d11a02745f35",
+   "nodeType": "node",
+   "label": "0097　五過失與八斷行（一）",
+   "work": "B000036",
+   "volume": 97,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-08-20",
+    "duration_end": "2022-08-26",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:45:58Z"
+   }
+  },
+  {
+   "id": "toc-f6babf5a-f364-4eea-b743-e02f6c439e48",
+   "nodeType": "node",
+   "label": "0098　五過失與八斷行（二）",
+   "work": "B000036",
+   "volume": 98,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-08-27",
+    "duration_end": "2022-09-02",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:44:58Z"
+   }
+  },
+  {
+   "id": "toc-6d3de4d8-3222-4273-b89c-03ef109e9bca",
+   "nodeType": "node",
+   "label": "0099　五過失與八斷行（三）",
+   "work": "B000036",
+   "volume": 99,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-09-03",
+    "duration_end": "2022-09-09",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:44:10Z"
+   }
+  },
+  {
+   "id": "toc-bc6cf97c-58eb-423b-abc7-53ffa5ff4b33",
+   "nodeType": "node",
+   "label": "0100　修習四神足的方法（一）",
+   "work": "B000036",
+   "volume": 100,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-09-16",
+    "duration_start": "2022-09-10",
+    "version": "1.1",
+    "timestamp": "2023-10-11T16:43:07Z"
+   }
+  },
+  {
+   "id": "toc-39de352f-bb35-436e-9091-723ad566f902",
+   "nodeType": "node",
+   "label": "0101　修習四神足的方法（二）",
+   "work": "B000036",
+   "volume": 101,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-09-17",
+    "duration_end": "2022-09-23",
+    "version": "1.1",
+    "timestamp": "2023-10-11T15:36:22Z"
+   }
+  },
+  {
+   "id": "toc-1edca1e1-f930-4e62-b98c-c3443864555b",
+   "nodeType": "node",
+   "label": "0102　善來阿羅漢的故事（一）",
+   "work": "B000036",
+   "volume": 102,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-09-30",
+    "duration_start": "2022-09-24",
+    "version": "1.1",
+    "timestamp": "2023-03-22T13:22:48Z"
+   }
+  },
+  {
+   "id": "toc-a46eff78-4204-4811-a23d-24d60c1a852a",
+   "nodeType": "node",
+   "label": "0103　善來阿羅漢的故事（二）",
+   "work": "B000036",
+   "volume": 103,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-10-01",
+    "duration_end": "2022-10-07",
+    "version": "1.1",
+    "timestamp": "2023-03-22T17:53:54Z"
+   }
+  },
+  {
+   "id": "toc-c72c6d71-e1b2-4c16-8c8b-85febd28c47a",
+   "nodeType": "node",
+   "label": "0104　善來阿羅漢的故事（三）",
+   "work": "B000036",
+   "volume": 104,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-10-14",
+    "duration_start": "2022-10-08",
+    "version": "1.1",
+    "timestamp": "2023-03-23T01:01:53Z"
+   }
+  },
+  {
+   "id": "toc-20793b4d-e040-4487-af9a-d36438326f3c",
+   "nodeType": "node",
+   "label": "0105　善來阿羅漢的故事（四）",
+   "work": "B000036",
+   "volume": 105,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-10-21",
+    "duration_start": "2022-10-15",
+    "version": "1.1",
+    "timestamp": "2023-03-21T00:54:16Z"
+   }
+  },
+  {
+   "id": "toc-f8621e5d-069d-4d67-bb50-a4c2f45d2eba",
+   "nodeType": "node",
+   "label": "0106　善來阿羅漢的故事（五）",
+   "work": "B000036",
+   "volume": 106,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-11-04",
+    "duration_start": "2022-10-29",
+    "version": "1.1",
+    "timestamp": "2023-03-23T12:02:41Z"
+   }
+  },
+  {
+   "id": "toc-56e448c7-8258-4510-b708-be282d5dcb96",
+   "nodeType": "node",
+   "label": "0107　善來阿羅漢的故事（六）",
+   "work": "B000036",
+   "volume": 107,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-11-11",
+    "duration_start": "2022-11-05",
+    "version": "1.1.1",
+    "timestamp": "2023-03-23T22:57:01Z"
+   }
+  },
+  {
+   "id": "toc-84d252f1-3163-4064-b2d6-6da0a703ea79",
+   "nodeType": "node",
+   "label": "0108　善來阿羅漢的故事（七）",
+   "work": "B000036",
+   "volume": 108,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2022-11-18",
+    "duration_start": "2022-11-12",
+    "version": "1.1",
+    "timestamp": "2023-03-23T23:30:32Z"
+   }
+  },
+  {
+   "id": "toc-751358d8-5e02-42dd-b6a0-38c32ed68250",
+   "nodeType": "node",
+   "label": "0109　九住心（一）",
+   "work": "B000036",
+   "volume": 109,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-11-19",
+    "duration_end": "2022-11-25",
+    "version": "1.0",
+    "timestamp": "2022-11-19T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-b1f24a06-112e-46d7-84d2-a934dcf51158",
+   "nodeType": "node",
+   "label": "0110　九住心（二）",
+   "work": "B000036",
+   "volume": 110,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-11-26",
+    "duration_end": "2022-12-02",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:07:12Z"
+   }
+  },
+  {
+   "id": "toc-6d5dcb67-6691-401a-8653-9e95c1724df7",
+   "nodeType": "node",
+   "label": "0111　九住心（三）",
+   "work": "B000036",
+   "volume": 111,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-12-03",
+    "duration_end": "2022-12-09",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:07:50Z"
+   }
+  },
+  {
+   "id": "toc-d6b09b40-d354-4efb-8fb5-bd0d6bc51b53",
+   "nodeType": "node",
+   "label": "0112　六力成就九住心",
+   "work": "B000036",
+   "volume": 112,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-12-10",
+    "duration_end": "2022-12-16",
+    "version": "1.0.1",
+    "timestamp": "2022-12-10T14:30:12Z"
+   }
+  },
+  {
+   "id": "toc-42f93341-54bc-48f1-aed3-89ee5655b0c9",
+   "nodeType": "node",
+   "label": "0113　九住心先後次第的理由（一）",
+   "work": "B000036",
+   "volume": 113,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-12-17",
+    "duration_end": "2022-12-23",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:12:42Z"
+   }
+  },
+  {
+   "id": "toc-5c614eb0-45f1-4790-b0fd-9168ce0c1c9a",
+   "nodeType": "node",
+   "label": "0114　九住心先後次第的理由（二）",
+   "work": "B000036",
+   "volume": 114,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-12-24",
+    "duration_end": "2022-12-30",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:12:47Z"
+   }
+  },
+  {
+   "id": "toc-6f31e4a0-076c-4cb4-af21-39044e5a2951",
+   "nodeType": "node",
+   "label": "0115　總結九住心的次第",
+   "work": "B000036",
+   "volume": 115,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2022-12-31",
+    "duration_end": "2023-01-06",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:12:52Z"
+   }
+  },
+  {
+   "id": "toc-c7d124d0-cce3-4033-a088-be426c6fe2c3",
+   "nodeType": "node",
+   "label": "0116　四種作意（一）",
+   "work": "B000036",
+   "volume": 116,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-01-13",
+    "duration_start": "2023-01-07",
+    "version": "1.0",
+    "timestamp": "2023-01-07T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-b5f3676d-4550-44ec-8e34-5f88a426f47b",
+   "nodeType": "node",
+   "label": "0117　四種作意（二）",
+   "work": "B000036",
+   "volume": 117,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-01-14",
+    "duration_end": "2023-01-20",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:12:38Z"
+   }
+  },
+  {
+   "id": "toc-cca8ddb2-85e6-40da-a802-da20bbea375c",
+   "nodeType": "node",
+   "label": "0118　總攝九住心（一）",
+   "work": "B000036",
+   "volume": 118,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-02-17",
+    "duration_start": "2023-02-11",
+    "version": "1.0",
+    "timestamp": "2023-02-11T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-cf0140a0-8274-4c74-8505-120267b55dda",
+   "nodeType": "node",
+   "label": "0119　總攝九住心（二）",
+   "work": "B000036",
+   "volume": 119,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-02-24",
+    "duration_start": "2023-02-18",
+    "version": "1.0",
+    "timestamp": "2023-02-18T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-0c118bb6-3ee7-4c62-974e-4c627c01513f",
+   "nodeType": "node",
+   "label": "0120　成就寂止的標準（一）",
+   "work": "B000036",
+   "volume": 120,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-02-25",
+    "duration_end": "2023-03-03",
+    "version": "1.0",
+    "timestamp": "2023-02-25T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-cafebae4-bc90-4d3e-b0f0-0675828057c1",
+   "nodeType": "node",
+   "label": "0121　成就寂止的標準（二）",
+   "work": "B000036",
+   "volume": 121,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-03-04",
+    "duration_end": "2023-03-10",
+    "version": "1.0",
+    "timestamp": "2023-03-04T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-f1af7494-4b18-47ca-9b71-4838d33ef48b",
+   "nodeType": "node",
+   "label": "0122　成就寂止的標準（三）",
+   "work": "B000036",
+   "volume": 122,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-03-17",
+    "duration_start": "2023-03-11",
+    "version": "1.0",
+    "timestamp": "2023-03-11T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-b5ddd34b-032c-4d94-8de0-a9bbdaa7a4c2",
+   "nodeType": "node",
+   "label": "0123　成就寂止的標準（四）",
+   "work": "B000036",
+   "volume": 123,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-03-18",
+    "duration_end": "2023-03-24",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:13:20Z"
+   }
+  },
+  {
+   "id": "toc-af3a2588-db33-4887-96ae-779046ee281d",
+   "nodeType": "node",
+   "label": "0124　成就寂止的標準（五）",
+   "work": "B000036",
+   "volume": 124,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-03-25",
+    "duration_end": "2023-03-31",
+    "version": "1.0",
+    "timestamp": "2023-03-25T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-c597a18d-f8f3-4d6f-b4d5-6f4ce7654fd8",
+   "nodeType": "node",
+   "label": "0125　成就寂止的標準（六）",
+   "work": "B000036",
+   "volume": 125,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-04-01",
+    "duration_end": "2023-04-07",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:13:22Z"
+   }
+  },
+  {
+   "id": "toc-382a9911-dc1e-40b7-abbf-a86dc3dda86a",
+   "nodeType": "node",
+   "label": "0126　成就寂止的標準（七）",
+   "work": "B000036",
+   "volume": 126,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-04-08",
+    "duration_end": "2023-04-14",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:13:25Z"
+   }
+  },
+  {
+   "id": "toc-a383e1dc-9215-4b44-9df1-dfc6d5fed17f",
+   "nodeType": "node",
+   "label": "0127　成就寂止的標準（八）",
+   "work": "B000036",
+   "volume": 127,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-04-15",
+    "duration_end": "2023-04-21",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:13:28Z"
+   }
+  },
+  {
+   "id": "toc-3658dffe-0e0a-4d95-a714-95e38a4e4238",
+   "nodeType": "node",
+   "label": "0128　成就寂止的標準（九）",
+   "work": "B000036",
+   "volume": 128,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-04-22",
+    "duration_end": "2023-04-28",
+    "version": "1.0",
+    "timestamp": "2023-04-22T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-12d816a4-ec84-434e-bba5-2a956971805e",
+   "nodeType": "node",
+   "label": "0129　成就寂止的標準（十）",
+   "work": "B000036",
+   "volume": 129,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-04-29",
+    "duration_end": "2023-05-05",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:13:58Z"
+   }
+  },
+  {
+   "id": "toc-1809fbe5-3d84-461a-befe-67cdb9999ae0",
+   "nodeType": "node",
+   "label": "0130　獲得寂止的象徵（一）",
+   "work": "B000036",
+   "volume": 130,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-05-06",
+    "duration_end": "2023-05-12",
+    "version": "1.0",
+    "timestamp": "2023-05-06T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-f845290b-73b3-46e2-9abe-f4b31a83d52a",
+   "nodeType": "node",
+   "label": "0131　獲得寂止的象徵（二）",
+   "work": "B000036",
+   "volume": 131,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-05-13",
+    "duration_end": "2023-05-19",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:14:00Z"
+   }
+  },
+  {
+   "id": "toc-b1aa5f99-7de9-4b70-a91c-b7460e027004",
+   "nodeType": "node",
+   "label": "0132　獲得寂止象徵的釋疑（一）",
+   "work": "B000036",
+   "volume": 132,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-05-20",
+    "duration_end": "2023-05-26",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:14:04Z"
+   }
+  },
+  {
+   "id": "toc-cc56f4c0-7081-4561-846e-da60568c9829",
+   "nodeType": "node",
+   "label": "0133　獲得寂止象徵的釋疑（二）",
+   "work": "B000036",
+   "volume": 133,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-05-27",
+    "duration_end": "2023-06-02",
+    "version": "1.0",
+    "timestamp": "2023-05-27T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-d4c16c29-e970-4bec-a30a-f4f23c35e035",
+   "nodeType": "node",
+   "label": "0134　獲得寂止象徵的釋疑（三）",
+   "work": "B000036",
+   "volume": 134,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-06-03",
+    "duration_end": "2023-06-09",
+    "version": "1.0",
+    "timestamp": "2023-06-03T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-f65d4617-ba72-4837-b570-c971382b99c6",
+   "nodeType": "node",
+   "label": "0135　獲得寂止象徵的釋疑（四）",
+   "work": "B000036",
+   "volume": 135,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-06-10",
+    "duration_end": "2023-06-16",
+    "version": "1.0.1",
+    "timestamp": "2023-06-12T17:14:29Z"
+   }
+  },
+  {
+   "id": "toc-c73b4d63-b831-4c94-8776-d2951329c63c",
+   "nodeType": "node",
+   "label": "0136　獲得寂止象徵的釋疑（五）",
+   "work": "B000036",
+   "volume": 136,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-06-17",
+    "duration_end": "2023-06-23",
+    "version": "1.0",
+    "timestamp": "2023-06-17T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-cba61202-29e8-46f6-8fdf-3a3625425b2f",
+   "nodeType": "node",
+   "label": "0137　依靠寂止行進於勝觀",
+   "work": "B000036",
+   "volume": 137,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-06-30",
+    "duration_start": "2023-06-24",
+    "version": "1.0",
+    "timestamp": "2023-06-24T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-189b1b01-5b58-4c46-9b47-68404ae00a59",
+   "nodeType": "node",
+   "label": "0138　世間道與出世間道的勝觀",
+   "work": "B000036",
+   "volume": 138,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-07-01",
+    "duration_end": "2023-07-07",
+    "version": "1.1",
+    "timestamp": "2025-05-12T18:41:14Z"
+   }
+  },
+  {
+   "id": "toc-9abc703c-8d0d-49c1-88af-c79b504c5322",
+   "nodeType": "node",
+   "label": "0139　今生以世間道前行的四種補特伽羅（一）",
+   "work": "B000036",
+   "volume": 139,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-07-08",
+    "duration_end": "2023-07-14",
+    "version": "1.1",
+    "timestamp": "2025-05-12T18:50:29Z"
+   }
+  },
+  {
+   "id": "toc-bfbac4da-905e-4674-99df-6c5b224ca421",
+   "nodeType": "node",
+   "label": "0140　今生以世間道前行的四種補特伽羅（二）",
+   "work": "B000036",
+   "volume": 140,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-07-21",
+    "duration_start": "2023-07-15",
+    "version": "1.0",
+    "timestamp": "2023-07-15T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-dc7008cf-fe15-4727-be8f-441680abd18f",
+   "nodeType": "node",
+   "label": "0141　奢摩他是內外道共通的基礎",
+   "work": "B000036",
+   "volume": 141,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-07-28",
+    "duration_start": "2023-07-22",
+    "version": "1.0",
+    "timestamp": "2023-07-22T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-4d96e87e-2459-4374-84b2-470d0450f802",
+   "nodeType": "node",
+   "label": "0142　生起寂止的目的（一）",
+   "work": "B000036",
+   "volume": 142,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-07-29",
+    "duration_end": "2023-08-04",
+    "version": "1.0",
+    "timestamp": "2023-07-29T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-d38eef81-764f-46c1-a934-8283f5fa38fd",
+   "nodeType": "node",
+   "label": "0143　生起寂止的目的（二）",
+   "work": "B000036",
+   "volume": 143,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-08-11",
+    "duration_start": "2023-08-05",
+    "version": "1.0.2",
+    "timestamp": "2023-11-21T14:51:21Z"
+   }
+  },
+  {
+   "id": "toc-75fdeffc-4960-4842-b748-8eee0b31201a",
+   "nodeType": "node",
+   "label": "0144　生起寂止的目的（三）",
+   "work": "B000036",
+   "volume": 144,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-08-12",
+    "duration_end": "2023-08-18",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:14:55Z"
+   }
+  },
+  {
+   "id": "toc-562e527c-b756-4822-b998-0a27a3bc0db4",
+   "nodeType": "node",
+   "label": "0145　修粗靜為相之道前須獲得寂止",
+   "work": "B000036",
+   "volume": 145,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-08-19",
+    "duration_end": "2023-08-25",
+    "version": "1.1",
+    "timestamp": "2025-05-12T19:17:24Z"
+   }
+  },
+  {
+   "id": "toc-e1986fb4-a4d3-4754-beed-82065a4cf0c3",
+   "nodeType": "node",
+   "label": "0146　了相作意並非第一靜慮近分定之首",
+   "work": "B000036",
+   "volume": 146,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-08-26",
+    "duration_end": "2023-09-01",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:14:59Z"
+   }
+  },
+  {
+   "id": "toc-9bceba4b-d77e-4feb-a3d0-003a712b9c67",
+   "nodeType": "node",
+   "label": "0147　依靠寂止而對欲界離欲的方法",
+   "work": "B000036",
+   "volume": 147,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-09-08",
+    "duration_start": "2023-09-02",
+    "version": "1.0.1",
+    "timestamp": "2023-11-21T14:54:13Z"
+   }
+  },
+  {
+   "id": "toc-be01eaa7-e79a-4337-9257-84a2fe383452",
+   "nodeType": "node",
+   "label": "0148　七種作意的內涵",
+   "work": "B000036",
+   "volume": 148,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_end": "2023-09-15",
+    "duration_start": "2023-09-09",
+    "version": "1.0",
+    "timestamp": "2023-09-09T00:35:00Z"
+   }
+  },
+  {
+   "id": "toc-b00b1b22-5172-4f15-b670-9e1832232aeb",
+   "nodeType": "node",
+   "label": "0149　雙修止觀方能斷除煩惱",
+   "work": "B000036",
+   "volume": 149,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-09-16",
+    "duration_end": "2023-09-22",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:15:22Z"
+   }
+  },
+  {
+   "id": "toc-d2f1fa39-bfa0-44ac-81e3-859a92e13842",
+   "nodeType": "node",
+   "label": "0150　七種作意漸次摧壞煩惱",
+   "work": "B000036",
+   "volume": 150,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-09-23",
+    "duration_end": "2023-09-29",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:15:14Z"
+   }
+  },
+  {
+   "id": "toc-ea65b318-c774-4c04-95a5-b144ac35e84c",
+   "nodeType": "node",
+   "label": "0151　僅修粗靜相道不能度脫生死",
+   "work": "B000036",
+   "volume": 151,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-09-30",
+    "duration_end": "2023-10-06",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:15:09Z"
+   }
+  },
+  {
+   "id": "toc-973899af-b8d2-4a4b-bd8c-b90638628c5e",
+   "nodeType": "node",
+   "label": "0152　修奢摩他法的經論依據",
+   "work": "B000036",
+   "volume": 152,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-10-07",
+    "duration_end": "2023-10-13",
+    "version": "1.0.1",
+    "timestamp": "2023-10-07T00:59:53Z"
+   }
+  },
+  {
+   "id": "toc-dd341ebc-a3cb-4b7d-a226-d73f4c1a2d18",
+   "nodeType": "node",
+   "label": "0153　奢摩他章結頌",
+   "work": "B000036",
+   "volume": 153,
+   "anchor": null,
+   "children": [],
+   "meta": {
+    "duration_start": "2023-10-14",
+    "duration_end": "2023-10-20",
+    "version": "1.1",
+    "timestamp": "2025-05-19T15:15:04Z"
+   }
+  }
+ ]
+}

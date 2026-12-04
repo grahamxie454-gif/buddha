@@ -1,0 +1,157 @@
+{
+ "id": "volume-73d6eaea-8b61-40ab-ae30-217f863fb08f",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-01-20T09:26:10Z",
+ "volume": 60,
+ "work": "B000211",
+ "title": "0060　龍樹菩薩的不共論宗",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-a35daf9b-90e1-4c2a-8f2b-7a1ab80466fd",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P414-LL6 ~ P414-LL1出世讚云……皆應理故。"
+  },
+  {
+   "id": "volume-front-2268cdde-ff46-4531-b88b-fd3d6ab47a7f",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0060影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/8PHq76AhmS4",
+   "keywords": [],
+   "duration": 731,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0060音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/60/750cae22-7861-4e66-8ce1-ab86c57a0067",
+   "keywords": [],
+   "duration": 730,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0060影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/60/d1627ce4-99f2-4c16-a5c4-047e7fb23840",
+   "keywords": [],
+   "duration": 730,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-7fa0dcfb-982f-4cf8-8404-95524d5ce387",
+  "duration_start": "2025-09-06",
+  "duration_end": "2025-09-12"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"60\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"60\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-192c2248-b407-42bb-9906-ba5ffe990973\" data-toc-ids=\"[&quot;toc-46a70029-c854-4b22-8e01-44980873b63d&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-9bfc93a1-58d3-4c2f-9082-969803debad6\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-d30d0e00-0912-40af-b729-9fa6395f6724\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e4f537c6-942b-41b0-8a79-9b10fda22128\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>今天我們要繼續學習毗缽舍那，應該是414頁，從《出世讚》那一段開始。準備好你的專注力和發心，為了利益無窮無盡的如母有情，要去證得佛果，為了這樣的目標，我們現在要開始聽聞毗缽舍那。是414頁倒數第6行，現在開始跟我一起看原文。專注喔！專注！<span class=\"seek-to\" id=\"seek-to-f35542f5-5d35-4af6-9c1e-719a39e630a7\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e891803f-fd6c-46f6-8af8-9b891f8e3800\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-70086c40-56f9-4be7-a055-af6156820464\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">《出世讚》亦云：「推理師許苦，自作及他作，俱作及無因，尊說為緣起。若法依緣起，尊即許是空，說法無自主，無等獅子吼。」此等唯說由緣起因故自性空，故緣起義現為無性空性之義，是即龍猛菩薩不共之宗。</span><span class=\"seek-to\" id=\"seek-to-a25c9254-65e3-4651-bad4-bf3a4ea9cd83\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"01:20\" data-time=\"80\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-58c82be7-1ceb-4d4c-9c3f-216c211a5cb7\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"01:20\" data-time=\"80\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3cf58fd9-2962-482b-b14f-e9860acb11c7\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"01:20\" data-time=\"80\" data-is-hide=\"false\"></span></p></blockquote><p>這一段是在講《出世讚》。《出世讚》是龍樹菩薩證達緣起性空之後，著作了這本著名的《出世讚》來讚揚佛陀甚深智慧等等的功德。《出世讚》中首先出現了什麼呀？「<span class=\"scripture-kai\">推理師</span>」。在《四家合註》當中，巴梭尊者將這裡的推理師解釋為外道；札帝格西則解釋為從外道到自部說實事師之間的各派論師。所以關於這裡的「推理師」有兩種不同的解釋。<span class=\"seek-to\" id=\"seek-to-b78d9ee1-5236-4ed8-b99d-d4728f84bf2a\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-bbc4122e-bfb2-4ed4-a88b-b335a63491c7\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-d48df53f-aa16-436f-8a42-d6107b2a836c\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"02:01\" data-time=\"121\" data-is-hide=\"false\"></span></p><p>推理師承許什麼呢？推理師承許痛苦是由自作與他作，還有什麼？共作及無因。外道數論師認為痛苦是由自己的體性所造作的。承許諸法自性成立的自他部派，大多數認為是由他所作，這個「他」並不是單純的「其他因」，而是「與自己不同的其他自性成立的因緣」所造作。還有外道裸形師則承許是由於這樣的自他所共同造作，意思就是痛苦是由自己的體性所造作的，也是由「與自己不同的其他自性成立的因緣」所造作，所以是自他共作。還有一派就是順世外道，順世外道則認為痛苦根本沒有因生起，就是無因生。那再看一看，自續派以下的內道宗義師都承許他生，外道有的承許自生，有的承許他生，有的承許自他共生，有的承許無因生。<span class=\"seek-to\" id=\"seek-to-ec7cfff1-0962-41c5-a25a-509c20783aa7\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"03:26\" data-time=\"206\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fc7006db-9d3b-47d0-b0b4-ef7d75a8c49a\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"03:26\" data-time=\"206\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7dae1212-2555-4682-8726-9e961604ce21\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"03:26\" data-time=\"206\" data-is-hide=\"false\"></span></p><p>那麼，佛陀是怎麼承許的呢？「<span class=\"scripture-kai\">尊說為緣起</span>」，無等的導師佛陀宣說痛苦是緣起的。佛陀承許凡是依著因緣而生起，這本身就是自性空。既然是緣起，所以宣說：「實事沒有自主成立」，這是無等的導師佛陀您所發出的獅子吼音。就像獅子一樣發出吼聲，然後其他猛獸都會顫慄不已，佛陀一發出宣講緣起的音聲的時候，所有的外道也都無法堪耐，所以就用獅子吼音來形容什麼？來形容我們的導師佛陀的說法。<span class=\"seek-to\" id=\"seek-to-8c2168a3-dfb4-4c1c-9891-b642410170d8\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"04:17\" data-time=\"257\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a6bafeda-2a88-47bf-a613-c713e5e4fe83\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"04:17\" data-time=\"257\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ec06880b-0c96-47a0-b634-99aa6d1a9c8d\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"04:17\" data-time=\"257\" data-is-hide=\"false\"></span></p><p>《出世讚》的這段文，它提到因為是緣起，所以完全是自性空。緣起的義理本身顯現為無自性的空性義理──注意喔！注意──這就是龍樹菩薩的不共論宗。我再說一遍：緣起的義理本身顯現為無自性的空性的義理，這就是龍樹菩薩的不共論宗。<span class=\"seek-to\" id=\"seek-to-81c544c8-927a-4964-8ebf-22a3904ce475\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"04:53\" data-time=\"293\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-df33f0e9-9c34-4634-a4c8-6179f60283c4\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"04:53\" data-time=\"293\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f0628596-706d-4a58-a01a-acf172ed5f38\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"04:53\" data-time=\"293\" data-is-hide=\"false\"></span></p><p>這段這樣可以了吧？那我們接著再學下一段。看原文。<span class=\"seek-to\" id=\"seek-to-9d13804e-a7ae-4fd0-bc6f-495328d96244\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"05:02\" data-time=\"302\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-41a37728-d1fc-4676-99bc-acca440ed738\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"05:02\" data-time=\"302\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-46b7e3b9-5227-47fa-a105-956bf16c279c\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"05:02\" data-time=\"302\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">是故若就中觀自宗安立無性之空，而於自宗中不善安立緣起因果建立，便推諉於他方面等者，非緣起義。如云：「若誰可有空，於彼一切成。」此說何宗許無自性，即於彼宗輪迴、涅槃一切緣起皆應理故。</span><span class=\"seek-to\" id=\"seek-to-1b9155f0-9fd0-44ec-a2cb-463735ef2e27\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"05:32\" data-time=\"332\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fd033e3f-89de-48af-ae81-386d29bf907b\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"05:32\" data-time=\"332\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9094b385-0991-4685-9ca8-d6b14c7b4765\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"05:32\" data-time=\"332\" data-is-hide=\"false\"></span></p></blockquote><p>注意喔！接著了。說因此有一些人不了解龍樹菩薩的不共論宗──注意喔，他不了解──認為從中觀師方面確立了無自性的這個空性，但不了解自性空的關鍵，所以要在中觀師自宗當中確立緣起因果的論述的時候就變得難以接受，並且無法安立，於是就把這個過失推諉，也就是推到其他人那方面，怎麼說呀？緣起因果只是在其他補特伽羅方面承許，並不是中觀師的自宗，中觀師自宗沒有承許。意思就是說，只是就其他人的角度才能承許什麼呀？緣起因果，中觀師自宗並不承許緣起因果。<span class=\"seek-to\" id=\"seek-to-b556b5ed-66b1-407c-9589-06214f7b79bc\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"06:32\" data-time=\"392\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1a205efd-dd6d-4502-bcd6-af484eb7688e\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"06:32\" data-time=\"392\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-17f6e6ac-498c-4bd8-a4fe-d2e9d92913d0\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"06:32\" data-time=\"392\" data-is-hide=\"false\"></span></p><p>這樣的說法是錯誤的，也是非常誇張的！因為如果你認為緣起與自性空相違的話，那根本就不了解緣起呀！這不是緣起的內涵。為什麼？因為《中論》中說：「誰可以安立有空性，他便可以安立有一切。」這裡邊就提到：誰能承許無自性，那在他的論宗當中，輪迴、涅槃一切緣起全部都可以完全是合理的。<span class=\"seek-to\" id=\"seek-to-3511d73f-14e6-439e-8b80-1824819d293c\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"07:04\" data-time=\"424\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-19c6e5e8-ebad-4a41-9f4e-b38072e617c2\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"07:04\" data-time=\"424\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7033c32a-473f-41d5-a44d-c2d462fa4557\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"07:04\" data-time=\"424\" data-is-hide=\"false\"></span></p><p>所以他宗認為中觀師因為承許無自性，所以無法承許因果緣起。這個他宗喔！再說一遍：他宗認為中觀師因為承許無自性──就是無自性空嘛，就是空，所以他無法承許因果緣起。注意喔！這正好與「《中論》中宣說誰承許無自性，對他而言一切緣起都是合理」的這個觀點──注意喔──完全、完全地相違背！違背了誰呢？完全違背了龍樹菩薩的說法，所以是不合理的。那我再問一下：龍樹菩薩的說法是解釋誰的說法？就是佛陀的說法。所以他違背了佛陀的說法。<span class=\"seek-to\" id=\"seek-to-f3bfcaba-565e-4ed9-9b2b-9cfd96116c7b\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"07:53\" data-time=\"473\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-41b59c1f-0641-4d32-874b-b3a186ad2ddf\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"07:53\" data-time=\"473\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6c417fea-c02a-411a-9efc-cd79873767ae\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"07:53\" data-time=\"473\" data-is-hide=\"false\"></span></p><p>有人就在這個時候，因為他不理解嘛，就說：「聽說了空，既然都是一切空的、萬法都是空的，那我為什麼還要去行善呢？為什麼還要去斷惡呢？為什麼還要相信因果，甚至還要布施啊？為什麼要學習佛法，甚至還要去希求成佛、度眾生等等？既然善行與惡行、善業與惡業、道以及佛果這一切都是空的，意思就是這一切都是不存在的，那為什麼要做這些事情？」沒有意義了，對不對？因為他說一切空，空就是什麼？他認為空就是沒有了。如果覺得什麼都是沒有的，那在沒有中做這些事有什麼用呢？這個疑問顯然是合理的。<span class=\"seek-to\" id=\"seek-to-da7c9d76-73cd-4e51-a79c-033ebb7eee66\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-798e7c11-0c65-4303-93e1-f515ee1d9742\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0ec16edb-e02d-4180-bc33-1e3aa653f039\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"08:48\" data-time=\"528\" data-is-hide=\"false\"></span></p><p>但對這個問題，他宗會怎麼回答呢？因為他宗會把中觀宗解釋成那樣子，解釋全是空了！那有人問，他宗就開始回答。注意喔！聽他宗怎麼回答。說：「其實要行善、要斷惡，或者要修學布施、持戒、忍辱等等六度，這是什麼人做的呢？這是還沒有證得空性的人才需要做的。」注意喔！他把人分成兩類了，沒有證得空性的人才需要做這些。「對於已經證得空性的人來說，他只要安住在空性的內涵中就可以了，不用修其他的法。」所以因果以及緣起這些法，「便推諉於他方面」，他就是把因果、布施、斷惡修善這些法，統統推給了誰了呢？推給了那些還沒有證得空性的人，說是從那些人的方面才能夠安立，是他們認為存在的，但實際上是不是存在？實際上是不存在的。注意喔！這是他宗的回答──這些實際上不存在，而且還是他們應該行持的，他們要行持的東西實際上並不存在；反過來，對於一個已經證得空性的人而言，他不用修學這些法。<span class=\"seek-to\" id=\"seek-to-6d621836-249d-4bc0-9f8d-ea4b4128550d\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"10:06\" data-time=\"606\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-96c4e738-bccd-4deb-87fd-df039ee3c202\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"10:06\" data-time=\"606\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-2f251235-ba50-45b6-bca7-8ad67e756fbc\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"10:06\" data-time=\"606\" data-is-hide=\"false\"></span></p><p>注意喔！如果有人在這一段切進來聽，聽完就走了的話，這是非常危險的！因為這是一個錯誤的想法。所以下面就說：這樣的說法是非常錯誤的，而且非常危險。危險在哪裡？會讓一個修行者徹底地偏離修行的正道。修行的正道一定要有業果見啊！一定要布施、持戒呀，對不對？還要律己呀！如果你認為空，這一切都沒有意義了，那人們何必修呢？甚至善惡都沒有意義、都沒有分界線了。空的話善惡都沒有分界線了，這是非常誇張！這會越修越愚癡，而且會生邪見。<span class=\"seek-to\" id=\"seek-to-e318e1f1-cce9-4c4f-bdb1-ef1880699af9\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"10:52\" data-time=\"652\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-56fbbc71-50a6-47d5-a03c-6cf5347b1e19\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"10:52\" data-time=\"652\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-67eebcdd-1ae1-43e6-97e8-32163750a6e1\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"10:52\" data-time=\"652\" data-is-hide=\"false\"></span></p><p>這是一個非常錯誤、非常危險的見解，它使一個修行者徹底地偏離了修行的正道，所以大師特別說：「<span class=\"scripture-kai\">非緣起義。</span>」就是他宗的這種解釋方式，用這種方式來解釋緣起，完全不是緣起的真正的內涵。也就是他把佛經解釋錯了，把龍樹菩薩的祖師意都解釋錯了，真正的緣起義不是這樣解釋的。<span class=\"seek-to\" id=\"seek-to-bc0cc3a2-de3e-41f6-955c-3f4457da80cf\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"11:24\" data-time=\"684\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-fff4a956-6bc7-4475-a665-9600428c5ab8\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"11:24\" data-time=\"684\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-06ffb59d-fee4-46d1-8a29-7c3d5a883799\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"11:24\" data-time=\"684\" data-is-hide=\"false\"></span></p><p>今天就破斥了一個他宗認為中觀宗的什麼？一個想法，對吧！一個看法。認為安立了空性之後就安立不出因果和緣起、業果等等，還把這個東西嫁禍給沒有證空性的人，對不對？所以這是一個非常危險的想法，大家聽了之後，好自向內心觀察。沒學的時候會有各種疑惑，那學了之後就好好地看教典，一點一點地學。你們一定要堅持聽下去！謝謝！<span class=\"seek-to\" id=\"seek-to-0380eebb-2de5-429b-ba9b-3cbe22d15e39\" data-media-id=\"volume-media-50e1f4b9-c831-4438-b94e-1ea7b4f2a946\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-037fd956-bb2a-4d35-a706-e8d799fc90bf\" data-media-id=\"volume-media-cce3337b-032a-4ec4-a0fd-2f99fc8b79ac\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-72123c11-3db6-44a4-abbd-c569898fb410\" data-media-id=\"volume-media-d777293d-e768-4d03-8f99-68a24c5e41e1\" data-label=\"12:02\" data-time=\"722\" data-is-hide=\"false\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">8</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">8</td><td>戲論說眾苦，自作及他作，俱作無因作，佛則說緣起</td><td>推理師許苦，自作及他作，俱作及無因，尊說為緣起</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">8</td><td>若法從緣起，佛</td><td>若法依緣起，尊</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">9</td><td>無自性</td><td>無自主</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">10</td><td>即是</td><td>是即</td><td>為配合箋註故改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">11</td><td>若謂無性之空，是就中觀自宗安立</td><td>是故若就中觀自宗安立無性之空</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">11</td><td>而緣起因果之建立，於自宗中不善安立</td><td>而於自宗中不善安立緣起因果建立</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">11</td><td>便謂就他而假立</td><td>便推諉於他方面等</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">414</td><td style=\"text-align:center;\">13</td><td>生死</td><td>輪迴</td><td>據體例改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/60/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/60/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/60/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/60/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/60/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-95debe38-c9a4-4b2a-bb30-7c58f8723d31",
+   "value": "2025-09-06",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-57dc04ee-01d3-4a7c-9d76-82588525859e",
+   "value": "2025-09-12",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/60",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "77bef619-615d-4a21-85c5-878c80785049",
+   "type": "revisionDesc",
+   "when": "2025-09-05T23:09:57Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "a1e95bfb-06d7-4527-9e9d-2a8a65ba9914",
+   "type": "revisionDesc",
+   "when": "2025-09-06T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  },
+  {
+   "id": "52b61c34-e883-4256-8459-28f558d7220e",
+   "type": "revisionDesc",
+   "when": "2026-01-20T09:26:10Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

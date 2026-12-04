@@ -1,0 +1,133 @@
+{
+ "id": "work-c0d51f10-2fc1-44a8-ba9a-a9c0fdcdfef7",
+ "type": "work",
+ "timestamp": "2026-03-29T13:30:01Z",
+ "work": "B000364",
+ "title": "菩提道次第廣論・毗缽舍那（校訂本）",
+ "fullTitle": "菩提道次第廣論・毗缽舍那（校訂本）",
+ "lang": "zh-hant",
+ "version": 2,
+ "description": "收錄《菩提道次第廣論》中〈毗缽舍那〉章前三分之一內容，宗大師依理聚六論、《四百論》、《佛護論》、《明顯句論》、《入中論》根本頌及其《自釋》、《四百論釋》等諸大經論，破除眾多誤解中觀之說，詳細闡述抉擇正見之路。大慈恩．月光國際譯經院依法尊法師譯本及藏文原典，重新校訂譯文，並依據文義增補新式標點。真如老師「廣論止觀初探」課程所依循之教典。",
+ "translationCommittee": "哲蚌赤蘇仁波切、哈爾瓦．嘉木樣洛周仁波切、大格西功德海、如月格西授義。真如老師總監。主譯譯師釋如法、主校譯師釋如密、審義譯師釋性華、合校潤譯師釋如行、語譯譯師釋性忠、參異譯師釋性柏、考據譯師釋性理、釋性展、譯場行政釋性回，2022年10月3日初稿譯訖，2024年9月8日會校訖，2025年6月30日定稿。",
+ "originalList": [
+  "印度：哲蚌寺果芒僧院圖書館，2005"
+ ],
+ "referenceList": [
+  "中國：甘肅拉卜楞寺長函，1807",
+  "中國：拉薩布達拉宮雪印經院，1946",
+  "印度：哲霍長壽法會小組，2005",
+  "妙音笑大師單註長函，年代不詳",
+  "中國：青海民族出版社，1999"
+ ],
+ "respStmt": [
+  {
+   "id": "work-author-e3fd3957-89d0-4fb4-a0aa-36d750d2bfec",
+   "resp": "造論",
+   "name": "宗喀巴・善慧名稱",
+   "name_zh": "宗喀巴・善慧名稱",
+   "name_bo": "ཙོང་ཁ་པ་བློ་བཟང་གྲགས་པ།",
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1357,
+   "deathYear": 1419,
+   "title": "大師",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-f14f9986-a678-46ce-80f6-0b006db7623c",
+   "resp": "譯",
+   "name": "法尊",
+   "name_zh": "法尊",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1902,
+   "deathYear": 1980,
+   "title": "法師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-decc6689-e910-4add-8e03-572ee0cf65db",
+   "resp": "總監",
+   "name": "真如",
+   "name_zh": "真如",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": null,
+   "deathYear": null,
+   "title": "老師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-3f1aa5e6-21e7-464e-a4c7-f8710529672a",
+   "resp": "校訂",
+   "name": "如法",
+   "name_zh": "如法",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1984,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-349ea4e3-8565-4a6e-a5c1-fd48c64420b8",
+   "resp": "校訂",
+   "name": "如密",
+   "name_zh": "如密",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1983,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  }
+ ],
+ "volume": 4,
+ "volumeList": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "volumeStart": 1,
+ "secret": 0,
+ "permission": "PUBLIC",
+ "catalogs": [
+  "修心道次/道次第"
+ ],
+ "catalogs2": [
+  "道次第修心"
+ ],
+ "coverList": [],
+ "meta_data": [],
+ "_style_sheet": [
+  {
+   "id": "work-theme-365958b1-b84d-45ff-bad8-1f07b9fca7f8",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000364/css/dark.css"
+  },
+  {
+   "id": "work-theme-77a68424-c138-447c-99af-e80074e97295",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000364/css/main.css"
+  }
+ ]
+}

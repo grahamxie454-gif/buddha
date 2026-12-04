@@ -1,0 +1,155 @@
+{
+ "id": "volume-0ca84084-9956-4dcc-b1bd-ad9c0c4215ef",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2026-01-03T00:35:00Z",
+ "volume": 75,
+ "work": "B000211",
+ "title": "0075　俱不承許性空不空定非論義",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-59ce4ea7-153a-41ef-8fe6-1033623acfc6",
+   "type": "front",
+   "title": "《廣論・毗缽舍那（上）校訂本》段落",
+   "value": "P51-L4 ~ P52-L2若謂性空……所未有者。"
+  },
+  {
+   "id": "volume-front-27105e11-9a52-4e41-bf7f-869c03e54ed3",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P418-LL5 ~ P419-L1若謂性空……所未有者。"
+  },
+  {
+   "id": "volume-front-51463ee6-618d-4ae6-9471-a50090df5f3e",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-860464ff-65e3-4b89-a897-16435bafd3fe",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0075影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/jDLxt3ebdhE",
+   "keywords": [],
+   "duration": 617,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0075音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/75/8543f7b0-b4fe-432c-b9ff-758f04919f32",
+   "keywords": [],
+   "duration": 616,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0075影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/75/cadbeb09-7994-46ad-9f9f-1c253acc2b79",
+   "keywords": [],
+   "duration": 616,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-71e00e5e-2b63-448f-a8f0-a83eb3049150",
+  "duration_start": "2026-01-03",
+  "duration_end": "2026-01-09"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"75\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"75\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-b50f2b79-a285-446a-aa80-57c03cea6a40\" data-toc-ids=\"[&quot;toc-01e27fa7-e286-4de9-acb4-a0faaef28fd2&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-d3ea4ca0-2bc6-4dc1-aa78-21d46369764f\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1d8b99e7-1b3f-4254-b1e1-3e8bf9502f27\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b6f17d0f-267e-4ec6-bc9e-77b792cee028\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！我們要繼續學習了，準備好聽聞軌理。是《廣論》418頁倒數第5行。沒上課的時候，你們可以把原文唸個幾回，稍稍熟悉一下。我們現在開始看原文：<span class=\"seek-to\" id=\"seek-to-e6ecda13-bc2d-41d2-9358-1c238f92c5ca\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"00:37\" data-time=\"37\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8fbb1cb5-ec0b-43cf-9e59-402e69c05448\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"00:37\" data-time=\"37\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3c07e4fc-1738-4413-8a28-535e9f5881b4\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"00:37\" data-time=\"37\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">若謂性空不空，其生滅等皆不得成，我俱不許性空不空，故無過失者，此定非論義。以《明顯句論》成立云：「其生滅等非但於我無不成過，其四諦等且極應理。」本論亦善分辨性空之宗，彼等皆成，不空之宗則皆不成故。</span><span class=\"seek-to\" id=\"seek-to-1b78b352-a521-4410-86ad-5be44a986dd2\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"01:15\" data-time=\"75\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7876eb63-780b-41b3-bb02-31d9211a180f\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"01:15\" data-time=\"75\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6dbef663-9d47-4beb-b960-ffaf084c03c7\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"01:15\" data-time=\"75\" data-is-hide=\"false\"></span></p></blockquote><p>如果他宗心想：「破除自性成立的正理就是破除了一切法，無論承許自性空，還是承許自性不空，這兩者都不容許生滅等存在。而對於我來說，無論是自性空，還是自性不空，我都不承許；既然兩邊都不承許──既不承許自性空，也不承許自性不空，所以我不會有說實事師問難中觀師那樣的過失。」<span class=\"seek-to\" id=\"seek-to-66d39883-cc65-4e33-8149-aad3a7e4cc11\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"01:48\" data-time=\"108\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-acbe5ccf-63f3-49d4-9e56-e20c1942897a\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"01:48\" data-time=\"108\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-207073c6-502b-4363-8cc6-e2713023d52e\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"01:48\" data-time=\"108\" data-is-hide=\"false\"></span></p><p>有沒有聽到這個論宗？怎麼回答呢？<span class=\"seek-to\" id=\"seek-to-d0f678b2-1014-4db0-96bc-387028cb1271\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"01:54\" data-time=\"114\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-838957c1-40f1-4571-adac-eee94721ca33\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"01:54\" data-time=\"114\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-da717c45-bb79-48b7-a6ab-bd70de7c2c48\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"01:54\" data-time=\"114\" data-is-hide=\"false\"></span></p><p>大師回答說：「<span class=\"scripture-kai\">此定非論義</span>」，他宗的這個想法，絕對不是教典的內涵，為什麼？因為《明顯句論》中針對說實事師的問難，回答而成立說：「我們中觀師不僅沒有生滅等不合理的過失，而且正因為承許自性空，所以四諦等才是合理的呀！」這裡的「<span class=\"scripture-kai\">本論</span>」是指什麼呀？就是指《中觀根本頌》，也就是《中論》。在《中論》當中也善加辨別而提到：在承許自性空的論宗當中，容許有這些論述；承許自性不空的論宗當中，就不容許有這些論述。正因為是無自性，才能安立生滅、四諦；如果有自性的話，就無法安立生滅、四諦了。<span class=\"seek-to\" id=\"seek-to-c87c2e98-a0ce-4622-a0af-8117e0132153\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"02:59\" data-time=\"179\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8dd87d1a-1ef6-4bfa-9729-bcef85bb4a1a\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"02:59\" data-time=\"179\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-95ee6c34-8583-4867-9804-69eb978661ee\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"02:59\" data-time=\"179\" data-is-hide=\"false\"></span></p><p>我們再往下，看原文：<span class=\"seek-to\" id=\"seek-to-ee81ac10-e1e4-4c1a-863a-a0a5dec69fb6\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"03:04\" data-time=\"184\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8de7bdc5-89c2-47f2-916e-78010da74e89\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"03:04\" data-time=\"184\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5fe5d28d-2654-4d90-8034-adcea504292a\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"03:04\" data-time=\"184\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">《入中論》亦云：「事空如像等，依聚非不許，如從像等空，能生彼相識，如是諸事空，然從空事生。」</span><span class=\"seek-to\" id=\"seek-to-3b081148-6ea4-4c9f-b89c-e66b120094a4\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e48509b8-6701-4bb9-b1b7-bf4f53103e90\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a71867e1-8d33-4ad7-9953-6167a1f692d4\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span></p></blockquote><p>《入中論》中也有說道：那些空無的事物──注意喔！這裡的「空無」不是指完全不存在，而是指虛妄。什麼是空無、虛妄的事物呢？它存在，但它是虛妄！例如影像還有陽焰，對吧？這都是！還有水上忽然出現一座大城，對吧？但其實一會兒它又消失了，而且還很清晰。這些虛妄的事物都是觀待於因緣聚合才會出現的，所以說是什麼？「<span class=\"scripture-kai\">依聚</span>」，依著因緣聚合才會出現。「<span class=\"scripture-kai\">非不許</span>」的意思是：並非世間不共許為虛妄。意思就是在世間普遍的認知當中，都承認影像與陽焰等是虛妄的。<span class=\"seek-to\" id=\"seek-to-c6c0aee9-2cbf-46b7-84a5-01bb92e884c4\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8f1cf585-e59b-4261-9044-561df4769bf2\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a59af242-7377-47bb-b84b-905488838ee3\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"04:26\" data-time=\"266\" data-is-hide=\"false\"></span></p><p>舉個例子來說：就像從空無的影像能生起那個行相的識一般，影像是空無的，為什麼？再去了解。當我們照鏡子的時候，鏡子裡面會不會出現臉的影像？鏡子如果是好的話就一定會啊！但事實上臉的影像──注意──鏡子裡臉的那個影像是不是臉？是不是站在對面這個人的臉呢？它不是臉啊！它是影像，它不是臉。透過這個虛妄的影像，會出現看見影像的眼識，這個眼識具有影像的行相，會顯現影像的行相，所以說：「<span class=\"scripture-kai\">如從像等空，能生彼相識</span>」。<span class=\"seek-to\" id=\"seek-to-9450e869-5cee-405b-99da-1458e43078df\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"05:23\" data-time=\"323\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9638ee14-e7da-4207-b64d-230c46cb2167\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"05:23\" data-time=\"323\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3745aadc-5482-4351-b577-95e623ab37ce\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"05:23\" data-time=\"323\" data-is-hide=\"false\"></span></p><p>這個譬喻到底要說明什麼呢？同樣地，即使一切事物都是自性空，也能從自性空的因而出生自性空的果。所以，「<span class=\"scripture-kai\">如是諸事空，然從空事生。</span>」就像從空無的影像出生看見影像的什麼呀？眼識，是一樣的，自性空的因也能出生自性空的果，不會因為因出生果，就代表因果什麼呀？因出生果，那因果有自性嗎？No！不會因為因出生果就代表因果有自性。<span class=\"seek-to\" id=\"seek-to-d1d01638-3fdf-424a-9297-e23f1b886ab2\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"06:11\" data-time=\"371\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1421a696-337b-43cb-99e7-0d7c74f07383\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"06:11\" data-time=\"371\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6ea3c11f-f693-4284-baf2-9a2f45753b29\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"06:11\" data-time=\"371\" data-is-hide=\"false\"></span></p><p>這個照鏡子的譬喻是不是很有趣？今天聽了這個譬喻之後，可以想一下。每天都照鏡子嘛！照鏡子的時候，想一下這個譬喻。然後慢慢、慢慢地，一照鏡子就想起來，有的時候不照鏡子也想起來了。<span class=\"seek-to\" id=\"seek-to-15dcd6e1-4d68-4284-9053-d30a09734ec3\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"06:33\" data-time=\"393\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-03381a41-d5f7-4f23-a557-ea062c491842\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"06:33\" data-time=\"393\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-398e1dac-d068-4f96-84d3-4fde1f1ff38a\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"06:33\" data-time=\"393\" data-is-hide=\"false\"></span></p><p>好！我們再接著。注意喔！注意！「又」，往下看喔！<span class=\"seek-to\" id=\"seek-to-20a99bc7-65ea-44e7-b09f-fda9a6868783\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"06:40\" data-time=\"400\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1ae8f549-f5be-4061-96ab-e57a54f2d06e\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"06:40\" data-time=\"400\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7d62f9b2-1963-4834-a347-56742149faa7\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"06:40\" data-time=\"400\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">又以正理破縛脫等，非於勝義而能破除，故須於世俗中破，爾時於名言中破除輪迴涅槃一切建立，如是中觀論師誠為先所未有者。</span><span class=\"seek-to\" id=\"seek-to-4e63d432-4183-4d22-8ea4-9837cba8331a\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-dbd2a9f9-9b25-4591-8189-3ae4fddb5377\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9b4c1b62-7564-46ce-88ce-9d460d483424\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span></p></blockquote><p>另外，如果以正理破除繫縛、解脫等，因為勝義當中能破、所破等都不合理──注意喔！這裡邊的「<span class=\"scripture-kai\">勝義</span>」是指什麼呀？不是指空性，而是指諦實──因為能破、所破都不是諦實成立，在名言中才有可能進行破立。在勝義中完全無法進行破立，所以不可能是勝義中破除，必須是在名言當中破除繫縛、解脫等；這個時候，在名言當中也破除一切輪迴、涅槃的論述，而這樣的中觀師是前所未有的，從前沒有出現過這樣的中觀師。意思就是：真正的中觀師不會承許在名言當中也破除一切輪迴、涅槃的論述，這樣的想法很顯然並不是中觀師的觀點。就是他搞錯了！<span class=\"seek-to\" id=\"seek-to-eb761d66-4853-41d1-ad8f-c32d561d1bd3\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"08:04\" data-time=\"484\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b3b411f2-f549-465e-80fb-03e56dd8de1e\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"08:04\" data-time=\"484\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-df147927-a7d8-4a07-bca5-af9ef5b10d74\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"08:04\" data-time=\"484\" data-is-hide=\"false\"></span></p><p>問你們一個問題：現在學第幾卷了，《廣論》？十七卷，對吧？你看那《廣論》書上應該標了：「<span class=\"scripture-kai\">菩提道次第廣論卷十七終</span>」。《廣論‧毗缽舍那》總共有幾卷啊？八卷。我們學多少了？哎喲，才學完第一卷。能不能聽懂？很多人說聽不懂。但是你們都在堅持聽！不要妄想聽一遍就會都聽懂了，這很危險！所以，聽不懂的時候堅持學，像當初大家學《廣論》的時候，也不是一聽就能懂，聽了很歡喜，也講不出來，但是還是歡喜地學了好多年。學了一遍、一遍地熟悉之後，你熟悉這樣的觀點，慢慢去思考，慢慢去一點點地看，然後就不會覺得這麼生疏了！<span class=\"seek-to\" id=\"seek-to-08b66fd8-efa2-40d9-9e0a-e7ca587a37ba\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"09:03\" data-time=\"543\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-654232cf-03f4-4c4b-93b2-0cacf012e7ae\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"09:03\" data-time=\"543\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-528dc0ec-277b-4ef0-a6c0-9737d1fd565a\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"09:03\" data-time=\"543\" data-is-hide=\"false\"></span></p><p>第一卷的內涵很深廣，我們有很多基礎概念要講得稍稍細一點。有些同學會不會擔心：「哎呀，兩年剛學完一卷，那後面是不是都要等量向後推呀？」其實不會這樣，因為大家越來越熟悉了之後，後面就會學得慢慢變快。你們覺得我加速你們可以嗎？如果加速的話，會不會就更聽不懂了？但是，後面一定會越來越快，因為已經有一些基礎了，所以大家不用那麼擔心。一定要發願學完一輪又一輪，這樣一直學。發願並且什麼？祈求上師加持，集資淨障。<span class=\"seek-to\" id=\"seek-to-7dda272f-fdf2-4b0f-b44c-28d0a1a963e6\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"09:50\" data-time=\"590\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-affcf1cf-9e4f-4cfe-ba80-0b91744a8723\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"09:50\" data-time=\"590\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-91b1f203-0b63-4706-bb20-e39b57241696\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"09:50\" data-time=\"590\" data-is-hide=\"false\"></span></p><p>非常非常隨喜大家堅持學習，然後我們一定要繼續學習下去，要把毗缽舍那聽一遍、再聽一遍、再聽一遍，最後要發願一定要證得中觀正見，會不會？一定要這樣發願！好！謝謝！<span class=\"seek-to\" id=\"seek-to-1aadee39-faf8-4d2d-8c52-cf127243d72e\" data-media-id=\"volume-media-860464ff-65e3-4b89-a897-16435bafd3fe\" data-label=\"10:07\" data-time=\"607\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-725c78e3-cb4e-4046-bb9d-63757b838a3c\" data-media-id=\"volume-media-cf55fbe3-6571-4c30-9530-a4bc7e602e09\" data-label=\"10:07\" data-time=\"607\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9e31fdf0-1725-4256-a9fb-7c01a64173ae\" data-media-id=\"volume-media-c90cbd29-a2d2-4b7a-976f-bb631520f92a\" data-label=\"10:07\" data-time=\"607\" data-is-hide=\"false\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th style=\"text-align:center;\">頁數</th><th style=\"text-align:center;\">行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">10</td><td>《明顯句論》云</td><td>以《明顯句論》成立云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">11</td><td>不成</td><td>不成故</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">11</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">11</td><td>依緣</td><td>依聚</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">11</td><td>如從空像等</td><td>如從像等空</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">12</td><td>諸法</td><td>諸事</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">13</td><td>須</td><td>故須</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">13</td><td>然於名言</td><td>爾時於名言中</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">418</td><td style=\"text-align:center;\">13</td><td>生死</td><td>輪迴</td><td>據體例改譯。</td></tr><tr><td style=\"text-align:center;\">419</td><td style=\"text-align:center;\">1</td><td>之中觀論師</td><td>如是中觀論師</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/75/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/75/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/75/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/75/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/75/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-a6014dba-0f0c-406c-bad3-f5ff4e37a269",
+   "value": "2026-01-03",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-f5d002d4-68ad-498e-bf3f-5d78b9a90129",
+   "value": "2026-01-09",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/75",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "594d3671-014d-45b9-ab56-44c28bae9869",
+   "type": "revisionDesc",
+   "when": "2026-01-02T20:44:54Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "2d58124e-8476-41d2-8b7f-54a8698639db",
+   "type": "revisionDesc",
+   "when": "2026-01-03T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

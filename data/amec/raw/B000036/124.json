@@ -1,0 +1,110 @@
+{
+ "id": "volume-14188858-ff54-4fdf-87fa-ba4114b3cdbc",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2023-03-25T00:35:00Z",
+ "volume": 124,
+ "work": "B000036",
+ "title": "0124　成就寂止的標準（五）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-ef976d74-337a-4edd-b1ce-93e87117b610",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P104-L3 ~ P105-L4如是亦如……身心輕安。」"
+  },
+  {
+   "id": "volume-front-7601c800-867c-46dc-9f69-e4c32c6c1b4f",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P382-LL1 ~ P383-L7如安慧論師……身心輕安。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0124影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/TEDX0JZpq4I",
+   "keywords": [],
+   "duration": 678,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0124音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/124/cd1f084d-b15f-47ff-930a-01c33f5332bc",
+   "keywords": [],
+   "duration": 677,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0124影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/124/ce35b637-58a3-4cdc-874b-df61ec09d686",
+   "keywords": [],
+   "duration": 677,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-033ab766-5093-4bd9-ac38-d05f9d369938",
+  "duration_start": "2023-03-25",
+  "duration_end": "2023-03-31"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"124\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"124\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-f0df38b8-0989-4b8c-b614-2ee0c8b9606b\" data-toc-ids=\"[&quot;toc-e1947c09-f959-4b39-970a-42e41e47b204&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-4744e94c-3483-4dc8-a547-7a1b9cfbdda0\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-245a3d4b-004a-421d-a44b-57b5e9bc3a74\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-d9f78e18-e914-4684-8e7f-fd7170083f13\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很高興到了我們一起學習《廣論》的時間了。還是要再提醒一下發心，記不記得在《廣論》的第20頁中有說過：「<span class=\"scripture-kai\">總之應作是念發心，謂我為利一切有情，願當成佛，為成佛故，現見應須修學其因。因須先知，知須聽法，是故應當聽聞正法，思念聞法勝利，發勇悍心，斷器過等而正聽聞。</span>」這一段我們可以常常地放在心裡想一想，要以一個為利有情願成佛這樣的心來聽法。<span class=\"seek-to\" id=\"seek-to-42189913-45a1-4a85-aaaf-a29ed9e91aff\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"01:06\" data-time=\"66\"></span><span class=\"seek-to\" id=\"seek-to-124f5cca-1711-42cc-bcf3-29463054430f\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"01:06\" data-time=\"66\"></span><span class=\"seek-to\" id=\"seek-to-c083c39c-37f7-48f0-947a-24662f935bda\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"01:06\" data-time=\"66\"></span></p><p>在今天講的《廣論》中，有引到安慧論師所說的話，我們先介紹一下安慧論師。安慧論師是唯識宗的祖師，是誰的弟子？是世親菩薩的四大弟子之一，又名堅慧。有一個這樣的傳說：安慧論師他的上一生是一隻鴿子，當時世親菩薩在一間房子裡邊誦經，那隻鴿子非常有善根，經常飛過來聽經。由於那隻鴿子恭敬地聆聽世親菩薩背誦了許多許多的經典，牠死後就轉生了，投生為南方一位商主的兒子。最奇特的是，他在出生的當下就會說話了，他在出生當下就問：「世親菩薩在哪裡？」由於這個因緣，他七歲就到世親菩薩座前學習，很早就遇到善知識、親近善知識了。<span class=\"seek-to\" id=\"seek-to-ffde418c-d407-42ee-930b-7b8e712081b1\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-3fca899f-96cf-430b-bd54-1ae20189b4a8\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"02:22\" data-time=\"142\"></span><span class=\"seek-to\" id=\"seek-to-be45fb65-57ae-4e0a-8525-3d5c4ddfa6ee\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"02:22\" data-time=\"142\"></span></p><p>安慧論師他通達五明，特別精通大小乘所有的對法，一切的行持都請示度母。這個有沒有想起阿底峽尊者？他也是一切的行持都請示度母。看看這些祖師的行為，他不自己拿主意，全部都請示度母。在世親菩薩入滅之後，安慧論師就透過多次的辯論戰勝外道，並且對很多很多的經論，特別是對世親菩薩的論典加以註解，成為世親菩薩的弟子中善巧阿毗達磨的論師。<span class=\"seek-to\" id=\"seek-to-e92107a3-03a7-4fd4-a302-155eed40d921\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-fb5094b5-7ca7-42c3-ae89-402134c9ecb3\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-f01a9a26-45a5-4efd-baac-efe27d83cc06\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"03:06\" data-time=\"186\"></span></p><p>好！那我們現在就開始今天的《廣論》382頁最後1行，校訂本是104頁第3行。<span class=\"seek-to\" id=\"seek-to-26b449ad-51c7-4989-be55-20b9f934d00c\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"03:18\" data-time=\"198\"></span><span class=\"seek-to\" id=\"seek-to-45a3b83c-82b5-4542-9641-4f01de58ecca\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"03:18\" data-time=\"198\"></span><span class=\"seek-to\" id=\"seek-to-3dd77f53-efae-4172-9ff2-67410391ff1f\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"03:18\" data-time=\"198\"></span></p><p>記不記得前面講到什麼？前面講到輕安能給予我們極大的自由，我們能像我們想像的那樣去行善，就是身心堪能。那麼什麼是「身心堪能」呢？我們接著學。請大家跟我一起看原文，看安慧論師是怎麼解釋身心堪能的。看書：<span class=\"seek-to\" id=\"seek-to-c6147aba-7093-45c8-9e6a-455350beb2ae\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"03:41\" data-time=\"221\"></span><span class=\"seek-to\" id=\"seek-to-b0b05aff-9b30-45eb-aff0-21a4902a927a\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"03:41\" data-time=\"221\"></span><span class=\"seek-to\" id=\"seek-to-7151c3d6-4818-4662-b6c5-0d8c44ba3561\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"03:41\" data-time=\"221\"></span></p><blockquote><p><span class=\"scripture-kai\">如是亦如安慧論師云：「此中身堪能者，謂於身所作事輕利生起。心堪能者，謂令趣正作意之心，能得適悅、輕利之因餘心所法；以若具此，能於所緣無滯運轉，是故名為『心堪能性』。」</span><span class=\"seek-to\" id=\"seek-to-550dcf62-b962-4698-bf0a-1624d5e621b9\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"04:08\" data-time=\"248\"></span><span class=\"seek-to\" id=\"seek-to-d84fd78b-2e66-4b21-a6de-7c8e97defed0\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"04:08\" data-time=\"248\"></span><span class=\"seek-to\" id=\"seek-to-e02d7853-8466-43d1-a5d3-752ced3acfca\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"04:08\" data-time=\"248\"></span></p></blockquote><p>安慧論師說：「其中身堪能，就是指能夠產生身軀行動的靈活輕盈。」一種狀態呀！「心堪能，是使處於正確作意的內心能夠舒適而輕盈的因，另外的心所法。如果具足心堪能，就能夠毫無滯礙地趣入所緣，所以名為『心堪能』。」<span class=\"seek-to\" id=\"seek-to-fc95cdc7-01b1-4567-8a85-225cd4f99237\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"04:41\" data-time=\"281\"></span><span class=\"seek-to\" id=\"seek-to-b548b432-b140-4cb4-a118-912a5a0e38dd\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"04:41\" data-time=\"281\"></span><span class=\"seek-to\" id=\"seek-to-24212c71-f34f-4061-82f0-f99c1e9a1520\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"04:41\" data-time=\"281\"></span></p><p>你們有沒有發現，安慧論師他說身堪能其實就是身輕安啊！它就能使行者在修善的時候身體非常地輕盈，而且常保輕盈；而心堪能就是心輕安，它能使行者在心緣到善所緣的時候──像我們緣善所緣的時候，一會兒跑了、一會兒跑了，然後很緊，它不是這樣的──促使心緣善所緣的時候感到舒適、輕鬆，它的本質就是屬於心所。大家想一想，這種輕安是不是自己跑來的？不是的，它要經過長時間地學習、修學才能夠生起，所以相較於與一般的善心相應的輕安，它就更為殊勝了。如果能生起這樣的心的話，就能夠任運安住於善所緣，所以又稱為什麼？心堪能。<span class=\"seek-to\" id=\"seek-to-3f461b2f-b07d-4e18-8575-6f137d0d525f\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-da2bfde3-1b3c-4634-ab17-0cacfa1bad62\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-797030e3-53f7-4293-9382-860b990da3e6\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"05:42\" data-time=\"342\"></span></p><blockquote><p><span class=\"scripture-kai\">總之雖欲功用斷除煩惱，然如拙於事者趣自事業畏怯難轉；若得輕安，如是身心不堪能性皆除遣已，遣使身心極具便利。</span><span class=\"seek-to\" id=\"seek-to-d2442fb5-3d43-42fa-ae51-4e921ffc3db7\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-8f78eb58-1cd7-4c08-b8fe-f083e7cf3a86\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-6a3a0a88-0291-498e-ab05-5b9189ac6f71\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"05:57\" data-time=\"357\"></span></p></blockquote><p>總而言之，雖然要勤奮地斷除煩惱，卻像一個能力不足的人，可是他卻要執行自己必須完成的一個任務一樣，由於害怕就不敢去了，難以趣入；可是如果獲得了輕安的話，這樣的身心不堪能就全都排除掉了，所以身心將非常容易，甚至是極端容易駕馭的。那麼，再接著看：<span class=\"seek-to\" id=\"seek-to-51b4630a-9b6c-4561-94dc-78d092b32875\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"06:27\" data-time=\"387\"></span><span class=\"seek-to\" id=\"seek-to-947b63be-6487-4ea7-8129-03cdf36b7bb7\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"06:27\" data-time=\"387\"></span><span class=\"seek-to\" id=\"seek-to-8b89d43a-31cc-479b-8ab9-021cee622fc2\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"06:27\" data-time=\"387\"></span></p><blockquote><p><span class=\"scripture-kai\">如是身心圓滿堪能，是從初得三摩地時，便有微細少分現起，次漸增長，至於最後而成輕安、心一境性妙奢摩他。又初微故難可覺了，後乃易知。</span><span class=\"seek-to\" id=\"seek-to-d2b54e72-abc9-4617-b4bc-5af3d22c0bf8\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"06:45\" data-time=\"405\"></span><span class=\"seek-to\" id=\"seek-to-cdf25a02-135c-4e88-945a-d9927693c23f\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"06:45\" data-time=\"405\"></span><span class=\"seek-to\" id=\"seek-to-2815ce1f-7629-4778-9e07-8617d341f32f\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"06:45\" data-time=\"405\"></span></p></blockquote><p>這樣的身心圓滿堪能，從最初獲得三摩地的時候，就會生起微細的少部分，其後逐漸增強，直到最終轉為輕安與一心專注的奢摩他。而在最初，它由於什麼？由於微細，因此難以發覺，但是後來就會容易發覺，為什麼？因為它不再微細了。<span class=\"seek-to\" id=\"seek-to-a48022c8-3670-458c-b601-a3fc7f3f9dc4\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"07:12\" data-time=\"432\"></span><span class=\"seek-to\" id=\"seek-to-d1091e09-43d0-4a63-9c07-dd5840d7b0d1\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"07:12\" data-time=\"432\"></span><span class=\"seek-to\" id=\"seek-to-8eda1f01-3745-4540-95e6-a5471e86e07f\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"07:12\" data-time=\"432\"></span></p><p>好！我們再往下看。<span class=\"seek-to\" id=\"seek-to-ad1d73c3-6ff6-4abc-ab07-bb7c3e448851\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"07:14\" data-time=\"434\"></span><span class=\"seek-to\" id=\"seek-to-382182e6-d5a9-4ccd-a6e0-2157b4e67548\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"07:14\" data-time=\"434\"></span><span class=\"seek-to\" id=\"seek-to-901ac7b0-1dcc-49a2-9302-6f17e03f612e\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"07:14\" data-time=\"434\"></span></p><blockquote><p><span class=\"scripture-kai\">如《聲聞地》云：「唯於其初發起如是正加行時，起心輕安，若身輕安、身心堪能，微細難覺。」又云：「即前所有心一境性、身心輕安漸更增長，由此因果轉承道理，而能引發粗顯易了心一境性、身心輕安。」</span><span class=\"seek-to\" id=\"seek-to-5c9ef398-ec7e-4f91-b248-c89eaac81087\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"07:42\" data-time=\"462\"></span><span class=\"seek-to\" id=\"seek-to-4dc34ff9-991f-4d57-8e63-5b48394b049c\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"07:42\" data-time=\"462\"></span><span class=\"seek-to\" id=\"seek-to-a09e5806-232d-41e0-8208-74a155e1eadc\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"07:42\" data-time=\"462\"></span></p></blockquote><p>這一段在說什麼呢？我們可以解釋一下。因為《聲聞地》中說：「唯有在最初發起正確加行的時候，所產生的心輕安或身輕安，以及身心堪能都很微細，難以察覺。」又說：「一心專注以及身心輕安更增強的時候，透過一個接一個因相繼承襲的方式，引發粗顯而易於察覺的一心專注、身心輕安。」<span class=\"seek-to\" id=\"seek-to-d4d7acbb-26e7-4979-974f-6ce8a6b511f7\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"08:22\" data-time=\"502\"></span><span class=\"seek-to\" id=\"seek-to-189a2911-d5bc-4650-8689-38932748a97a\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"08:22\" data-time=\"502\"></span><span class=\"seek-to\" id=\"seek-to-2f380a85-af69-48dd-a0c2-acef1d87fa3e\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"08:22\" data-time=\"502\"></span></p><p>總之，如果獲得輕安的話，一旦想要斷除煩惱，就能夠除掉一種狀態，什麼狀態？就像自己在面對沒有足夠的能力去解決那個問題的時候，這個時候我們會直接感覺到是那個問題很棘手，而不是我能力不行。這個時候就會不了解自己是身心對於難點感到畏怯的一種心理狀態，這是沒有得到輕安之前容易出現的問題或狀況。但是得到了輕安，除掉了這種狀態之後，我們就得以隨心所欲地掌控身心，不受任何阻礙。<span class=\"seek-to\" id=\"seek-to-3c75aed6-5530-470a-9002-f6f4a7385b71\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"09:09\" data-time=\"549\"></span><span class=\"seek-to\" id=\"seek-to-24dbad04-8729-4f8b-80af-53e4aab4ec15\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"09:09\" data-time=\"549\"></span><span class=\"seek-to\" id=\"seek-to-fc3aff7b-c8e3-43fa-96fc-337f62cd86d4\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"09:09\" data-time=\"549\"></span></p><p>假如我們要去行個善法的話，身體感到疲勞、心裡也感到累，但是反過來，有的時候行惡法的時候卻很容易，身心放逸也非常簡單，這是什麼毛病呢？就是身心粗重在作祟。但是有了身心輕安，遣除了身心粗重，因為具有身心的堪能性就很容易行善法，非常地有福報了。<span class=\"seek-to\" id=\"seek-to-c2c8ebad-efbe-45ac-8718-f2b36698d641\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"09:45\" data-time=\"585\"></span><span class=\"seek-to\" id=\"seek-to-dd114ca5-5659-484b-9b40-783b71fcd306\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"09:45\" data-time=\"585\"></span><span class=\"seek-to\" id=\"seek-to-fdc4031b-0f3b-4f0c-b269-9c027599cbff\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"09:45\" data-time=\"585\"></span></p><p>這裡邊有沒有出現一個讓我們眼前一亮的事情──哇！這是什麼？原來修奢摩他也可以解決身體疲勞、內心疲憊呀！<span class=\"seek-to\" id=\"seek-to-f9a177e2-e842-4907-9df2-d1383a07e3b8\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"09:54\" data-time=\"594\"></span><span class=\"seek-to\" id=\"seek-to-28e30528-4c37-4d70-9886-c122a69e21b5\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"09:54\" data-time=\"594\"></span><span class=\"seek-to\" id=\"seek-to-4acd07df-eb6d-418b-b9d6-5ffaab06975e\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"09:54\" data-time=\"594\"></span></p><p>那之前我們都用些什麼方法？一般都用休息、放鬆，還有旅遊，來解決身心疲憊，對吧？有人還用看電影的方式來舒壓或者放鬆自己。但有沒有發現，得到了輕安之後可以遣除身心的粗重，可以解決身體的疲勞還有內心的疲憊？在我們熟知並廣泛地應用了眾多的方式之後，修奢摩他是不是解決之道？也是解決之道。有沒有發現又多了一個辦法，而且這個辦法，它不會解決完身體疲勞和心理疲憊就算了，我們還可以用修奢摩他得來的這個狀態、用這個方法來了解空性，進而成辦一切善法。非常非常地划算！美不美妙啊？非常美妙！謝謝。<span class=\"seek-to\" id=\"seek-to-8675d733-7f84-4f57-8745-07b3b845f5cd\" data-media-id=\"volume-media-861e746c-771c-42c8-b38b-a8d5a63d0015\" data-label=\"11:06\" data-time=\"666\"></span><span class=\"seek-to\" id=\"seek-to-b0690556-994f-477a-aa8f-fecb8edc6804\" data-media-id=\"volume-media-29f3a314-dce4-45cd-bdd3-dc9291300082\" data-label=\"11:06\" data-time=\"666\"></span><span class=\"seek-to\" id=\"seek-to-8c606b39-0a17-4370-b164-c1b2c6634d96\" data-media-id=\"volume-media-f69cd2d1-1ecc-4631-992a-62abde04fbda\" data-label=\"11:06\" data-time=\"666\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">382</td><td style=\"text-align:center;\">13</td><td>如</td><td>如是亦如</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">1</td><td>身堪能者</td><td>此中身堪能者</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">1</td><td>謂趣正思惟，令心適悅、輕利之因心所有法；由此相應於所緣境</td><td>謂令趣正作意之心，能得適悅、輕利之因餘心所法；以若具此，能於所緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">2</td><td>總略應知若得輕安，於斷煩惱起功用欲，如行難行，恆常畏怯身心難轉不堪能性皆得遣除，身心最極調柔隨轉</td><td>總之雖欲功用斷除煩惱，然如拙於事者趣自事業畏怯難轉；若得輕安，如是身心不堪能性皆除遣已，遣使身心極具便利</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">4</td><td>劣</td><td>細</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">5</td><td>時</td><td>故</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">5</td><td>先發</td><td>唯於其初發起</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">5</td><td>若心輕安，若身輕安，身心調柔微細而轉，難可覺了</td><td>起心輕安，若身輕安、身心堪能，微細難覺</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">7</td><td>輾轉</td><td>轉承</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">383</td><td style=\"text-align:center;\">7</td><td>強盛</td><td>粗顯</td><td>據藏文改譯。</td></tr></tbody></table></figure><p>&nbsp;</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-0f396952-5e73-42c6-87b7-8b7637cab754",
+   "value": "2023-03-25",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-25e96eae-596d-406b-81ed-9889afea22fc",
+   "value": "2023-03-31",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/124",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "b909fa67-b8d8-44b3-b206-cbf353dc145d",
+   "type": "revisionDesc",
+   "when": "2023-03-25T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "volume-d77fa494-a424-4c3d-92f9-b0bf5623bbc7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2021-12-29T13:47:59Z",
+ "volume": 5,
+ "work": "B000036",
+ "title": "0005　三乘功德皆止觀之果",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-cb34c7e5-5c3a-4685-a9d1-3c4fda2f3ad7",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P12-L5 ~ P13-L7此中分六……無相違過。"
+  },
+  {
+   "id": "volume-front-d0c564cf-dcef-43db-b7ac-c5aa65d9a669",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P336-L5 ~ P336-L12此中分六……無相違過。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0005影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/qWNMsV4lMew",
+   "keywords": [],
+   "duration": 772,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0005音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/5/726cbdc9-fc22-4d7e-955c-d3287953c2ae",
+   "keywords": [],
+   "duration": 770,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-81808d46-eb2a-425f-bdfb-1776563a238e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0005影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/5/47b6d11d-13ae-4ca7-bdec-84772107ae0b",
+   "keywords": [],
+   "duration": 771,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-889d8798-ca79-4fb4-a01f-1eda914e4c6c",
+  "duration_end": "2020-11-20",
+  "duration_start": "2020-11-14"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"5\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"5\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-3d6b1bca-01f0-4aa5-a522-ef7b62f0f76a\" data-toc-ids=\"[&quot;toc-4cccf1c2-832c-4c16-b70b-fcc80c310aba&quot;,&quot;toc-eb65c65a-00b0-4750-93b8-2f54d432b8aa&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-0355c137-93a3-4da2-97d1-aa972802318e\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-ad1f17f3-e3f2-4c73-8cfd-793cfc8009bc\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-9e4c9ad4-2911-4aeb-a77b-31e2f73172ed\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"00:00\" data-time=\"0\"></span></p><h3 class=\"title3\">別學後二波羅蜜多中分六科</h3><blockquote><p><span class=\"scripture-outline\">此中分六：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">修習止觀之勝利；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">顯示此二攝一切定；</span><span class=\"scripture-outline super_\">三、</span><span class=\"scripture-outline\">止觀自性；</span><span class=\"scripture-outline super_\">四、</span><span class=\"scripture-outline\">須雙修之因相；</span><span class=\"scripture-outline super_\">五、</span><span class=\"scripture-outline\">次第決定之理；</span><span class=\"scripture-outline super_\">六、</span><span class=\"scripture-outline\">各別學法。</span><span class=\"seek-to\" id=\"seek-to-3aec2ecb-1eb3-41cf-977a-7dec80a7db66\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-cb072068-78f5-4d17-8682-fd1ff9eb659a\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-24f38e23-8bd1-4061-8dcb-cef650710c16\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"00:33\" data-time=\"33\"></span></p></blockquote><p>解釋這一段的時候，「<span class=\"scripture-outline\">此中</span>」的「此」字，就是指「<span class=\"scripture-outline\">別學後二波羅蜜多</span>」，其中這裡邊分為六科：第一就是修習止觀的勝利。當我們要學習這麼殊勝的法的時候，我們要一定要先了解我們學這個法能得到什麼好處，乃至是得到什麼殊勝的勝利，所以先介紹修習止觀的勝利。<span class=\"seek-to\" id=\"seek-to-a53f975e-36c7-4760-972a-05d5dd43c296\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"01:03\" data-time=\"63\"></span><span class=\"seek-to\" id=\"seek-to-b082506c-ffff-4b52-b923-e29021f0eab1\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"01:03\" data-time=\"63\"></span><span class=\"seek-to\" id=\"seek-to-8f94f083-2de2-40a6-874d-0038a94a7383\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"01:03\" data-time=\"63\"></span></p><p>第二個是說明止觀能夠包含所有的三摩地。大家在讀經的時候都會讀到各種什麼火光三昧，怎樣怎樣、很多很多、很多很多的三摩地。那些三摩地，可以說在經典裡讀到的時候，我會覺得聞所未聞、見所未見，說：這都是什麼？完全是超越我們的現量境界。但是這個止觀，這裡邊的止觀能夠包含所有的三摩地！<span class=\"seek-to\" id=\"seek-to-be993d8b-265f-4abf-a2d5-82ceffeda8b2\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"01:38\" data-time=\"98\"></span><span class=\"seek-to\" id=\"seek-to-901c1688-a314-4ea6-b5d1-7f7c46031c4c\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"01:38\" data-time=\"98\"></span><span class=\"seek-to\" id=\"seek-to-71ce7049-a0fc-45cc-9423-685f39a35bd3\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"01:38\" data-time=\"98\"></span></p><p>第三個是止觀的自性，就是指止觀的體性。<span class=\"seek-to\" id=\"seek-to-7c03c293-863b-4d14-8e42-ddb10369a09b\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"01:43\" data-time=\"103\"></span><span class=\"seek-to\" id=\"seek-to-840111f4-2d83-4635-b036-f2d105611021\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"01:43\" data-time=\"103\"></span><span class=\"seek-to\" id=\"seek-to-237c5c98-3426-4022-be2e-889848529684\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"01:43\" data-time=\"103\"></span></p><p>第四個是必須修持止觀兩個的原因是什麼，就是說一定要一起、要雙修，不能只修一個的原因是什麼？<span class=\"seek-to\" id=\"seek-to-ca303667-5ff4-402c-a8c7-154c5d822ed2\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"01:55\" data-time=\"115\"></span><span class=\"seek-to\" id=\"seek-to-11654173-f061-4abe-b45b-56ff6d758398\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"01:55\" data-time=\"115\"></span><span class=\"seek-to\" id=\"seek-to-8c6c007d-2b07-4dcd-bb44-b0136f192e4d\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"01:55\" data-time=\"115\"></span></p><p>第五個是「次第決定」，就是為什麼是止、然後是觀？這樣決定的道理到底是為什麼？<span class=\"seek-to\" id=\"seek-to-66fe0cf9-4be5-49d2-911e-2be8df366391\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"02:06\" data-time=\"126\"></span><span class=\"seek-to\" id=\"seek-to-ed3924a1-14ee-48f4-bde1-78eb0c9b5b07\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"02:06\" data-time=\"126\"></span><span class=\"seek-to\" id=\"seek-to-da56b179-28d4-4161-937c-4e120ecebdf5\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"02:06\" data-time=\"126\"></span></p><p>第六個就是各別學法，各別學習止觀的方法，就是學止和學觀的方法。<span class=\"seek-to\" id=\"seek-to-fda1fd43-6176-43d8-9cba-f934d236cdac\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-826b201f-0034-419b-983d-83b55679cd4a\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"02:17\" data-time=\"137\"></span><span class=\"seek-to\" id=\"seek-to-9caba305-eb60-416d-b7b6-485e18b6565c\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"02:17\" data-time=\"137\"></span></p><p>科判就介紹完了。<span class=\"seek-to\" id=\"seek-to-4a4644c1-353b-43b7-bddd-37ab21763a2f\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"02:21\" data-time=\"141\"></span><span class=\"seek-to\" id=\"seek-to-897ea0eb-ce80-4d2f-aa9a-c83d1ffc0ade\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"02:21\" data-time=\"141\"></span><span class=\"seek-to\" id=\"seek-to-95ad2c77-e3fc-46d5-905f-f02b165b3b47\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"02:21\" data-time=\"141\"></span></p><p>你們累不累？如果累的話就深呼吸一下，或者深呼吸三次。注意一下自己的心，不要著急，不要急！一點一點地學。今天我翻書翻得多了點，你們還行吧？不要覺得特別吃力，以後我們就會越翻越快，很快就找到。深呼吸！接著我們要往下，還要看正文。<span class=\"seek-to\" id=\"seek-to-9cacade6-cee4-4221-838f-014d5da8123a\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-08f2f677-a7cf-467b-8677-d7c424d8270b\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-2bad7048-ae18-4f02-a327-824e875e7c0b\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"03:06\" data-time=\"186\"></span></p><h3 class=\"title3\">說明大小乘一切功德都是止觀之果</h3><blockquote><p><span class=\"scripture-kai\">大小二乘世出世間一切功德，皆止觀之果。</span><span class=\"seek-to\" id=\"seek-to-38947d9f-601d-49f0-b33f-39042b2522dc\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"03:17\" data-time=\"197\"></span><span class=\"seek-to\" id=\"seek-to-345dcc85-ee7c-43f2-baa2-ab97d38fbca8\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"03:17\" data-time=\"197\"></span><span class=\"seek-to\" id=\"seek-to-2246e168-574a-4fcd-a47e-69910fa62144\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"03:17\" data-time=\"197\"></span></p></blockquote><p>解釋一下，就是：世間與出世間的一切的大乘和小乘的功德，都是止觀的果。接著宗大師引證了這麼講的依據是什麼呢？說：<span class=\"seek-to\" id=\"seek-to-3fc8cd11-7339-4fbf-98d7-9d93600b02c9\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"03:40\" data-time=\"220\"></span><span class=\"seek-to\" id=\"seek-to-40524fca-7b94-45eb-9e66-ed27ed76366e\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"03:40\" data-time=\"220\"></span><span class=\"seek-to\" id=\"seek-to-d8b8a1ae-2a06-45f6-b711-a0affdfb6be0\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"03:40\" data-time=\"220\"></span></p><blockquote><p><span class=\"scripture-kai\">如《解深密經》云：「慈氏，若諸聲聞、若諸菩薩、若諸如來所有世間及出世間一切善法，應知皆是此奢摩他、毘缽舍那所得之果。</span>」<span class=\"seek-to\" id=\"seek-to-09149e06-7284-4feb-b974-7f3d530157d5\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"03:55\" data-time=\"235\"></span><span class=\"seek-to\" id=\"seek-to-e6e6d9a5-ffdf-484a-8134-530c5cff220b\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"03:55\" data-time=\"235\"></span><span class=\"seek-to\" id=\"seek-to-ee504e9e-5f8e-4cd5-80a4-088a3f31de68\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"03:55\" data-time=\"235\"></span></p></blockquote><p>解釋這一段話就是，在《解深密經》當中，佛陀就告訴慈氏菩薩說：慈氏啊！這個世間和出世間的一切的聲聞、菩薩，還有如來的善法，大家可以想像聲聞的善法就無量無邊，再加上菩薩、如來的善法，那簡直是虛空也不能容受的，不知道是多少的善法，都應當了知是奢摩他與毗缽舍那的果。<span class=\"seek-to\" id=\"seek-to-38adafed-c3dd-4ba2-b460-be750d39570f\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"04:30\" data-time=\"270\"></span><span class=\"seek-to\" id=\"seek-to-ec2d321f-2cd8-4341-8fe0-0fccbc3e9f78\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"04:30\" data-time=\"270\"></span><span class=\"seek-to\" id=\"seek-to-770e68fc-2246-4323-a283-66d414680292\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"04:30\" data-time=\"270\"></span></p><p>注意喔！佛陀跟慈氏說：「慈氏你應該知道，這一切都是奢摩他與毗缽舍那的果。」宗大師引完了這個依據之後，我們看了宗大師前面講的，還有《解深密經》中所講的所有的依據，那我們會不會也有疑問，所有的都是止觀的果嗎？所有的？那麼止觀是什麼樣的次第才能修起的呢？我們會這樣思考嗎？看看宗大師一邊在給我們舉出他的根本宗、舉出他的依據，接著又引導我們去思考、對著這樣的經典思考，然後提問題。<span class=\"seek-to\" id=\"seek-to-2f63f08b-702b-4037-8ad0-e8234347a2ee\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"05:36\" data-time=\"336\"></span><span class=\"seek-to\" id=\"seek-to-9e7ebb8c-4a2c-4fc5-af3f-3e87bd18ce35\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"05:36\" data-time=\"336\"></span><span class=\"seek-to\" id=\"seek-to-3e6f60c1-4844-4867-aee6-014cb7e89496\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"05:36\" data-time=\"336\"></span></p><h3 class=\"title3\">提出問題</h3><p>那我們看看宗大師接下來提了什麼問題呢？<span class=\"seek-to\" id=\"seek-to-df047a81-affa-42b6-9468-0df004b69295\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"05:40\" data-time=\"340\"></span><span class=\"seek-to\" id=\"seek-to-528a985e-144f-4279-80ce-cb1d87f5e976\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"05:40\" data-time=\"340\"></span><span class=\"seek-to\" id=\"seek-to-12320cfc-6021-425f-a87e-004ba7180274\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"05:40\" data-time=\"340\"></span></p><blockquote><p><span class=\"scripture-kai\">若謂止觀，豈非已得修所成者相續功德，今說彼一切功德皆止觀之果，云何應理？</span><span class=\"seek-to\" id=\"seek-to-1d6dc474-5f2d-4c8b-aefb-54c839ab902a\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"05:54\" data-time=\"354\"></span><span class=\"seek-to\" id=\"seek-to-0e44f012-0293-4792-99c9-e116463c3ba3\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"05:54\" data-time=\"354\"></span><span class=\"seek-to\" id=\"seek-to-c3ee4560-d04c-4b3f-a850-0687fcd252c0\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"05:54\" data-time=\"354\"></span></p></blockquote><p>這個問題是：奢摩他與毗缽舍那，難道不是已經獲得了修所成者心續中的功德嗎？也就是必須獲得修所成的時候，才能獲得奢摩他與毗缽舍那。如果一切功德都是止觀的果的話，那還沒有到修所成的人──非常非常努力修行，可是因為他沒有到修所成──那這樣的人的心中是不是沒有任何的功德了呢？<span class=\"seek-to\" id=\"seek-to-4970b188-7c79-4e67-9ac7-44f08f24f002\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"06:31\" data-time=\"391\"></span><span class=\"seek-to\" id=\"seek-to-da87c00e-d600-4102-9e07-96d16aafb93f\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"06:31\" data-time=\"391\"></span><span class=\"seek-to\" id=\"seek-to-ef696b8f-5e72-438d-9aa8-00c3b89f4421\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"06:31\" data-time=\"391\"></span></p><p>比如他們心中的聞所成還有思所成的功德，那到底算不算功德？難道不是功德嗎？比如說我們對善知識修信，我們修習三寶的功德，還有憶念無常等等。當我們聽到了這樣的法，我們從聞、到聞所成，甚至自己又聽完了之後再思惟一遍，在內心得到決定的見解的時候，這都不是功德嗎？很顯然這是功德。但是如果是功德的話，這個人根本也沒有獲得奢摩他與毗缽舍那，因為他沒有到修所成，所以他心中的功德怎麼會是奢摩他與毗缽舍那的果呢？那麼為什麼《解深密經》會說一切功德都是奢摩他與毗缽舍那的果呢？佛陀為什麼要這樣講呢？大家有答案嗎？<span class=\"seek-to\" id=\"seek-to-7223205b-31c6-4148-b46f-fbda4bb9d771\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"07:49\" data-time=\"469\"></span><span class=\"seek-to\" id=\"seek-to-6a7cd612-52dd-415d-864a-fc823a6b1ea2\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"07:49\" data-time=\"469\"></span><span class=\"seek-to\" id=\"seek-to-eacfc337-4281-42cd-884c-4ec31c164668\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"07:49\" data-time=\"469\"></span></p><h3 class=\"title3\">從止觀品類的角度解釋《解深密經》的密意</h3><p>接下來，那麼看一看宗大師是如何回答這個問題，解釋我們心中的這個疑問呢？說：<span class=\"seek-to\" id=\"seek-to-c0f89ad2-4bbf-4d5e-bc3b-c403f8acbe21\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"08:11\" data-time=\"491\"></span><span class=\"seek-to\" id=\"seek-to-c73ba2fc-e1d8-4f62-9742-b697f789d3f6\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"08:11\" data-time=\"491\"></span><span class=\"seek-to\" id=\"seek-to-3ed58bd3-ef10-4826-bc3c-868cf9955acb\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"08:11\" data-time=\"491\"></span></p><blockquote><p><span class=\"scripture-kai\">答：如下所說真實止觀，實是已得修所成者相續之德，則大小乘一切功德，非盡彼二之果，</span><span class=\"seek-to\" id=\"seek-to-2cc32adc-fe76-4f20-b8f6-1a92ee13bca7\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"08:22\" data-time=\"502\"></span><span class=\"seek-to\" id=\"seek-to-f02d315c-400d-426a-a19a-cec7e0ae7d5f\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"08:22\" data-time=\"502\"></span><span class=\"seek-to\" id=\"seek-to-34979957-c64c-4a8d-9327-6357b906a917\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"08:22\" data-time=\"502\"></span></p></blockquote><p>這一段解釋一下，就是真正的奢摩他與毗缽舍那的確就像後面講的，是已經獲得修所成的人心續中的功德──必須要獲得修所成，然後才能夠獲得奢摩他和毗缽舍那。所以從這樣的角度，因此大小乘的一切功德，並非都是真正的奢摩他與毗缽舍那的果。這個「<span class=\"scripture-kai\">彼二</span>」，就是指奢摩他和毗缽舍那。接下來再看：<span class=\"seek-to\" id=\"seek-to-72703b80-6285-4af9-bf2d-2fbcd9e66309\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"09:03\" data-time=\"543\"></span><span class=\"seek-to\" id=\"seek-to-4d282273-36f7-466e-897e-f90046ee42cf\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"09:03\" data-time=\"543\"></span><span class=\"seek-to\" id=\"seek-to-6e348a34-66bf-46a6-8cff-f74902517ba5\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"09:03\" data-time=\"543\"></span></p><blockquote><p><span class=\"scripture-kai\">然於善所緣心一境性以上諸三摩地，悉皆攝為奢摩他品，及凡簡擇如所有性、盡所有性義諸妙善慧，悉皆攝為毘缽舍那品。</span><span class=\"seek-to\" id=\"seek-to-9cf2d85e-e635-4050-951c-9c40f8b1198d\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"09:21\" data-time=\"561\"></span><span class=\"seek-to\" id=\"seek-to-2ddd85c8-bf50-4098-b190-d58f7c41b77e\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"09:21\" data-time=\"561\"></span><span class=\"seek-to\" id=\"seek-to-54fe2049-b428-4196-b7d3-f62893c27f9f\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"09:21\" data-time=\"561\"></span></p></blockquote><p>解釋一下，「<span class=\"scripture-kai\">善所緣心一境性</span>」，這個心一境性就是指心專注在一個善所緣上，將心專注於善所緣以上的這個三摩地，都歸入奢摩他品，也就是奢摩他的這個品類當中。並且，將分辨、分辨，分辨什麼呢？如所有性和盡所有性這個意涵的善的智慧，都歸入到毗缽舍那品。「<span class=\"scripture-kai\">如所有性、盡所有性</span>」，如所有性就是空性；盡所有性就是空性以外的法、不是空性的世俗諸法。接下來再看：<span class=\"seek-to\" id=\"seek-to-ccd41408-ac1e-4c9c-911f-adb4cce1ca52\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-bb1cbb2d-623d-47bf-b9ee-ea29f83c212c\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-fa278f6d-51bc-457d-90a8-6bda0f20bc64\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"10:21\" data-time=\"621\"></span></p><blockquote><p><span class=\"scripture-kai\">故密意說三乘所有一切功德皆止觀之果，無相違過。</span><span class=\"seek-to\" id=\"seek-to-f57e4604-0631-4eec-88c2-983da4b81e8e\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"10:28\" data-time=\"628\"></span><span class=\"seek-to\" id=\"seek-to-7b06fd88-1e74-4e48-aeff-a7a6b8613e4b\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"10:28\" data-time=\"628\"></span><span class=\"seek-to\" id=\"seek-to-a814141f-88f3-4ca6-8a65-355fd795b52b\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"10:28\" data-time=\"628\"></span></p></blockquote><p>看起來是沒有相違。解釋一下，就是專注在善所緣上的三摩地都攝入奢摩他品，分辨如所有性和盡所有性的意涵的善的智慧就都攝入毗缽舍那品。而三乘的一切功德都是專注地緣著善所緣的三摩地，以及分辨如所有性和盡所有性的這個善的智慧的果。更簡要地說，三乘一切功德，都是透過修行止觀而成就的。如果沒有修行止觀的話，也就是沒有專注於善所緣上，也就是沒有分辨抉擇諸法的智慧。如果是這樣的話，絕對無法成就三乘的任何功德。所以佛陀在經典裡面說三乘的一切的功德都是止觀的果，就是這個意思。說一切喔！不是說三乘一切功德都是真正的止觀的果，而是說如果沒有修持止觀，是無法獲得三乘任何的功德。所以，最後是沒有相違的，「<span class=\"scripture-kai\">無相違過</span>」，沒有相違的過失。<span class=\"seek-to\" id=\"seek-to-01de42d2-853b-4d8a-8bc1-5fd68e7eb11a\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"12:08\" data-time=\"728\"></span><span class=\"seek-to\" id=\"seek-to-75ba3375-a901-4a2f-a1e3-1d3ba6db24a8\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"12:08\" data-time=\"728\"></span><span class=\"seek-to\" id=\"seek-to-5e3b1512-64aa-451c-8ca4-e5645e18c738\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"12:08\" data-time=\"728\"></span></p><h3 class=\"title3\">結勸</h3><p>不知道這樣講了之後，大家心裡邊打結的地方有沒有鬆開呢？還是要課下的時候可以跟同學討論、討論，在心裡想一想。就是說可見修止觀，在佛陀教給我們見解裡是非常非常重要的，因為沒有它，三乘的一切功德都不能成辦。所以我們能否對這一段得到定解呢？大家可以再好好看書思考一下。<span class=\"seek-to\" id=\"seek-to-1eb16f92-17b8-4819-a50a-b32c4e57283d\" data-media-id=\"volume-media-c4c909b1-9e4b-4b4f-aad2-c42af2d84826\" data-label=\"12:46\" data-time=\"766\"></span><span class=\"seek-to\" id=\"seek-to-def15790-f0ad-4bd6-8363-92d34444e889\" data-media-id=\"volume-media-81808d46-eb2a-425f-bdfb-1776563a238e\" data-label=\"12:46\" data-time=\"766\"></span><span class=\"seek-to\" id=\"seek-to-346f4e59-cbb8-4b37-8325-f406ab962f9a\" data-media-id=\"volume-media-c8c84669-0f0d-4c01-a242-9bad9e59fbfe\" data-label=\"12:46\" data-time=\"766\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">5</td><td>理須雙修</td><td>須雙修之因相</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">5</td><td>次第決定</td><td>次第決定之理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">9</td><td>身中</td><td>相續</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">10</td><td>實是已得修所成之功德</td><td>實是已得修所成者相續之德</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">10</td><td>然以善緣心一境性諸三摩地</td><td>然於善所緣心一境性以上諸三摩地</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">11</td><td>揀擇</td><td>簡擇</td><td>按揀擇為選擇之義，藏文原意為分辨之義，簡亦有分辨之義，故據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">11</td><td>盡所有性</td><td>盡所有性義</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-8ad89b71-270b-4d46-ad61-d2081b65bf57",
+   "value": "2020-11-20",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-e90b4ba8-bfb9-4ec7-85de-865ac21ab8a6",
+   "value": "2020-11-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/5",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "3bfb75ea-405c-46b2-9b04-1a5376545747",
+   "type": "revisionDesc",
+   "when": "2021-06-01T19:41:55Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "108f0bb9-20e0-4662-821d-15b2a0f8ac96",
+   "type": "revisionDesc",
+   "when": "2021-06-21T00:26:37Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "1850e451-d84b-4939-8e21-a3e9b5cb3810",
+   "type": "revisionDesc",
+   "when": "2021-06-21T10:07:10Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "e4b17362-0df8-45d1-8f51-da297a745852",
+   "type": "revisionDesc",
+   "when": "2021-06-29T12:26:34Z",
+   "version": "1.0.3",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "c7aade8a-4e30-42ab-bf58-b923592a8cd8",
+   "type": "revisionDesc",
+   "when": "2021-12-29T13:47:59Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正本文：【毘缽舍那】改【毗缽舍那】、【接著又引導我們去】改【接著又引導我們去思考、】、【將分辨，分辨什麼呢？】改【將分辨、分辨，分辨什麼呢？】、【就是看起來是沒有相違】改【看起來是沒有相違】。\n新增時間碼：00:33、01:43、01:55、02:06、02:17、03:17、03:40、03:55、05:40、05:54、08:11、08:22、09:21。\n修正時間碼：04:31 改 04:30、09:00 改 09:03、10:18 改 10:21、10:33 改 10:28。\n修正影片：影片檔版本更新。\n修正格式。"
+  }
+ ]
+}

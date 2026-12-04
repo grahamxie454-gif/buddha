@@ -1,0 +1,126 @@
+{
+ "id": "volume-2a907fdb-0bb5-4b2d-acda-1e35356ebd07",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-03-22T17:53:54Z",
+ "volume": 103,
+ "work": "B000036",
+ "title": "0103　善來阿羅漢的故事（二）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-49bd790d-ccc9-473a-80ed-d57bce8e71d2",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P89-LL1 ~ P90-L5前說正定……彼二而修。"
+  },
+  {
+   "id": "volume-front-df0607ba-5231-4273-96c0-97213dc8149f",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P375-L2 ~ P375-L6前說正定……二邊而修。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-ad39c04e-879f-4c63-a386-372535468039",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0103影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/w59YbCWIN-I",
+   "keywords": [],
+   "duration": 1195,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0103音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/103/841f703a-1f2c-4115-9ac8-f47144077a02",
+   "keywords": [],
+   "duration": 1193,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0103影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/103/4b69d4fd-3f61-475f-a568-7372f8aba566",
+   "keywords": [],
+   "duration": 1194,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-34e20aee-7c47-406d-b294-7b4c56b46819",
+  "duration_start": "2022-10-01",
+  "duration_end": "2022-10-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"103\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"103\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-c29d9230-b233-4b55-abe3-d707dc8d9d72\" data-toc-ids=\"[&quot;toc-2a99552c-d83e-44e4-8001-92c5cdde85bb&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-ce782639-5667-40a6-8097-b44610b0724c\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b7271920-0418-46d9-9846-bec18a2693fc\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-c9195247-3fa9-4b73-a91c-c5dcfe5a626b\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"00:00\" data-time=\"0\"></span></p><p>當時在室羅伐城，有一位浮圖長者的老朋友，他們是從小就認識的，他正好就帶著貨物去到失收摩羅山。結果他就看到了善來，發現他手裡拿了一個空碗走在集市上：這張臉怎麼這麼熟悉？透過容貌就認出來了。「哎呀！」就走上去說：「孩子啊！你不是浮圖長者的兒子嗎？」善來說：「是的！」長者就問道：「你父母去哪兒了，怎麼一個人啊？」善來說：「過世了！」長者說：「那你們家的屋子，還有倉庫、農田、錢財那些東西、那些穀物呢？你怎麼變成是在乞討呢？」善來就說：「著火了！全被火燒光了！」<span class=\"seek-to\" id=\"seek-to-d159e0eb-7d83-4961-b715-41703a24847d\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-7f65a8b4-ee88-4559-bdf4-cb9b829d6562\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-37273b8d-9935-44ea-92ab-b41047ee7c98\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"01:19\" data-time=\"79\"></span></p><p>長者又說：「那你的那些鄰居們都帶著貨物去他鄉了，他們在哪兒呢？」這個長者問的意思，就是為什麼沒人管管你的意思。然後善來就只好說：「他們有的在大海裡，船就被毀壞了；還有的人經商，貨物也就變壞了；有人精神非常地痛苦、異常地痛苦，抑鬱寡歡、一言不發，也不出門。」長者還不死心就問說：「那親戚呢？親戚去哪兒了呢？」善來就說：「有的過世了，有的也逃走了，有的就是大門不出，也不愛說話。」長者還不死心繼續問說：「那你們家的僕人，還有工人、幫工的，那麼多的人都去哪兒了呀？」善來說：「也是啊！有的過世了，有的逃走，有的就待在那兒，也變成了一言不發、大門不出。」<span class=\"seek-to\" id=\"seek-to-dcd44e9e-5b0b-4e40-8cfe-dbe862c79968\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"02:28\" data-time=\"148\"></span><span class=\"seek-to\" id=\"seek-to-1f3d6342-310e-4e0a-959f-70b86c1e4c69\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"02:28\" data-time=\"148\"></span><span class=\"seek-to\" id=\"seek-to-e917fb6d-72ac-4751-b953-e114be286f3e\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"02:28\" data-time=\"148\"></span></p><p>聽到這裡，長者沒有再問，就哭了，流淚哽咽，很可憐這個孤兒說：「孩子啊！你就跟我一起去室羅伐城吧！」善來也很絕望，就說：「長者，我去了那兒，又會怎樣呢？」長者說：「你跟我一起去那兒，那兒有一位給孤獨長者，他的兒子娶了你姐姐為妻，所以你去那兒的話，你的親姐姐就會幫助你的，會提供你的所需呀！」善來說：「長者，那就走吧！」不知道這個時候善來會不會很高興啊？那位長者就給善來兩枚錢幣，說：「孩子啊！在我變賣貨物之前，你就先用這個去買吃的、住的，來換取這些需要吧！」所以善來就把那兩枚錢幣塞進了衣角裡邊放著，有錢了！可是由於業的異熟，他很快地就把那兩枚錢幣全忘得一乾二淨。<span class=\"seek-to\" id=\"seek-to-ca072c16-4ce1-4c8e-be47-1f36d3df977d\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"03:55\" data-time=\"235\"></span><span class=\"seek-to\" id=\"seek-to-e0c72bcf-805e-4cea-bba4-2a37a871a16e\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"03:55\" data-time=\"235\"></span><span class=\"seek-to\" id=\"seek-to-f22fcfdb-8dc3-4634-97a7-3b69b9251a86\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"03:55\" data-time=\"235\"></span></p><p>等到那位長者變賣了貨物，換成了金錢，就來找善來了，帶他一起動身。結果，長者那些一起同行的同事們就開始打架呀、爭鬥啊，甚至他們運貨物的牛群都開始打架了。然後這些人又開始說了：「聰明的人們啊！」不知道那時候他們為什麼要一直叫聰明的人們？可能是要讚美對方。說：「我們以前彼此相見，都是由衷地歡喜；今天我們彼此相見就開始爭鬥，連牛群都開始打架了。是不是那個惡來來這兒了？那個惡來沒來這兒吧？」看來善來在那個地方是非常非常有名，好像他到哪裡，哪裡就會發生災害。他們想到這兒就開始四處看，結果他們居然發現善來就在這個隊伍中！他們就說了：「聰明的人啊！這可不是善來，這是惡來呀！由於他的罪孽，我們開始爭鬥，牛群也開始打架。」生起了這樣的看法，他們就把善來趕走了。<span class=\"seek-to\" id=\"seek-to-65105d62-097c-4450-8b5c-ad16fceb22d6\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"05:05\" data-time=\"305\"></span><span class=\"seek-to\" id=\"seek-to-fcea9eea-226b-436a-ae24-074b69292f56\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"05:05\" data-time=\"305\"></span><span class=\"seek-to\" id=\"seek-to-01d27778-b095-4880-883f-760100695540\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"05:05\" data-time=\"305\"></span></p><p>但是還有一位長者呢！長者就說：「哎呀！這可是我故交好友的兒子啊！親兒子啊！可不可以不把他趕走？」他們就說：「長者，您雖然是有權管理我們，但是我們可不敢跟他結伴一塊兒走呀！如果他跟著走，那我們就沒法走了，我們就不走了！」大家僵持不下，後來那位長者就只好對善來說：「孩子啊！那你就遠遠地跟在後面來吧！我會為你留下食物。」所以善來就跟在隊伍的後面，一定是有一定的距離，不然大家都不願意帶他──應該說堅決地不帶他！大家可以想一想善來的困境啊！好不容易有一個爸爸的老朋友帶著自己，可是其他的人還是容不下他，他就發現走到哪裡，哪裡的人都容不下他，很淒涼、很悲慘的命運。<span class=\"seek-to\" id=\"seek-to-e99be6f4-2c82-4e16-9b02-982cea9306b4\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"06:09\" data-time=\"369\"></span><span class=\"seek-to\" id=\"seek-to-ac2cb955-abbc-481c-a6de-bddd712c0c69\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"06:09\" data-time=\"369\"></span><span class=\"seek-to\" id=\"seek-to-7139e545-ccaa-4118-aea9-a0a1b1f0580c\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"06:09\" data-time=\"369\"></span></p><p>那位長者為他留下食物了，他就在遠方跟著嘛！那個食物有的放地上，用土蓋上，可能是埋起來了；有的放在樹的樹杈上，用葉子蓋著。結果他的食物凡是放在地上用土蓋著的那些，就被狐狸給吃了；放在樹上，用葉子蓋著那些，鳥和猴子，反正能爬上去的都吃了。善來就只得到一點點、一點點的食物，很多、很多他都沒有吃到。所以你可以想像那麼長途地跋涉，他該活得多麼地辛苦！但是他依然忍受著，繼續向前行進，因為他要跟著這個長者去找他姊姊！<span class=\"seek-to\" id=\"seek-to-c68f5fcc-82e7-462b-8234-2c0f2e3885ff\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-664ef507-e87d-47a8-a1ee-5ba0abff8813\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"06:57\" data-time=\"417\"></span><span class=\"seek-to\" id=\"seek-to-e06326fd-9fba-40bf-abad-8730edb0119a\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"06:57\" data-time=\"417\"></span></p><p>注意喔！善來是身為最後有的有情，在他還沒有獲得無漏果以前是不可能死亡的。那麼「最後有的有情」，就是指此生一定會斷除煩惱的有情。最後有的有情還沒有獲得阿羅漢的無漏果時，是不可能會死亡的。所以他雖然僅僅得到一點點維生的東西，跟著這樣的隊伍走是非常艱辛的，但是絕不會死亡。<span class=\"seek-to\" id=\"seek-to-df0f4ba7-d1e9-4b9c-8b64-f2b6a0269a3d\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"07:29\" data-time=\"449\"></span><span class=\"seek-to\" id=\"seek-to-8a6e160e-e45f-45e1-9e49-8a5f215e1e0f\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"07:29\" data-time=\"449\"></span><span class=\"seek-to\" id=\"seek-to-0862eb02-1ecf-4751-bb2a-871515f228f3\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"07:29\" data-time=\"449\"></span></p><p>因此，善來就漸漸地跟著隊伍後面走，走、走就抵達了室羅伐城。在室羅伐城外面有一口井，他就坐在井邊休息，因為實在是太累了！結果他的親姐姐──就是嫁給給孤獨長者家的那位姐姐──正好她的侍女就拿著水瓶，到了那個井口邊汲水。結果她也透過容貌認出善來了──不知道是不是姐弟倆有點像──就對他說：「您是不是失收摩羅山浮圖長者的兒子善來呀？」他說：「是的。」就問他說：「那你的父親和母親去哪兒了？」善來說：「過世了。」說：「那你們家的屋子、倉庫、農田、錢財和穀物……？」她可能是看到善來衣衫襤褸，非常地窮困潦倒才問這個吧！善來就回答說：「全被火燒了！」然後同樣問一遍說：「那帶著貨物去他鄉的鄰居們去哪兒了呀？」說：「有的在大海裡船隻壞了，貨物也變了，有的精神異常地痛苦、一言不發。」她說：「那你親戚們又去哪兒了？」說：「有的過世，有的逃跑。」「僕人呢？」「僕人們也都逃跑了，有的過世了，有的就是待在屋子裡一言不發。」<span class=\"seek-to\" id=\"seek-to-774933f2-eb4a-491e-a2eb-27d858c84fff\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"09:14\" data-time=\"554\"></span><span class=\"seek-to\" id=\"seek-to-abda9f84-bc1d-4655-8249-1622ed18e079\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"09:14\" data-time=\"554\"></span><span class=\"seek-to\" id=\"seek-to-31673d6b-eff8-4bbd-923e-f620a73b0c30\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"09:14\" data-time=\"554\"></span></p><p>經過這一番詢問，那位侍女聽完了這種悲慘的遭遇就哭出來了，流淚哽咽！就對善來說：「在我通知你的姐姐之前，你就在這兒待著吧！」說完她就趕快回家去告訴她的女主人說：「主人、主人！你弟弟來了呀！」主人很驚訝，說：「他是怎麼來的？」那個侍女說：「他是靠著拐杖，破衣爛衫，手裡捧著一個碗。」主人聽了之後，馬上就託付一些衣服還有錢幣給她那個侍女說：「你趕快送過去，跟弟弟說：『先用這個來維持吃、穿所需，之後如果遇到外甥和外甥女們的話，他們會儘量地奉上錢幣，以親族們的心意，你是不會完了的。』」那個侍女就趕快去了，把衣服和錢幣送給了善來，然後說：「姐姐有話說：『你先用這個來維持你的吃、穿用度，之後如果遇到外甥和外甥女們的話，他們會儘量地奉上錢幣，以親族們的心意，你是不會完了的。』」說完就趕快走了。<span class=\"seek-to\" id=\"seek-to-e291e973-6289-45d0-b75b-6df44ed1e99d\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"10:44\" data-time=\"644\"></span><span class=\"seek-to\" id=\"seek-to-21dbd629-ed66-4d12-8ddb-52aef3c77708\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"10:44\" data-time=\"644\"></span><span class=\"seek-to\" id=\"seek-to-326512bf-00d8-4a8f-952d-ff68999500c8\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"10:44\" data-time=\"644\"></span></p><p>善來心想：「哇！給孤獨長者親族眷屬是這麼廣大，我過去也是親族眷屬廣大的，如果現在就過去的話，他們看我這樣子一定會對我問話，會拖很久，拖這麼久的話，我就會餓死。不如我趕快用這個錢吃點飯，吃飽了再去，再輕鬆地讓親族們各個都歡喜吧！」所以他就去了酒鋪，結果喝了足夠讓他醉得不醒人事的酒。就醉了嘛！醉了就在園林裡睡著了。<span class=\"seek-to\" id=\"seek-to-5a37b39b-0de7-44e6-be6f-f7590df216a9\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-35aa3b2e-1ef8-4918-b47b-6adbdc78d6ff\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"11:32\" data-time=\"692\"></span><span class=\"seek-to\" id=\"seek-to-f011edea-2564-4b69-91ea-99dd9a0660d1\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"11:32\" data-time=\"692\"></span></p><p>那個室羅伐城有強盜啊！他們常常就在園林裡搜索，如果看到有人睡覺，就會用腳動一動他，如果那個睡的人醒來了，他們就假惺惺地說：「哎呀！家主啊！室羅伐城有一些掠奪園林的人在園子裡搜索，他們會洗劫睡著的人，你有沒有聽說呀？趕快起來！」如果他們用腳動一動，沒醒來的，他們就會偷偷地把所有的東西搶走。<span class=\"seek-to\" id=\"seek-to-90c86508-1495-44db-af98-309358b5dde7\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"12:07\" data-time=\"727\"></span><span class=\"seek-to\" id=\"seek-to-59bbfb84-23dd-4366-9f80-a820acefa72b\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"12:07\" data-time=\"727\"></span><span class=\"seek-to\" id=\"seek-to-651f766b-21a3-4d22-a37b-bae1c64a03f6\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"12:07\" data-time=\"727\"></span></p><p>大家可以想一想：正巧這些掠奪的人，強盜嘛，就來到這裡了，然後正好就看到善來在睡覺，他們就用腳動一動他，結果發現是醒不來的，就洗劫了善來而去。等到他酒醉醒來了，才發現什麼又都沒了，洗劫一空嘛！他就只好穿著那個破衣爛衫再待著呀！因為他可能不知道路，也不知道該怎麼辦。<span class=\"seek-to\" id=\"seek-to-657914b6-3548-479f-9344-ff0963ba0212\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"12:46\" data-time=\"766\"></span><span class=\"seek-to\" id=\"seek-to-683d7431-5f3b-4ad2-bf1c-5412a121d97f\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"12:46\" data-time=\"766\"></span><span class=\"seek-to\" id=\"seek-to-10d90d29-2dc4-4354-968d-9e3a6e7585ba\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"12:46\" data-time=\"766\"></span></p><p>這個時候他姐姐著急呀！在家裡盼，說：「為什麼我那個弟弟要拖這麼久還不來呀！」再趕快派她的侍女：「你快去看一看！」她的侍女就趕快去找，東找西找，欸！結果看到善來的時候，發現給他的所有的東西和錢什麼都沒有了，原來是被搶劫了！那個侍女就趕快跑回去，因為侍女發現這不妙，就趕快跑回去告訴女主人說：「主人啊！他被洗劫一空，結果什麼衣服也沒換，還是穿著原來的衣服那個打扮。」<span class=\"seek-to\" id=\"seek-to-8f82d8e5-5f58-4d05-b6c2-e7b5ebd9cd3a\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"13:27\" data-time=\"807\"></span><span class=\"seek-to\" id=\"seek-to-32909519-2831-4da1-ab7f-a8696d84a009\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"13:27\" data-time=\"807\"></span><span class=\"seek-to\" id=\"seek-to-6c2d5dd9-f920-45ae-adc6-87e4957727dd\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"13:27\" data-time=\"807\"></span></p><p>這時候姐姐的心就涼了，她想：「他是個福緣斷盡的有情，由於他的罪孽，家裡邊很多錢財都非常奇怪地耗盡了，如果現在我讓他來的話，那我公公家也由於他的罪孽而異常地痛苦，一定會有這樣的狀況！」所以她想了想：如果讓他來家裡就會這樣，那麼就選擇不讓他來。所以她就放棄了善來！大家可以想想喔！善來唯一的親姐姐放棄了他，很悲慘的！如果他的親姐姐知道他以後會證得阿羅漢的話，把他請到家裡該多有福報啊！<span class=\"seek-to\" id=\"seek-to-4ab26fc9-b296-4660-b49e-6f66a4d2795b\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"14:27\" data-time=\"867\"></span><span class=\"seek-to\" id=\"seek-to-b5cf5b4b-8c05-4344-ad41-581aa00b4a78\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"14:27\" data-time=\"867\"></span><span class=\"seek-to\" id=\"seek-to-5dcd7840-cae2-4b0a-9004-b2451490380a\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"14:27\" data-time=\"867\"></span></p><p>話說到善來，也是由於業障，結果忘了什麼了？忘了他是來找他姐姐的，他又進入了乞丐群裡，把這件事忘了！大家想想，去看姐姐的這個事怎麼可能忘呢？業成熟的時候，就會發生不可思議的事情！他到了乞丐群裡，結果一模一樣的事情發生了──那些乞丐要不到東西了！然後他們又開始調查，說：「奇怪！聰明的人，我們以前到哪兒都是能要到東西啊！手是滿滿的、碗也是滿滿的，現在我們手是空空的、碗也是空空的，到底是什麼原因啊？」他們說：「在我們之中，是不是來了一些福緣斷盡的有情，所以我們才這麼地貧瘠啊？那也做個觀察吧！」<span class=\"seek-to\" id=\"seek-to-5b76447d-a9db-4a8e-9817-11ea29729e03\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"15:31\" data-time=\"931\"></span><span class=\"seek-to\" id=\"seek-to-fd66e704-5895-440b-b4a0-ee3271f23596\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"15:31\" data-time=\"931\"></span><span class=\"seek-to\" id=\"seek-to-3e0c240c-e81b-4d5c-ad80-aefff2d1b735\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"15:31\" data-time=\"931\"></span></p><p>於是又開始了，就分成兩頭來進行。結果分了之後，大家可以想見，一定是善來進入哪一群人中，他們就會要不到東西；然後又同樣再分、再分、再分，還是只要善來進入哪一個群，他們就會兩手空空。然後一再一再地、一再一再地分，都變成了這樣。最後就善來和另一位乞丐分在一起了，結果再分開來，善來還是兩手空空。這樣對比之下，其他人──沒有跟善來一起的其他人，手是滿的、碗是滿的。大家就知道了，說：「一定是由於福緣斷盡的有情進入我們之中，我們才兩手空空！」發現了這件事之後，他們居然痛打了善來，而且用那個碗砸破了他的頭，然後說：「惡來，你趕快走開！」非常非常地不客氣，打了他，又把他趕走！<span class=\"seek-to\" id=\"seek-to-4a2d9d97-7a66-475c-9d2d-e9cd790ef672\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"16:49\" data-time=\"1009\"></span><span class=\"seek-to\" id=\"seek-to-c449f7e9-ec07-43b4-ac83-efe844c23bc7\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"16:49\" data-time=\"1009\"></span><span class=\"seek-to\" id=\"seek-to-cd88cd42-8a61-49a6-ba3c-b3386cb29957\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"16:49\" data-time=\"1009\"></span></p><p>大家可以想想他的遭遇啊！在這裡邊，我在讀這篇故事的時候有注意到一件事，其實人們對他是非常不善意的，但是善來沒有惡語相向，也沒有詛咒誰，他就是在忍受；他好像也沒有抱怨，這裡邊沒有善來抱怨一句，都沒有！但是遇到他的人都是對他很惡意，無可奈何地傷害他。我不止一次地想到：啊！如果這個乞丐群裡，如果大家能夠對他善意一點的話，因為他以後會成為最後有的阿羅漢，大家會集多大的福報！他成了阿羅漢，那該是一件多美的事情！但是人們遇到他不是這樣做的。<span class=\"seek-to\" id=\"seek-to-cd1dc472-909e-4c3d-8f12-5a76f74a115d\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"17:50\" data-time=\"1070\"></span><span class=\"seek-to\" id=\"seek-to-38e6168d-1a3d-4cde-8385-e9e24b07ae76\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"17:50\" data-time=\"1070\"></span><span class=\"seek-to\" id=\"seek-to-8385997c-d423-44a7-8ece-96912c21841a\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"17:50\" data-time=\"1070\"></span></p><p>想一想：啊！如果我們遇到了這樣的人，就在今生我們遇到了這樣的人，就眼前的事情來看，他好像走到哪兒把霉運帶到哪兒，大家都因為他倒霉；但是他是最後有的一定會證得阿羅漢的一個人，所以是非常稀有的一個人，他的顯現卻是這樣。如果只重視到顯現的部分就去下定義的話，人們就會這樣對他。不是所有人都這樣對他，比如說他爸爸的老朋友就不是這樣對他的，這裡邊還是有人造了別業，也不是所有人都這樣對他。那你說他爸爸的老朋友遇到他，應該也是貨物什麼都翻了或是怎麼，他爸爸的老朋友就沒有被影響，而且依然是非常慈憫地對待這個孤兒，是比較有人性地、比較有慈心地對待他。讓我們感覺到：啊！人世間還有這種溫暖的心存在！不是所有的人都看：「你沒有錢啊！和你在一起會不會幸運啊？」而是看到他孤獨、看到這麼可憐，從家財萬貫成為一個流浪兒，然後就不辭辛苦地、不怕什麼地一路帶著他，把他帶到他姐姐那兒。<span class=\"seek-to\" id=\"seek-to-6cbc96df-1225-4178-a61d-6ced649e6765\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"19:12\" data-time=\"1152\"></span><span class=\"seek-to\" id=\"seek-to-23f38a70-32e1-418e-bd93-5ef42d9553d3\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"19:12\" data-time=\"1152\"></span><span class=\"seek-to\" id=\"seek-to-cd33c6dd-ac24-40fa-acb7-dbacf2251e3b\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"19:12\" data-time=\"1152\"></span></p><p>所以我覺得，他爸爸這個老朋友，就是這個故事裡邊的非常溫暖的一個存在，在善來整篇的這種悲慘的遭遇中，他是一個非常明亮的存在。也啟示我們：遇到了這麼可憐的人，千萬不要因為他衣衫襤褸、因為他怎麼樣，就不敬重他，就一直呵斥他、打他、罵他，不要這樣做！人們不要這樣做比較好。<span class=\"seek-to\" id=\"seek-to-a0012911-601f-4a31-be55-f380003db3f1\" data-media-id=\"volume-media-ad39c04e-879f-4c63-a386-372535468039\" data-label=\"19:43\" data-time=\"1183\"></span><span class=\"seek-to\" id=\"seek-to-1f3fd4ec-7716-433a-9d28-36999f2b8643\" data-media-id=\"volume-media-5dd0b2b3-630d-4b7a-b2e9-d6da32b81335\" data-label=\"19:43\" data-time=\"1183\"></span><span class=\"seek-to\" id=\"seek-to-0cfd3398-edda-485e-be4d-d1fcfc2671a8\" data-media-id=\"volume-media-1e9c4765-4d8b-42a4-b840-c3983e71962e\" data-label=\"19:43\" data-time=\"1183\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-277aaa97-2457-45b9-aeeb-6aea1c04f988",
+   "value": "2022-10-01",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-d8231189-34b4-408b-bd5e-14722a42d1e7",
+   "value": "2022-10-07",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/103",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "785f6dce-92e1-4f36-9d66-b6a3a82bdab2",
+   "type": "revisionDesc",
+   "when": "2022-10-01T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "d3a634b5-c657-4a1a-8ff9-078241fecfcf",
+   "type": "revisionDesc",
+   "when": "2022-10-03T14:32:41Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正影片：影片版本更新。"
+  },
+  {
+   "id": "17bd8409-b9db-492b-8c89-ad9d80dfaf66",
+   "type": "revisionDesc",
+   "when": "2023-03-22T17:53:54Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正時間碼：12:44改12:46、15:30改15:31、16:47改16:49。"
+  }
+ ]
+}

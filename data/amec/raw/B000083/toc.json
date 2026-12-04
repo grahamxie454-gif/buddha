@@ -1,0 +1,198 @@
+{
+ "toc": [
+  {
+   "id": "toc-a38d9cdf-0a5f-4cf6-abc4-131538397e71",
+   "nodeType": "node",
+   "label": "譯場成員",
+   "work": "B000083",
+   "volume": 1,
+   "anchor": "toc-anchor-48eb8af0-69f3-4e6a-a6ec-127cef88ddae",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2022-05-15T22:48:21Z"
+   }
+  },
+  {
+   "id": "toc-a7730935-3556-4997-8805-bf807d487ff1",
+   "nodeType": "node",
+   "label": "出版說明",
+   "work": "B000083",
+   "volume": 1,
+   "anchor": "toc-anchor-fdcecf01-5f1c-457a-8a6a-03cd8dc83179",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2022-05-15T22:48:21Z"
+   }
+  },
+  {
+   "id": "toc-4572722a-e000-4a86-9207-6e601a4b6f37",
+   "nodeType": "node",
+   "label": "止觀總說",
+   "work": "B000083",
+   "volume": 2,
+   "anchor": "toc-anchor-af261a66-1303-4dcd-8482-47897eaf6670",
+   "children": [],
+   "meta": {
+    "version": "1.0.3",
+    "timestamp": "2026-03-24T16:40:19Z"
+   }
+  },
+  {
+   "id": "toc-679c1c3d-f8f2-46db-80eb-2989d6f4bfbd",
+   "nodeType": "folder",
+   "label": "別學奢摩他法",
+   "work": "B000083",
+   "volume": 2,
+   "anchor": "toc-anchor-3658ee6d-9362-4f82-8509-253a6ae0fc1d",
+   "children": [
+    {
+     "id": "toc-a8b5b1f2-af78-4208-8d5f-d182d3393872",
+     "nodeType": "node",
+     "label": "修止前行、次第",
+     "work": "B000083",
+     "volume": 2,
+     "anchor": "toc-anchor-3658ee6d-9362-4f82-8509-253a6ae0fc1d",
+     "children": [],
+     "meta": {
+      "version": "1.0.3",
+      "timestamp": "2026-03-24T16:40:19Z"
+     }
+    },
+    {
+     "id": "toc-5c8f302b-4861-41c5-b6c0-02b7e7f98b14",
+     "nodeType": "node",
+     "label": "修止所緣",
+     "work": "B000083",
+     "volume": 2,
+     "anchor": "toc-anchor-578f3829-930a-43a2-a9c1-636dfb9c591f",
+     "children": [],
+     "meta": {
+      "version": "1.0.3",
+      "timestamp": "2026-03-24T16:40:19Z"
+     }
+    },
+    {
+     "id": "toc-a4f0c627-8474-4e6e-8b90-80a4b258eee1",
+     "nodeType": "node",
+     "label": "注心之理",
+     "work": "B000083",
+     "volume": 3,
+     "anchor": "toc-anchor-9c3a655b-cc8f-4c4d-8c74-c7cf144381ee",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-05-15T19:14:09Z"
+     }
+    },
+    {
+     "id": "toc-8c2efffd-9c82-46bb-807b-183f3b15b41f",
+     "nodeType": "node",
+     "label": "有無沉掉應如何修",
+     "work": "B000083",
+     "volume": 3,
+     "anchor": "toc-anchor-870c105b-f717-4fe2-8a78-4b4cfb3c7330",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-05-15T19:14:09Z"
+     }
+    },
+    {
+     "id": "toc-57ffe4ea-3a71-465c-b7cd-6fb2d4ad1e2d",
+     "nodeType": "node",
+     "label": "依彼引生住心次第",
+     "work": "B000083",
+     "volume": 4,
+     "anchor": "toc-anchor-ff16b47f-4403-400e-8aa1-17b418dad3d9",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-05-15T19:20:29Z"
+     }
+    },
+    {
+     "id": "toc-6833e980-3381-4220-af0d-e5518b64ea1a",
+     "nodeType": "node",
+     "label": "寂止成與未成之界限",
+     "work": "B000083",
+     "volume": 4,
+     "anchor": "toc-anchor-edde63ab-0d6a-49ca-8d85-e3f23755d6c1",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-05-15T19:20:29Z"
+     }
+    },
+    {
+     "id": "toc-f3a30cb4-06b0-4f64-8a0f-d71e3fba4a2b",
+     "nodeType": "node",
+     "label": "依奢摩他趣道軌理",
+     "work": "B000083",
+     "volume": 4,
+     "anchor": "toc-anchor-ec83139b-eb72-469f-9a52-7624b2eb590a",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-05-15T19:20:29Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0.3",
+    "timestamp": "2026-03-24T16:40:19Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-c68dd3fc-749e-44a6-9b27-31ea3d55ee11",
+   "nodeType": "node",
+   "label": "前言",
+   "work": "B000083",
+   "volume": 1,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2022-05-15T22:48:21Z"
+   }
+  },
+  {
+   "id": "toc-e7902b8b-9435-47f1-b1e3-6c0c331d99dc",
+   "nodeType": "node",
+   "label": "卷十四",
+   "work": "B000083",
+   "volume": 2,
+   "children": [],
+   "meta": {
+    "version": "1.0.3",
+    "timestamp": "2026-03-24T16:40:19Z"
+   }
+  },
+  {
+   "id": "toc-e2a7ff28-2e9b-484f-9b30-07642556958c",
+   "nodeType": "node",
+   "label": "卷十五",
+   "work": "B000083",
+   "volume": 3,
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-05-15T19:14:09Z"
+   }
+  },
+  {
+   "id": "toc-dd0a93c7-1b09-4d4e-b104-162b3820a978",
+   "nodeType": "node",
+   "label": "卷十六",
+   "work": "B000083",
+   "volume": 4,
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-05-15T19:20:29Z"
+   }
+  }
+ ]
+}

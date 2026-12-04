@@ -1,0 +1,118 @@
+{
+ "id": "volume-b1d75e92-3de0-4796-b2f9-765acc810a58",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2025-05-19T15:14:04Z",
+ "volume": 132,
+ "work": "B000036",
+ "title": "0132　獲得寂止象徵的釋疑（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-5101ea44-5e46-46a5-afa5-3293914bc03e",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P110-LL4 ~ P111-LL1斷疑者：如……二所共同。"
+  },
+  {
+   "id": "volume-front-26055c74-dd56-4f1f-9216-94a179c4c915",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P386-L2 ~ P386-LL3第二斷疑……二所共同。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0132影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/sfbxZPFE7ck",
+   "keywords": [],
+   "duration": 628,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-89131233-87e8-4461-a746-6969b0a0b6ad",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0132音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/132/52159c72-c355-4728-b152-a9db6a5a6721.",
+   "keywords": [],
+   "duration": 627,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0132影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/132/098aba2e-9155-44ab-a331-e7180dc250bd",
+   "keywords": [],
+   "duration": 627,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-6f7a7be9-a5ef-4c21-8119-7972898f6872",
+  "duration_start": "2023-05-20",
+  "duration_end": "2023-05-26"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"132\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"132\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-c003b78b-259c-485d-9c53-9c2416758785\" data-toc-ids=\"[&quot;toc-29e37817-4893-4ffd-b8db-ec898205e814&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-d9a3cfca-9c8a-42d3-b7eb-ca479375cb35\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-0720d7cc-3ba3-40a5-89b8-60719dbc5589\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-d935464e-ac7b-43df-9a9d-a5401a52baee\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很開心又到了我們一起學習《廣論》的時間了。有發心吧？為利有情願成佛。就算是造作的這樣的動機，也要在心內造作，每天要聽法的時候養成習慣。<span class=\"seek-to\" id=\"seek-to-ee6ec85d-adcd-4f2f-8030-aa02ea63f5c4\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-ed4fd859-579f-407c-867a-b58c6ec1e249\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-2d61566e-59e0-4a57-af10-238d3aba67ac\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"00:33\" data-time=\"33\"></span></p><p>請大家把《廣論》翻到386頁第2行，校訂本是110頁倒數第4行。請大家和我一起看原文，注意喔！開始了。<span class=\"seek-to\" id=\"seek-to-f626df95-61c0-44ff-8533-4a750b51b7de\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-0aed3e18-7c0f-4e75-8ba5-1c373b690a2b\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-e1961ca5-0642-4c4e-ab55-daa7821b6f91\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"00:50\" data-time=\"50\"></span></p><blockquote><p><span class=\"scripture-kai\">斷疑者：如是於說無分別第九心時，雖於念知不起恆勤功用，心成等持；又盡滅除微細沈沒，具明顯力；又如前身輕安時說，由其風大堪能力故，能與身心勝妙安樂。此三摩地，如於前述相狀時說，貪欲等蓋諸隨煩惱多不現行；雖出等引，不離輕安。若生具此功德之定，於五道中立為何位？</span><span class=\"seek-to\" id=\"seek-to-31eb9ce8-b0e2-4ec8-b608-09049b3f2c0f\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"01:39\" data-time=\"99\"></span><span class=\"seek-to\" id=\"seek-to-1e517690-e13c-4b55-9f18-87f391b01583\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"01:39\" data-time=\"99\"></span><span class=\"seek-to\" id=\"seek-to-6e01c805-2628-4ab7-aa3c-6a5f926262f3\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"01:39\" data-time=\"99\"></span></p></blockquote><p>一個問題對吧？有人提了一個問題。什麼樣的問題啊？在無分別第九住心的這個時候提到，即使沒有持續地辛勤努力於正念與正知，內心能不能成為等持？也能夠成為等持，並且它具有連細微的沉沒都遮除的這個明分的力量。所以它具足一種明分，什麼樣的明分？就是連細微的沉沒都沒有了、都對治掉了，它達到了這樣的一個狀態。不僅如此，如同前面在身輕安的段落中說，透過風息堪能的力量給予身心殊勝的安樂。這樣的等持，又如同前面在相狀的段落中有說，貪欲等隨煩惱會不會現行？在多數情況下不會現行的。那麼從等引中出定的時候，會不會遠離輕安？也不會遠離輕安。<span class=\"seek-to\" id=\"seek-to-8b877cb4-8d1c-4113-800f-95aabfb4b4e3\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"02:45\" data-time=\"165\"></span><span class=\"seek-to\" id=\"seek-to-e1ee90dd-a8c8-45bb-9e46-e7e26bda2083\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"02:45\" data-time=\"165\"></span><span class=\"seek-to\" id=\"seek-to-163daac8-bc6e-46fb-8e49-c45e70f269f0\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"02:45\" data-time=\"165\"></span></p><p>這些功德都是我們非常希望得到的，當生起具足這麼多、這麼多、這麼多功德的等持的時候，這種等持要安立為五道中的哪一道呢？就是它在哪一個階段呢？你們也有這個問題嗎？那宗大師就會回答了。接著我們就看原文：<span class=\"seek-to\" id=\"seek-to-de35ae9c-bc7c-480d-b81c-87b8bd244f85\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"03:15\" data-time=\"195\"></span><span class=\"seek-to\" id=\"seek-to-9b45618c-257f-4eec-9303-ec1912ebfbca\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"03:15\" data-time=\"195\"></span><span class=\"seek-to\" id=\"seek-to-b5506f9f-e0d9-4188-a524-bb0c1e095ce3\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"03:15\" data-time=\"195\"></span></p><blockquote><p><span class=\"scripture-kai\">答：若生如是妙三摩地，現見今昔有極多人，總體立為大乘之道，尤由隨順生輕安風，狀似舉身安樂充滿，依此身心起大調適；又見具足無諸分別、最極明顯二種殊勝，故許為無上瑜伽中備諸德相圓滿次第瑜伽。</span><span class=\"seek-to\" id=\"seek-to-84fb968f-7a2d-4224-9f65-42fa4888e84a\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"03:47\" data-time=\"227\"></span><span class=\"seek-to\" id=\"seek-to-f8be0e2f-29ab-4b3b-b9dd-6c60e32cf773\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"03:47\" data-time=\"227\"></span><span class=\"seek-to\" id=\"seek-to-88a509fa-1943-4603-966b-17f57af27a8e\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"03:47\" data-time=\"227\"></span></p></blockquote><p>答了！大師回答說：如果生起了這樣的等持，大師發現過去、當時很多很多的人，他們會有一個看法，什麼看法呢？就總體而言，會將這樣的等持安立為大乘道，認為獲得了這樣的等持就獲得了大乘道。尤其是透過與生起輕安相順的風息，使得全身感覺到彷彿充滿安樂──就是幸福極了吧──藉此而在身心產生強大的舒適感；並且又見到具足無分別與極其清晰的殊勝，於是──注意喔──於是承許這樣的等持，就是無上瑜伽中完全具備條件的圓滿次第瑜伽，認為這已經達到大乘道，而且是密法中極高的成就了。<span class=\"seek-to\" id=\"seek-to-5c2acd71-c6c5-4d88-90e8-e90256ebc452\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"04:55\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-74287729-1e7e-44a9-b606-ca6ccb2200da\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"04:55\" data-time=\"295\"></span><span class=\"seek-to\" id=\"seek-to-92eb7e40-5d3d-4b6c-88db-2fffcf20f2eb\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"04:55\" data-time=\"295\"></span></p><p>可以想一想：沒有煩惱現行，並且具足身心輕安這樣的功德，如此殊勝的三摩地，那看起來是屬於哪一道？五道中的哪一道？</p><p>大師說「<span class=\"scripture-kai\">今昔</span>」，就是過去和現在的人許多人把它列為大乘道了。</p><p>因為身心輕安獲得強大舒適、充滿安樂，行善的時候很有力喔！非常具有堪能。然後心在緣著善所緣的時候，不用刻意去想有沒有運用正念正知來對治沉掉，它就輕鬆地、不費吹灰之力地就對治沉掉了，自然地運轉，具有這樣的種種功德，很耀眼的！所以今昔的很多人都認為：這就是無上瑜伽中完備條件的圓滿次第瑜伽了。<span class=\"seek-to\" id=\"seek-to-89abc22a-ebd8-4e9d-9ad5-da63aed271e7\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-dad26b21-b0a3-4928-9f7c-fceb3ac2ad5b\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-c3f23ce7-c75c-46a2-9417-f0213b66f536\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"05:57\" data-time=\"357\"></span></p><p>到底是不是這樣呢？我們往下看宗大師怎麼解釋：<span class=\"seek-to\" id=\"seek-to-bb9d7c37-8795-46ee-8b53-3cd01574fb9e\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"06:04\" data-time=\"364\"></span><span class=\"seek-to\" id=\"seek-to-39e627ac-5ae0-48ba-9064-f2602d9c3df6\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"06:04\" data-time=\"364\"></span><span class=\"seek-to\" id=\"seek-to-ee2d3a85-4d54-4961-9076-327f666a3222\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"06:04\" data-time=\"364\"></span></p><blockquote><p><span class=\"scripture-kai\">然依慈尊、聖無著等諸大教典，及《中觀修次》等明顯開示修定次第定量諸論而觀察之，此三摩地尚未能入小乘之道，何況大乘？</span><span class=\"seek-to\" id=\"seek-to-1363ee26-9b3e-4200-bfa6-c823465d2362\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"06:24\" data-time=\"384\"></span><span class=\"seek-to\" id=\"seek-to-7084cc6f-aa4c-4a85-8db1-14ded3626e92\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"06:24\" data-time=\"384\"></span><span class=\"seek-to\" id=\"seek-to-03fbe390-7415-4f55-9cbf-7119e4a62aa5\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"06:24\" data-time=\"384\"></span></p></blockquote><p>宗大師說：但是如果依據至尊彌勒、聖無著等諸大教典，以及《中觀修次》等清晰地開示等持次第的具量教典進行觀察的話，觀察到什麼了？說：具足那麼、那麼多條件的三摩地，甚至無法安立為小乘道，更何況是大乘呢？<span class=\"seek-to\" id=\"seek-to-84d7b470-0765-475d-a7ad-aa8dc22a6d8f\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-69fc9bea-90c3-431b-a8b6-21d42393ccc1\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"06:52\" data-time=\"412\"></span><span class=\"seek-to\" id=\"seek-to-c810077b-1444-4ac6-b5b5-187f07c762fb\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"06:52\" data-time=\"412\"></span></p><p>接下來大師又說什麼了？再往下看：<span class=\"seek-to\" id=\"seek-to-49d92495-4a55-40c7-906e-cf5d852ac237\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"06:56\" data-time=\"416\"></span><span class=\"seek-to\" id=\"seek-to-68d422cf-cdfb-48f8-a002-a4960ef63f0d\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"06:56\" data-time=\"416\"></span><span class=\"seek-to\" id=\"seek-to-5c15ccf6-28bb-48f5-a0ff-1df4ad144f46\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"06:56\" data-time=\"416\"></span></p><blockquote><p><span class=\"scripture-kai\">《聲聞地》說，此觀粗靜為相諸世間道，能成第一靜慮根本定者，亦依此定而引發故。是以外道諸仙由世間道，於無所有以下諸地能離欲者，亦須依此而趣上道，是故此定是內外道二所共同。</span><span class=\"seek-to\" id=\"seek-to-3d6fd071-e3a7-48fb-948a-e88ecf5dcfd8\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"07:25\" data-time=\"445\"></span><span class=\"seek-to\" id=\"seek-to-5615b15f-77e6-49d0-adc4-f783b1b16513\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"07:25\" data-time=\"445\"></span><span class=\"seek-to\" id=\"seek-to-b47a6451-f03c-4399-9287-7aa26538e280\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"07:25\" data-time=\"445\"></span></p></blockquote><p>大師說：因為《聲聞地》中說了──是有教典依據的──說什麼呢？即使是能夠成辦第一靜慮根本定，觀具有粗靜行相的這種世間道，也要依靠這樣的等持來修持。因此透過世間道，而對無所有天以下的下界離欲的那些外道仙人，也都是必須依靠這樣的等持前往上品道。這是怎麼回事以後我會講。所以這就是外道與內道，怎樣？兩者共通的等持。它不是內道不共的，更不用說是小乘道或大乘道了！<span class=\"seek-to\" id=\"seek-to-8a4b4915-f332-4c2a-b316-73ebacbdc84a\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"08:12\" data-time=\"492\"></span><span class=\"seek-to\" id=\"seek-to-8b2d0e95-5771-466b-a0cb-039cc25a4913\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"08:12\" data-time=\"492\"></span><span class=\"seek-to\" id=\"seek-to-6202572c-ac86-4e15-bc33-6cc33dc1822b\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"08:12\" data-time=\"492\"></span></p><p>我們可以再觀察一下這段教典到底在講什麼。哪部啊？《聲聞地》中說，說什麼？有些行者為了成辦第一靜慮的根本定，要反覆地觀察哪一界的過失？欲界的過失──觀察第一靜慮的功德、欲界的過失，這樣修學粗靜行相的世間道，這是以奢摩他為基礎而修的。那麼外道行者也是透過修學粗靜行相的世間道，暫時調伏多高的天以下的煩惱呢？無所有地以下的煩惱。他可以投生到輪迴中的最高處的天，什麼天啊？有頂天。他也是依靠奢摩他才能達到的。由此可以知道什麼？那麼、那麼殊勝的奢摩他，是內外道都共通的喔！因此，縱使奢摩他具有這麼多、這麼多殊勝的功德，但如果沒有無我見的攝持，也終究無法成為斷除煩惱的解脫道。<span class=\"seek-to\" id=\"seek-to-bd71ba85-30b0-4f8c-81c5-350a2177dd2d\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"09:28\" data-time=\"568\"></span><span class=\"seek-to\" id=\"seek-to-968372ff-dfbb-4587-9371-0a07cbcffd8b\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"09:28\" data-time=\"568\"></span><span class=\"seek-to\" id=\"seek-to-e4eba6ba-0cba-49c7-a3cb-4f4a6919d6ec\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"09:28\" data-time=\"568\"></span></p><p>那麼這麼殊勝的輕安、心一境性、專注力等等，這樣的一個奢摩他，請問是五道中的哪一道呢？</p><p>都不是！</p><p>那可以確定它是大乘道嗎？</p><p>還有人認為它是圓滿次第的狀態。</p><p>根據教典觀察，宗大師說：都不是這樣的！</p><p>這是與內外道共的一種奢摩他。</p><p>能不能斷除煩惱？是不是解脫道？</p><p>不是！</p><p>因為什麼？因為沒有無我見的攝持，所以它無法成為斷除煩惱的解脫道。</p><p>謝謝大家！<span class=\"seek-to\" id=\"seek-to-869a2170-7978-491e-8a90-ac739950e3ec\" data-media-id=\"volume-media-107d9e2a-ab01-4fa0-9176-215c10b81925\" data-label=\"10:16\" data-time=\"616\"></span><span class=\"seek-to\" id=\"seek-to-cfb1bded-a5b3-484b-9f6b-94edb192f75c\" data-media-id=\"volume-media-89131233-87e8-4461-a746-6969b0a0b6ad\" data-label=\"10:16\" data-time=\"616\"></span><span class=\"seek-to\" id=\"seek-to-7d08c488-ceb4-44cb-9666-b50bebd9b206\" data-media-id=\"volume-media-37d9d693-b4ae-41d3-93d9-6245da6ec33b\" data-label=\"10:16\" data-time=\"616\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">2</td><td>第二、斷疑者</td><td>斷疑者</td><td>據藏文刪之。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">2</td><td>前說</td><td>於說無分別</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">2</td><td>不須策勵勤加功用，心任運轉趣三摩地，無諸分別</td><td>雖於念知不起恆勤功用，心成等持</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">4</td><td>又如前於</td><td>如於前述</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">4</td><td>雖從定起</td><td>雖出等引</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">5</td><td>何道</td><td>何位</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">5</td><td>昔及現在總有多人立為入大乘道</td><td>現見今昔有極多人，總體立為大乘之道</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">6</td><td>一切身中</td><td>狀似舉身</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">6</td><td>此又</td><td>又見</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">7</td><td>微妙瑜伽</td><td>瑜伽</td><td>據藏文刪之。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">7</td><td>無著</td><td>聖無著</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">9</td><td>即修根本第一靜慮觀粗靜相諸世間道，皆依此定</td><td>此觀粗靜為相諸世間道，能成第一靜慮根本定者，亦依此定</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">9</td><td>外道</td><td>是以外道</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">386</td><td style=\"text-align:center;\">10</td><td>皆須依此而趣上地</td><td>亦須依此而趣上道</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-5ed006d6-5921-471a-90da-899b4634a663",
+   "value": "2023-05-20",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-0d8ef5cb-b40e-47c9-8db4-3a4ed068d84b",
+   "value": "2023-05-26",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/132",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "a7481507-035b-49df-ac30-1ac0a70788d2",
+   "type": "revisionDesc",
+   "when": "2023-05-20T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "d02edef1-9269-4c1c-b075-b032fa2a9e12",
+   "type": "revisionDesc",
+   "when": "2025-05-19T15:14:04Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【剛才有沒有聽清楚？大師說】改【大師說】、【列為大乘道了。而且還把它什麼？】改【列為大乘道了。】、【都不是！對吧？】改【都不是！】。\n修正格式。\n修正影片：影片版本更新。"
+  }
+ ]
+}

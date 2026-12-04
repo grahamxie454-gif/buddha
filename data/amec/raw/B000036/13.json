@@ -1,0 +1,134 @@
+{
+ "id": "volume-1a589cc0-fe5c-4ce6-aae4-6391ddf763c0",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2021-12-16T00:49:50Z",
+ "volume": 13,
+ "work": "B000036",
+ "title": "0013　依照經論認識止觀的體性（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-f42910c0-ce17-44aa-99dd-089e31de3987",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P17-L4 ~ P18-L4聖無著說……別解經義。"
+  },
+  {
+   "id": "volume-front-99f40ec2-a16f-484c-b4f8-edc7509f9ecc",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P338-L12 ~ P339-L6聖無著說……別解經義。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0013影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/Cgs0d-465GA",
+   "keywords": [],
+   "duration": 673,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-50d33c6f-cb87-464f-aae4-7147a6638733",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0013音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/13/2b7b82db-7ede-4065-9195-b7877496bde2",
+   "keywords": [],
+   "duration": 672,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-e427612c-31c9-4753-92d3-3deda4138276",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0013影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/13/9d53abb9-173f-4018-9246-14bd1aee3cfa",
+   "keywords": [],
+   "duration": 672,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-5483e727-8bc3-4c13-9f25-022a84c9b1fa",
+  "duration_start": "2021-01-09",
+  "duration_end": "2021-01-15"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"13\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"13\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-d84539b2-240f-4bc2-9cec-ec2a089ce847\" data-toc-ids=\"[&quot;toc-a3dd1e6d-605a-4536-9fd4-8757340fd987&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-b24a235f-4fd1-4e44-afb5-2fd40fd1baf3\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-d86a0cd0-cc4b-41be-aa6e-f5f00deeb196\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b2fc0415-bd73-4e2d-88bb-42926d5ed7dd\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！很開心又到了我們一起學習《廣論》的時間。在學習之前想跟大家說：有一些同學說他有很多問題，你們先把你們的問題都記著，因為會安排法師給大家答疑，所以把問題先存著，別忘了！<span class=\"seek-to\" id=\"seek-to-dd34eda2-2d54-4608-897d-b22b6086db21\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"00:38\" data-time=\"38\"></span><span class=\"seek-to\" id=\"seek-to-2c53dde1-78f7-4f82-93f7-bf441e53bb32\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"00:38\" data-time=\"38\"></span><span class=\"seek-to\" id=\"seek-to-0225319b-5eea-49c9-b8e8-a6854e4ba997\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"00:38\" data-time=\"38\"></span></p><p>好！那我們今天繼續學。請大家翻開《廣論》，還是338頁，今天是倒數第2行。我們繼續看原文：<span class=\"seek-to\" id=\"seek-to-6a429298-082e-46bb-a456-377bc58ddc1d\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-f0312f70-750e-4763-b9eb-efa6077cafae\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-665ca44b-5de4-47a8-98fc-3c66752f303b\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"00:51\" data-time=\"51\"></span></p><h3 class=\"title3\">解釋「正思擇、最極思擇、周遍尋思、周遍伺察」</h3><blockquote><p><span class=\"scripture-kai\">聖無著說：「正思擇者，謂思擇盡所有性；最極思擇，謂思擇如所有性；以有分別慧作意取諸相時，名周遍尋思；真實觀時，名周遍伺察。</span>」<span class=\"seek-to\" id=\"seek-to-879b60b2-4404-4e45-8fee-881871b40eeb\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-9fa318b0-fbc5-43d8-9fc3-3d198da4b0ec\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"01:19\" data-time=\"79\"></span><span class=\"seek-to\" id=\"seek-to-bcf22cc7-90f5-428d-beec-42e2f1aa6d80\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"01:19\" data-time=\"79\"></span></p></blockquote><p>解釋一下，就是聖無著菩薩說：其中的「<span class=\"scripture-kai\">正思擇</span>」，是指思擇辨別盡所有性；盡所有性就是指世俗諦，不是空性的法，不是空性的法。「<span class=\"scripture-kai\">最極思擇</span>」，是指思擇辨別如所有性；如所有性就是勝義諦、空性。以具有智慧的有分別作意執取相時，就是「<span class=\"scripture-kai\">周遍尋思</span>」；這裡的「有分別」的「分別」，在藏文裡跟「尋思」是同一個詞，同一個詞可以翻譯成分別，也可以翻譯成尋思。這裡邊是在解釋尋思，所以這裡邊的分別不能理解為分別心，不能理解為分別心，而是理解為什麼？尋思。「<span class=\"scripture-kai\">有分別慧作意</span>」，就是指具有尋思智慧這樣的一個作意，用這樣的作意執取相就是「周遍尋思」。真實觀察、正確地分別時，就是「<span class=\"scripture-kai\">周遍伺察</span>」。接著宗大師又再解釋，請看原文：<span class=\"seek-to\" id=\"seek-to-fefa2236-76cd-454b-98b3-b00af502c052\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"02:54\" data-time=\"174\"></span><span class=\"seek-to\" id=\"seek-to-f917c595-5c2e-436c-8a98-672884d52152\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"02:54\" data-time=\"174\"></span><span class=\"seek-to\" id=\"seek-to-edef357d-9cad-4cce-9d39-b40d167f2e28\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"02:54\" data-time=\"174\"></span></p><blockquote><p><span class=\"scripture-kai\">尋謂粗思，伺謂細察。取諸相者，非是實執，是分辨境相。由是思擇如所有性、盡所有性，皆有周遍尋思及周遍伺察。</span><span class=\"seek-to\" id=\"seek-to-2d5b6524-6ce8-42de-b919-6e81890e07a5\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"03:17\" data-time=\"197\"></span><span class=\"seek-to\" id=\"seek-to-be775db4-d12c-4fef-84a7-f92a183ab46a\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"03:17\" data-time=\"197\"></span><span class=\"seek-to\" id=\"seek-to-9ed3dd26-a382-4db2-86ed-646854c1ff77\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"03:17\" data-time=\"197\"></span></p></blockquote><p>剛剛提到說周遍尋思與周遍伺察，那麼什麼是「<span class=\"scripture-kai\">尋</span>」呢？「尋」就是粗略地思考、粗略地尋思，不會非常仔細地辨別，就是尋。就好比說你到一個地方找一個東西，你就這樣大概看一下沒有或者有，你不會一寸一寸地毯式地搜索，不會這樣找。所以它是一個粗略地尋思。那麼什麼是「<span class=\"scripture-kai\">伺</span>」呢？就是細緻地伺察，仔細地觀察抉擇。「尋」與「伺」一個是粗略地尋思，一個是細緻地伺察。尋、伺最大的差別就在於分別對境的時候，會有粗與細的這個差別。<span class=\"seek-to\" id=\"seek-to-7116d73d-b23e-4a3e-ad5b-17ad2261ee93\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"04:23\" data-time=\"263\"></span><span class=\"seek-to\" id=\"seek-to-c0d5193a-02fb-4ba7-882f-b7d05c8fe2c6\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"04:23\" data-time=\"263\"></span><span class=\"seek-to\" id=\"seek-to-b0a9afac-a376-47ab-ace0-47659e0b8b55\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"04:23\" data-time=\"263\"></span></p><p>「<span class=\"scripture-kai\">取諸相者，非是實執，是分辨境相。</span>」剛剛無著菩薩提到說：「<span class=\"scripture-kai\">以有分別慧作意取諸相時，名周遍尋思。</span>」那麼什麼是「<span class=\"scripture-kai\">取諸相</span>」呢？是不是執著相，也就是相執呢？大師說：「<span class=\"scripture-kai\">非執諦實</span>」，不是諦實執。在很多經論也都提到相執，相執有時候是指諦實執，但是大師說這裡的執相不能理解為諦實執。那應該理解為什麼呢？就是分辨對境的相狀，分辨對境的種種差別。<span class=\"seek-to\" id=\"seek-to-f54a96f5-e48c-47df-b957-6943a942fb9d\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"05:18\" data-time=\"318\"></span><span class=\"seek-to\" id=\"seek-to-4b3740f0-48f8-4981-83b5-97da5f92a1d7\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"05:18\" data-time=\"318\"></span><span class=\"seek-to\" id=\"seek-to-64c35d19-5b25-4d2c-a865-ddd0fe706de1\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"05:18\" data-time=\"318\"></span></p><p>「<span class=\"scripture-kai\">由是思擇如所有性、盡所有性，皆有周遍尋思及周遍伺察。</span>」說在思擇分辨如所有性與盡所有性，各自都有周遍尋思與周遍伺察這兩種──思擇如所有性當中，包含了思擇如所有性的周遍尋思與周遍伺察；思擇盡所有性當中，也包含了思擇盡所有性的周遍尋思與周遍伺察。再看說：<span class=\"seek-to\" id=\"seek-to-f38186b4-0778-4a7b-b18d-efced33c28ce\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"05:59\" data-time=\"359\"></span><span class=\"seek-to\" id=\"seek-to-5556c8b1-79ab-4c09-985a-999f06586ab7\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"05:59\" data-time=\"359\"></span><span class=\"seek-to\" id=\"seek-to-4a19151c-17e5-47e4-ac83-03e8f79fe927\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"05:59\" data-time=\"359\"></span></p><h3 class=\"title3\">依《寶雲經》、《經莊嚴論》解釋《解深密經》的密意</h3><blockquote><p><span class=\"scripture-kai\">《寶雲經》說義同《深密》，亦明顯云：「奢摩他者，謂心一境性。毘缽舍那者，謂正觀察。</span>」<span class=\"seek-to\" id=\"seek-to-624bae64-cc25-48db-b2ba-60d41e1b3121\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"06:15\" data-time=\"375\"></span><span class=\"seek-to\" id=\"seek-to-b802eeb1-dfa9-48b0-ae40-f6caad2bb9d5\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"06:15\" data-time=\"375\"></span><span class=\"seek-to\" id=\"seek-to-ced38848-acec-4e48-b368-6bf64eb02f01\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"06:15\" data-time=\"375\"></span></p></blockquote><p>《寶雲經》的說法與《解深密經》是相順的，《寶雲經》中也明確地提到：奢摩他是指心一境性。心一境性是什麼？就是一心專注。毗缽舍那是指什麼？是正確地觀察。那麼再看：<span class=\"seek-to\" id=\"seek-to-4abea5a9-4884-4b49-9ded-ee6c49656ccd\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-b5db9012-c470-4310-ac5e-19b0d6be051a\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"06:39\" data-time=\"399\"></span><span class=\"seek-to\" id=\"seek-to-bc56a9a9-2ed2-4f84-9e7e-17cd6b8997a7\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"06:39\" data-time=\"399\"></span></p><blockquote><p><span class=\"scripture-kai\">慈尊於《莊嚴經論》亦云：「應知諸法名，總集為止道，應知妙觀道，思擇諸法義。</span>」<span class=\"seek-to\" id=\"seek-to-c19a638b-a03b-44ff-9272-ed4a07ef4da7\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"06:51\" data-time=\"411\"></span><span class=\"seek-to\" id=\"seek-to-78938347-81cf-4cbb-a8ec-7e48ff2f3e31\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"06:51\" data-time=\"411\"></span><span class=\"seek-to\" id=\"seek-to-5b130453-003b-47f8-8035-de169229dca6\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"06:51\" data-time=\"411\"></span></p></blockquote><p>至尊慈氏也在《經莊嚴論》中，他說：應當了知總集諸法的名稱，就是止的道。這裡的「<span class=\"scripture-kai\">道</span>」，在《四家合註》裡邊的巴註，巴梭法王解釋為所緣，止的道就是止的所緣的意思，止的所緣的意思。那麼什麼是止的所緣呢？就是總集、統合諸法的名稱，就是止的所緣。那麼止安住在所緣之上，是以統攝的方式而安住，比如說安住於「諸行無常」，從「諸行無常」這個名稱，注意！從「諸行無常」這個名稱統攝，最終內心就只安住於無常之上。這就是「<span class=\"scripture-kai\">應知諸法名，總集為止道</span>」的意思。<span class=\"seek-to\" id=\"seek-to-5b92cf55-d77d-47b6-9c30-4dd67c537cd6\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"07:56\" data-time=\"476\"></span><span class=\"seek-to\" id=\"seek-to-4a0bd991-2e91-46e8-a814-2f377d2cfc71\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"07:56\" data-time=\"476\"></span><span class=\"seek-to\" id=\"seek-to-8e07adb6-76b2-44bd-8a14-f13e477b665c\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"07:56\" data-time=\"476\"></span></p><p>那麼「<span class=\"scripture-kai\">應知妙觀道，思擇諸法義</span>」，就是說應當了知觀的道，這裡邊的「道」也是指所緣的意思，觀的道就是觀的所緣。那麼什麼是觀的所緣呢？就是廣泛地思擇許多的義理。止安住在所緣上的時候，是以總攝的方式安住；而觀安住在所緣上的時候，是以思擇的方式安住。止的方式安住的時候我們比較好理解，可是觀的方式、思擇的方式是怎麼安住的呢？大家可以去繼續學。我們再往下看：<span class=\"seek-to\" id=\"seek-to-de3e0028-5dfb-405a-baf7-fc3925b7a6a1\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-0c892504-5fc9-4a3b-a67d-44e0b916ff6b\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"08:55\" data-time=\"535\"></span><span class=\"seek-to\" id=\"seek-to-784fd9dd-97be-4ed4-8ef0-9f5895364472\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"08:55\" data-time=\"535\"></span></p><blockquote><p><span class=\"scripture-kai\">又云：「正住為所依，心安住於心，及善擇法故，是寂止勝觀。」依正定住心說名為止，善擇法慧說名為觀。前經密意作是解已，令更不能別解經義。</span><span class=\"seek-to\" id=\"seek-to-b9d4cddb-45ff-4374-b20a-f6049182709b\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-ad0b970e-934f-4ffb-8f30-8ce7d99ca6b6\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"09:22\" data-time=\"562\"></span><span class=\"seek-to\" id=\"seek-to-6d8f9331-ffe7-427d-89df-c1d833b2ca08\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"09:22\" data-time=\"562\"></span></p></blockquote><p>《經莊嚴論》中又說了：依靠正確安住，心安住於內心，注意！心安住於內心；止息心對境的散亂，安住於內心，以及善加辨別法，因此即是寂止與勝觀。接下來，宗大師解釋說依靠正定，也就是正確的三摩地而止住內心，這就是寂止了；那麼善加辨別諸法的智慧，這就是指勝觀。說由於慈氏、至尊慈氏這樣解釋經典中的如此宣說的密意，因此經典的內涵就不可以再引申為其他的內容。也就是必須這樣解釋經典的內涵，不能自己作另外的解釋。<span class=\"seek-to\" id=\"seek-to-20884855-22f1-4a57-81d1-84cd1d095380\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"10:25\" data-time=\"625\"></span><span class=\"seek-to\" id=\"seek-to-10cbfd51-fae0-4f4f-aa54-7042546e8c4c\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"10:25\" data-time=\"625\"></span><span class=\"seek-to\" id=\"seek-to-39fd320e-39e0-437e-9e13-80a695f26800\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"10:25\" data-time=\"625\"></span></p><p>在這一小段，宗大師引領我們要遵從於至尊慈氏這樣解釋經典如此宣說的密意，不能想怎麼解釋就怎麼解釋，就是解釋經典一定要有清淨的傳承。那麼能學到清淨的傳承對教典的解釋，何止是三生有幸啊！所以大家一定要好好地學下去。<span class=\"seek-to\" id=\"seek-to-16b6e165-5450-4e11-98f8-94ece8e236d4\" data-media-id=\"volume-media-73db5d1d-08f7-4ed9-ba88-0049fed53ecc\" data-label=\"11:05\" data-time=\"665\"></span><span class=\"seek-to\" id=\"seek-to-478b42fc-1244-4dc7-8828-760845f9530b\" data-media-id=\"volume-media-e427612c-31c9-4753-92d3-3deda4138276\" data-label=\"11:05\" data-time=\"665\"></span><span class=\"seek-to\" id=\"seek-to-f7898d95-2f09-43cd-b65a-e8ad862ce1ae\" data-media-id=\"volume-media-50d33c6f-cb87-464f-aae4-7147a6638733\" data-label=\"11:05\" data-time=\"665\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">1</td><td>非執諦實</td><td>非是實執</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">1</td><td>明了境相</td><td>分辨境相</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">3</td><td>如云</td><td>亦明顯云</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">4</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">5</td><td>及善思擇法，應知是止觀</td><td>及善擇法故，是寂止勝觀</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">5</td><td>定</td><td>正定</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-04fc9932-7fb1-429e-8082-7a0820eb227a",
+   "value": "2021-01-09",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-31e363da-bec4-4cf1-aa24-dc72ff2a453f",
+   "value": "2021-01-15",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/13",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "64e08879-4c89-405f-8b07-687385a1ca01",
+   "type": "revisionDesc",
+   "when": "2021-06-01T20:37:25Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "18754ad5-a65f-4098-a2c4-a77f43ac01cc",
+   "type": "revisionDesc",
+   "when": "2021-06-21T02:18:38Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "2d4e65f4-c35f-4b07-9905-e095237a76f9",
+   "type": "revisionDesc",
+   "when": "2021-06-29T13:18:38Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "eefd4693-9b7a-4342-8d7f-308cc3b37647",
+   "type": "revisionDesc",
+   "when": "2021-12-16T00:49:50Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正本文：【毘缽舍那】改【毗缽舍那】、【止息心對外境的散亂】改【止息心對境的散亂】。\n新增時間碼：01:19、03:17、06:15、06:51、09:22。\n修正時間碼：02:48 改 02:54、05:55 改 05:59、06:36 改 06:39、08:53 改 08:55。\n修正影片：影片檔版本更新。\n修正格式。"
+  }
+ ]
+}

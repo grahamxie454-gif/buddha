@@ -1,0 +1,149 @@
+{
+ "id": "volume-bebdedba-c6be-44c0-afaf-5ce3bf8b3d28",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2025-11-01T00:35:00Z",
+ "volume": 66,
+ "work": "B000211",
+ "title": "0066　明了錯誤及正確的探索空性方式",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-80daf8a2-9bd5-4b4b-9b04-dcf982967309",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P417-L3 ~ P417-LL5若不如是……他莫能轉。"
+  },
+  {
+   "id": "volume-front-43f93e1b-7cb1-4ec2-8d66-15372d4cc9e6",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0066影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/MvaHQmzyyGI",
+   "keywords": [],
+   "duration": 557,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0066音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/66/1e95c78a-584b-4f80-a1df-07d4de5128b1",
+   "keywords": [],
+   "duration": 556,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0066影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/66/56d24273-102a-48b0-8a2b-8a009405238f",
+   "keywords": [],
+   "duration": 556,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-7ae1a76b-a12b-4ab0-82bc-c5487f16973a",
+  "duration_start": "2025-11-01",
+  "duration_end": "2025-11-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"66\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"66\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-92d3c495-de1e-483d-8474-72fe9f0adc6a\" data-toc-ids=\"[&quot;toc-063cbe00-bd15-434c-b574-2644e440cf7c&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-89e6577b-2fda-4c30-9849-09ed37aeb5b5\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-76caf3a0-c456-4c34-b539-c13673567e65\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-1722c148-742a-486d-a862-168b987e0566\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"00:00\" data-time=\"0\"></span></p><p>上一堂課我們學到空性極為甚深、難以通達，所以連佛陀成佛之後都示現沒有立刻想要為眾生宣說空性，四十九天默然不語，這個事例是要說明空性很難。今天我們要繼續往下學。請大家翻開《廣論》417頁第3行，一起看《廣論》。<span class=\"seek-to\" id=\"seek-to-e934c347-9585-4d0a-8fbe-815a97b9004d\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-58d4a3bc-9be7-4667-8dde-1a64d5256aa5\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"00:51\" data-time=\"51\"></span><span class=\"seek-to\" id=\"seek-to-9bfc63fd-2f46-4c94-9a2b-7882b7522805\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"00:51\" data-time=\"51\"></span></p><blockquote><p><span class=\"scripture-kai\">若不如是，僅於少數堪為定量之論，說「觀瓶等與自支分，以一異理決擇無性」之義而起誤解。便觀瓶等於自支分嘴項等中為是何事，若於彼中全無所得便起定解，謂瓶非有。次於觀者亦如是觀，則覺觀者亦定非有。爾時觀者且無所得，又由誰知瓶等為無？由是便謂非有非無，以相似理引顛倒解，若安立此為得正見，顯然太易。</span><span class=\"seek-to\" id=\"seek-to-7c0e3a0c-82ee-4adc-919c-3e921f81cc1f\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"01:50\" data-time=\"110\"></span><span class=\"seek-to\" id=\"seek-to-380416e7-1814-4ff9-8c77-28287a3552b4\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"01:50\" data-time=\"110\"></span><span class=\"seek-to\" id=\"seek-to-8437f72a-9fe2-4eb5-82f8-ac9dc8df4484\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"01:50\" data-time=\"110\"></span></p></blockquote><p>如果空性不是那麼地難以通達，看見《中論》等某些堪為定量的教典當中──就是這個是有傳承的、堪為定量可以依靠的教典當中，它宣說了什麼呢？宣說了一種觀察：透過觀察瓶子與它自己的支分，比如說是一還是異的這個正理抉擇無自性，那他會產生誤解，誤解了什麼呢？誤解了《中論》。他是怎麼誤解的？誤解的人會出現一個什麼樣的情況呢？<span class=\"seek-to\" id=\"seek-to-34ecacca-1688-4a50-a147-5892ae60a59c\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"02:27\" data-time=\"147\"></span><span class=\"seek-to\" id=\"seek-to-bf804b3a-29ea-4120-8a04-b62ae723acd2\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"02:27\" data-time=\"147\"></span><span class=\"seek-to\" id=\"seek-to-6db1c051-c3bc-4aae-9f38-1f6596fd9eaf\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"02:27\" data-time=\"147\"></span></p><p>那我們就要鎖定他是如何觀察的──觀察一個事例，比如說瓶子。誤解的人他去觀察瓶子，觀察什麼呀？就是瓶子是如何存在的。在觀察瓶子，比如說瓶口，還有瓶頸，是瓶子自己的哪個支分的時候，就發現：「欸，瓶子口上面能不能找到瓶子呢？」因為你不能說瓶子口是瓶子，這樣的瓶子底也不是瓶子，然後這樣地看到處都不是瓶子。所以重點來了──他就心裡想：「既然都找不到瓶子，那瓶子是不存在的。」並且對這個瓶子不存在這件事產生了定解。就堅定不移了！確定什麼呢？他確定了什麼？你們現在能答吧？他確定了瓶子是不存在的！因為到處找都找不到。<span class=\"seek-to\" id=\"seek-to-e1937802-7d8e-4b75-9d1c-44a81af0f507\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"03:35\" data-time=\"215\"></span><span class=\"seek-to\" id=\"seek-to-66e808f2-4f0d-4f8b-b08b-5e11ef9ac305\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"03:35\" data-time=\"215\"></span><span class=\"seek-to\" id=\"seek-to-47bd4878-6e1e-4d9d-9907-66e11947f23d\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"03:35\" data-time=\"215\"></span></p><p>接著──注意喔──再進行觀察了。觀察完瓶子，那肯定最大的疑團就是自己了！自己是誰呢？就是那個觀察者啊！觀察誰？一定是觀察瓶子的觀察者，就是自己。那對觀察者也要進行如此這般地觀察的時候，就思考觀察者：「頭是觀察者嗎？是我嗎？手臂哪裡是我呢？」發現你不能說那個支分就是觀察者，就找不到觀察者。接著又來了──於是便認定觀察者也是不存在的。<span class=\"seek-to\" id=\"seek-to-5da1579f-6c38-4fa3-83ba-49b1283ec90e\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-12e668e2-8b1c-479c-a325-c630b2a7fc54\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"04:18\" data-time=\"258\"></span><span class=\"seek-to\" id=\"seek-to-1a8fb1f8-77ce-4d65-958d-fdcb56bbc303\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"04:18\" data-time=\"258\"></span></p><p>這個時候麻煩了！為什麼呀？既然找不到觀察者了，觀察者都找不到了，那又有誰經過了觀察之後能夠知道瓶子等是不存在的呢？就是說連探知這個瓶子存不存在這個人都無法存在了，你怎麼還可能安立瓶子是存在或不存在呢？去想這件事呢？他如此這般想了之後，總得有個見解吧！總有個結論吧！那結論是什麼呢？宣稱：瓶子等既非有，也非無──不是存在，也不是不存在。<span class=\"seek-to\" id=\"seek-to-21c02158-65a8-4fc5-883b-40ab9f839d36\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"05:14\" data-time=\"314\"></span><span class=\"seek-to\" id=\"seek-to-4616976a-dc36-40cb-877e-2da17bb334e6\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"05:14\" data-time=\"314\"></span><span class=\"seek-to\" id=\"seek-to-4962e474-87cd-45a0-a218-dcd6ad6bf9c3\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"05:14\" data-time=\"314\"></span></p><p>大師說這種情況是「<span class=\"scripture-kai\">以相似理引顛倒解</span>」，就是以相似的理路引生顛倒的定解。如果認為這就是獲得中觀正見的話，顯然這種引生定解的方式容不容易啊？太簡單了吧！最簡單的一種，對不對？把瓶子拿起來看看：瓶子嘴不是、瓶子底不是，那沒有瓶子！然後再看看自己：哪兒也找不到的，所以就沒有！用這麼簡單的方式就能證達空性、獲得正見的話，那麼獲得中觀正見變得實在太容易了！對不對？那麼容易的法，佛陀還要四十九天默然不說嗎？說眾生難以領悟嗎？很顯然這種探索空性的方式對不對呀？是錯誤的！<span class=\"seek-to\" id=\"seek-to-28cd756c-7373-4d32-94ad-d74e798c40ed\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"06:17\" data-time=\"377\"></span><span class=\"seek-to\" id=\"seek-to-9ae8c555-aa21-490c-b8cd-db3ab1f4adb7\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"06:17\" data-time=\"377\"></span><span class=\"seek-to\" id=\"seek-to-64219ce7-f271-4f9b-9683-ac3ef50a8b4d\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"06:17\" data-time=\"377\"></span></p><p>有人說：「就會這一種方式，這種方式還是錯的，那我要怎麼樣探索空性呢？」下面就會講了，正確的方式是什麼呢？我們就接著再看文：<span class=\"seek-to\" id=\"seek-to-770e4c04-541a-4dab-98cd-860599c24c9e\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"06:33\" data-time=\"393\"></span><span class=\"seek-to\" id=\"seek-to-6b37bca4-9274-4100-96eb-38dab5504b3c\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"06:33\" data-time=\"393\"></span><span class=\"seek-to\" id=\"seek-to-01293121-f2af-4500-9082-2b1ce30fa26d\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"06:33\" data-time=\"393\"></span></p><blockquote><p><span class=\"scripture-kai\">故具慧者應於了義經及諸中觀清淨釋論所說空義即緣起義，中觀智者所有勝法，尤於佛護論師、具德月稱，無餘盡解聖者父子所有密意，最微細處，謂依緣起，於無自性予定解法，以及性空諸事現為因果之理。當生定解，他莫能轉。</span><span class=\"seek-to\" id=\"seek-to-769d21d3-1a9b-46b0-81c9-c5ea99c66f69\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"07:08\" data-time=\"428\"></span><span class=\"seek-to\" id=\"seek-to-4d5a53d4-bf85-4587-8d04-7e0cbc1dfafd\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"07:08\" data-time=\"428\"></span><span class=\"seek-to\" id=\"seek-to-3a586d42-5d5d-4b1a-b9e4-4037fa679a45\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"07:08\" data-time=\"428\"></span></p></blockquote><p>大師說：諸位具足智慧的人，對於了義的經典──注意！是什麼經典──了義的經典，以及解釋經典意趣的這個釋論，這些清淨的中觀教典當中，將自性空的內涵解釋為緣起的內涵，這也是中觀智者最核心的特法。又一次提到了！尤其是佛護論師、具德月稱論師毫無遺漏地闡釋了龍樹菩薩與聖天菩薩聖父子二位意趣的究竟微細之處。那這個微細之處到底是什麼呀？注意聽！注意聽喔！就是依靠緣起而對於無自性授予定解的方法。再說一遍：依靠什麼？緣起。對於什麼現起定解？對於無自性授予定解的方法，以及將自性空的眾多事物顯現為因果的道理。我再說一遍：那微細處到底是什麼？就是依靠緣起而對於無自性授予定解的方法，以及將自性空的眾多事物顯現為因果的道理。<span class=\"seek-to\" id=\"seek-to-0466fe32-901d-4634-8bc9-cc1fe30cd326\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"08:25\" data-time=\"505\"></span><span class=\"seek-to\" id=\"seek-to-7e859f10-4651-4ed2-942c-53d0012bee9a\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"08:25\" data-time=\"505\"></span><span class=\"seek-to\" id=\"seek-to-bc0d3e15-9948-413d-b558-06c7d2be75ed\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"08:25\" data-time=\"505\"></span></p><p>對於這樣的道理，應當引發他人無法牽引的定解。他人無法牽引是什麼意思？就是非常堅固啊！無論其他人用什麼樣的方法都拉不走的，無法拉到其他的地方，這叫定解對不對？你不可能作任何的改變。這是不是大師叮嚀我們，要用這樣的方式去產生對空性的堅固的定解。有沒有發現？是不是這是一條穩妥的路，沿著這樣的方式去探索空性。<span class=\"seek-to\" id=\"seek-to-d2b12e90-e105-4084-a47a-74fd6ab7806c\" data-media-id=\"volume-media-3c93b74d-ee79-4690-a3fd-cbd47606228d\" data-label=\"09:08\" data-time=\"548\"></span><span class=\"seek-to\" id=\"seek-to-e4cf32d6-43ed-4c07-ac37-a7e9388ad42e\" data-media-id=\"volume-media-c9aa04d3-e2c3-47c9-9dd8-fd6135920fa1\" data-label=\"09:08\" data-time=\"548\"></span><span class=\"seek-to\" id=\"seek-to-33eca582-c973-438e-90f1-9ddc16843e87\" data-media-id=\"volume-media-e1a799c9-7a91-466e-b95d-dbeb34af4e28\" data-label=\"09:08\" data-time=\"548\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">3</td><td>見說觀察瓶等</td><td>說觀瓶等</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">3</td><td>決擇無性</td><td>決擇無性」之義</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">6</td><td>誠乃易事</td><td>顯然太易</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">7</td><td>中觀等</td><td>諸中觀</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">7</td><td>月稱論師</td><td>具德月稱</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">8</td><td>生定解</td><td>予定解</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">417</td><td style=\"text-align:center;\">8</td><td>及性空法</td><td>以及性空諸事</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/66/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/66/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/66/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/66/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/66/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-9c48f09b-e6b7-494a-8972-9feb2006cec7",
+   "value": "2025-11-01",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-c645e0b3-320e-4ec3-bf69-446eda43e4b8",
+   "value": "2025-11-07",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/66",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "b6f1df63-7a55-40bb-980f-668378ea9b5d",
+   "type": "revisionDesc",
+   "when": "2025-10-31T17:13:05Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "a4db2437-82b5-4ff4-844d-d565bf506921",
+   "type": "revisionDesc",
+   "when": "2025-11-01T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

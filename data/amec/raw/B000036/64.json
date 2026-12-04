@@ -1,0 +1,134 @@
+{
+ "id": "volume-100257a1-63ca-4ac1-a8b2-999daa20f0e4",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-10-06T16:15:28Z",
+ "volume": 64,
+ "work": "B000036",
+ "title": "0064　修學正念（三）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-0d48f812-0d9e-42d9-8cbf-c74acd53c876",
+   "type": "front",
+   "title": "《廣論・奢摩他》校訂本段落",
+   "value": "P62-L6 ~ P63-L3又說依念……定力之念。"
+  },
+  {
+   "id": "volume-front-4ec96a0b-788d-4fef-8d21-e3f966efe154",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P361-L11 ~ P362-L3又說依念……有力之念。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0064影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/M0hgDVHcBhA",
+   "keywords": [],
+   "duration": 789,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0064音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/64/4f43c829-2f3d-46da-901b-252218bcdcad",
+   "keywords": [],
+   "duration": 788,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0064影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/64/35d28b53-fe05-4f7a-9632-671a96ae9e31",
+   "keywords": [],
+   "duration": 788,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-1fbb6094-d3f4-48c9-8e8d-457cf325bab4",
+  "duration_start": "2022-01-01",
+  "duration_end": "2022-01-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"64\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"64\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-76bf2a02-bee3-4716-8658-d3b2b6b7932d\" data-toc-ids=\"[&quot;toc-07de2c03-207d-4a8a-8286-d2d1010f2ad3&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-f7c25a9e-c7f2-45d6-a6f8-6538d8d84fc7\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-d6052834-08f2-40d6-a811-7e20bdb9b91f\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-566fc3c6-d3e8-4ddf-a6e7-633f19f993e8\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間了。這週你們過得還好吧？請大家翻開《廣論》361頁倒數第3行，我們要繼續學了。準備好了吧？請看書，原文。<span class=\"seek-to\" id=\"seek-to-63b75699-5285-4dc8-a628-7320bc514104\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-b6d05549-cf05-410d-ae76-07d631b94b08\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"00:33\" data-time=\"33\"></span><span class=\"seek-to\" id=\"seek-to-7e3a961f-b021-41dd-a8d3-e9df29ebd41f\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"00:33\" data-time=\"33\"></span></p><blockquote><p><span class=\"scripture-kai\">又說依念生定及說記念如索，直令其心相續繫於所緣。故能引定主要修法，即是修念之法。</span><span class=\"seek-to\" id=\"seek-to-875e15ac-a424-4b87-b7a4-54c1f7f2cc81\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-df829f3a-6644-4ff9-a867-7721f6f6d583\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"00:50\" data-time=\"50\"></span><span class=\"seek-to\" id=\"seek-to-fc2de1d0-8650-4221-8158-8ca51206aeba\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"00:50\" data-time=\"50\"></span></p></blockquote><p>說提到依靠正念修成定，以及提到正念就像什麼？像一個繩索一樣，能直接把心持續地繫在這個所緣上。因此，引生定的最主要的修法到底是什麼？就是維繫正念的方法。再說一遍！引生定的最主要的修法是什麼？就是維繫正念的方法。<span class=\"seek-to\" id=\"seek-to-a550c03e-9e40-4033-b8d0-d2ba31fb5276\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-bf0eeda4-a9f5-4390-94c4-731c5da27baf\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"01:27\" data-time=\"87\"></span><span class=\"seek-to\" id=\"seek-to-5dbbd501-8189-4e8a-8858-1e45820298ed\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"01:27\" data-time=\"87\"></span></p><p>好！我們接著要往下看！<span class=\"seek-to\" id=\"seek-to-55c2f732-b6e5-46e8-a2d7-9f271531e95a\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"01:31\" data-time=\"91\"></span><span class=\"seek-to\" id=\"seek-to-1fc7ca76-566a-47dc-8d7c-08585bfd69b0\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"01:31\" data-time=\"91\"></span><span class=\"seek-to\" id=\"seek-to-3e5e964f-1df2-489d-9ad0-58c684e31e0c\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"01:31\" data-time=\"91\"></span></p><blockquote><p><span class=\"scripture-kai\">正念亦具定解為相之執取相，故修定時若無堅牢決定之執取相，唯憨然而住，心縱得澄淨明分，然其明分不發決定之力，有力之念定不得生，由是亦未能破微細之沈，故三摩地唯有過失。</span><span class=\"seek-to\" id=\"seek-to-e0b61a6f-d0e3-4374-99fc-12ebee889657\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"02:03\" data-time=\"123\"></span><span class=\"seek-to\" id=\"seek-to-1ee43541-d5ef-487f-8ea9-994bf5dc9c7f\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"02:03\" data-time=\"123\"></span><span class=\"seek-to\" id=\"seek-to-7167c10e-d2d2-4b52-8608-564be256ace3\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"02:03\" data-time=\"123\"></span></p></blockquote><p>解釋一下這一段：正念也是具有定解行相的執取相，換句話說，正念具有執取的行相。正念的執取行相是什麼樣的行相呢？就是具有定解行相，也就是對於已經定解的內涵，令正念執取不忘。所以當我們修定的時候，如果沒有堅牢決定的執取相，什麼呀？「<span class=\"scripture-kai\">憨然而住</span>」，這個憨然有點呆呆地、有點發愣的這個安住，它丟失了所緣。這個時候能不能有澄淨分呢？雖然會有內心澄淨的明分，但是這樣的明分不會發出決定的力量，就是沒有力量，如果沒有力量就無法生起有力的正念。如果無法生起有力的正念會怎樣呢？就無法去除微細的沉沒。如果無法去除微細的沉沒，就只會成為有過失的三摩地，無法修成寂止。<span class=\"seek-to\" id=\"seek-to-255d9785-c7ab-419f-b86a-3ab4c12f4cb1\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"03:24\" data-time=\"204\"></span><span class=\"seek-to\" id=\"seek-to-61a75e46-59e8-4f81-9aa5-a9bf219915b6\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"03:24\" data-time=\"204\"></span><span class=\"seek-to\" id=\"seek-to-0374a718-c2e9-4b4a-8126-c43732a51900\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"03:24\" data-time=\"204\"></span></p><p>這裡邊出現了一個「<span class=\"scripture-kai\">唯有過失</span>」的「唯」，這個「唯」字不是指三摩地只有過失，沒有功德，而是說這樣修的話，一定會成為有過失的三摩地，修不成寂止。<span class=\"seek-to\" id=\"seek-to-d68c5afe-c6b7-418d-9be4-905b315dc311\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"03:42\" data-time=\"222\"></span><span class=\"seek-to\" id=\"seek-to-39d74707-3a6e-48d7-924a-a9a970325a30\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"03:42\" data-time=\"222\"></span><span class=\"seek-to\" id=\"seek-to-d6cda1fc-5952-4056-b254-48368a1dd9f7\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"03:42\" data-time=\"222\"></span></p><p>所以澄淨和明顯，注意！澄淨和明顯是不同的，澄淨是把境看得很清楚；明顯不只是澄淨，還要反應很敏捷，就是他這個心處在一種很有精神、好像精神抖擻那樣一個狀態。注意喔！如果沒有明顯分的話，就無法破除細微的沉沒。比如說我們在修禪定的時候，雖然可以清楚地看到那個所緣境，安住分也很堅定，甚至非常地堅定，一直都沒有散亂，都是住在這個所緣境上。可是內心對比於那種精神抖擻的狀態，是有一點像懶散，提不起那種精神抖擻的狀態的感覺。注意喔！這是比最佳的狀態的時候，這就是微細的沉沒了。<span class=\"seek-to\" id=\"seek-to-eb776f21-dcdd-4697-a426-3a57c7dda52d\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"04:48\" data-time=\"288\"></span><span class=\"seek-to\" id=\"seek-to-58756cd2-be0e-49c9-8e54-eab45bcb14fc\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"04:48\" data-time=\"288\"></span><span class=\"seek-to\" id=\"seek-to-f3094fcc-5096-4a6c-bab1-9f4c4d7fcb87\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"04:48\" data-time=\"288\"></span></p><p>這個微細的沉沒很難覺察，如果長時間這樣修行的話，不但修不成禪定，反而修成了微細的這種沉沒。如果這樣下去的話，就非常容易忘念，修久了之後，就算你原來是一個很敏捷的、很活潑的人，也會變得非常遲鈍，不具有智慧了。這個微細沉沒的覺察很重要，對它教理依據的判斷也很重要！所以在相關的論著中也都有提到「依著正念修三摩地」，或者說「正念就像繩索一樣，能將我們的心繫於所緣境上」，我們可以知道修學正念是修學三摩地的關鍵。<span class=\"seek-to\" id=\"seek-to-6ae60211-acb7-4356-ba6e-035c39f758b3\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-82954f92-fc6d-43ef-8776-1c34a85452bb\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"05:42\" data-time=\"342\"></span><span class=\"seek-to\" id=\"seek-to-b1a72735-3a09-4d99-944b-84b2569cec23\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"05:42\" data-time=\"342\"></span></p><p>正念能夠牢記對境，在修習三摩地的時候，如果我們無法有力地執持對境，注意！就出現剛才說的，就算是呈現出非常清晰的影像，但是內心有沒有力道呀？提不起力道。這樣的話就無法產生有力的正念。如果沒法產生有力的正念，就是你的心抓取力沒有那麼靈活和精神抖擻的話，在這樣的狀態下，消滅不了細分的沉沒。如果這樣的狀態，是一個修行人修行三摩地長此以往的狀態的話，那會有一種惡果，就是花再長的時間修習三摩地，三摩地還是有過失，而且會越來越遲鈍；修得很長時間，花時間越長它越遲鈍，這是一種錯誤的修法。<span class=\"seek-to\" id=\"seek-to-ae61f459-bac6-4aab-9591-ab7150c16fad\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-3cfce27f-4405-4f91-bd8b-a6cb32e63562\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"06:47\" data-time=\"407\"></span><span class=\"seek-to\" id=\"seek-to-b68f744c-f2de-4992-89b7-44a12c436e22\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"06:47\" data-time=\"407\"></span></p><p>好！我們再往下看，看原文。<span class=\"seek-to\" id=\"seek-to-c6b3f994-5c7c-4de0-827e-aa6995fb1f1e\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"06:51\" data-time=\"411\"></span><span class=\"seek-to\" id=\"seek-to-ce929c8e-184a-4da8-9da5-40798fd92d77\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"06:51\" data-time=\"411\"></span><span class=\"seek-to\" id=\"seek-to-5337080f-70b4-4b4b-9d0b-c31e117d3693\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"06:51\" data-time=\"411\"></span></p><blockquote><p><span class=\"scripture-kai\">又不住餘像等所緣依處，唯修無分別心者，亦須憶念教授，謂「令心任於何境全不分別而住」，次則於心不流散者，不令散逸。不散逸者，義同正念不忘所緣，故仍未出修念之規。如彼修者，亦須依止發決定力之念。</span><span class=\"seek-to\" id=\"seek-to-7f842735-4d67-4b3c-b253-52c021e79d42\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"07:24\" data-time=\"444\"></span><span class=\"seek-to\" id=\"seek-to-3021b408-504d-4da5-a483-78709d421a48\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"07:24\" data-time=\"444\"></span><span class=\"seek-to\" id=\"seek-to-db7ee810-63a9-44de-a4b8-ed9974bd493d\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"07:24\" data-time=\"444\"></span></p></blockquote><p>這一段是說：如果我們的內心沒有安住於本尊的身像等等其他的所緣依處，只是維繫內心不作分別，也必須憶念教授、記得教授。憶念什麼教授呢？就是「無論對於任何境界，內心都不做任何分別而安住」的教授。憶念這樣的教授之後，對於內心不流散的這樣的狀態，不可以散逸，也就是讓內心要處於不散逸的狀態，這個是與不忘失所緣的正念是同義的。正念就是讓自己的心安住於該安住的所緣上，而不散逸也是讓自己的心安住在所緣上，不能流散到其他地方，所以不散逸與不忘失所緣的正念是同義的。這樣的修法，其實也沒有超出維繫正念的方法，因此如此修持的人，也必須依止能發出決定力的正念，必須要生起有力的正念。<span class=\"seek-to\" id=\"seek-to-b903f32b-b2d0-437c-a113-e2ddd7cf19f9\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-aea5f849-d822-43d4-b1a2-029c6fc872ea\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-372279fc-4777-4a18-a55f-584281ed6b33\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"08:30\" data-time=\"510\"></span></p><p>這一段，對於正念再再地提到一個狀況，就是你如果沒有緣到佛像，或前面所說的那些淨行所緣、淨惑所緣，你緣什麼了？就是只是想要修學沒有分別心的這個所緣，也是依著前面說的方式，也是那樣修的。怎麼修呢？就是讓自己的心緣著善所緣，不可以轉移焦點，不要想與所緣境無關的內涵。比如說如果不緣著佛身而讓自己什麼都不想的話，就是讓自己的心不要動念，這種修法乍聽之下是不是好像沒有任何所緣，好像空落落的、空空的，但過程中，修持的人也必須要提醒自己：「我什麼都別想，並且儘量地保持專注、不流散的一個狀況，不要散亂。」<span class=\"seek-to\" id=\"seek-to-96b837db-da33-4e98-80fe-03e48b791976\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"09:31\" data-time=\"571\"></span><span class=\"seek-to\" id=\"seek-to-2b926f15-4813-414c-9524-061bae8c6517\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"09:31\" data-time=\"571\"></span><span class=\"seek-to\" id=\"seek-to-c832e671-b7b6-45c3-8c3a-66be8cb4be18\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"09:31\" data-time=\"571\"></span></p><p>然而「我什麼都別想」，是不是當下心的所緣呢？實際上「努力地讓我的心不要散亂」與「不忘所緣的正念」二者，除了描述的方式之外，其實沒有差別。所以總結：還是在修正念，對不對？而且要透過不斷地練習，修持有力的正念。注意喔！是有力的正念。<span class=\"seek-to\" id=\"seek-to-fd80f830-f3b1-4b8a-8a7a-52075f658822\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"10:09\" data-time=\"609\"></span><span class=\"seek-to\" id=\"seek-to-9da02faf-2b7e-410e-8939-d1eb72fc9d90\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"10:09\" data-time=\"609\"></span><span class=\"seek-to\" id=\"seek-to-18319b45-079e-4bd3-9648-85ff86a17519\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"10:09\" data-time=\"609\"></span></p><p>看完這一段，大家可以想一想：你要選擇什麼所緣？我自己是會選擇緣佛像，因為可以同時集聚很多資糧，在修定的時候，對於佛身執持內心，就可以隨念佛陀，能引生無邊的福德。我覺得需要很多福報、需要很多資糧成辦三主要道，前面講過，如果佛身的形相清晰而且堅固的話，可以作為禮拜、供養、發願等等集資淨懺的福田，所以是非常殊勝的！<span class=\"seek-to\" id=\"seek-to-809b87b6-a936-428d-9fc9-f2a819e1c44a\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"10:50\" data-time=\"650\"></span><span class=\"seek-to\" id=\"seek-to-f9892e67-61a1-4204-be47-d90f048e18fc\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"10:50\" data-time=\"650\"></span><span class=\"seek-to\" id=\"seek-to-cc30f419-2422-4515-a4f1-4e3ff4cba58c\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"10:50\" data-time=\"650\"></span></p><p>今天所講的部分，再再強調了「有力的正念」，就是我們的心在修持緣著善所緣境的時候，它是處在一種精神抖擻的、非常精進的狀態，它不是說所緣境沒失去，好像也很清晰。但是明顯分不足，就是你的力道不夠，力道不夠會導致沒法降伏微細的昏沉，所以這個事情是非常嚴重的！<span class=\"seek-to\" id=\"seek-to-f2cf7ce0-2fc0-4e9f-b5be-ee0a09f31249\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-7470ba4e-13ba-4c1a-8c80-9f4b5418ff67\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"11:31\" data-time=\"691\"></span><span class=\"seek-to\" id=\"seek-to-5aa6c7c2-d4f0-4602-b93d-51b4cb860a0e\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"11:31\" data-time=\"691\"></span></p><p>那麼這種怎麼辦呢？就是要我們在修的時候，自己要依據教典去獲得經驗。因為那種微細的沉現行的時候，我們看起來是滿好的，因為沒有失去正念啊，也在安住啊，也好像很清晰呀！但是怎麼能知道它沒有力量呢？就是它對比精神抖擻的狀態是沒有力量的，那樣的話，就是微細沉產生的時候了。所以這個就不能依據自己過去沒修時候的經驗，要依據教典來判這個狀態。如果觀察到了之後，就一定要再把心力提起來，提起心力，它是一個勇猛精進的、精神抖擻的狀況。我覺得是很美的一個內心的狀態。<span class=\"seek-to\" id=\"seek-to-4db6f4a4-c06e-4d04-9d72-3514aa3564dd\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"12:23\" data-time=\"743\"></span><span class=\"seek-to\" id=\"seek-to-d88918d1-818c-4900-921d-3279518d6e7e\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"12:23\" data-time=\"743\"></span><span class=\"seek-to\" id=\"seek-to-0c4c8961-b18b-4dba-9a0e-39ce739144ef\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"12:23\" data-time=\"743\"></span></p><p>所以這個教典字字珠璣啊！每走一步都要依靠這個清淨的教典，看怎麼說的、我要怎麼做，不可以馬虎大意，或者說：「我覺得挺好！那就延續。」覺得挺好是不行的，要看看善知識們、看看傳承是怎麼講的，有經驗的人他的成功的經驗是什麼，就是一定要有力的正念！<span class=\"seek-to\" id=\"seek-to-77c152eb-3297-4dee-993e-a9b01df45b6c\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"12:52\" data-time=\"772\"></span><span class=\"seek-to\" id=\"seek-to-233c108a-90c9-4e48-9628-a2a9e84bbce4\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"12:52\" data-time=\"772\"></span><span class=\"seek-to\" id=\"seek-to-dac2bad1-b606-424e-9172-2e2983d159ce\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"12:52\" data-time=\"772\"></span></p><p>好！今天就講到這裡了。<span class=\"seek-to\" id=\"seek-to-0d003283-f65b-4544-b423-9611ce36c10e\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"12:55\" data-time=\"775\"></span><span class=\"seek-to\" id=\"seek-to-453be811-f2f1-4337-b6ad-8a76876b31b2\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"12:55\" data-time=\"775\"></span><span class=\"seek-to\" id=\"seek-to-a5fbb397-fd82-4084-b8ad-32c7436b74f2\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"12:55\" data-time=\"775\"></span></p><p>謝謝大家！<span class=\"seek-to\" id=\"seek-to-ef225ce2-7aec-4a62-aba0-dd401931a821\" data-media-id=\"volume-media-3f76b0f0-733f-420a-bb92-3a6f5109ff30\" data-label=\"12:58\" data-time=\"778\"></span><span class=\"seek-to\" id=\"seek-to-8045fa7c-e2df-44ed-bc94-3e14190d8210\" data-media-id=\"volume-media-021fb909-83ca-4b24-af24-ec0abecbbdc4\" data-label=\"12:58\" data-time=\"778\"></span><span class=\"seek-to\" id=\"seek-to-dfd32ba4-83db-435f-b7a0-fce3e90b1461\" data-media-id=\"volume-media-c830e00a-6e46-48ec-a423-f6215bf03fde\" data-label=\"12:58\" data-time=\"778\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">11</td><td>正於所緣相續繫心</td><td>直令其心相續繫於所緣</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">12</td><td>故修念之法，即修能引三摩地之主因</td><td>故能引定主要修法，即是修念之法</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">12</td><td>念之行相為定知相</td><td>正念亦具定解為相之執取相</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">12</td><td>故修定者若無定知之相</td><td>故修定時若無堅牢決定之執取相</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">13</td><td>心縱澄淨，然無明顯定知</td><td>心縱得澄淨明分，然其明分不發決定之力</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">361</td><td style=\"text-align:center;\">13</td><td>亦未</td><td>由是亦未</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">362</td><td style=\"text-align:center;\">1</td><td>又全不住像等所緣</td><td>又不住餘像等所緣依處</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">362</td><td style=\"text-align:center;\">1</td><td>亦須憶念住心教授，令心於境全不分別，次則令心不流不散。令不流散</td><td>亦須憶念教授，謂「令心任於何境全不分別而住」，次則於心不流散者，不令散逸。不散逸者</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">362</td><td style=\"text-align:center;\">2</td><td>明記</td><td>不忘</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">362</td><td style=\"text-align:center;\">3</td><td>修習具足定知有力之念</td><td>依止發決定力之念</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-e22636de-bb4b-4404-b058-7210788b08d1",
+   "value": "2022-01-01",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-ea55eedf-9fdc-4c5d-931b-51891ae8474b",
+   "value": "2022-01-07",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/64",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "9434d5c5-0509-4e93-bcab-afa231705e4d",
+   "type": "revisionDesc",
+   "when": "2022-01-01T03:50:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "f5a8c5c2-c01c-4957-ae96-7607e3a3d08b",
+   "type": "revisionDesc",
+   "when": "2022-01-01T17:55:36Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正內文：【就是細微的沉沒】改【就是微細的沉沒】、【修成了細微的這種沉沒】改【修成了微細的這種沉沒】。"
+  },
+  {
+   "id": "8eb3970a-daa9-4dce-befc-2607cc31455d",
+   "type": "revisionDesc",
+   "when": "2022-01-05T14:04:24Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正影片：影片檔版本更新。"
+  },
+  {
+   "id": "e5810b59-6e87-4024-90d5-80c780a65dde",
+   "type": "revisionDesc",
+   "when": "2023-10-06T16:15:28Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "刪除段落標題。\n新增時間碼：12:52、12:55。"
+  }
+ ]
+}

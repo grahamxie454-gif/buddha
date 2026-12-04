@@ -1,0 +1,134 @@
+{
+ "id": "volume-b18bd1aa-a3a4-438b-8b43-dd384e20170a",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2021-12-16T00:38:55Z",
+ "volume": 16,
+ "work": "B000036",
+ "title": "0016　依照經論認識止觀的體性（四）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-3c1c991e-cba0-4646-ba24-7881f717804a",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P19-L4 ~ P19-L10《般若波羅蜜多教授論》亦云……所作成辦。」"
+  },
+  {
+   "id": "volume-front-d562ed94-88d5-4e12-b5c2-704d753b2ab9",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P339-L12 ~ P340-L3《般若波羅蜜多教授論》云……所作成辦。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0016影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/cP65Vpkzpas",
+   "keywords": [],
+   "duration": 630,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0016音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/16/2221e659-8895-4d3d-bd0a-d0f1412781c1",
+   "keywords": [],
+   "duration": 630,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-245d7ac6-f415-470e-aedd-304664cbca3d",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0016影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/16/5cccf220-7460-45c5-a705-6313d5ac6261",
+   "keywords": [],
+   "duration": 630,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-f82e1f44-c30d-44bd-ac45-18466ae4c43e",
+  "duration_start": "2021-01-30",
+  "duration_end": "2021-02-05"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"16\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"16\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b3d09937-1f18-49fb-b6a5-32f02b416622\" data-toc-ids=\"[&quot;toc-49bbf2ea-4829-4e6e-a647-395d776d6938&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-a817b57d-fd55-4740-ae94-4aeaf6e0361f\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-b0d26a0c-c7c1-4ae3-a2eb-f5a0b20594e3\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-05d3cd0c-945b-4df5-893d-5e6503b1937a\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間了。這一週你們過得還不錯吧？請大家在這個時間能夠專注地開始聽聞。今天我們繼續學，請大家翻開《廣論》339頁倒數第2行。請大家看原文：<span class=\"seek-to\" id=\"seek-to-08f03b94-0e8c-418a-a59c-10a09a6474c1\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"00:46\" data-time=\"46\"></span><span class=\"seek-to\" id=\"seek-to-a3760776-222a-45ef-9bfc-3c7e91d7bd81\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"00:46\" data-time=\"46\"></span><span class=\"seek-to\" id=\"seek-to-775085af-52fe-44d3-934e-bd9db083fad8\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"00:46\" data-time=\"46\"></span></p><h3 class=\"title3\">引據《般若波羅蜜多教授論》說明止觀的所緣</h3><blockquote><p><span class=\"scripture-kai\">《般若波羅蜜多教授論》亦云：「盡所有性、如所有性無分別影像者，是止所緣。盡所有性、如所有性有分別影像者，是觀所緣。」</span><span class=\"seek-to\" id=\"seek-to-9ad1e157-3b49-4e74-a955-e8b202132dff\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"01:07\" data-time=\"67\"></span><span class=\"seek-to\" id=\"seek-to-991c0ae9-1f9a-462c-ad1e-ab407e0ca44a\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"01:07\" data-time=\"67\"></span><span class=\"seek-to\" id=\"seek-to-c105f5fa-2d00-4193-8bd6-09c25c0bf57c\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"01:07\" data-time=\"67\"></span></p></blockquote><p>還記得《般若波羅蜜多教授論》是哪一位祖師造的嗎？有沒有人回答對呢？是寂靜論師所造的。寂靜論師是誰的上師呢？是阿底峽尊者的上師之一。那麼在寂靜論師所造的《般若波羅蜜多教授論》中也說：盡所有性、如所有性無分別影像，是止的所緣；盡所有性、如所有性有分別影像，就是觀的所緣。盡所有性是世俗諦，不是空性的法；如所有性就是勝義諦，是指空性。<span class=\"seek-to\" id=\"seek-to-105bd2b9-6047-45f9-b77c-95c0188dd275\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"01:49\" data-time=\"109\"></span><span class=\"seek-to\" id=\"seek-to-4b3872ee-670b-4736-a55f-e8ba0374f086\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"01:49\" data-time=\"109\"></span><span class=\"seek-to\" id=\"seek-to-10aedac3-9615-4cea-bdbd-35e300978119\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"01:49\" data-time=\"109\"></span></p><p>在《四家合註》裡巴梭尊者解釋說：無論是對於如所有性還是盡所有性，沒有用分別觀察的智慧去分別，就是這裡所說的「<span class=\"scripture-kai\">無分別</span>」，那麼這樣的心所顯現的義共相，就是「<span class=\"scripture-kai\">無分別影像</span>」。而無分別影像是什麼的所緣呢？是止的所緣。用分別觀察的智慧去緣如所有性或盡所有性，就是這裡邊所說的「<span class=\"scripture-kai\">有分別</span>」。分別觀察的心中所顯現的義共相，就是<span class=\"scripture-kai\">「有分別影像」</span>。而有分別影像是什麼的所緣呢？有沒有答對呢？是觀的所緣。<span class=\"seek-to\" id=\"seek-to-3bc8f32b-6a55-4593-9270-ef361cc4143f\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"02:46\" data-time=\"166\"></span><span class=\"seek-to\" id=\"seek-to-6b2ec27c-6e82-464c-a79c-0f1f3bd0f202\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"02:46\" data-time=\"166\"></span><span class=\"seek-to\" id=\"seek-to-8f876784-bbc1-4007-b435-2ba062832a8b\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"02:46\" data-time=\"166\"></span></p><p>這裡邊說到了「有分別影像」和「無分別影像」。意識去修學奢摩他和毗缽舍那的時候，所緣的影像──注意喔──是以義共相為主。奢摩他是安住在這個影像上不觀察，由於不觀察的緣故，這種影像就稱為「無分別影像」。有沒有聽清呢？那麼毗缽舍那就不只是安住在這個影像上，還需要作進一步地觀察、剖析，來反覆地抉擇這個境，所以這種影像很顯然就是「有分別影像」。<span class=\"seek-to\" id=\"seek-to-6b1c052b-2a9d-4ed3-9ff9-8cf7103cc39d\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-0eb021e7-30dc-4d17-85f3-c7b4cdedb23b\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"03:38\" data-time=\"218\"></span><span class=\"seek-to\" id=\"seek-to-72d17964-8f2c-47a3-98e7-9353783b92bb\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"03:38\" data-time=\"218\"></span></p><h3 class=\"title3\">說明「分別」的三種內涵</h3><p>我們經常聽到「分別」這個詞，那麼「分別」的內涵它是有很多種：第一種，比如像愛惡親疏這類的分別心，這個就是我們要對治掉的，屬於煩惱品，是不該有的。那麼第二種，根識與意識的無分別心與有分別心，這種分別心並不需要斷除，為什麼呀？因為所有的比量都是分別心，都是透過義共相緣取自己的什麼呀？自己的對境。凡是具有義共相的心識都是屬於什麼心啊？分別心。那麼無分別心是怎樣的呢？無分別心就不需要透過義共相去緣取這個對境啊！比如說看見瓶子的眼識，請問是有分別心還是無分別呀？是無分別心對不對？同樣的「分別」兩個字，內涵卻是不一樣的，這個一定要看前後文才能夠辨別清楚。<span class=\"seek-to\" id=\"seek-to-10676329-95e3-4291-ad17-78d437f6ff51\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"04:56\" data-time=\"296\"></span><span class=\"seek-to\" id=\"seek-to-587cf426-e09c-47ef-885c-3a258ac37976\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"04:56\" data-time=\"296\"></span><span class=\"seek-to\" id=\"seek-to-f4326c4e-8dff-483e-8f26-e6c96c351d72\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"04:56\" data-time=\"296\"></span></p><p>那麼第三種是什麼呢？剛剛提到影像的有分別與無分別，並不是上述兩者的有分別與無分別，只是很單純地指，注意！很單純地指有觀察作用和沒有觀察作用。那麼有觀察的影像是有分別影像，沒有觀察的影像就是無分別影像。<span class=\"seek-to\" id=\"seek-to-ab1ca2dc-078c-4d90-aefd-970358998b26\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"05:26\" data-time=\"326\"></span><span class=\"seek-to\" id=\"seek-to-a861cdab-ba93-427f-9927-bd230a6595c8\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"05:26\" data-time=\"326\"></span><span class=\"seek-to\" id=\"seek-to-d5c26c96-b618-460e-a5e2-6d253930870a\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"05:26\" data-time=\"326\"></span></p><p>接著我們再看原文：<span class=\"seek-to\" id=\"seek-to-f9dc5f66-4cf7-41f2-892c-989c1f85866d\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"05:32\" data-time=\"332\"></span><span class=\"seek-to\" id=\"seek-to-2240339f-b8a7-448e-bc32-88855725aebf\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"05:32\" data-time=\"332\"></span><span class=\"seek-to\" id=\"seek-to-3869d8fd-6caa-4998-869e-acba7ae673fb\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"05:32\" data-time=\"332\"></span></p><blockquote><p><span class=\"scripture-kai\">此說於如所有性、盡所有性之義，不分別住，名奢摩他；思擇二境，名毘缽舍那。</span><span class=\"seek-to\" id=\"seek-to-d5abc6c1-ba0a-43f4-a946-7ca870f82925\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"05:47\" data-time=\"347\"></span><span class=\"seek-to\" id=\"seek-to-432ddcd1-2f82-42ef-ba4e-5c66a94a11de\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"05:47\" data-time=\"347\"></span><span class=\"seek-to\" id=\"seek-to-3b452d7e-10f0-45c9-ba4a-50a9329634a6\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"05:47\" data-time=\"347\"></span></p></blockquote><p>宗大師在引完了《般若波羅蜜多教授論》之後，就總結了，說：這段文提到了，對於如所有性與盡所有性的意涵──無分別而住，就是奢摩他；思擇如所有性與盡所有性這兩種境，就是毗缽舍那。<span class=\"seek-to\" id=\"seek-to-47adfd04-e83e-4d7f-89e6-50a6405e4d70\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"06:14\" data-time=\"374\"></span><span class=\"seek-to\" id=\"seek-to-e3822576-4827-4f31-83f5-621cc9ff5b84\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"06:14\" data-time=\"374\"></span><span class=\"seek-to\" id=\"seek-to-b71a9ace-54e0-4145-a8f1-a6535dcf1c26\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"06:14\" data-time=\"374\"></span></p><h3 class=\"title3\">《解深密經》中的彌勒菩薩三問</h3><p>接著宗大師又引了《解深密經》，經中就有很著名的彌勒菩薩三問，然後佛陀三答。所以請大家繼續看原文：<span class=\"seek-to\" id=\"seek-to-e267b1e0-9051-408e-b085-0910a0bce51a\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"06:31\" data-time=\"391\"></span><span class=\"seek-to\" id=\"seek-to-23c8d3d3-b5e6-4bf8-9e61-54459436afcd\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"06:31\" data-time=\"391\"></span><span class=\"seek-to\" id=\"seek-to-5f29faa1-af4d-43e8-b9c3-6999ee581d76\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"06:31\" data-time=\"391\"></span></p><blockquote><p><span class=\"scripture-kai\">以此亦即《深密》密意，如云：「世尊，幾是奢摩他所緣？告曰：一種，謂無分別影像。幾是毘缽舍那所緣？告曰：一種，謂有分別影像。幾是俱所緣？告曰：有二，謂事邊際、所作成辦。」</span><span class=\"seek-to\" id=\"seek-to-a8df3518-3cf2-443a-a553-b0a67d0d4d43\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"07:05\" data-time=\"425\"></span><span class=\"seek-to\" id=\"seek-to-386fd414-d0b5-4d30-9b1b-337a5a41531e\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"07:05\" data-time=\"425\"></span><span class=\"seek-to\" id=\"seek-to-53e79474-4aa0-4199-8084-767a21ce47f5\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"07:05\" data-time=\"425\"></span></p></blockquote><p>解釋一下這一段，就是對於如所有性與盡所有性的義理無分別而安住，是什麼呀？就是奢摩他。思擇如所有性與盡所有性這兩種境，是毗缽舍那。這是《解深密經》的意趣。那麼《解深密經》中，就有一段很精彩的彌勒菩薩跟佛陀這樣的問答。彌勒菩薩就請問世尊了，說：「有幾種是奢摩他的所緣啊？」像我們在學習奢摩他的時候，我們也會問這個問題：「有幾種是奢摩他的所緣呢？」那麼佛陀就回答了，說有幾種啊？「有一種，就是無分別的影像。」<span class=\"seek-to\" id=\"seek-to-637cb07d-831d-4ebc-8404-01dbadc4184f\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-b0540c32-d4f4-4bb5-99a3-55ceab2c4dae\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"07:50\" data-time=\"470\"></span><span class=\"seek-to\" id=\"seek-to-84d27f85-6df3-4a0c-8135-b9551a8a688c\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"07:50\" data-time=\"470\"></span></p><p>關於佛陀回答了這一種，在《四家合註》裡邊，巴梭尊者有解釋說：無分別的影像，就是指心中現起「沒有用分別觀察的智慧去分別的義共相的這個影像」。那麼換一句話說，就是心中現起一種義共相，這個義共相其實就是影像。什麼樣的義共相呢？就是沒有用分別觀察的智慧去分別的心所顯現的這個義共相，這樣的義共相就是無分別影像，也是奢摩他的所緣。<span class=\"seek-to\" id=\"seek-to-582b7bb4-636c-409b-8edf-71e889cfb08d\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-0b2100f6-3f1f-401f-8b0a-7d8fef9904dd\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"08:30\" data-time=\"510\"></span><span class=\"seek-to\" id=\"seek-to-204e1e64-b8b6-46c6-8132-24f46401ee3e\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"08:30\" data-time=\"510\"></span></p><p>那麼接著彌勒菩薩又請問佛陀了，說：「有幾種是毗缽舍那的所緣呢？」然後佛陀就回答說：「有一種，就是有分別的影像。」什麼是有分別影像呢？在《四家合註》裡邊，巴梭尊者有這樣解釋說：有分別的影像，就是指心中現起「用分別觀察的智慧去分別的義共相的這樣一個影像」。換句話說，就是心中現起一個義共相，什麼樣的義共相呢？就是用分別觀察的智慧去分別的心顯現的這樣一個義共相，這樣的義共相，就叫有分別影像。是什麼的所緣啊？是毗缽舍那的所緣。<span class=\"seek-to\" id=\"seek-to-7b3defe1-1154-4ece-8723-c17ea9abab8b\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"09:30\" data-time=\"570\"></span><span class=\"seek-to\" id=\"seek-to-b3f40fd2-17a1-48a3-96be-84fd878c925f\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"09:30\" data-time=\"570\"></span><span class=\"seek-to\" id=\"seek-to-46c4573d-4f7a-4770-abdb-9c68e3d275ee\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"09:30\" data-time=\"570\"></span></p><p>彌勒菩薩幾問了？兩問了，對吧？接著彌勒菩薩又請問佛陀，說：「有幾種是奢摩他與毗缽舍那二者的所緣呢？」佛陀就回答說：「有兩種，事邊際與所作成辦。」關於有分別影像、無分別影像，還有事邊際、所作成辦這四個所緣，《廣論》的後面講到奢摩他的所緣的時候會詳細地解釋，我們今天就不詳細地解釋了。<span class=\"seek-to\" id=\"seek-to-4a80a01e-6e3e-4748-95b4-2e50acf38652\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"10:14\" data-time=\"614\"></span><span class=\"seek-to\" id=\"seek-to-3a90b8ac-183f-49ed-b25b-50546f7a9e09\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"10:14\" data-time=\"614\"></span><span class=\"seek-to\" id=\"seek-to-f48c5ee0-104f-4c84-b5e7-4aa5f2f21d0f\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"10:14\" data-time=\"614\"></span></p><p>今天就講到這兒，謝謝大家！<span class=\"seek-to\" id=\"seek-to-c20fed98-0e70-4b07-9cfa-a1a0b6e87f8b\" data-media-id=\"volume-media-87958ef5-9916-429c-b3f9-e6df8c706c7a\" data-label=\"10:18\" data-time=\"618\"></span><span class=\"seek-to\" id=\"seek-to-42da1864-0469-4d64-b4b5-ab0c3f8ff9b6\" data-media-id=\"volume-media-245d7ac6-f415-470e-aedd-304664cbca3d\" data-label=\"10:18\" data-time=\"618\"></span><span class=\"seek-to\" id=\"seek-to-0aab4698-3f2b-427b-950d-c5c934c8c046\" data-media-id=\"volume-media-3d3d0ded-2183-4c52-b81d-cc11855ff9c6\" data-label=\"10:18\" data-time=\"618\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">12</td><td>云</td><td>亦云</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">339</td><td style=\"text-align:center;\">13</td><td>盡所有性</td><td>盡所有性之義</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">340</td><td style=\"text-align:center;\">1</td><td>《解深密經》云</td><td>以此亦即《深密》密意，如云</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3ce8e08e-21ce-45cf-8328-9ad0b0470b32",
+   "value": "2021-01-30",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-7b40e212-6549-4ba3-bdf1-634725d047ce",
+   "value": "2021-02-05",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/16",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "9f3c15dd-496d-4abd-a1ff-a77c3bf65ac7",
+   "type": "revisionDesc",
+   "when": "2021-06-01T20:35:41Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "eb6973f5-5a83-46f2-8686-db2efc5a3bc5",
+   "type": "revisionDesc",
+   "when": "2021-06-21T02:26:28Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "82efd66e-a019-484e-bf07-433c3f033a76",
+   "type": "revisionDesc",
+   "when": "2021-06-29T13:31:43Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "5114d9b3-3860-4811-a978-5e36ff882ff3",
+   "type": "revisionDesc",
+   "when": "2021-12-16T00:38:55Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正本文：【毘缽舍那】改【毗缽舍那】、【注意哦】改【注意喔】、【精采】改【精彩】、【彌勒菩薩請問世尊了】改【彌勒菩薩就請問世尊了】。\n新增時間碼：10:14。\n修正影片：影片檔版本更新。\n修正格式。"
+  }
+ ]
+}

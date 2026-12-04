@@ -1,0 +1,142 @@
+{
+ "id": "volume-e13312bc-a64d-4cae-aeba-1956c677b099",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1.1",
+ "timestamp": "2021-12-04T00:51:00Z",
+ "volume": 9,
+ "work": "B000036",
+ "title": "0009　一切時中應學止觀",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-50c50e2d-8d8b-4421-ad97-457d28686cbf",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P15-L4 ~ P15-L7 如《修次下篇》云……修學止觀。」"
+  },
+  {
+   "id": "volume-front-ec0d8d7d-24e5-4151-a39a-808573cf7282",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P337-L11 ~ P337-L13 如《修次下篇》云……應修止觀。」"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0009影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/HfzdllYfw7w",
+   "keywords": [],
+   "duration": 1064,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-0f347274-af51-439c-88ac-623e69278d1e",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0009音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/9/6acb6474-19a5-4a79-843f-7986c5677bef",
+   "keywords": [],
+   "duration": 1062,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0009影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/9/701261bc-c520-4444-a1d6-2925a6569245",
+   "keywords": [],
+   "duration": 1063,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-7d90c222-c789-4879-beff-06b422eec22b",
+  "duration_end": "2020-12-18",
+  "duration_start": "2020-12-12"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"9\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"9\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b73a48af-5987-4e22-96cc-664ccae25a64\" data-toc-ids=\"[&quot;toc-218c8c8c-3ee2-4cc4-a936-623deb258af9&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-f3f0c1b7-85cf-481d-99ff-728c8c3b2589\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-5da1d322-6489-44e0-bb28-3c8fed0cfe36\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-7877c7cb-6fcd-4bac-8163-20a1b78cf571\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習止觀的時間，請大家把書翻到337頁倒數第3行。看：<span class=\"seek-to\" id=\"seek-to-e2eca4c4-3d5f-40a0-b77f-78d626fe3b67\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"00:32\" data-time=\"32\"></span><span class=\"seek-to\" id=\"seek-to-a66db4c3-1613-4bfd-8371-2abb335f163f\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"00:32\" data-time=\"32\"></span><span class=\"seek-to\" id=\"seek-to-e634a05a-f54f-4a85-b8d2-437a57bca8e2\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"00:32\" data-time=\"32\"></span></p><h3 class=\"title3\">引據《修次下篇》</h3><blockquote><p><span class=\"scripture-kai\">如《修次下篇》云：「世尊雖說諸菩薩眾無量無數等持差別，然止觀二者能遍一切勝三摩地，故當說彼止觀雙運轉道。」</span><span class=\"seek-to\" id=\"seek-to-5ab9756e-402c-4eed-8fc0-68dff30c6561\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"00:56\" data-time=\"56\"></span><span class=\"seek-to\" id=\"seek-to-d68c7590-0f65-433a-957e-51573aeb089a\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"00:56\" data-time=\"56\"></span><span class=\"seek-to\" id=\"seek-to-aa66fe80-a0ab-4a69-83be-7a3cf71800f1\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"00:56\" data-time=\"56\"></span></p></blockquote><p>就是像《修次下篇》說：雖然世尊已經開示了無量無數的菩薩不同的等持，然而止觀二者涵蓋了一切的三摩地，因此當宣說奢摩他與毗缽舍那雙運轉道。<span class=\"seek-to\" id=\"seek-to-50043af2-7e88-4e75-b087-627246569e1d\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"01:16\" data-time=\"76\"></span><span class=\"seek-to\" id=\"seek-to-ad1d93ab-f151-40c9-857b-117ee7d99c68\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"01:16\" data-time=\"76\"></span><span class=\"seek-to\" id=\"seek-to-115d8339-5920-41a3-8762-5adfde2b0512\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"01:16\" data-time=\"76\"></span></p><p>其實看文的話，可能這樣看一看就看過了，可是仔細去考慮一下，「<span class=\"scripture-kai\">菩薩眾無量無數等持差別</span>」，注意！「菩薩眾無量無數等持差別」就是這幾個字就過了，但是諸菩薩眾無量無數的等持差別，到底有多少種定呢？我去看《般若經》，真的好多！要把那個定的名字，就《般若經》上已經找到的部分的話，列一下可能要講很長時間，所以我在此處只是列舉幾個給大家聽一聽。<span class=\"seek-to\" id=\"seek-to-39b8ef6a-59aa-4cfa-b644-9baa65f74717\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"02:08\" data-time=\"128\"></span><span class=\"seek-to\" id=\"seek-to-5958a19f-3754-4fb2-a18e-104bde502526\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"02:08\" data-time=\"128\"></span><span class=\"seek-to\" id=\"seek-to-a5f3d9d8-7d79-405c-aabf-b61ed04cbeb5\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"02:08\" data-time=\"128\"></span></p><h3 class=\"title3\">列舉《大般若經》中所說菩薩無量等持</h3><p>《大般若波羅蜜多經》卷四百一十四第二分〈三摩地品第十六之二〉：「<span class=\"scripture-kai\">復次，善現！菩薩摩訶薩大乘相者，謂無量百千無上微妙諸三摩地。即健行三摩地、寶印三摩地、師子遊戲三摩地、妙月三摩地、月幢相三摩地……。</span>」後面佛陀還有解釋每個三摩地的內涵：「<span class=\"scripture-kai\">善現！云何名為健行三摩地？謂若住此三摩地時，能受一切三摩地境，能辦無邊殊勝健行，能為一切等持導首，是故名為健行三摩地。云何名為寶印三摩地？謂此三摩地能印一切定，是故名為寶印三摩地。云何名為師子遊戲三摩地？謂若住此三摩地時，於諸勝定遊戲自在，是故名為師子遊戲三摩地……。</span>」<span class=\"seek-to\" id=\"seek-to-fee510a0-7dc2-40da-ba2d-a790a6c13e88\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"03:50\" data-time=\"230\"></span><span class=\"seek-to\" id=\"seek-to-e991de05-6e93-4b8c-bf6e-65ab76f69fe6\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"03:50\" data-time=\"230\"></span><span class=\"seek-to\" id=\"seek-to-c80ca3d6-605e-4442-b213-b1493aa73df7\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"03:50\" data-time=\"230\"></span></p><p>我們在這裡只是列舉了幾個，大家想要了解更多的話，就去看《般若經》。那些定的名字非常地響亮、非常地美妙，看到就會生很大的歡喜心。時間關係，不能在這裡列太多，我們要繼續學。<span class=\"seek-to\" id=\"seek-to-7e71267f-82bd-4ee2-81cf-00003c7d54bf\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"04:17\" data-time=\"257\"></span><span class=\"seek-to\" id=\"seek-to-f09eb213-799d-44c2-bfb1-6339e48fd471\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"04:17\" data-time=\"257\"></span><span class=\"seek-to\" id=\"seek-to-1bd58492-c4c1-4dc6-8d6c-ba2ae560291e\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"04:17\" data-time=\"257\"></span></p><p>那麼這裡邊說菩薩無量無邊的等持真的是太多了！這一生我們所聽聞的也是屈指可數的，是很少的。所以要對那樣的無量無邊的三摩地生起嚮往，發願去能夠修持是很必要的。因為宗大師在《廣論》的前面有講到說：「現能修學者」，怎樣？馬上就要開始修，現在不能修學者，應該廣發正願、積聚資糧，以備將來能修的這個助緣、因緣資糧具備。所以那天在看到那些三摩地的時候，真的是非常地驚喜，就在《般若經》上！看到這一段的時候，就想到：一棵樹會有無量無邊的枝、葉、花、果嗎？應該總有一個盡頭可以數完吧！無量無邊是很多，是形容很多、很多的意思，還是根本沒有邊際？那你說作為一個凡夫，能不能把菩薩的定都數完呢？應該是數不完的，因為不知道有多少功德。就算初地也無法了解二地的功德。<span class=\"seek-to\" id=\"seek-to-9aed2a51-9765-4c37-9125-b08ff181418c\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"05:44\" data-time=\"344\"></span><span class=\"seek-to\" id=\"seek-to-2a8b0970-09e4-4d8f-81d3-9006ea8fe1f5\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"05:44\" data-time=\"344\"></span><span class=\"seek-to\" id=\"seek-to-ab61d07b-79a5-4cbb-bcbb-874fe475b69b\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"05:44\" data-time=\"344\"></span></p><p>所以當時還想：為什麼要舉了一棵樹，說有無量無邊的枝、葉、花、果呢？等到看到《般若經》列舉那麼多定的時候，心中的懸念就有一點點落地的感覺。喔，原來有這麼多的定！如果有這麼多的定的話，從什麼地方下手？無量無邊等持，所以才說唯止觀收攝，就像樹根收攝一棵樹一樣，是從止觀收攝，我們從止觀下手修鍊。所以如果沒有學習經論的話，就會為此苦悶，因為真的會看不明白是怎麼回事啊！<span class=\"seek-to\" id=\"seek-to-3cc24f29-f723-4a40-b44d-fee5c54c894c\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"06:35\" data-time=\"395\"></span><span class=\"seek-to\" id=\"seek-to-eef81263-da47-4575-8ff6-f602d6f637c6\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"06:35\" data-time=\"395\"></span><span class=\"seek-to\" id=\"seek-to-bcc96d81-a885-4720-9f3a-e623f053b3f4\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"06:35\" data-time=\"395\"></span></p><h3 class=\"title3\">在一切時處勤修止觀</h3><p>所以宗大師不僅引了《修次後篇》，也引了《修次中篇》。我們接著往下看原文，說：<span class=\"seek-to\" id=\"seek-to-7129938e-c471-4e22-b389-7726cf98000b\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"06:46\" data-time=\"406\"></span><span class=\"seek-to\" id=\"seek-to-4dd5c65e-923e-414d-a2a4-1821661b6890\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"06:46\" data-time=\"406\"></span><span class=\"seek-to\" id=\"seek-to-47d46442-8012-4d3d-ade0-bdf36223c211\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"06:46\" data-time=\"406\"></span></p><blockquote><p><span class=\"scripture-kai\">《修次中篇》云：「由此二者能攝一切三摩地故，諸瑜伽師一切時中定應修學止觀。」</span><span class=\"seek-to\" id=\"seek-to-7d072a49-7643-4142-abd5-05a61e32ff1f\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"07:02\" data-time=\"422\"></span><span class=\"seek-to\" id=\"seek-to-07f56530-81b9-426e-b131-3f392c141188\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"07:02\" data-time=\"422\"></span><span class=\"seek-to\" id=\"seek-to-e9eff76b-f442-4eeb-8d7c-df706314ffcf\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"07:02\" data-time=\"422\"></span></p></blockquote><p>《修次中篇》說：「<span class=\"scripture-kai\">由此二者</span>」，就是止觀二者，這兩者統攝了一切三摩地，因此所有的瑜伽師在一切的時候必定都要修習止觀。那麼宗大師再再地列舉了佛經、祖師的論，告訴我們說：等持雖然有無量無邊的別相，但是我們是可以透過止觀來統攝這一切的。而且還再再地說明我們要用多長時間修學止觀啊？要在一切時處勤修止觀。<span class=\"seek-to\" id=\"seek-to-bbbd0857-2cd7-4628-b0d3-2cf8879ae3b8\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"07:46\" data-time=\"466\"></span><span class=\"seek-to\" id=\"seek-to-c9612206-cc5c-47ae-a457-8d3fe8d69e40\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"07:46\" data-time=\"466\"></span><span class=\"seek-to\" id=\"seek-to-5d69de4a-0aae-4ce1-bc7b-165631593190\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"07:46\" data-time=\"466\"></span></p><p>講到「一切時處」，想一想有沒有可能？其實就是永遠在心上放不下。我們總會遇到我們夢裡也有時候會想、醒了也會想，碰到這樣的事情，或者說你會這樣想念一個人。那麼我們有一天會不會這樣去想念止觀呢？透過修鍊是可以的。因為生命的重點已經變成了以止觀為所緣的這樣一個修行，所以有沒有可能才下眉頭、又上心頭呢？是有可能的。所以在一切時處勤修止觀，不是一個遙遠的嚮往，透過腳踏實地的修鍊是可以成辦的。<span class=\"seek-to\" id=\"seek-to-eae4b446-efd1-4ada-b8ce-c4b2b28fd78c\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"08:35\" data-time=\"515\"></span><span class=\"seek-to\" id=\"seek-to-8d883f1d-f6ce-4273-963d-b6a09e4ed211\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"08:35\" data-time=\"515\"></span><span class=\"seek-to\" id=\"seek-to-e178f3df-457d-4bf0-8876-e602bfccc7bd\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"08:35\" data-time=\"515\"></span></p><p>以上我們就學完了第二個科判「<span class=\"scripture-outline\">顯示此二攝一切定</span>」。止觀二者能統攝一切定，所以修行者應當尋求止觀的修法，在一切時處都必定要勤修止觀。有聽清嗎？在一切時處必定要勤修止觀！<span class=\"seek-to\" id=\"seek-to-34bb2cf3-3142-463f-9bf0-a8ae23cf0b2a\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"09:11\" data-time=\"551\"></span><span class=\"seek-to\" id=\"seek-to-3a5b42b0-356c-4bb2-8f51-5dd56db737ca\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"09:11\" data-time=\"551\"></span><span class=\"seek-to\" id=\"seek-to-946cf1d7-de96-46f6-af26-acb2c1bd1932\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"09:11\" data-time=\"551\"></span></p><h3 class=\"title3\">複習前兩個科判的重點</h3><p>我們從「<span class=\"scripture-kai\">敬禮勝尊具大悲者足</span>」，也就是止觀的皈敬開始，還記得它的科判分幾個嗎？分六個，請大家把科判背下來。「第一」是什麼呀？「修習止觀之勝利；第二、顯示此二攝一切定；三、止觀自性；四、理須雙修之因相；五、次第決定；六、各別學法。」我們學完了前兩個科判，也就是修習止觀勝利和顯示此二攝一切定。<span class=\"seek-to\" id=\"seek-to-6d37e6eb-23b5-4f29-928f-0fb034f822c5\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"09:52\" data-time=\"592\"></span><span class=\"seek-to\" id=\"seek-to-23f2dd8b-8c9c-4b1b-90ff-2b8a7a6d8035\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"09:52\" data-time=\"592\"></span><span class=\"seek-to\" id=\"seek-to-6daf8185-3fac-459b-932d-ae1ec9b76c8b\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"09:52\" data-time=\"592\"></span></p><p>那麼我們來總結一下：修習止觀的勝利有幾種勝利呀？還記得一開始吧？說世出世間大、小二乘的一切功德皆是止觀之果。這是出自於哪部經啊？《解深密經》，對吧？佛陀對哪一位菩薩講的？那個親切的名字：慈氏，慈氏菩薩。那麼怎樣解釋這部經的經義呢？說一切功德都是止觀之果。辨析的地方在哪裡呢？和聞、思、修都是什麼關係？<span class=\"seek-to\" id=\"seek-to-91798252-8bec-4039-b34b-10ccc2c94c51\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"10:35\" data-time=\"635\"></span><span class=\"seek-to\" id=\"seek-to-9c58ebbb-86d0-4e89-8a35-a58c34ac0647\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"10:35\" data-time=\"635\"></span><span class=\"seek-to\" id=\"seek-to-4026add0-d482-400d-abb8-090c21bd7535\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"10:35\" data-time=\"635\"></span></p><p>可以想一想。<span class=\"seek-to\" id=\"seek-to-c096c417-2469-45fe-8e3d-264cd933d0ae\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"10:40\" data-time=\"640\"></span><span class=\"seek-to\" id=\"seek-to-2fc00fae-c173-45e7-ab9c-f2405f567b17\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"10:40\" data-time=\"640\"></span><span class=\"seek-to\" id=\"seek-to-0ad540e3-4f74-49fb-8fe3-c8f813e1fd2f\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"10:40\" data-time=\"640\"></span></p><p>世出世間大、小乘的一切功德，不一定都是真實的止觀之果，但是如果將專注善所緣以上的三摩地，都歸入奢摩他品；分辨如所有性、盡所有性的意涵的善的智慧，都歸入毗缽舍那品的話，就可以說世出世間大、小乘的一切功德都是止觀的果。<span class=\"seek-to\" id=\"seek-to-266c4cac-a792-4140-8124-e6c1e65c6a65\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"11:09\" data-time=\"669\"></span><span class=\"seek-to\" id=\"seek-to-3415ebf4-9fa4-4361-b274-754f877bda12\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"11:09\" data-time=\"669\"></span><span class=\"seek-to\" id=\"seek-to-02ae0017-6d2e-4f71-9fcf-9004bb0bdbc0\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"11:09\" data-time=\"669\"></span></p><p>《修信大乘經》中也說：菩薩的意樂圓滿和加行圓滿，都是從不散亂心正思法、義所出生的。到底怎樣從煩惱的現行和煩惱的習氣中解脫呢？因為這兩個把我們綑綁得非常痛苦。《解深密經》中說：眾生透過修止能脫離相的繫縛，脫離煩惱的現行，因為止就是壓伏煩惱的現行，說降伏也可以；透過修觀能脫離粗重的繫縛，脫離住在我們心續中的引生煩惱的習氣。透過修習止觀，我們能夠脫離煩惱的現行，然後徹底地切斷我們心中煩惱的這個種子。其他的經論中，不一定會講到止觀的名字，但是凡是講到靜慮、般若的功德內涵相同的，都是在宣說止觀的勝利。<span class=\"seek-to\" id=\"seek-to-599cdd8e-2213-4136-b58d-97f6776f0b6d\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"12:26\" data-time=\"746\"></span><span class=\"seek-to\" id=\"seek-to-543df0a9-41e9-441e-be39-ed7521053b38\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"12:26\" data-time=\"746\"></span><span class=\"seek-to\" id=\"seek-to-20f8e8b5-1384-4095-b4b7-b7faf142c016\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"12:26\" data-time=\"746\"></span></p><p>止觀二者能夠統攝一切定，希求定的人無法從無量無邊等持的這個差別相上去找，但是止觀二者卻能攝一切三摩地，是一切定的總綱。所以應該尋求修止觀的方法，一切的時處應當修學止觀、勤修止觀。<span class=\"seek-to\" id=\"seek-to-0f1fe135-713b-4714-9d77-4f94b715104b\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"12:56\" data-time=\"776\"></span><span class=\"seek-to\" id=\"seek-to-373d2228-7248-45b7-92c3-b84c64ede0a4\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"12:56\" data-time=\"776\"></span><span class=\"seek-to\" id=\"seek-to-44ce2e63-36a4-4cea-8bac-de55e083bf3e\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"12:56\" data-time=\"776\"></span></p><p>那麼能不能做到在一切時候都修習止觀呢？現在還做不到，但是至少在開始學習奢摩他的時候，我們都拿著經典一起開始學習了，已經開始聽聞了、預習。我在首播大家發的那個短信裡邊，看到很多人就反覆聽好幾遍啊！我們已經在我們的生命中拿出一段時間來，聽宗大師怎樣在《廣論》裡教導我們修習止觀的辦法。所以，離一切時候想起來好像很遙遠，但是對於已經起步的人來說，他就離他的目標一步、一步、一步越來越近！<span class=\"seek-to\" id=\"seek-to-40fd783f-74a8-497b-b7b3-3fd32ff52ce3\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"13:48\" data-time=\"828\"></span><span class=\"seek-to\" id=\"seek-to-e1a95c00-b77f-4f3f-9f4c-d78e1b92ebca\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"13:48\" data-time=\"828\"></span><span class=\"seek-to\" id=\"seek-to-bcf73191-33a8-4615-b0d0-039eaee639e6\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"13:48\" data-time=\"828\"></span></p><h3 class=\"title3\">策勵重複聽聞，穿越遺忘難關</h3><p>還有的同學就說：「哎呀！不容易聽得懂。」像那天我在問：「欸，有沒有注意到那個結打開了？」有的同學說：「有。」有的同學說：「沒有。」有的同學：「聽不懂。」還有的人說：「啊！聽一遍也記不住。」其實記不起來、聽不懂，這是學習經典的時候一定會碰到的一個問題，是很常見的問題。譬如說：背書背不了，常常遇到的最大的問題是什麼？遺忘，遺忘是記憶的死敵嘛！是背完了又忘，然後忘了又背、背了又忘。那怎麼辦呢？我也經常為這個問題所苦。所以我們的寺院的小沙彌都是要背經，都是要穿越這個問題。<span class=\"seek-to\" id=\"seek-to-244f5c36-2f38-452d-a909-e52451b73f20\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"14:42\" data-time=\"882\"></span><span class=\"seek-to\" id=\"seek-to-a8e11233-8f2f-47c0-a467-803fd82dbf77\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"14:42\" data-time=\"882\"></span><span class=\"seek-to\" id=\"seek-to-7fd773fe-fa85-4471-97f4-f312424a2f8a\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"14:42\" data-time=\"882\"></span></p><p>有一次在開始學《攝類學》的時候，就去請問仁波切，說：「師父，這個太容易忘了！背的經典很容易忘，學《攝類學》也很容易忘，可不可以加持，給我一個不忘陀羅尼？」當時仁波切就拿著《攝類學》的課本，在我的頭上敲三下、加持三下，然後說：「重複、重複、重複！」說完就說：「不忘陀羅尼已經傳給你了！」<span class=\"seek-to\" id=\"seek-to-c6c5cc1f-b031-439f-a466-fc6018607c10\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"15:22\" data-time=\"922\"></span><span class=\"seek-to\" id=\"seek-to-f6a10188-cf25-47be-a77a-ff89c5ace619\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"15:22\" data-time=\"922\"></span><span class=\"seek-to\" id=\"seek-to-dfd15284-ec44-4c3f-89e1-4d24b51d9371\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"15:22\" data-time=\"922\"></span></p><p>怎麼樣能夠達到不忘記呢？重複、重複、重複！<span class=\"seek-to\" id=\"seek-to-bd0f7de1-dbe0-4169-9dfe-a436ab2967b2\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"15:33\" data-time=\"933\"></span><span class=\"seek-to\" id=\"seek-to-6bf069c2-fd08-4dd2-a8bf-1a455fee9834\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"15:33\" data-time=\"933\"></span><span class=\"seek-to\" id=\"seek-to-d875f553-59b7-4318-95c1-5d55e0246e8d\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"15:33\" data-time=\"933\"></span></p><p>那麼對於止觀章，怎麼樣我們能夠慢慢地去熟練它呢？也就是希望大家能夠重複地聽啊！因為平常我們很多年都在學習前面的道次，對於止觀章是非常生疏的，剛剛開始學，所以大家要重複地聽。就像你認識一個人，剛開始認識的時候，如果你印象不清楚的話，可能離開很久、沒見面就忘了。可是如果你天天見面，甚至一天見三次、一天見四次，你說你能把你辦公室裡你的桌子對面那個同事忘掉嗎？那是不會的，正常狀態下是不會，因為天天見面嘛！甚至在一起討論事情啊、聊天啊，然後越來越熟、越來越熟，就是重複地聽──《解深密經》怎麼說，然後宗大師怎麼解釋，心中的疑惑是什麼？這樣越重複、重複，就慢慢地熟練了；熟練了之後，就慢慢了解了；然後慢慢就記起來了。所以這是一個循序漸進的過程。<span class=\"seek-to\" id=\"seek-to-86785478-c1c8-469a-9b46-ac57cbbb1c74\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"16:51\" data-time=\"1011\"></span><span class=\"seek-to\" id=\"seek-to-54a17028-5dbe-4761-bc6f-8bccd9c50f7c\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"16:51\" data-time=\"1011\"></span><span class=\"seek-to\" id=\"seek-to-875ea8a2-be76-46cb-a993-d8227e6c6fcf\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"16:51\" data-time=\"1011\"></span></p><p>在那個短信裡，我還看到有的居士寫說：「哎呀！等這個學習止觀等了二十年！」二十年很長，但是終於到了可以學習的時間了！所以你如果一下子學不懂，或者覺得很陌生，你不要又著急、又上火，你就耐下心來學習。請大家要耐下心來，好好地、慢慢地學。<span class=\"seek-to\" id=\"seek-to-e5e11067-e469-4d45-9bfa-fd434b47c5b2\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"17:21\" data-time=\"1041\"></span><span class=\"seek-to\" id=\"seek-to-856a882b-f31c-46cc-a9e6-ee44c3637dc7\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"17:21\" data-time=\"1041\"></span><span class=\"seek-to\" id=\"seek-to-71052c1e-8bcb-4eb0-a182-f36c2decf64f\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"17:21\" data-time=\"1041\"></span></p><p>師父說：「慢慢走，快快到。」<span class=\"seek-to\" id=\"seek-to-c207f448-707f-46eb-beea-6ff92e762910\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"17:26\" data-time=\"1046\"></span><span class=\"seek-to\" id=\"seek-to-aa1dfe1a-0f5b-46fa-b492-14eb8669b756\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"17:26\" data-time=\"1046\"></span><span class=\"seek-to\" id=\"seek-to-a83b2755-ead7-4a01-86eb-c824013171e1\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"17:26\" data-time=\"1046\"></span></p><p>所以請大家好好地努力！<span class=\"seek-to\" id=\"seek-to-db18a31d-fdb7-49a1-becb-a48235793f48\" data-media-id=\"volume-media-e9d93034-b331-43cb-96f7-afda9f1303f1\" data-label=\"17:32\" data-time=\"1052\"></span><span class=\"seek-to\" id=\"seek-to-6b29499e-42d8-4896-8a9b-cebc259c435d\" data-media-id=\"volume-media-0f347274-af51-439c-88ac-623e69278d1e\" data-label=\"17:32\" data-time=\"1052\"></span><span class=\"seek-to\" id=\"seek-to-31871d41-0844-4c38-9422-86dc0272d275\" data-media-id=\"volume-media-ca8eda63-3394-41e3-9f45-34b3327b343b\" data-label=\"17:32\" data-time=\"1052\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">11</td><td>修次下編</td><td>修次下篇</td><td>修次初、中、後三「編」，以下統一為「篇」。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">12</td><td>止觀二品</td><td>止觀二者</td><td>本章中「品」字多作「相似品」解，此處實指止觀二者，而非指其相似品，故改譯。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">12</td><td>當說</td><td>故當說彼</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">12</td><td>修次中編</td><td>修次中篇</td><td>統一為「篇」。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">13</td><td>亦云</td><td>云</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">13</td><td>二品</td><td>二者</td><td>本章中「品」字多作「相似品」解，此處實指止觀二者，而非指其相似品，故改譯。</td></tr><tr><td style=\"text-align:center;\">337</td><td style=\"text-align:center;\">13</td><td>應修</td><td>定應修學</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-06e98ba6-5a95-4a08-8052-430d67dd7637",
+   "value": "2020-12-18",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-0bedb413-e32d-43ba-82bb-6fcd3753c496",
+   "value": "2020-12-12",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/9",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "a57fe3a6-04c5-4c29-8759-1d5d8b843f0e",
+   "type": "revisionDesc",
+   "when": "2021-06-01T19:42:33Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初稿"
+  },
+  {
+   "id": "12e38416-30cb-4c35-90b6-6beda563cad8",
+   "type": "revisionDesc",
+   "when": "2021-06-21T02:08:57Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "48fcd52f-32fe-4c39-be96-1de654232a79",
+   "type": "revisionDesc",
+   "when": "2021-06-29T12:31:40Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "c2fd69ab-73ad-47d0-b25a-866503e97386",
+   "type": "revisionDesc",
+   "when": "2021-12-01T18:37:11Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【然止觀二能遍一切勝三摩地】改【然止觀二者能遍一切勝三摩地】、【毘缽舍那】改【毗缽舍那】、【也就是止觀的那個皈敬的開始】改【也就是止觀的皈敬開始】。\n新增時間碼：03:50、10:35、10:40、15:22、17:21、17:26。\n修正影片：YouTube影片版本更新、影片檔版本更新。\n修正音檔：音檔版本更新。\n修正格式。"
+  },
+  {
+   "id": "0a53ca07-1f5e-4b13-be43-c573892d7610",
+   "type": "revisionDesc",
+   "when": "2021-12-04T00:51:00Z",
+   "version": "1.1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正影片：影片檔版本更新。"
+  }
+ ]
+}

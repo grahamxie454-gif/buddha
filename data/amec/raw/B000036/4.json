@@ -1,0 +1,158 @@
+{
+ "id": "volume-1d5c40b9-b42d-4c8c-9b0d-4365120c60f4",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1.1",
+ "timestamp": "2021-12-06T22:57:45Z",
+ "volume": 4,
+ "work": "B000036",
+ "title": "0004　別學後二波羅蜜多",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-52e868d3-7668-4b5a-ad08-f24bb244f6b1",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P12-L2 ~ P12-L4 敬禮勝尊具大悲者足……之所攝故。"
+  },
+  {
+   "id": "volume-front-ce4b4a3e-2fdf-472b-aebf-2a6f05679bf0",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P336-L2 ~ P336-L4 敬禮勝尊具大悲者足……之所攝故。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-51865242-b01d-4d88-8dda-f11557c7fb99",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0004影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/l3herFCMHAo",
+   "keywords": [],
+   "duration": 835,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c8e026ac-51ae-41ad-ba18-61725854a720",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0004音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/4/1fd77955-c8cc-4c8e-9dc9-34ee0300f323",
+   "keywords": [],
+   "duration": 834,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0004影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/4/c66decf9-d927-43e2-a81c-67a901a14cec",
+   "keywords": [],
+   "duration": 834,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-5b02b323-08b9-4af4-b394-f9b93664f8cd",
+  "duration_end": "2020-11-13",
+  "duration_start": "2020-11-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"4\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"4\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-a3742bfa-2872-4d7a-ab3d-e57f1b72f03b\" data-toc-ids=\"[&quot;toc-1bf3a6aa-f460-4068-8993-32988deaa6f3&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-7e22d7bd-b9b5-4b50-bdf5-f2e698c25c86\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-684f4e57-4663-4c3b-ba2d-ae3da6303f6d\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-4be27e5c-d15e-4db7-8eb1-70647d77365a\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"00:00\" data-time=\"0\"></span></p><h3 class=\"title3\">《廣論》譯文版本說明</h3><p>關於《廣論‧奢摩他》的章節，當年法尊法師也曾經修改過之前的譯文，但是修改的版本後來就沒有出版，直到最近出版的法尊法師的文集當中才有收錄。我們譯經院的法師也有參照了改譯的版本，同時也依據宗大師的《廣論》的原文，就是藏文原文，進行了詳細地校對。所以我們這一次學習止觀，就是用譯經院的法師校對過的版本，有一些地方可能會與現在我們手上的這本《廣論》是略有出入的，我們在每一講的後面都會附上改譯的對照表。<span class=\"seek-to\" id=\"seek-to-6ea96c9a-89c3-42dd-be3f-19ace5250026\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"01:11\" data-time=\"71\"></span><span class=\"seek-to\" id=\"seek-to-9ddc70a3-a893-473a-b305-4baa4ad4d84c\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"01:11\" data-time=\"71\"></span><span class=\"seek-to\" id=\"seek-to-d186fa9d-8e94-4c2a-8534-892a4e536489\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"01:11\" data-time=\"71\"></span></p><h3 class=\"title3\">敬禮勝尊具大悲者足</h3><p>現在我們就要開始了喔！所以請大家要翻開《廣論》336頁。336頁，有翻開嗎？請看第2行。這裡邊第1行是「<span class=\"scripture-kai\">菩提道次第廣論卷十四</span>」，接著是「<span class=\"scripture-kai\">敬禮勝尊具大悲者足</span>」。在《四家合註》當中，語王大師對此有一段解釋，我來念一下。因為《四家合註》還沒有出版，所以我只有這樣的草本。<span class=\"seek-to\" id=\"seek-to-a5d1e844-1965-4ade-b1d2-8a4f137ad155\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"02:04\" data-time=\"124\"></span><span class=\"seek-to\" id=\"seek-to-a7c7fd4c-ecd6-44a6-a329-f0f5a9a063ea\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"02:04\" data-time=\"124\"></span><span class=\"seek-to\" id=\"seek-to-0f3da708-c5a8-460c-8bb4-9d34161a3899\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"02:04\" data-time=\"124\"></span></p><p>對於「<span class=\"scripture-kai\">敬禮勝尊具大悲者足</span>」，他解釋說：「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">謂此法傳承之至尊上師自身諸本傳上師也。此復即如前說，從能仁王傳至彌勒、無著等廣行派，及傳文殊、龍樹、寂天等深見派諸師；</span>」這一段話語王大師解釋說：此處宗大師敬禮的「勝尊具大悲者」，就是宗大師自己的直接的上師與傳承上師。其中「至尊上師」──就是語王大師對宗大師的尊稱──就是指宗大師；「本傳上師」就是指直接的上師與傳承上師。釋迦牟尼佛傳給彌勒菩薩，彌勒菩薩傳給無著菩薩等祖師，然後漸次地傳下去就是廣行派的祖師們；還有佛也傳給了文殊菩薩，文殊菩薩傳給了龍樹菩薩、寂天菩薩，然後漸次傳下來的就是深見派的祖師們。<span class=\"seek-to\" id=\"seek-to-af601a76-d7f4-4c9f-b8dd-ce6820f71055\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"03:23\" data-time=\"203\"></span><span class=\"seek-to\" id=\"seek-to-2a98fc65-669c-4405-80bd-7cbee629daf8\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"03:23\" data-time=\"203\"></span><span class=\"seek-to\" id=\"seek-to-bc6b3d16-85c6-42ea-9757-1e5183f91990\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"03:23\" data-time=\"203\"></span></p><p>再接著，《四家合註》說：「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">特如至尊自所宣說：『由師恩德得見時，我意於今獲安息。』雖實義中，至尊上師自與文殊怙主無二無別，然於共通所化方面，猶仍示現親從文殊聽聞甚深中觀正見之相，故禮彼等。</span>」這一段解釋一下，就是特別像宗大師在他寫的《緣起讚》中說：「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">由師恩德得見時，我意於今獲安息。</span>」說雖然在事實上，宗大師是與至尊文殊是無二無別的，但是在共通的所化機面前，宗大師還是示現從文殊菩薩聽聞甚深的中觀正見，是由於文殊菩薩的深恩才能證得空性，所以宗大師寫奢摩他的章節之前，先禮敬廣行派、深見派的祖師們；特別禮敬文殊菩薩。這就是「敬禮勝尊具大悲者足」這一句話的意思。<span class=\"seek-to\" id=\"seek-to-17a490bc-457c-42f3-82c5-7ed260f4093d\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"04:49\" data-time=\"289\"></span><span class=\"seek-to\" id=\"seek-to-8d136a7f-ca47-420e-a191-0e689d9253f8\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"04:49\" data-time=\"289\"></span><span class=\"seek-to\" id=\"seek-to-f4f925b2-27d7-474e-8dcd-ba72e91bda3f\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"04:49\" data-time=\"289\"></span></p><h3 class=\"title3\">「別學」後二波羅蜜多</h3><p>接下來我們再往下看。往下看，我就看這樣的版本。你們看，就是：<span class=\"seek-to\" id=\"seek-to-0e7ab633-50ec-4e80-a63d-87461ead3254\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"04:59\" data-time=\"299\"></span><span class=\"seek-to\" id=\"seek-to-6d95c492-208c-48dd-9983-46f7c54cc20c\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"04:59\" data-time=\"299\"></span><span class=\"seek-to\" id=\"seek-to-63d2395c-9d13-4325-ac58-f6775e7bfbce\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"04:59\" data-time=\"299\"></span></p><blockquote><p><span class=\"scripture-outline super_\">第二、</span><span class=\"scripture-outline\">別學後二波羅蜜多者</span><span class=\"scripture-kai\">，謂修奢摩他、毘缽舍那道理。此二如其次第，即是靜慮及慧波羅蜜多之所攝故。</span><span class=\"seek-to\" id=\"seek-to-fae5b7e0-6f18-4155-9415-82b507cafe35\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"05:15\" data-time=\"315\"></span><span class=\"seek-to\" id=\"seek-to-517a47bf-8316-442e-be79-0eef27b071be\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"05:15\" data-time=\"315\"></span><span class=\"seek-to\" id=\"seek-to-3e6afd03-743a-4110-a50a-8e4e6855bd7e\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"05:15\" data-time=\"315\"></span></p></blockquote><p>這個「<span class=\"scripture-outline super_\">第二、</span><span class=\"scripture-outline\">別學</span>」的「別」字，我一開始讀到的時候是覺得有點特別，你們會不會覺得很特殊呢？因為比如說六度──布施、持戒、忍辱、精進、禪定、智慧，這樣一度一度下去就可以了，為什麼《廣論》到後面的後二度，前面加了一個「別學」兩個字？別學後二度。這是強調它的特殊性的意思。為什麼要強調它的特殊性呢？所以我們現在再思考一下。你們的想法是什麼呢？你們可以討論一下。<span class=\"seek-to\" id=\"seek-to-ac9cba9b-df3d-4898-bd81-3735de32ecb1\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"06:06\" data-time=\"366\"></span><span class=\"seek-to\" id=\"seek-to-023f7620-f6dc-49db-a605-ae2b842edd41\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"06:06\" data-time=\"366\"></span><span class=\"seek-to\" id=\"seek-to-6068b19c-025a-456e-b075-d451068e7499\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"06:06\" data-time=\"366\"></span></p><p>如果解釋一下科判，「別學」就是特別學習後二種波羅蜜多，也就是特別學習靜慮波羅蜜多和般若波羅蜜多，是指要修持奢摩他和毗缽舍那的方法。那麼修持奢摩他與毗缽舍那，「依序」──依著次第，統攝於靜慮波羅蜜多與般若波羅蜜多當中。如果作一下抉擇的話，一般而言，奢摩他及毗缽舍那都是與小乘行者共通的，乃至外道也會修奢摩他及毗缽舍那，但是六度就都是佛陀或者菩薩才會具有的。所以奢摩他不一定是靜慮波羅蜜多，毗缽舍那也不一定是般若波羅蜜多。<span class=\"seek-to\" id=\"seek-to-986b183b-7152-4c53-8229-8a3451682146\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"07:00\" data-time=\"420\"></span><span class=\"seek-to\" id=\"seek-to-7e222984-b9d6-4050-a260-7bcce481b983\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"07:00\" data-time=\"420\"></span><span class=\"seek-to\" id=\"seek-to-bb280d39-2e57-4e22-9633-d04628183454\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"07:00\" data-time=\"420\"></span></p><h3 class=\"title3\">宗大師在上士道廣講止觀的心意</h3><p>那麼宗大師為什麼在「別學後二波羅蜜多」時，才會廣講止觀呢？大家可以想一想。因為比如說中士道在講那個輪迴過患，怎麼樣去消滅無明的時候，其實那個時候也可以講止、也可以講觀，為什麼到這裡才講呢？有沒有想到原因呢？你們的理由是什麼？翻《廣論》。你們會想翻到第幾頁找原因呢？看著喔！我翻多厚。這麼多，還在翻。我翻到哪兒了呢？翻到開頭了！翻到《廣論》的第2頁。第2頁第3行，這一句著名的話，我要開始念了喔！<span class=\"seek-to\" id=\"seek-to-39664480-ec29-4bac-9d22-e804d696a341\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"08:15\" data-time=\"495\"></span><span class=\"seek-to\" id=\"seek-to-04640ffd-dbd5-4ba5-8870-4751839b0374\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"08:15\" data-time=\"495\"></span><span class=\"seek-to\" id=\"seek-to-e0616389-b8d0-475b-913e-b248edd4eb3d\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"08:15\" data-time=\"495\"></span></p><blockquote><p><span class=\"scripture-kai\">此中總攝一切佛語扼要，遍攝龍猛無著二大車之道軌，往趣一切種智地位勝士法範，三種士夫一切行持所有次第無所缺少。依菩提道次第門中，導具善者趣佛地理，是謂此中所詮諸法。</span><span class=\"seek-to\" id=\"seek-to-933e7a7e-f8c7-4f06-8161-442dee1bda9c\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"08:36\" data-time=\"516\"></span><span class=\"seek-to\" id=\"seek-to-c1d39b08-9250-4b25-bd5d-1cc53d77b011\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"08:36\" data-time=\"516\"></span><span class=\"seek-to\" id=\"seek-to-f38a409f-3175-4475-80de-cf2b9e203e47\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"08:36\" data-time=\"516\"></span></p></blockquote><p>一學《廣論》的時候，這一段特別醒目！不知道大家在廣論班的時候，有沒有進行非常熱烈的討論？這是非常醒目、令人振奮的一段話。如果解釋一下就是：本論當中總攝了一切佛語的扼要，注意喔！不是一尊佛、兩尊佛，是一切佛所說的法的扼要。並且完整地包含了龍猛、無著兩位大車軌師所宣說的道軌。到哪兒去呢？前往一切種智地位的殊勝士夫的法則。注意喔！殊勝士夫。三種士夫、三種士夫的一切的行持的次第，沒有任何遺漏和缺少的。所以透過菩提道次第，引導具足善根因緣的人們──「具足善根因緣者」，修行趣向佛地的道理。那些具足善根因緣的人，修行要趣哪裡呢？趣佛地。這就是本論所詮說的法要。大家可以考慮考慮這一段。<span class=\"seek-to\" id=\"seek-to-6c4d7c66-daa4-4f42-8f4d-32877ddf652c\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"10:01\" data-time=\"601\"></span><span class=\"seek-to\" id=\"seek-to-743b828e-32c7-4350-b364-d17b826ba2dd\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"10:01\" data-time=\"601\"></span><span class=\"seek-to\" id=\"seek-to-4646fae7-85a6-42e7-9666-9d400cafbdda\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"10:01\" data-time=\"601\"></span></p><p>接下來又要翻《廣論》，現在翻到第幾頁呢？你們想翻到第幾頁呢？我要開始翻了。194頁倒數第2行這裡邊說：<span class=\"seek-to\" id=\"seek-to-7f0f80f2-3e99-49eb-9fce-cc397bec0573\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-0dc520a8-0747-4fa5-8187-0a9092afb760\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"10:21\" data-time=\"621\"></span><span class=\"seek-to\" id=\"seek-to-be7cc8a2-6fb0-4730-9194-b3632252e132\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"10:21\" data-time=\"621\"></span></p><blockquote><p><span class=\"scripture-kai\">若導尋常中士道者，此應廣釋於三學中引導之理，然非如是，故修止觀心慧二學，於上士時茲當廣釋，今不繁述。</span><span class=\"seek-to\" id=\"seek-to-72094473-03b7-4074-ba44-1e1aa723c79d\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"10:44\" data-time=\"644\"></span><span class=\"seek-to\" id=\"seek-to-4d2e7742-be2c-4177-84a6-3903762733e7\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"10:44\" data-time=\"644\"></span><span class=\"seek-to\" id=\"seek-to-9f0a224b-308c-4309-9561-4018d7be4c3b\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"10:44\" data-time=\"644\"></span></p></blockquote><p>這一段是在寫什麼？這一段是在中士道的解脫正道裡邊，說如果是引導平常的中士道的話，這裡邊就必須詳細地解釋引導三學──戒學、定學、慧學這樣的次第下去。然後接著是「<span class=\"scripture-kai\">然非如是</span>」，但不是這樣的！就是大師不是要引導我們趣入平常的中士道，所以關於修持定學奢摩他，以及慧學毗缽舍那的部分，等到上士道的時候才要廣泛、詳細地解釋，在中士道的時候沒有詳細解釋。其中的「<span class=\"scripture-kai\">於上士時茲當廣釋</span>」，在後面的止觀章的部分才會詳細地解釋。<span class=\"seek-to\" id=\"seek-to-07a310a0-723f-47a6-b053-14cf6b064b8d\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"11:50\" data-time=\"710\"></span><span class=\"seek-to\" id=\"seek-to-1d7763be-dbfd-46b0-8d3f-22a71dded8db\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"11:50\" data-time=\"710\"></span><span class=\"seek-to\" id=\"seek-to-ebd13104-745f-44b7-af8a-8dc045da2309\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"11:50\" data-time=\"710\"></span></p><p>那麼《廣論》奢摩他與毗缽舍那的章節，是從「別學後二波羅蜜多」這個科判當中分出來的，而「別學後二波羅蜜多」這個科判又是從哪兒分出來的呢？大家可以翻一翻《廣論》，是從「初於總行學習道理」這個接下來。那麼「初於總行學習道理」這個科判在哪裡呢？能不能找到？你們要翻書的話翻哪裡呢？請大家翻《廣論》的話，翻到262頁，262頁也是倒數第2行黑字，「<span class=\"scripture-outline\">第三、學此次第分二：</span>」有看到吧！有沒有翻到？第一是「<span class=\"scripture-outline\">初於總行學習道理；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">特於後二波羅蜜多學習道理。</span>」接著是「<span class=\"scripture-outline\">初中分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">學習六度熟自佛法；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">學習四攝熟他有情。</span>」這一段如果解釋一下，就是要先總體地修學六度四攝，然後特別學習後二度。在宣講後二度的時候做什麼呀？廣講止觀！所以在止觀章前面宣講四攝。大家可不可以想像宗大師的心意是什麼呀？<span class=\"seek-to\" id=\"seek-to-302af19e-363b-454e-8ddf-34171cd340f2\" data-media-id=\"volume-media-51865242-b01d-4d88-8dda-f11557c7fb99\" data-label=\"13:50\" data-time=\"830\"></span><span class=\"seek-to\" id=\"seek-to-9cf941d3-bfc5-4b37-b743-e058e70df4bc\" data-media-id=\"volume-media-b483a19d-8913-4e07-bc94-edf0e9da3002\" data-label=\"13:50\" data-time=\"830\"></span><span class=\"seek-to\" id=\"seek-to-8a2225c8-070c-41c3-877e-941b4a9c6d44\" data-media-id=\"volume-media-c8e026ac-51ae-41ad-ba18-61725854a720\" data-label=\"13:50\" data-time=\"830\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">3</td><td>別學後二波羅蜜多</td><td>別學後二波羅蜜多者</td><td>依據法尊法師1948年版廣論（以下簡稱48年版廣論）補譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">3</td><td>毘缽舍那</td><td>毘缽舍那道理</td><td>據藏文補譯。</td></tr><tr><td style=\"text-align:center;\">336</td><td style=\"text-align:center;\">3</td><td>如其次第</td><td>此二如其次第</td><td>據藏文補譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-2177b895-c057-4a43-b645-8663271b50bc",
+   "value": "2020-11-13",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-ecebe99f-8a7b-4e33-a0e0-275113eda9ea",
+   "value": "2020-11-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/4",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "aaab877b-8f41-432c-8c98-3f170b2184b0",
+   "type": "revisionDesc",
+   "when": "2021-06-01T19:41:46Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "50369e5f-6454-4567-b674-e99bfeb1b59d",
+   "type": "revisionDesc",
+   "when": "2021-06-20T23:44:08Z",
+   "version": "1.0.1",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "07fcb56e-2402-437f-8832-45e724d40590",
+   "type": "revisionDesc",
+   "when": "2021-06-21T00:19:45Z",
+   "version": "1.0.2",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "3b638b46-e81d-4879-acf8-0696fab98ca4",
+   "type": "revisionDesc",
+   "when": "2021-06-21T10:05:04Z",
+   "version": "1.0.3",
+   "who": "kerrytsai",
+   "text": "版面更新"
+  },
+  {
+   "id": "17d2ad76-a870-4a88-9cd4-4e3a653c12d0",
+   "type": "revisionDesc",
+   "when": "2021-06-29T12:24:02Z",
+   "version": "1.0.4",
+   "who": "kerrytsai",
+   "text": "更新改譯表樣式"
+  },
+  {
+   "id": "7ae84b17-2182-481f-8b81-f6fc66c73010",
+   "type": "revisionDesc",
+   "when": "2021-12-02T19:26:16Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "修正本文：【唸】改【念】、【一度一度就是這樣下去】改【這樣一度一度下去】、【毘缽舍那】改【毗缽舍那】、【三種士夫的一切的行持】改【三種士夫、三種士夫的一切的行持】。\n修正時間碼：10:19 改 10:21。\n新增時間碼：04:59、05:15、10:44。\n修正影片：影片檔版本更新。\n修正格式。"
+  },
+  {
+   "id": "582ca331-2988-4a46-baaa-57caa70cc6ad",
+   "type": "revisionDesc",
+   "when": "2021-12-06T22:57:45Z",
+   "version": "1.1.1",
+   "who": "wayneljw",
+   "text": "修正資訊欄。\n修正影片：影片檔版本更新。"
+  }
+ ]
+}

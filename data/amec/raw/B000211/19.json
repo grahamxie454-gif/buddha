@@ -1,0 +1,149 @@
+{
+ "id": "volume-b9f93447-f537-4b81-99f6-a0348ade0e1c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2024-09-07T12:53:28Z",
+ "volume": 19,
+ "work": "B000211",
+ "title": "0019　如言可取與了義經的關係",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-d59f5163-3c50-4223-9c2b-e5e1fcd5dda0",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P404-L1 ~ P404-L2故經或論……非不了義。"
+  },
+  {
+   "id": "volume-front-3cb48faa-b8fd-4ce7-b61f-64bff5f737ec",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0019影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/W3JDa3RUc7w",
+   "keywords": [],
+   "duration": 639,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-2d4bca2b-1313-44b6-923b-693400f619a0",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0019音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/19/440e1f1d-25c3-41df-bb6a-bffb8bd5d902",
+   "keywords": [],
+   "duration": 638,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0019影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/19/8f25593e-5dbb-49ea-8697-b14d2a8b2925",
+   "keywords": [],
+   "duration": 638,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-5faf88d9-1e34-417e-b144-bbacb4b5c201",
+  "duration_start": "2024-09-07",
+  "duration_end": "2024-09-13"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"19\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"19\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-162bbd20-a7a3-43d8-a8c4-01ac5206fb37\" data-toc-ids=\"[&quot;toc-162c178c-49ae-423b-8134-3b05922a78f8&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-952b69c5-ab01-4e9f-9ebc-be9ec223151c\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-15a8984e-71ba-4659-bdb8-33d87c45b9d0\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-c28cabba-346f-4755-b75c-3219c32541ff\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"00:00\" data-time=\"0\"></span></p><p>又到了我們一起學習毗缽舍那的時光了！希望大家能夠好好地珍惜，終於一起學到空性了，打起精神，別忘了大乘發心、專注聽聞。今天要學404頁第1行，提起心力跟我一起看原文。注意，開始囉！<span class=\"seek-to\" id=\"seek-to-f06c6e87-dc4f-4426-8516-3f699570df5d\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-4d689d48-f6dd-446d-b3a4-fffca909e5ad\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"00:37\" data-time=\"37\"></span><span class=\"seek-to\" id=\"seek-to-76fe9b77-f3f2-4562-8fef-01b4c5ca49d0\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"00:37\" data-time=\"37\"></span></p><blockquote><p><span class=\"scripture-kai\">是故應知或經或論，若不就其前後所說總體之理，唯由少分語句之字面所示不可如言而取者，不壞為了義至言。又凡彼語所說縱可如言而取其義，然亦不成非不了義。</span><span class=\"seek-to\" id=\"seek-to-13d50474-ab2e-43e9-8fce-a2bbf5321a1d\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"01:02\" data-time=\"62\"></span><span class=\"seek-to\" id=\"seek-to-33a3e02e-0433-457b-86f1-0da42755173c\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"01:02\" data-time=\"62\"></span><span class=\"seek-to\" id=\"seek-to-10ab07fe-59e9-4db5-a889-3fb4304bb614\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"01:02\" data-time=\"62\"></span></p></blockquote><p>大師說：因此應當了知，如果不著眼於這部經典或論典的前後文所開示的總體道理，只因為經論當中少數個別詞句字面開示的範圍不可以如言而取，不會妨礙是了義經。意思是什麼呢？就是不會因為這部經典中少數幾句話不可以如言而取，就說這整部經典是不了義經。<span class=\"seek-to\" id=\"seek-to-bfe7adfa-6981-4b43-91b3-cbdd92f13b97\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"01:38\" data-time=\"98\"></span><span class=\"seek-to\" id=\"seek-to-b001965c-57c7-402f-b01a-a8f2e6d0cc53\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"01:38\" data-time=\"98\"></span><span class=\"seek-to\" id=\"seek-to-014028ff-2c90-4cdd-b098-38243b340ffd\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"01:38\" data-time=\"98\"></span></p><p>還是要舉《般若經》，例如《般若經》中宣說「無色、無聲」，不是說沒有色、沒有聲，不是說色和聲都不存在；實際上要講的是在色與聲之上的空性，色與聲是沒有諦實的存在。色與聲存不存在？存在，但是它是沒有諦實的存在，不是色與聲不存在。不是說我們討論的事物，討論、討論，這個色、聲都沒有了！而是討論什麼？討論事物存在的方式，所以這段經文是闡釋、詮釋空性的經典。我們在學習經論的時候，一定要從總體的角度來學習經典的內涵，不可能只局限於其中的幾句話來看整體，對不對？<span class=\"seek-to\" id=\"seek-to-e886cdf7-2608-41ac-b7ff-b5f01f3c7f98\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"02:41\" data-time=\"161\"></span><span class=\"seek-to\" id=\"seek-to-c34f179c-6ac4-41b7-8b50-b5cde9df65d1\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"02:41\" data-time=\"161\"></span><span class=\"seek-to\" id=\"seek-to-cc9a819c-24e4-4e0f-9968-c688f3626f1a\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"02:41\" data-time=\"161\"></span></p><p>接著，也不會因為經論當中的詞句開示的範圍可以如言而取，那就成為了「非不了義」。即使是那句經文可以如言而取，可以按照直接顯示的內涵而承許，是不是那就一定是了義經呢？你們答對了嗎？不一定！那段經文可以如言而取，也不代表就是了義經。因為是否是了義經，不是看經文是否可以如言而取，而是看那段經文是否主要直接顯示空性。<span class=\"seek-to\" id=\"seek-to-edc63ac6-056d-4159-8527-133f89aaa732\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"03:18\" data-time=\"198\"></span><span class=\"seek-to\" id=\"seek-to-bbbe78ad-0e7d-490a-a1e8-a0c975ed76d4\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"03:18\" data-time=\"198\"></span><span class=\"seek-to\" id=\"seek-to-af9e88fa-cbef-421a-8ff3-105d1d32f152\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"03:18\" data-time=\"198\"></span></p><p>所以從中觀自續派的角度來說──注意喔！中觀有兩個：中觀自續和中觀應成，中觀自續派的角度來說，他們雖然承許《般若經》是了義經，但是他們卻認為《心經》是不了義經。為什麼會有這樣的差別呢？因為《心經》雖然主要開示勝義諦──勝義諦是什麼？就是空性呀！但是《心經》沒有直接開示勝義諦，所以是不了義經。在《心經》當中說「照見五蘊皆空」，藏文版的《心經》就更明確地說：「照見五蘊自性皆空。」之後也講到：「色不異空，空不異色，色即是空，空即是色，受想行識亦復如是。」說諸法雖然「無諦實」，但是卻是「有自性」，所以在《心經》當中講到了「照見五蘊自性皆空」，自續派不會直接按照字面而承許五蘊自性空。因此，他們認為《心經》主要是開示勝義諦，勝義諦就是空性，但不是直接開示勝義諦。所以《心經》就成了什麼？不了義經，而不是了義經。<span class=\"seek-to\" id=\"seek-to-a54ed139-4205-46a3-a5a8-bbaee890af52\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"04:34\" data-time=\"274\"></span><span class=\"seek-to\" id=\"seek-to-77e1962b-aff8-494b-a8cc-0c03d83c5b98\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"04:34\" data-time=\"274\"></span><span class=\"seek-to\" id=\"seek-to-2fbd7d09-b3d3-4806-9d4a-1c52856d3a9e\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"04:34\" data-time=\"274\"></span></p><p>上面的是中觀自續派。從中觀應成派的角度來說，不僅《般若經》是了義經，《心經》也一定是了義經。為什麼呢？因為中觀應成派認為，五蘊等一切諸法都是自性空，所以《心經》當中說的「照見五蘊自性皆空」，應成派是能按照字面所說的內涵承許──注意喔──承許五蘊自性空。所以《心經》是了義經，不僅主要開示勝義諦，而且有直接開示勝義諦，既然主要直接開示勝義諦，就符合了了義經的定義，當然也就可以安立為了義經。<span class=\"seek-to\" id=\"seek-to-b5afbae4-faaf-4d92-9c39-807e6d7ea0aa\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"05:16\" data-time=\"316\"></span><span class=\"seek-to\" id=\"seek-to-e07b5151-a10e-442b-b279-0d0df7b5c3a9\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"05:16\" data-time=\"316\"></span><span class=\"seek-to\" id=\"seek-to-5f9d253e-3527-4269-a7c7-7bb3b72d7960\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"05:16\" data-time=\"316\"></span></p><p>中觀應成派及中觀自續派這兩個派，在詮釋《心經》了不了義的差別的時候，之所以會有不同的安立方式，最主要的原因就在於──注意喔！最主要的原因就在於中觀應成派承許諸法自性空，而自續派不承許這一點；自續派認為諸法雖然是無諦實，但是卻是有自性。所以應成派可以按照「照見五蘊自性皆空」直接顯示的內涵承許，可是自續派有沒有辦法？自續派卻沒有辦法這樣承許。<span class=\"seek-to\" id=\"seek-to-b84331ef-0c9a-4b7b-9166-1c1097ae2a2f\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-b8fa8172-3e26-4a80-892a-64196527d098\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"05:57\" data-time=\"357\"></span><span class=\"seek-to\" id=\"seek-to-66841cdd-538d-433d-b73a-b943583f33eb\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"05:57\" data-time=\"357\"></span></p><p>總攝一下，了義經與不了義經的差別：主要直接開示勝義諦的經典，就是了義經；主要直接開示世俗諦的經典，就是不了義經。「了義」字面的意思就是「內涵決定」、「內涵確定」，也就是所說的內涵確定是空性，是諸法最究竟的本質，無法再作其他引申。「不了義」字面的意思就是「內涵無法確定」、「內涵無法決定」，也就是無法確定所說的內涵是空性、是諸法最究竟的本質，所以必須再作引申。引申的方式有幾種呢？有兩種：第一種是這段經文直接顯示的內涵無法如言而取，所以要用另一種方式來解釋；第二種是雖然這段經文直接顯示的內涵可以如言而取，但不是諸法最究竟的本質，所以可以從諸法最究竟的本質的角度來解釋。<span class=\"seek-to\" id=\"seek-to-ddb17495-3fa6-4f35-ab97-22a52fc007f3\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"07:17\" data-time=\"437\"></span><span class=\"seek-to\" id=\"seek-to-7e7a6226-bda9-4f5d-9d29-89a49cb09a69\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"07:17\" data-time=\"437\"></span><span class=\"seek-to\" id=\"seek-to-5ef23318-ffe5-42a6-81b7-2ea72a335fe1\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"07:17\" data-time=\"437\"></span></p><p>以上我們就一起學習了「<span class=\"scripture-outline\">明了義不了義經</span>」這個科判。在這個科判當中，我們學到從中觀宗的角度來說，什麼是「了義經」呢？記住四個字：主要直接。主要直接做什麼呢？主要直接開示勝義諦的經典就是了義經。勝義諦是什麼？勝義諦就是空性。那什麼是「不了義經」呢？主要直接開示世俗諦的經典，就是不了義經。那了義經與不了義經是根據什麼區分的？注意喔！記住兩個字：「所詮」的內涵，是從所詮的內涵來區分的，並不是從經文本身是否可以如言而取來區分的，不是從這個角度。<span class=\"seek-to\" id=\"seek-to-97c04edc-5af7-4184-a84f-108d16b62380\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"08:15\" data-time=\"495\"></span><span class=\"seek-to\" id=\"seek-to-ed7b302a-e77f-40d9-a5b7-19e8dbe797c0\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"08:15\" data-time=\"495\"></span><span class=\"seek-to\" id=\"seek-to-602cb437-0023-4519-b1a8-dccd439373c0\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"08:15\" data-time=\"495\"></span></p><p>那了義經和不了義經可以依據經文本身是否可以如言而取而區分嗎？從中觀宗的角度來說，不可以。因為是從「所詮的內涵」是否是勝義諦空性來區分，而不是從「能詮的文字」是否可以如言而取來區分的。但是，是不是所有的了義經都一定是字面上可以如言而取呢？不一定。有些了義經的經文雖然字面無法如言而取，但是從前後文來看，應該要加上勝義簡別。「勝義簡別」的勝義，就是指所破的勝義，也就是有諦實，這樣的經文雖然字面無法如言而取，但還是了義經。<span class=\"seek-to\" id=\"seek-to-56e22fc3-40f3-49c7-85f8-c8f620211a23\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"09:14\" data-time=\"554\"></span><span class=\"seek-to\" id=\"seek-to-58b024c1-f426-4993-90db-27bc516175dd\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"09:14\" data-time=\"554\"></span><span class=\"seek-to\" id=\"seek-to-d60f2da2-bb53-41af-8863-e24b8cf4d68d\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"09:14\" data-time=\"554\"></span></p><p>這裡只是簡單地學習了「了不了義經」的差別，其中還有很多需要仔細辨析的地方，我們可以好好祈求上師三寶，希望有機會以後可以一起學習宗大師所寫的《辨了義不了義善說藏論》──就是我們僧團有超過一百人背會的那本鐵弓，講說辨了義不了義的。這樣的話，就可以更深入地學習各宗各派的見解，對於宗大師的根本立宗就會有更深刻的了解，也對於了不了義能夠更深入地學習和辨析。<span class=\"seek-to\" id=\"seek-to-59219722-481c-40a5-b627-87420e337312\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"09:58\" data-time=\"598\"></span><span class=\"seek-to\" id=\"seek-to-20fe22de-7124-42ee-b604-aafacb3fb1a8\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"09:58\" data-time=\"598\"></span><span class=\"seek-to\" id=\"seek-to-1f2703e8-130c-42da-9404-427e38081b17\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"09:58\" data-time=\"598\"></span></p><p>那為什麼要辨析這件事呢？因為攸關生死，對吧！如何解脫老死？一定要有最純粹的空性見，然後依著這樣的見聞、思、修，依著這樣的清淨傳承，我們才能成辦生生世世我們所欲求的了脫自他的生死，能夠去究竟地成佛。所以這件事非常地重要，大家要加油！<span class=\"seek-to\" id=\"seek-to-a4533eff-0550-4034-a6df-0b6e8c7bd53f\" data-media-id=\"volume-media-00729f6a-0354-4057-8b7a-3a2fcaefa750\" data-label=\"10:30\" data-time=\"630\"></span><span class=\"seek-to\" id=\"seek-to-9b9dd1d8-baa1-4cc9-ab65-72c3fe5616d9\" data-media-id=\"volume-media-2d4bca2b-1313-44b6-923b-693400f619a0\" data-label=\"10:30\" data-time=\"630\"></span><span class=\"seek-to\" id=\"seek-to-683465ac-94bf-4cb4-afa8-794ddb5756b0\" data-media-id=\"volume-media-d042ebb2-ddd8-4ae7-a5d5-293713a228b4\" data-label=\"10:30\" data-time=\"630\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">1</td><td>故經或論</td><td>是故應知或經或論</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">1</td><td>唯由其中少分語句不可如言而取義者</td><td>唯由少分語句之字面所示不可如言而取者</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">2</td><td>應知不壞為了義經</td><td>不壞為了義至言</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">404</td><td style=\"text-align:center;\">2</td><td>又若彼語</td><td>又凡彼語所說</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/19/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/19/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/19/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/19/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/19/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-ca714012-e647-4418-962b-a9475a4aa30f",
+   "value": "2024-09-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-887f0016-ea46-4f69-9574-e5a67dd1f954",
+   "value": "2024-09-13",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/19",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "79be04dc-1ae1-4c2d-be60-010b34dc7506",
+   "type": "revisionDesc",
+   "when": "2024-09-07T00:35:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "96aa264d-5213-4d2d-ab88-d95ead431816",
+   "type": "revisionDesc",
+   "when": "2024-09-07T12:53:28Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正本文：【不義了經】改【不了義經】。\n修正影片：影片版本更新。"
+  }
+ ]
+}

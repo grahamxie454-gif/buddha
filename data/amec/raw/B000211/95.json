@@ -1,0 +1,155 @@
+{
+ "id": "volume-f5e5fef3-6c40-4b9e-ab1c-b983b4917a8c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2026-11-28T00:35:00Z",
+ "volume": 95,
+ "work": "B000211",
+ "title": "0095　複習：諸中觀師如何答覆（三）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-767e9730-d8d9-4d3f-9b9d-529c044c2140",
+   "type": "front",
+   "title": "《廣論・毗缽舍那（上）校訂本》段落",
+   "value": "P59-L4 ~ P61-LL1又四百論釋……亦皆同故。"
+  },
+  {
+   "id": "volume-front-2f895757-b906-43af-99db-3478a374abd8",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P422-LL5 ~ P423-LL2又四百論釋……亦相同故。"
+  },
+  {
+   "id": "volume-front-c6d2c4a9-919f-42f4-b921-d778c7cf5497",
+   "type": "front",
+   "title": "注意事項",
+   "value": "根據師長指示，欲聞思空性法類，應具足聞思前面道次第的基礎。建議先學習真如老師開示之《道次第略義淺釋》與《廣論止觀初探・奢摩他》。在完成前面道次第的學習課程後，方進一步學習《廣論止觀初探・毗缽舍那》。非常隨喜諸位的精勤聞法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0095影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/xHdfF4iCYZE",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-04a22522-3212-472c-94c6-6a489fa548c3",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0095音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/95/0ea3f2dc-9efc-4a22-aeaf-7259c619d995",
+   "keywords": [],
+   "duration": 646,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a",
+   "type": "media",
+   "title": "廣論止觀初探・毗缽舍那0095影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000211/95/983bd096-55b5-48a6-a345-a9885022420c",
+   "keywords": [],
+   "duration": 646,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-a30c1364-a114-4922-b7fd-1493988134e2",
+  "duration_start": "2026-11-28",
+  "duration_end": "2026-12-04"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000211\"><meta name=\"volume\" content=\"95\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000211\" data-volume=\"95\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-6171d6d2-97d1-4c6e-926b-9715eb5abbcf\" data-toc-ids=\"[&quot;toc-814ecb4f-bccf-4b52-b3d9-29b55af813a8&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-a7775221-7fd0-46e8-9fe9-99db87035674\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-2c22d8cc-54d3-46e8-8800-1ef7b5b65757\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-2efbbe59-c427-45b7-92e7-215baa859d30\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>我們接著喔！另外，在月稱論師所寫的《四百論釋》中說：「唯識師問道：對境存在，有境才會存在，難道你們中觀師承許沒有『以過去的事物作為對境的憶念識』嗎？」<span class=\"seek-to\" id=\"seek-to-aebb1638-4b8a-469a-bf32-ae8f29b5b9c6\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"00:38\" data-time=\"38\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-c9dbb280-aeb9-4ab9-b9c6-0fb18683cb57\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"00:38\" data-time=\"38\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-57309c66-7e08-4975-bd60-415384eeae71\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"00:38\" data-time=\"38\" data-is-hide=\"false\"></span></p><p>唯識師提出了這個問題：中觀師到底承不承許回憶過去的事物的憶念或回憶呢？<span class=\"seek-to\" id=\"seek-to-78ee4b54-814c-4c12-916a-085ff4ec99c3\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8eb65593-27c0-4352-b8a2-6cb2bf6f594f\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1ed4df91-538b-4ea1-9da8-40569c011ece\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"00:47\" data-time=\"47\" data-is-hide=\"false\"></span></p><p>中觀師回答說：「誰會說：『這樣的憶念識不存在』呢？」中觀師接著說：「我等非破緣起。」意思是中觀師不會破除緣起，所以不會說這樣的憶念識它是不存在的。「如同憶念識如何存在那般，能定解憶念識存在的話」──這裡的「論主」就是指《四百論》的造者聖天論師──「聖天論師在《四百論》中說：『念謂於倒義，唯顛倒而生。』」憶念只會緣著顛倒的對境而顛倒生起。這裡的「顛倒」，不是說完全不存在，或者完全都是錯的，而是指什麼呀？而是指無自性、虛妄成立；顯現的方式跟事實存在的方式剛好是相反的，所以說是顛倒的。因此，憶念識的所緣是現在的事物還是過去的事物啊？憶念識的所緣是眼前的事物還是過去的事物？「憶念識的所緣是過去的事物。」<span class=\"seek-to\" id=\"seek-to-8ffb8582-e82b-458f-b0e6-80d652bccd28\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"02:16\" data-time=\"136\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-718aaf51-0ace-4ab8-b529-e5fa789bde6f\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"02:16\" data-time=\"136\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-e1e0f185-ef2c-4a4f-a7cd-d2244b09f86f\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"02:16\" data-time=\"136\" data-is-hide=\"false\"></span></p><p>「如果過去的事物是自體有、自性成立的話，那麼回憶過去的事物的憶念識，由於緣著自性有的內涵、緣著自性有的對境，就會是自體成立、自性成立的憶念識了。那反過來，一旦透過正理成立過去的事物是無自性的，那時候就能成立緣著過去的事物的憶念識也會是什麼？也會是無自性的。由於憶念識與憶念識的所緣都是無自性的，所以可以成立『憶念識與憶念識的所緣是顛倒的、是虛妄的』。<span class=\"seek-to\" id=\"seek-to-7658aac9-75c0-42dc-ab02-3f9542a3a66a\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"02:55\" data-time=\"175\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-70fb7746-d66a-4169-b84b-3fbc729efc48\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"02:55\" data-time=\"175\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-8396adb2-861d-41e2-9a6d-e589d1792217\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"02:55\" data-time=\"175\" data-is-hide=\"false\"></span></p><p>這裡所謂的『顛倒』的內涵是什麼呢？就是指『無自性』與『緣起』，並不是有別於『無自性』與『緣起』的內涵。無實事的內涵，並不是這裡的『顛倒』的內涵；無實事就是沒有作用，這裡的『顛倒』不是指沒有作用。<span class=\"seek-to\" id=\"seek-to-fa2c32d7-2b99-47d0-9804-11dd19b9e568\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0d075b7e-a374-4eaa-8f30-cb3d175cef67\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-50672c72-a81d-4d9d-853f-2bea5364f189\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"03:23\" data-time=\"203\" data-is-hide=\"false\"></span></p><p>過去的事物並非在任何情況下都完全不存在，為什麼呢？有兩個原因：第一個原因，因為是憶念識所憶念的對境的緣故；還有另一個原因，因為能夠見到過去的事物的果的緣故。」<span class=\"seek-to\" id=\"seek-to-8361815c-4f8f-4ae9-8679-cff36ab8d558\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"03:41\" data-time=\"221\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-262f494a-145f-4a5c-8d47-b78ca948a01a\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"03:41\" data-time=\"221\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ef8523ec-3f83-4e54-820f-0a065bec2a07\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"03:41\" data-time=\"221\" data-is-hide=\"false\"></span></p><p>「能見到過去的事情的果的緣故」是什麼意思啊？我們的生命都深受過去發生的事情的影響，對不對？就在影響現在，那就是它的作用。比如說過去發生一件不痛快的事情，什麼時候想起來，如果你沒有處理它，都是會不痛快；有的甚至是緣著過去的事再造一遍惡業。那就是過去的事物的果。<span class=\"seek-to\" id=\"seek-to-b0dc8765-03b3-43b9-b32e-61c79ee2cfda\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"04:06\" data-time=\"246\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-558c9db0-c046-46e1-b0f6-87c37724418a\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"04:06\" data-time=\"246\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-64908f1c-8636-41d2-896c-823e79fd98a0\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"04:06\" data-time=\"246\" data-is-hide=\"false\"></span></p><p>「過去的事物也不是自體有、自性有，因為如果是自性有的話，就應該到現在它還是存在的，對不對？而且應該是不可能會被改變的什麼呀？就常法啦！還有另一個原因，因為如果是自性有的話，應該在憶念識出現的時候仍然存在。」這句話什麼意思？就是說「如果是自性有的話，應該在憶念識出現的時候仍然存在。那麼就會出現一個問題，現在的憶念識應該可以與過去的事物怎麼了？直接相遇了，直接相遇而執取了。」<span class=\"seek-to\" id=\"seek-to-1eeb1e89-7379-4094-b804-d2dd644ee8c8\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"04:54\" data-time=\"294\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-ee4c5a6c-0323-48fc-90f0-e41d0114071a\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"04:54\" data-time=\"294\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1d0c81eb-cc4c-495e-9c92-4ec857301556\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"04:54\" data-time=\"294\" data-is-hide=\"false\"></span></p><p>「過去等等這些事物，既不是完全不存在，也不是自體成立、自性成立；而『顛倒』或者『虛妄』的內涵，是指什麼呀？是指緣起的內涵，而不是指無實事、沒有作用的內涵。」<span class=\"seek-to\" id=\"seek-to-b92bad03-db63-4139-83dd-b9e20688d2ee\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"05:10\" data-time=\"310\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-6101b605-9981-46fb-b000-fee6e1a6a35b\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"05:10\" data-time=\"310\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-7d61a363-5a3b-4c99-9faa-e4a58c0479a5\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"05:10\" data-time=\"310\" data-is-hide=\"false\"></span></p><p>注意喔！這裡邊的「顛倒」，它的定義是另一種。<span class=\"seek-to\" id=\"seek-to-6a6c1e5f-c30a-48ef-aaac-405af87acb63\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"05:13\" data-time=\"313\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-9326eb19-a97c-49cd-84a1-b3cb833983ae\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"05:13\" data-time=\"313\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-3bb9ed63-a5c8-4855-b76d-c8314b87dfdf\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"05:13\" data-time=\"313\" data-is-hide=\"false\"></span></p><p>「所以如果承許諸法是自體成立、自性成立，才會是說實事師，或者什麼？墮入有邊了。並不是單純宣說諸法存在，就是說實事師或者說有師。同樣地，如果承許內外的事物為能作用空的無實事，承許內外的事物都是完全沒有作用的無實事，這麼承許的人才會是說無實事師或者墮入斷無邊，並不是宣說諸法無自性，就會墮入斷無邊。」<span class=\"seek-to\" id=\"seek-to-590ad5fc-5862-4ba7-a4f7-0f00335eb136\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-854546c5-6eeb-4c16-9e98-1337b5cab68a\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-85e724aa-9dec-486a-bcbd-4afe0e485268\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"05:55\" data-time=\"355\" data-is-hide=\"false\"></span></p><p>沒有區分「完全不存在」與「無自性」，以及「自體成立」與「單純的有」的差別，在破斥墮入有邊與無邊的時候，就會出現一種說法，僅僅是宣稱：「我們不是說無，而是說『非有』。」或者說：「我們不是說有，而是說『非無』。」期待透過這樣的言論，能反駁對方的言論。大師說：這種說法是純屬自相矛盾的言論，也完全無法宣說超越二邊的中觀義理。為什麼呢？因為在破斥對方的時候，是要經過觀察有自性與無自性兩者而破斥，所以必須斷定為有自性與無自性這兩種之一──意思是什麼？就是你必須確定它這個自性到底是有還是沒有──那自己明明如此承許，卻承許了既不是有自性，也不是無自性的第三種情形，承許這種情形的緣故。<span class=\"seek-to\" id=\"seek-to-da2b5902-bd95-4133-89e7-c2a78e53adcb\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"07:06\" data-time=\"426\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-b8af11b5-f7f8-468b-8ec9-b534bc707d11\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"07:06\" data-time=\"426\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-207a3230-fbab-4092-8672-c0f826aefc88\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"07:06\" data-time=\"426\" data-is-hide=\"false\"></span></p><p>在觀察任何事物的時候，透過觀察那個事物「是有自性，還是無自性」，就必須承許要斷定為所觀察的「有自性或無自性」。就這兩者之一嘛！對不對？因為如果有第三種情況，它是不包含在你最初所觀察的這兩者當中的話，那麼觀察那個事物「是有自性還是無自性二者當中的哪一者」，這樣的觀察方式還合理嗎？就不合理了！因為出現第三種了。就像有人問說：「是存在於顏色當中的話，那麼是存在於青色，還是存在於黃色呢？」這樣的提問方式是並不合理的。<span class=\"seek-to\" id=\"seek-to-b95c8ad4-beec-4c1b-bbf1-e7d05a6c4086\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"07:52\" data-time=\"472\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5b1cf51b-5e87-45a1-9206-87835eda41c8\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"07:52\" data-time=\"472\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-a4bea597-8269-419a-a93f-7808ad57d08e\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"07:52\" data-time=\"472\" data-is-hide=\"false\"></span></p><p>要如此斷定為有自性與無自性這兩者其中之一，也必須取決於總體而言能斷定一件事，就是：決斷所知是有無二者其中之一。就像要斷定諦實成立的話，一定要是諦實成立的一與諦實成立的多其中的一者──或者一，或者多──那要觀待於總體而言，斷定是所知的話，一定是一與多其中的一者。<span class=\"seek-to\" id=\"seek-to-0469e784-406c-4c3e-b3ef-99f7271b1c3f\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"08:25\" data-time=\"505\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f5afc565-67cd-4607-bd5a-9c99776f8297\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"08:25\" data-time=\"505\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-eb71808b-11f6-4163-b566-b418966936fa\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"08:25\" data-time=\"505\" data-is-hide=\"false\"></span></p><p>一旦如此斷定為所觀察的這兩種可能性，注意喔！兩種可能性，哪兩種啊？有自性、無自性啊！所以一旦就這兩種開始觀察，就必須排除不包含在這兩種可能性當中的第三類情形。所以還承許有一種法，既不是有自性，也不是無自性，大師就說：「實屬亂說。」就是胡言亂語，對吧？胡言亂語。因為在《迴諍論》中說：「如果與無自性相反，就會徹底成立為自性」的緣故。一旦破除無自性，就會成立有自性；反過來，一旦破除有自性，也一定會成立無自性。<span class=\"seek-to\" id=\"seek-to-e9427e55-6810-4d89-8c5d-c3d196b08ddc\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"09:08\" data-time=\"548\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-1535e257-0f96-4e2c-9c3a-f0c512f9d3c2\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"09:08\" data-time=\"548\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-f2fbd186-d6dd-4d6b-8e43-f296fbf83ffa\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"09:08\" data-time=\"548\" data-is-hide=\"false\"></span></p><p>另外，這樣的承許，會導致對任何法都無法排除第三類的數量決定。這是什麼意思？意思就是說：對任何法，你都無法確定「沒有二者皆是的事例」，以及「沒有二者皆非的事例」，只會造成疑惑。因為對於有無等等這類的，否定了其中一者，卻不能肯定為另一者。你不能肯定為另一者的話很奇怪！因為按照他宗的想法來說，可以說：「我沒有肯定另一者，我只是說排除那一者」，就像他宗說：我是說「非有」，而不是說「無」一樣啊！只是排除「有」，並沒有成立「無」。<span class=\"seek-to\" id=\"seek-to-00dc0cef-0c62-4ae0-b801-4ca4172be2ca\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"09:58\" data-time=\"598\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-0adc377e-a543-47d6-80c8-7632b7594b13\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"09:58\" data-time=\"598\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-abbde7be-2780-432c-b4d7-66411e5a1aa0\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"09:58\" data-time=\"598\" data-is-hide=\"false\"></span></p><p>如果承許對於是非等少數的事例來說，沒有第三類，就不可能有「又是，又不是」，或者「既不是『是』，也不是『非』」的第三類的話，那麼同樣的道理也是可以類推到有、無，對於有、無來說，也是完全一樣的。如果不是「有」，就是「無」；反過來說，如果不是「無」，就是「有」。<span class=\"seek-to\" id=\"seek-to-9e15ecda-8fb1-48a2-9f9e-8b15d57a3d72\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"10:29\" data-time=\"629\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-913608a1-01ad-4ab2-9813-85c305c1ef05\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"10:29\" data-time=\"629\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-507d0eeb-717e-47a8-ac0d-107f66afb573\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"10:29\" data-time=\"629\" data-is-hide=\"false\"></span></p><p>現在可以理解嗎？還好吧！今天就先複習到這兒，謝謝！<span class=\"seek-to\" id=\"seek-to-3eda8565-7e5e-496b-b35c-5f7a6af2560d\" data-media-id=\"volume-media-3f5acf76-7bf8-4945-b8ef-7e936dedabbc\" data-label=\"10:37\" data-time=\"637\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-95b18213-f0fe-46ad-9406-3e5775c02d18\" data-media-id=\"volume-media-04a22522-3212-472c-94c6-6a489fa548c3\" data-label=\"10:37\" data-time=\"637\" data-is-hide=\"false\"></span><span class=\"seek-to\" id=\"seek-to-5b43f331-b298-4aca-bd17-a902492cb992\" data-media-id=\"volume-media-c06f7579-5d68-4961-b124-b3fb9e515a4a\" data-label=\"10:37\" data-time=\"637\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [
+  {
+   "label": "original",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/95/cover.jpg",
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "label": "l",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/95/cover@l.jpg",
+   "width": 2048,
+   "height": 1152
+  },
+  {
+   "label": "m",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/95/cover@m.jpg",
+   "width": 1024,
+   "height": 576
+  },
+  {
+   "label": "s",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/95/cover@s.jpg",
+   "width": 384,
+   "height": 216
+  },
+  {
+   "label": "xs",
+   "src": "https://cdn.amec.amrtf.org/cover/B000211/95/cover@xs.jpg",
+   "width": 128,
+   "height": 72
+  }
+ ],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-49a462a8-e639-4f4b-b351-0bda89945cea",
+   "value": "2026-11-28",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-26854c3f-1df7-4842-9dce-f4d36c0ade8e",
+   "value": "2026-12-04",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000211/95",
+ "_style_sheet": [
+  {
+   "id": "work-theme-5518ecdb-f080-4b87-b367-fd57268533bc",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/dark.css"
+  },
+  {
+   "id": "work-theme-c3769dda-0712-42ed-af1d-1d433d068cd4",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000211/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "673ce72c-af53-48e2-b1b0-dfd61a1845e2",
+   "type": "revisionDesc",
+   "when": "2026-11-27T20:46:36Z",
+   "version": "0.0",
+   "who": "kerrytsai",
+   "text": "首播公告"
+  },
+  {
+   "id": "9f9598e9-8590-4007-920d-01e512c6f781",
+   "type": "revisionDesc",
+   "when": "2026-11-28T00:35:00Z",
+   "version": "1.0",
+   "who": "kerrytsai",
+   "text": "初版"
+  }
+ ]
+}

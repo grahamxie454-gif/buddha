@@ -1,0 +1,126 @@
+{
+ "id": "volume-a0da9000-a7b2-4546-a0b2-b2dc95c3dfce",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2023-03-27T23:01:00Z",
+ "volume": 72,
+ "work": "B000036",
+ "title": "0072　認識掉舉",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-a7933c33-e7be-4086-b024-dafe2f46ebdb",
+   "type": "front",
+   "title": "《廣論‧奢摩他》校訂本段落",
+   "value": "P70-L6 ~ P71-L8第三、注所緣後……非皆掉舉。"
+  },
+  {
+   "id": "volume-front-8250dd7e-e334-418b-9401-3d54c8660476",
+   "type": "front",
+   "title": "《廣論》福智第三版段落",
+   "value": "P365-L9 ~ P366-L4第三住所緣後……皆是掉舉。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0072影片-YouTube（推薦）",
+   "mediaType": "youtube",
+   "src": "https://youtu.be/Yajqvh7UhPQ",
+   "keywords": [],
+   "duration": 683,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-31267ec1-f752-4b5f-9008-57662cec24a9",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0072音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/72/0803fc31-a599-4f21-8ebc-a1724cb283b6",
+   "keywords": [],
+   "duration": 681,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478",
+   "type": "media",
+   "title": "廣論止觀初探・奢摩他0072影片",
+   "mediaType": "video/mp4",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000036/72/7597c8a8-2283-450b-981b-a21c4d182743",
+   "keywords": [],
+   "duration": 682,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-645ad264-8595-4e83-8f4f-c18efc631ed3",
+  "duration_end": "2022-03-04",
+  "duration_start": "2022-02-26"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000036\"><meta name=\"volume\" content=\"72\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000036\" data-volume=\"72\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-b2283ac2-483d-48f8-8a82-a885000a8d7e\" data-toc-ids=\"[&quot;toc-321f58d7-0f18-4de2-b883-50fc7c361a7d&quot;,&quot;toc-355e8d13-c73f-492c-8d89-9bf56690c9aa&quot;,&quot;toc-b06908e4-75ca-4f2b-adae-c3ca8cb0fd7e&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-1f30c794-762f-408a-bf91-7651c6712801\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-6e57ee52-c695-412f-8e45-58117cf2e47c\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"00:00\" data-time=\"0\"></span><span class=\"seek-to\" id=\"seek-to-130400d3-dc25-4043-90bf-b16887ba9aa1\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間了，你們開心嗎？今天我們要開始學習「<span class=\"scripture-outline\">注所緣後應如何修</span>」。請大家翻開《廣論》365頁倒數第5行，看科判，是個科判，有找到嗎？<span class=\"seek-to\" id=\"seek-to-7a8b9207-3218-43c7-b13e-2ffc681ae8cb\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"00:36\" data-time=\"36\"></span><span class=\"seek-to\" id=\"seek-to-5600272b-a450-43f5-a80b-02ccbfe95743\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"00:36\" data-time=\"36\"></span><span class=\"seek-to\" id=\"seek-to-72efc800-dbea-4824-9c8e-c101898fc7dd\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"00:36\" data-time=\"36\"></span></p><blockquote><p><span class=\"scripture-outline\">第三、注所緣後應如何修，分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">有沈掉時應如何修；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">離沈掉時應如何修。初又分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">修習對治不知沈掉；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">修習對治知已不為斷彼勤加功用。初又分二：</span><span class=\"scripture-outline super_\">一、</span><span class=\"scripture-outline\">決擇沈掉之相；</span><span class=\"scripture-outline super_\">二、</span><span class=\"scripture-outline\">於正修時生覺沈掉正知之方便。今初：</span><span class=\"seek-to\" id=\"seek-to-4a91517d-bfef-40e7-8a1e-8a29a6cc1e56\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"01:22\" data-time=\"82\"></span><span class=\"seek-to\" id=\"seek-to-8d2fa07c-745f-46a5-a27b-eb27575fba21\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"01:22\" data-time=\"82\"></span><span class=\"seek-to\" id=\"seek-to-a262d716-de5b-4e40-9949-19b7ef026ed8\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"01:22\" data-time=\"82\"></span></p></blockquote><p>之前提到我們修定的時候，設法把心安住在所緣境上，如果內心散亂忘失所緣，就是犯了第二種過失，對吧！就是忘失教授。忘失教授怎麼對治啊？回答：就必須以「正念」來對治。接著，心能安住在所緣境上，那麼又該注意哪些狀況呢？就進入第三科了，投注於所緣之後──注意！你的心已經有點力氣了，能投注所緣之後──你又該怎麼做呢？分為兩個大科：第一個是產生沉掉的時候應該如何做；第二是遠離沉掉的時候應該如何做。<span class=\"seek-to\" id=\"seek-to-420167fe-21f9-4551-b33f-9fc00870c6a9\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"02:15\" data-time=\"135\"></span><span class=\"seek-to\" id=\"seek-to-f079c55d-051d-46cc-898a-496ca67ddc6a\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"02:15\" data-time=\"135\"></span><span class=\"seek-to\" id=\"seek-to-abee8fcd-a2a3-4c10-a42c-eb157a840bfb\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"02:15\" data-time=\"135\"></span></p><p>那麼第一個又分兩個：依止不辨識沉掉的對治品；第二個是依止雖然辨識，卻不勤於斷除沉掉的對治品。那麼第一科又分兩科：抉擇沉掉的定義；第二是修持時產生了知沉掉的正知的方法。我們先來看第一科，請大家跟我一起看原文。「<span class=\"scripture-kai\">掉舉</span>」，有看到字吧？<span class=\"seek-to\" id=\"seek-to-d63cdaad-9310-4186-9fca-f56dc6de475b\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"02:50\" data-time=\"170\"></span><span class=\"seek-to\" id=\"seek-to-a6e92ec7-6462-44ba-938f-7ac4dfe20463\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"02:50\" data-time=\"170\"></span><span class=\"seek-to\" id=\"seek-to-2a1630fc-14dc-4621-8f1c-0254a5339f9f\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"02:50\" data-time=\"170\"></span></p><blockquote><p><span class=\"scripture-kai\">掉舉，如《集論》云：「云何掉舉？淨相隨轉貪分所攝，心不寂靜，障止為業。」</span><span class=\"seek-to\" id=\"seek-to-048ac6af-9ed5-4827-b21a-b1fdb97ac684\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-1601f240-1855-47d7-88db-b64cad5f21ee\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"03:06\" data-time=\"186\"></span><span class=\"seek-to\" id=\"seek-to-2416f756-570e-4333-93b6-ad66fe5220c1\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"03:06\" data-time=\"186\"></span></p></blockquote><p>看！這畫了掉舉的一個圖，所謂掉舉它到底什麼樣呢？在《集論》中就有解釋了，《集論》中怎麼說？說：「什麼是掉舉呢？是指趣向於美好的行相，為貪欲分所含攝的什麼？內心不寂靜，它具有障礙寂止的這個作用。」看來這個掉舉可能會有點歡喜，對吧？但是這裡邊，趣向於美好的這個行相是貪分所攝的，它有一個壞作用，會破壞禪定。看接下來大師幫我們解釋這段文，往下看：「<span class=\"scripture-kai\">此中有三</span>」，第一個──看書喔！<span class=\"seek-to\" id=\"seek-to-927b3010-d82f-4f19-8a2f-4825e79d5aeb\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"04:03\" data-time=\"243\"></span><span class=\"seek-to\" id=\"seek-to-78484a9b-9b6d-462f-8d77-bccfc79981be\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"04:03\" data-time=\"243\"></span><span class=\"seek-to\" id=\"seek-to-debc3f35-f909-491b-916e-e6987a439332\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"04:03\" data-time=\"243\"></span></p><blockquote><p><span class=\"scripture-kai\">此中有三：</span><span class=\"scripture-kai super_\">一、</span><span class=\"scripture-kai\">所緣，可愛淨境；</span><span class=\"scripture-kai super_\">二、</span><span class=\"scripture-kai\">行相，心不寂靜，向外流散，是貪分故，愛相趣境；</span><span class=\"scripture-kai super_\">三、</span><span class=\"scripture-kai\">作業，能障其心安住所緣。於內令心繫所緣時，由貪色聲等之掉舉，令無自在於彼等境牽心散亂。</span><span class=\"seek-to\" id=\"seek-to-d71b9c44-f173-4bcb-bde6-fcf6adc71cd9\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"04:34\" data-time=\"274\"></span><span class=\"seek-to\" id=\"seek-to-3fbbdde2-26ec-42ba-a151-f1fb28bf28b4\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"04:34\" data-time=\"274\"></span><span class=\"seek-to\" id=\"seek-to-509aab74-c83d-4aac-ad99-1c7c841f2193\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"04:34\" data-time=\"274\"></span></p></blockquote><p>解釋一下：這裡邊有幾個部分？有三個部分，一是「<span class=\"scripture-kai\">所緣</span>」，這個所緣是悅意美好的對境；第二是「<span class=\"scripture-kai\">行相</span>」，行相是內心很不寂靜、很躁動、向外流散，由於是貪欲的一部分，因此它是以貪愛的行相趣入對境；第三個「<span class=\"scripture-kai\">作業</span>」，是指障礙內心會安住於所緣，我們得不到禪定。就是指我們的內心向內安住於所緣的時候，就會被貪著色、聲等這些掉舉不由自主地牽到這些境界，造成散亂。為什麼不由自主呢？因為就串習成習慣了。<span class=\"seek-to\" id=\"seek-to-4e74a49f-1361-48db-8317-caafa9554270\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"05:26\" data-time=\"326\"></span><span class=\"seek-to\" id=\"seek-to-2843c9f8-666b-460d-9c0b-eb80e3d84edb\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"05:26\" data-time=\"326\"></span><span class=\"seek-to\" id=\"seek-to-6a35d3cc-9468-4eaf-994c-6550b4d0416c\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"05:26\" data-time=\"326\"></span></p><p>問大家一個問題：三摩地最大的障礙是什麼？沉、掉，對吧！那麼什麼叫掉舉？掉舉是心隨著可愛的、想要的、悅意的境轉了，對不對？所以是「<span class=\"scripture-kai\">淨相隨轉</span>」。「<span class=\"scripture-kai\">貪分所攝</span>」，掉舉是貪心的一部分。「<span class=\"scripture-kai\">心不寂靜</span>」，就是掉舉讓我們的心無法安住也無法寂靜。它是「<span class=\"scripture-kai\">障止為業</span>」，所以它的破壞作用就是障礙我們得到禪定。<span class=\"seek-to\" id=\"seek-to-c8e59b66-dab4-4212-829c-5fb1d036ef03\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"06:13\" data-time=\"373\"></span><span class=\"seek-to\" id=\"seek-to-1ba0aef7-dabb-4163-ad33-d381ac5ebba8\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"06:13\" data-time=\"373\"></span><span class=\"seek-to\" id=\"seek-to-1e67bfea-7058-49e3-894a-eb69a3f9d9e8\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"06:13\" data-time=\"373\"></span></p><p>好！我們再接下來，看文。<span class=\"seek-to\" id=\"seek-to-a41942de-f494-453f-936f-f17b49ac939f\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"06:20\" data-time=\"380\"></span><span class=\"seek-to\" id=\"seek-to-f29e3896-36e9-4c71-a006-f11a1f554416\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"06:20\" data-time=\"380\"></span><span class=\"seek-to\" id=\"seek-to-1e1f5909-b605-472e-a5a6-c4c4a282f41e\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"06:20\" data-time=\"380\"></span></p><blockquote><p><span class=\"scripture-kai\">如《悔讚》云：「如緣奢摩他，於彼意數注，離彼惑索者，貪繩牽趣境。」</span><span class=\"seek-to\" id=\"seek-to-312bb617-5409-46a2-83d9-f84e441ee2b4\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"06:34\" data-time=\"394\"></span><span class=\"seek-to\" id=\"seek-to-bb497515-ee74-49a2-9205-587fdae4eb04\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"06:34\" data-time=\"394\"></span><span class=\"seek-to\" id=\"seek-to-d9b8d8b6-2ec3-40a1-80c9-aeec2b76d4da\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"06:34\" data-time=\"394\"></span></p></blockquote><p>巴梭尊者在《四家合註》裡有解釋這個偈頌。《悔讚》是哪位祖師寫的，還記得吧？是月官論師所寫的。在月官論師所寫的《悔讚》中說：「越是緣著寂止，反覆地將內心投注於那些所緣的時候，內心越是會從投注的那些所緣當中，不由自主地被許多種煩惱的繩索當中貪著對境或掉舉的繩索所牽引。」我們再往下看，接下來一個問題。<span class=\"seek-to\" id=\"seek-to-f2659b1b-57ea-4f01-9beb-cc0aecbac3cf\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"07:19\" data-time=\"439\"></span><span class=\"seek-to\" id=\"seek-to-20509c43-06a6-43b2-acff-c647c0b25991\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"07:19\" data-time=\"439\"></span><span class=\"seek-to\" id=\"seek-to-afc0ccaf-fe7a-46ac-94c5-8e97581b89b5\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"07:19\" data-time=\"439\"></span></p><blockquote><p><span class=\"scripture-kai\">問：若爾，由餘煩惱從所緣令心散逸，即此流散及於所餘善緣流散，是否掉舉？</span><span class=\"seek-to\" id=\"seek-to-a4296d9a-2e2c-4cef-ac8a-54b1ea10a058\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"07:34\" data-time=\"454\"></span><span class=\"seek-to\" id=\"seek-to-b2226436-5436-4580-9264-16bb41a481d7\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"07:34\" data-time=\"454\"></span><span class=\"seek-to\" id=\"seek-to-cc2eaef8-0c42-4654-875e-9a9958f2ded8\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"07:34\" data-time=\"454\"></span></p></blockquote><p>這是一個什麼問題呢？透過其他的煩惱而使內心從所緣流散至其他地方的流散，以及同樣流散至其他的善所緣，這樣是不是掉舉呢？接著大師回答，我們再往下看。<span class=\"seek-to\" id=\"seek-to-83ade020-578a-405b-8384-679ebd2dd3c5\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"08:00\" data-time=\"480\"></span><span class=\"seek-to\" id=\"seek-to-25351af6-d6d6-4269-b119-c84608a32c43\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"08:00\" data-time=\"480\"></span><span class=\"seek-to\" id=\"seek-to-0c0c6c0f-abce-4c81-bc67-a0dd08ff15b9\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"08:00\" data-time=\"480\"></span></p><blockquote><p><span class=\"scripture-kai\">答：掉是貪分，由餘煩惱散逸非掉，是二十隨煩惱中散亂心所。於善緣流散，隨其所應是善心、心所，一切流散非皆掉舉。</span><span class=\"seek-to\" id=\"seek-to-8e45b0bc-8b07-44df-a826-b830653129ed\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"08:20\" data-time=\"500\"></span><span class=\"seek-to\" id=\"seek-to-db86e619-0360-4655-a5e5-aa0c8a4c0063\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"08:20\" data-time=\"500\"></span><span class=\"seek-to\" id=\"seek-to-136bd7d4-fc2a-4f92-8dd4-d445d22f870f\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"08:20\" data-time=\"500\"></span></p></blockquote><p>這裡邊出現了好幾個詞，我們可以來學習一下。大師回答說：掉舉是貪欲的一部分，因此透過其他的煩惱而散逸不是掉舉，而是二十種隨煩惱當中的散亂的心所。那麼流散到善所緣，要視情況都歸入善心或善心所，所以並非一切流散都是掉舉。<span class=\"seek-to\" id=\"seek-to-75423fba-e905-4265-8c6e-85fd6dbfa0d7\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"08:54\" data-time=\"534\"></span><span class=\"seek-to\" id=\"seek-to-a3d855af-101c-4b64-9d7b-8687796d11e1\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"08:54\" data-time=\"534\"></span><span class=\"seek-to\" id=\"seek-to-21e67f01-01b2-43f3-a774-d290e9c51080\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"08:54\" data-time=\"534\"></span></p><p>所以雖然「掉舉」跟「貪」的所緣都是悅意的境，對境的反應也很類似，但由於「掉舉」跟「貪」是不同的心所，所以還是有些差異的。「貪」是面對美好的事物的時候，被這個境吸引、吸住很難從中抽離的那種狀態；而面對悅意境生起貪念之後，那種美好的印象會植在內心裡，造成後面的注意力無法集中，所以心流散於那個悅意境的狀態，就是「掉舉」。那麼「散亂」是什麼呢？散亂是無法專注於任何境界，浮動散逸為行相的這個心所。<span class=\"seek-to\" id=\"seek-to-cbce5e63-199b-4f8d-91da-4491d554f6f5\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"09:46\" data-time=\"586\"></span><span class=\"seek-to\" id=\"seek-to-45f22f89-340b-49dc-a77a-bd8af5641ff7\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"09:46\" data-time=\"586\"></span><span class=\"seek-to\" id=\"seek-to-0543d158-2f1c-4d01-a444-42598e631077\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"09:46\" data-time=\"586\"></span></p><p>那現在出現幾個了？掉舉、散亂，還有什麼？流散，三者到底是有什麼不同呢？關係又是怎樣？掉舉一定是流散，流散不一定是掉舉。掉舉與散亂各別都是二十種隨煩惱其中的一種，掉舉跟散亂是不同的心所，彼此是相違的。那麼掉舉一定是貪分所攝嗎？一定是的！散亂卻不一定是貪分所攝，有貪、瞋、癡三分所攝的三種──因為有可能是因為貪分而散亂，也有可能是因為瞋恨而散亂，也有可能因為愚癡而散亂。<span class=\"seek-to\" id=\"seek-to-4fa8aa78-b874-4b1e-98a2-7d29ed8be80f\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"10:33\" data-time=\"633\"></span><span class=\"seek-to\" id=\"seek-to-4328929c-3c7e-4d66-b452-77058cb139dd\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"10:33\" data-time=\"633\"></span><span class=\"seek-to\" id=\"seek-to-eddd2d32-01a9-4341-ad7e-d3335b2b4762\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"10:33\" data-time=\"633\"></span></p><p>掉舉與散亂一定是煩惱，流散則包含了善心與善心所，不一定是煩惱。所以掉舉和散亂一定是不善與無記其中的一種，可是流散就包含了善、不善、無記三種。所以掉舉只會散亂於悅意的境，散亂則會散亂於任何境界，流散也會散亂於任何境界。這是作一個區分。<span class=\"seek-to\" id=\"seek-to-562733cf-2d96-4c2b-8d83-6958d5f34b02\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"11:08\" data-time=\"668\"></span><span class=\"seek-to\" id=\"seek-to-84921281-8c1b-43ee-a074-2d70a35631da\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"11:08\" data-time=\"668\"></span><span class=\"seek-to\" id=\"seek-to-28ec640c-ba48-47e9-aefd-140de576df88\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"11:08\" data-time=\"668\"></span></p><p>今天就講到這裡。謝謝大家！<span class=\"seek-to\" id=\"seek-to-7092fdb2-a027-4e82-b911-74eac74f24d8\" data-media-id=\"volume-media-359207b7-3abf-47b2-b82a-16d6bf0bd4e3\" data-label=\"11:11\" data-time=\"671\"></span><span class=\"seek-to\" id=\"seek-to-4e263b4f-6c96-4c6a-b9d6-6fe28bacb713\" data-media-id=\"volume-media-31267ec1-f752-4b5f-9008-57662cec24a9\" data-label=\"11:11\" data-time=\"671\"></span><span class=\"seek-to\" id=\"seek-to-27f3388e-fcab-40d8-b06b-fd132e517f5a\" data-media-id=\"volume-media-27b393e4-e115-4226-ba05-8ac2cd07b478\" data-label=\"11:11\" data-time=\"671\"></span></p><h3 class=\"title3\">《菩提道次第廣論》原文改譯參考表</h3><figure class=\"table\"><table><thead><tr><th>頁數</th><th>行數</th><th>原譯（福智第三版）</th><th>改譯</th><th style=\"width:25%;\">改譯原因</th></tr></thead><tbody><tr><td style=\"text-align:center;\">365</td><td style=\"text-align:center;\">9</td><td>住</td><td>注</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">365</td><td style=\"text-align:center;\">10</td><td>修習知已為斷彼故對治不勤功用</td><td>修習對治知已不為斷彼勤加功用</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">365</td><td style=\"text-align:center;\">12</td><td>靜照</td><td>寂靜</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">365</td><td style=\"text-align:center;\">13</td><td>是貪分中趣境愛相</td><td>是貪分故，愛相趣境</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">1</td><td>於內所緣令心住時</td><td>於內令心繫所緣時</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">1</td><td>於境牽心令不自在，貪愛散亂</td><td>令無自在於彼等境牽心散亂</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">2</td><td>令心於彼住，惑索令離彼</td><td>於彼意數注，離彼惑索者</td><td>為配合箋註故改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">2</td><td>由餘煩惱，從所緣境令心流散</td><td>若爾，由餘煩惱從所緣令心散逸，即此流散</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">3</td><td>流散</td><td>散逸</td><td>據藏文改譯。</td></tr><tr><td style=\"text-align:center;\">366</td><td style=\"text-align:center;\">4</td><td>非一切散皆是掉舉</td><td>一切流散非皆掉舉</td><td>據藏文改譯。</td></tr></tbody></table></figure>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-6c5b7c54-646c-4ae7-a46c-13cc0a8ba31b",
+   "value": "2022-03-04",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-aa807a36-fa04-4fe4-8891-37807cb3781d",
+   "value": "2022-02-26",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000036/72",
+ "_style_sheet": [
+  {
+   "id": "work-theme-133298f2-b202-4ff4-8451-17c15900b156",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/dark.css"
+  },
+  {
+   "id": "work-theme-e1e31997-b39b-4c41-9630-24e49311184a",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000036/css/main.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "8ba1e1ad-17d1-4c03-93e7-9715a7667c85",
+   "type": "revisionDesc",
+   "when": "2022-02-26T03:50:00Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "7ecfa4cf-53b1-44d7-a09a-fda37232fcd9",
+   "type": "revisionDesc",
+   "when": "2022-03-02T02:38:08Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "43cb891f-02b3-4f53-a331-1239da5dcef2",
+   "type": "revisionDesc",
+   "when": "2023-03-27T23:01:00Z",
+   "version": "1.1",
+   "who": "wayneljw",
+   "text": "刪除段落標題。\n新增時間碼：11:08。\n修正時間碼：04:33 改 04:34、07:17 改 07:19、07:58 改 08:00、08:19 改 08:20、08:52 改 08:54、10:31 改 10:33。\n修正本文：【第一個就是產生】改【第一個是產生】、【第二就是修持時】改【第二是修持時】、【就是所謂掉舉】改【所謂掉舉】、【就是會破壞禪定】改【會破壞禪定】、【這個所緣就是悅意美好】改【這個所緣是悅意美好】、【行相就是內心很不寂靜】改【行相是內心很不寂靜】、【掉舉就是心隨著】改【掉舉是心隨著】。\n修正影片：影片版本更新。"
+  }
+ ]
+}
