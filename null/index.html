@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空性十觀</title>
+<link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&amp;family=LXGW+WenKai+TC&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div class="bar">
+  <a class="bar-name" href="#xu">空性十觀</a>
+  <nav class="bar-nav" aria-label="章節">
+    <a href="#xu" data-nav="xu">序</a>
+    <a href="#guan-1" data-nav="guan-1">一</a>
+    <a href="#guan-2" data-nav="guan-2">二</a>
+    <a href="#guan-3" data-nav="guan-3">三</a>
+    <a href="#guan-4" data-nav="guan-4">四</a>
+    <a href="#guan-5" data-nav="guan-5">五</a>
+    <a href="#guan-6" data-nav="guan-6">六</a>
+    <a href="#guan-7" data-nav="guan-7">七</a>
+    <a href="#guan-8" data-nav="guan-8">八</a>
+    <a href="#guan-9" data-nav="guan-9">九</a>
+    <a href="#guan-10" data-nav="guan-10">十</a>
+    <a href="#xiazuo" data-nav="xiazuo">下座</a>
+    <a href="#jie" data-nav="jie">結</a>
+  </nav>
+  <div class="bar-tools">
+    <button type="button" class="tool" id="tool-bell" aria-pressed="false">鐘聲</button>
+    <button type="button" class="tool" id="tool-theme">晝夜</button>
+  </div>
+</div>
+
+<main>
+
+<!-- 序 -->
+<header class="hero" id="xu" data-sec="xu">
+  <div class="hero-text">
+    <p class="slip">空性十觀</p>
+    <div>
+      <h1><span>一切都在，</span><span>卻沒有一樣</span><span>找得到它自己。</span></h1>
+      <p class="hero-lede">佛教說的「空」，講的是萬物存在的方式：每一樣東西都靠別的東西才成立，所以沒有固定不變的本質。下面十個實驗，請你親手檢驗這句話。</p>
+      <p class="hero-note">旁邊的「空」字由 <span id="hero-count">兩千多</span> 個流動的墨點組成。沒有一個點是「空」，離開這些點也沒有「空」。把游標移進去，或點一下。</p>
+    </div>
+  </div>
+  <div class="hero-stage">
+    <canvas id="cv-hero" class="cv-hero" role="img" aria-label="由流動墨點聚成的「空」字，游標靠近時墨點散開，離開後重新聚合"></canvas>
+  </div>
+</header>
+
+<!-- 第一觀 正名 -->
+<section class="guan" id="guan-1" data-sec="guan-1">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第一觀　正名</p>
+      <div>
+        <h2>先放下三個望文生義</h2>
+        <p class="lede">「空」這個字太容易被讀成「沒有」。動手之前，先看經論自己怎麼說。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <ul class="wu">
+      <li>
+        <p class="mis"><small>誤解一</small>空就是沒有，一切都不存在。</p>
+        <div class="fix">
+          <p>空掉的是「自性」，存在本身沒有被否定。花還是花，杯子還是杯子。《心經》說完「色即是空」，下一句就是「空即是色」。</p>
+          <p class="q">色不異空，空不異色；色即是空，空即是色。<cite>《般若波羅蜜多心經》玄奘譯</cite></p>
+        </div>
+      </li>
+      <li>
+        <p class="mis"><small>誤解二</small>既然都是空，做什麼都無所謂。</p>
+        <div class="fix">
+          <p>沒有一樣東西是孤立的，所以每個行為都有回響。龍樹警告：把空理解成虛無，就像抓蛇抓錯了地方，會被反咬。</p>
+          <p class="q">不能正觀空，鈍根則自害，如不善咒術，不善捉毒蛇。<cite>龍樹《中論．觀四諦品》</cite></p>
+        </div>
+      </li>
+      <li>
+        <p class="mis"><small>誤解三</small>空是藏在萬物背後的神祕本體。</p>
+        <div class="fix">
+          <p>空描述的是事物怎麼存在，它自己不是另一樣東西。把「空」當成終極答案抓住，龍樹說那是無藥可救。</p>
+          <p class="q">大聖說空法，為離諸見故；若復見有空，諸佛所不化。<cite>龍樹《中論．觀行品》</cite></p>
+        </div>
+      </li>
+    </ul>
+  </div>
+  <div class="col">
+    <h3>被否定的「自性」是什麼</h3>
+    <p>自性，梵語 svabhāva，意思是「靠自己就成立的本質」。龍樹在《中論》裡給了定義：</p>
+    <figure class="sutra">
+      <blockquote>性名為無作，不待異法成。</blockquote>
+      <figcaption><span class="src">《中論．觀有無品》</span>所謂自性，是沒有被造作出來的，不必等待其他東西就能成立。</figcaption>
+    </figure>
+    <p>同一品接著說，真有自性的東西不可能改變：「若法實有性，後則不應異。」整理起來，一樣東西要算有自性，得通過三項檢驗。</p>
+  </div>
+  <div class="wide">
+    <div class="grid3">
+      <div><b>不造作</b>它不是由原因和條件做出來的。</div>
+      <div><b>不依他</b>它不需要任何別的東西就能存在。</div>
+      <div><b>不變異</b>它永遠是它自己，任何條件都改變不了它。</div>
+    </div>
+  </div>
+  <div class="col">
+    <p>「空」只有一個意思：找遍一切，沒有任何東西通過這三項檢驗。接下來每一觀，都是拿一樣東西來做這個檢驗。</p>
+    <p class="aside">梵語 śūnya（空）也是印度數學裡的「零」。零本身沒有量，位值記數法卻靠它才成立。</p>
+  </div>
+</section>
+
+<!-- 第二觀 析車 -->
+<section class="guan" id="guan-2" data-sec="guan-2">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第二觀　析車</p>
+      <div>
+        <h2>拆開一輛車，車在哪裡</h2>
+        <p class="lede">《那先比丘經》裡，比丘那先問彌蘭王：您是坐車來的，請告訴我，什麼是車？軸是車嗎？</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>點一下零件，把它拆下來。每拆一樣，問自己：車還在嗎？</p></div>
+      <div class="tai-body">
+        <svg id="che" class="che" viewBox="0 0 640 340" role="group" aria-label="一輛古代的車，六樣零件可以逐一拆下">
+          <path class="gnd" d="M30 307H610"/>
+          <g class="part" data-part="lun" aria-hidden="true">
+            <circle cx="292" cy="226" r="68" opacity=".5"/>
+            <path d="M292 158V294M224 226H360" opacity=".5"/>
+          </g>
+          <g class="part" data-part="zhou" data-name="軸" tabindex="0" role="button" aria-label="軸">
+            <path d="M250 236L292 226" stroke-width="7"/>
+            <path d="M300 226L378 245" stroke-width="1"/>
+            <path class="hit" d="M250 236L292 226"/>
+            <text x="384" y="252">軸</text>
+          </g>
+          <g class="part" data-part="yu" data-name="輿" tabindex="0" role="button" aria-label="輿，車廂">
+            <rect class="solid" x="170" y="140" width="180" height="65"/>
+            <path d="M170 158H350M206 158V205M242 158V205M278 158V205M314 158V205M236 205V230M306 205V223"/>
+            <text x="128" y="180">輿</text>
+          </g>
+          <g class="part" data-part="gai" data-name="蓋" tabindex="0" role="button" aria-label="蓋，車頂的傘蓋">
+            <path d="M260 140V70"/>
+            <path class="solid" d="M172 76Q260 20 348 76Z"/>
+            <path d="M172 76v11M216 76v8M304 76v8M348 76v11"/>
+            <path class="hit" d="M260 140V70"/>
+            <text x="358" y="52">蓋</text>
+          </g>
+          <g class="part" data-part="yuan" data-name="轅" tabindex="0" role="button" aria-label="轅，前伸的車桿">
+            <path d="M350 196C420 204 476 190 548 134" stroke-width="4"/>
+            <path class="hit" d="M350 196C420 204 476 190 548 134"/>
+            <text x="452" y="224">轅</text>
+          </g>
+          <g class="part" data-part="heng" data-name="衡" tabindex="0" role="button" aria-label="衡，轅端的橫木">
+            <path d="M534 110L562 152" stroke-width="5"/>
+            <path d="M530 116q-12 10-2 24M552 150q-12 10-2 24"/>
+            <path class="hit" d="M534 110L562 152"/>
+            <text x="576" y="130">衡</text>
+          </g>
+          <g class="part" data-part="lun" data-name="輪" tabindex="0" role="button" aria-label="輪">
+            <circle cx="250" cy="236" r="70"/>
+            <circle cx="250" cy="236" r="9"/>
+            <path d="M250 166V306M180 236H320M200.5 186.5L299.5 285.5M200.5 285.5L299.5 186.5"/>
+            <circle class="hit" cx="250" cy="236" r="70"/>
+            <text x="146" y="298">輪</text>
+          </g>
+        </svg>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="che-say" aria-live="polite">六樣零件都在。這是一輛車。</p>
+        <div class="tray" id="che-tray" aria-label="已拆下的零件"></div>
+        <button type="button" class="btn" id="che-reset" disabled>全部裝回去</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <p>你可以說「車就是全部零件加起來」。可是零件一樣不少地堆在地上時，沒有人會說那是一輛車。月稱論師在《入中論》把這個追問整理成七個方向，每一個方向都找不到車：</p>
+    <ol class="seven">
+      <li>離開零件，另外找不到一輛車。</li>
+      <li>車也不等於零件；否則六樣零件就是六輛車。</li>
+      <li>車不「擁有」零件；找不到一個獨立的擁有者。</li>
+      <li>車不在零件裡面。</li>
+      <li>零件也不在車裡面。</li>
+      <li>車不只是零件的堆積；散在地上的零件不是車。</li>
+      <li>車也不是零件排成的形狀；形狀同樣離不開零件。</li>
+    </ol>
+    <figure class="gatha">
+      <p class="v"><span>如不許車異支分</span><span>亦非不異非有支</span><span>不依支分非支依</span><span>非唯積聚復非形</span></p>
+      <figcaption><span class="src">月稱《入中論》第六品，法尊譯</span>七個方向都找不到，車卻照樣載人。它是零件聚合時，我們安上去的名字。佛教稱這種存在方式為「假名有」。</figcaption>
+    </figure>
+    <p>比那先更早，一位名叫尸羅的比丘尼已經用同一個比喻回答過魔羅，而且把矛頭指向了我們自己：</p>
+    <figure class="gatha">
+      <p class="v"><span>如和合眾材　世名之為車</span><span>諸陰因緣合　假名為眾生</span></p>
+      <figcaption><span class="src">《雜阿含經》第1202經</span>各種材料組合起來，世人叫它車；五蘊因緣聚合，就有了「眾生」這個名字。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第三觀 緣起 -->
+<section class="guan" id="guan-3" data-sec="guan-3">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第三觀　緣起</p>
+      <div>
+        <h2>一杯茶靠什麼成立</h2>
+        <p class="lede">拆開找不到，東西又是怎麼「有」的？佛陀的回答是一條公式。</p>
+      </div>
+    </div>
+    <figure class="gatha">
+      <p class="v"><span>此有故彼有　此起故彼起</span><span>此無故彼無　此滅故彼滅</span></p>
+      <figcaption><span class="src">《雜阿含經》第335經</span>這個有，所以那個有；這個生起，所以那個生起。這個沒有，那個也沒有；這個滅了，那個也滅。</figcaption>
+    </figure>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>桌上有一杯茶。點任何一個虛線圓框，看它靠什麼才成立。</p></div>
+      <div class="tai-body">
+        <svg id="wang" class="wang" role="group" aria-label="從一杯茶向外展開的因緣網"></svg>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="wang-say" aria-live="polite">一杯茶，眼前有六個緣。</p>
+        <div class="btns">
+          <button type="button" class="btn" id="wang-cut" aria-pressed="false">把茶單獨切出來</button>
+          <button type="button" class="btn" id="wang-reset">重來</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <p>這張網可以一直點下去，它沒有邊。陽光、雨、父母、語言在好幾條路上反覆出現。所謂「一杯茶」，是整張網在這個位置打的一個結。</p>
+    <p>緣起和空是同一件事的兩種說法。靠緣才有的東西通不過「不依他」的檢驗，所以沒有自性。龍樹把這個推論寫成一首偈：</p>
+    <figure class="gatha">
+      <p class="v"><span>未曾有一法　不從因緣生</span><span>是故一切法　無不是空者</span></p>
+      <figcaption><span class="src">《中論．觀四諦品》</span>從來沒有一樣東西不是從因緣生起的，所以沒有一樣東西不是空的。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第四觀 無我 -->
+<section class="guan" id="guan-4" data-sec="guan-4">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第四觀　無我</p>
+      <div>
+        <h2>漩渦在，漩渦裡的水不在</h2>
+        <p class="lede">把同一個追問轉向自己。先看水面上的一個漩渦。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>標記一滴水，看它流進漩渦再離開。然後把水流關掉。</p></div>
+      <div class="tai-body">
+        <canvas id="cv-xuan" class="cv-xuan" role="img" aria-label="水流形成的漩渦。水不斷流過，漩渦的形狀留在原地；水流停止時漩渦消失。"></canvas>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="xuan-say" aria-live="polite">漩渦看得見，有位置，有形狀。</p>
+        <div class="btns">
+          <button type="button" class="btn" id="xuan-mark">標記一滴水</button>
+          <button type="button" class="btn" id="xuan-flow" aria-pressed="false">關掉水流</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <p>漩渦會把落葉捲進去，你指得出它在哪裡。可是組成它的水每一刻都在換。水流一停，哪裡都找不到它。漩渦是一個過程，稱不上一樣東西。佛陀說「我」也是這樣存在的：</p>
+    <figure class="sutra">
+      <blockquote>有業報而無作者，此陰滅已，異陰相續。</blockquote>
+      <figcaption><span class="src">《雜阿含經》第335經（第一義空經）</span>有行為，有後果，卻找不到一個固定的行為者。這一組身心滅去，另一組接著生起。</figcaption>
+    </figure>
+    <h3>剝開五蘊</h3>
+    <p>佛陀把「我」分成五個部分來檢查，稱為五蘊：色、受、想、行、識。他給每一蘊配了一個比喻，其中一個是芭蕉。芭蕉的樹幹由葉鞘一層層捲成，剝到底沒有實心。</p>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>這是芭蕉樹幹的橫切面。點最外面一層，一層層剝開。</p></div>
+      <div class="tai-body ba">
+        <svg id="ba" viewBox="0 0 360 360" role="button" tabindex="0" aria-label="五層同心的芭蕉葉鞘，由外而內是色、受、想、行、識。點擊剝開最外層。">
+          <circle class="ring" cx="180" cy="180" r="160"/>
+          <circle class="ring" cx="180" cy="180" r="130"/>
+          <circle class="ring" cx="180" cy="180" r="100"/>
+          <circle class="ring" cx="180" cy="180" r="70"/>
+          <circle class="ring" cx="180" cy="180" r="40"/>
+          <text class="rl" x="180" y="42" text-anchor="middle">色</text>
+          <text class="rl" x="180" y="72" text-anchor="middle">受</text>
+          <text class="rl" x="180" y="102" text-anchor="middle">想</text>
+          <text class="rl" x="180" y="132" text-anchor="middle">行</text>
+          <text class="rl" x="180" y="186" text-anchor="middle">識</text>
+          <text class="core" x="180" y="189" text-anchor="middle">？</text>
+        </svg>
+        <div class="ba-text" id="ba-text" aria-live="polite">
+          <h4>五蘊<small>合起來叫「我」</small></h4>
+          <p>身體、感受、認知、意志、覺知，五層捲在一起。哪一層是你？</p>
+          <p class="yu">從最外層的「色」開始剝。</p>
+        </div>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="ba-say">還有五層。</p>
+        <button type="button" class="btn" id="ba-reset" disabled>重新合上</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <figure class="gatha">
+      <p class="v"><span>觀色如聚沫　受如水上泡</span><span>想如春時燄　諸行如芭蕉</span><span>諸識法如幻　日種姓尊說</span></p>
+      <figcaption><span class="src">《雜阿含經》第265經</span>看身體如聚起的泡沫，感受如水面的水泡，認知如春日的陽燄，意志如芭蕉，識如幻術。「日種姓尊」指佛陀。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第五觀 八不 -->
+<section class="guan" id="guan-5" data-sec="guan-5">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第五觀　八不</p>
+      <div>
+        <h2>指出芽誕生的那一刻</h2>
+        <p class="lede">沒有固定的東西，「生」和「滅」又是什麼？先看一段四十秒的短片。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>短片</b><p>一粒種子的一生。可以播放，也可以拖動時間軸。</p></div>
+      <div class="tai-body">
+        <canvas id="cv-film" class="cv-film" role="img" aria-label="動畫：種子遇雨發芽，長莖、開花、花謝、結出新的種子落回土裡"></canvas>
+        <p class="film-cap" id="film-cap">一粒種子，埋在土裡。</p>
+      </div>
+      <div class="tai-foot">
+        <div class="film-ctl">
+          <button type="button" class="btn" id="film-play">播放</button>
+          <input type="range" id="film-seek" min="0" max="1000" value="0" aria-label="時間軸">
+          <span class="film-time" id="film-time">0 / 40 秒</span>
+        </div>
+        <div class="zoom">
+          <p class="say" id="zoom-say" aria-live="polite"><strong>試試看：</strong>下面這條時間軸是「種子到幼苗」的一段。在你認為芽「誕生」的位置點一下。</p>
+          <button type="button" class="zoom-strip" id="zoom-strip" aria-label="種子到幼苗的時間軸，點擊標出芽誕生的時刻"><span class="zoom-pin" id="zoom-pin"></span></button>
+          <div class="zoom-ends"><span id="zoom-a">種子</span><span id="zoom-x">放大 1 倍</span><span id="zoom-b">幼苗</span></div>
+          <div><button type="button" class="btn" id="zoom-reset" disabled>重新指一次</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <p>無論放大多少倍，都找不到一條線，線的這邊「還沒生」，那邊「已經生」。龍樹在《中論》開頭用八個「不」歸納這件事：</p>
+    <figure class="gatha">
+      <p class="v"><span>不生亦不滅　不常亦不斷</span><span>不一亦不異　不來亦不出</span><span>能說是因緣　善滅諸戲論</span><span>我稽首禮佛　諸說中第一</span></p>
+      <figcaption><span class="src">《中論．觀因緣品》歸敬偈</span>不生也不滅，不恆常也不斷絕，不同一也不相異，不來也不去。能這樣解說緣起、平息一切概念戲論的佛陀，我向他頂禮。</figcaption>
+    </figure>
+  </div>
+  <div class="wide">
+    <div class="grid4">
+      <div><b>不生　不滅</b>芽沒有憑空出現，種子也沒有憑空消失。只有條件在轉換。</div>
+      <div><b>不常　不斷</b>種子沒有原封不動地延續下去，也沒有和芽一刀兩斷。</div>
+      <div><b>不一　不異</b>芽和種子不是同一樣東西，也不是毫無關係的兩樣東西。</div>
+      <div><b>不來　不出</b>花開時沒有東西從別處來，花謝時沒有東西去了哪裡。</div>
+    </div>
+  </div>
+  <div class="col">
+    <p>八不否定的是「帶著自性」的生滅來去，日常說的發芽和凋謝並沒有被取消。《心經》的說法更短：</p>
+    <figure class="sutra">
+      <blockquote>是諸法空相，不生不滅，不垢不淨，不增不減。</blockquote>
+      <figcaption><span class="src">《般若波羅蜜多心經》</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第六觀 二諦 -->
+<section class="guan" id="guan-6" data-sec="guan-6">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第六觀　二諦</p>
+      <div>
+        <h2>一千元的價值放在哪裡</h2>
+        <p class="lede">找不到自性的東西照樣運作。佛教用「二諦」說明這兩件事怎麼同時成立。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>把透鏡移到鈔票上，再回答下面四個問題：一千元的價值在哪裡？</p></div>
+      <div class="tai-body">
+        <svg id="note" class="note" viewBox="0 0 640 300" tabindex="0" role="img" aria-label="一張示意的千元鈔票。透鏡照到的地方，鈔票變成一片條件的名字，找不到價值本身。可用方向鍵移動透鏡。">
+          <defs><clipPath id="lens-clip"><circle id="lens-c" cx="440" cy="140" r="80"/></clipPath></defs>
+          <g>
+            <rect class="n-paper" x="60" y="40" width="520" height="220" rx="5"/>
+            <rect class="n-gold" x="72" y="52" width="496" height="196" rx="2"/>
+            <circle class="n-gold" cx="182" cy="150" r="64"/>
+            <circle class="n-gold" cx="182" cy="150" r="54"/>
+            <circle class="n-gold" cx="182" cy="150" r="12"/>
+            <path class="n-gold" d="M182 96V204M128 150H236M143.8 111.8L220.2 188.2M143.8 188.2L220.2 111.8"/>
+            <text class="n-big" x="412" y="166" text-anchor="middle">壹仟圓</text>
+            <text class="n-num" x="92" y="84">1000</text>
+            <text class="n-num" x="548" y="238" text-anchor="end">1000</text>
+            <text class="n-sm" x="548" y="80" text-anchor="end">KS 0335 1202</text>
+            <text class="n-sm" x="92" y="238">示意鈔票</text>
+          </g>
+          <g clip-path="url(#lens-clip)">
+            <rect class="x-paper" x="60" y="40" width="520" height="220" rx="5"/>
+            <g class="x-w" text-anchor="middle">
+              <text x="108" y="84">棉紙</text><text x="178" y="84">油墨</text><text x="262" y="84">印刷機</text><text x="360" y="84">防偽線</text><text x="456" y="84">設計師</text><text x="540" y="84">運鈔車</text>
+              <text x="128" y="122">中央銀行</text><text x="222" y="122">法律</text><text x="284" y="122">稅</text><text x="346" y="122">匯率</text><text x="446" y="122">昨天的物價</text><text x="540" y="122">信用</text>
+              <text x="140" y="160">店員的信任</text><text x="262" y="160">你的信任</text><text x="404" y="160">「這是錢」這句話</text><text x="530" y="160">習慣</text>
+              <text x="104" y="198">薪水</text><text x="172" y="198">午餐</text><text x="240" y="198">房租</text><text x="372" y="198">下一個收下它的人</text><text x="500" y="198">歷史</text><text x="554" y="198">約定</text>
+            </g>
+            <text class="x-q" x="320" y="238" text-anchor="middle">每一項都是別的東西。價值本身不在其中任何一處。</text>
+          </g>
+          <circle id="lens-r" class="lens" cx="440" cy="140" r="80"/>
+          <path id="lens-h" class="lens-h" d="M497 197L528 228"/>
+        </svg>
+      </div>
+      <div class="tai-foot">
+        <div class="btns" id="probe-btns">
+          <button type="button" class="btn" data-probe="0">在紙和油墨裡</button>
+          <button type="button" class="btn" data-probe="1">在印的數字裡</button>
+          <button type="button" class="btn" data-probe="2">在我的相信裡</button>
+          <button type="button" class="btn" data-probe="3">在大家的約定裡</button>
+        </div>
+        <p class="say" id="probe-say" aria-live="polite" style="flex-basis:100%">選一個你覺得最可能的答案。</p>
+      </div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th></th><th>世俗諦</th><th>勝義諦</th></tr></thead>
+        <tbody>
+          <tr><th>問的問題</th><td>它有沒有作用？怎麼運作？</td><td>它本身找得到嗎？</td></tr>
+          <tr><th>得到的回答</th><td>有。鈔票能買午餐，火會燙手，行為有後果。</td><td>找不到。一路追究下去，只找到別的條件。</td></tr>
+          <tr><th>只取這一邊</th><td>把名字當成實體，於是執著、恐懼。</td><td>以為什麼都沒有，於是虛無、放任。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="col">
+    <p>二諦是對同一個世界的兩種問法，並沒有兩個世界。龍樹強調兩者缺一不可，而且有先後：先把世俗的因果弄清楚，才談得上勝義。</p>
+    <figure class="gatha">
+      <p class="v"><span>諸佛依二諦　為眾生說法</span><span>一以世俗諦　二第一義諦</span><span>若人不能知　分別於二諦</span><span>則於深佛法　不知真實義</span><span>若不依俗諦　不得第一義</span><span>不得第一義　則不得涅槃</span></p>
+      <figcaption><span class="src">《中論．觀四諦品》</span>諸佛依兩種真實說法：世俗諦與第一義諦。分不清兩者的人，不懂佛法深處的真義。不依靠世俗諦到不了第一義，到不了第一義就得不到涅槃。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第七觀 妙有 -->
+<section class="guan" id="guan-7" data-sec="guan-7">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第七觀　妙有</p>
+      <div>
+        <h2>因為空，一切才動得了</h2>
+        <p class="lede">讀到這裡，空聽起來像是把世界掏空了。龍樹的結論正好相反。</p>
+      </div>
+    </div>
+    <figure class="gatha">
+      <p class="v"><span>以有空義故　一切法得成</span><span>若無空義者　一切則不成</span></p>
+      <figcaption><span class="src">《中論．觀四諦品》</span>正因為空，一切事物才能成立。如果沒有空，什麼都成立不了。</figcaption>
+    </figure>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>下面是一個正常運轉的世界。打開開關，讓萬物擁有固定不變的自性。</p></div>
+      <div class="tai-body">
+        <canvas id="cv-miao" class="cv-miao" role="img" aria-label="雲在飄、太陽在走、植物在生長的景象。打開自性開關後，一切凍結。"></canvas>
+        <ul class="frost" id="frost">
+          <li>種子永遠是種子，發不了芽</li>
+          <li>雲永遠停在原處，落不下雨</li>
+          <li>生病的人永遠生病</li>
+          <li>迷惑的人永遠迷惑</li>
+          <li>你永遠是昨天的你</li>
+        </ul>
+      </div>
+      <div class="tai-foot">
+        <button type="button" class="sw" id="miao-sw" role="switch" aria-checked="false"><span class="sw-track"></span><span>讓萬物擁有自性</span></button>
+        <p class="say" id="miao-say" aria-live="polite">自性：關。世界在運轉。</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <p>有自性的東西不靠條件，所以條件也改變不了它。這樣的世界連一片葉子都落不下來。事物能生長、能學習、能痊癒、能覺悟，靠的就是沒有自性。漢傳佛教稱之為「真空妙有」。《維摩詰經》只用了八個字：</p>
+    <figure class="sutra">
+      <blockquote>從無住本，立一切法。</blockquote>
+      <figcaption><span class="src">《維摩詰所說經．觀眾生品》</span>以「沒有固定住處」為根本，一切事物才得以建立。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第八觀 空空 -->
+<section class="guan" id="guan-8" data-sec="guan-8">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第八觀　空空</p>
+      <div>
+        <h2>連「空」也不能抓住</h2>
+        <p class="lede">最後一個陷阱：把空當成新的答案。先看兩種極端從哪裡來。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <figure class="mid">
+      <div class="mid-premise">兩邊共用的前提<strong>要存在，就得有自性</strong></div>
+      <div class="mid-stem"></div>
+      <div class="mid-arms">
+        <div><span class="tag">有邊　常見</span>東西明明在，所以它們有固定的本質。</div>
+        <div class="way"><span class="tag">中道</span>拿掉這個前提。存在就是依緣而有，本來不需要自性。</div>
+        <div><span class="tag">無邊　斷見</span>本質找不到，所以其實什麼都不存在。</div>
+      </div>
+      <figcaption class="mid-cap">兩種極端從同一個前提長出來。中道沒有站在兩者中間，它把前提劃掉。</figcaption>
+    </figure>
+  </div>
+  <div class="col">
+    <figure class="sutra">
+      <blockquote>如實正觀世間集者，則不生世間無見；如實正觀世間滅，則不生世間有見。迦旃延！如來離於二邊，說於中道。</blockquote>
+      <figcaption><span class="src">《雜阿含經》第262經</span>如實看見世間怎樣生起，就不會認為世間什麼都沒有；如實看見世間怎樣息滅，就不會認為世間實實在在地有。如來離開這兩邊，說的是中道。</figcaption>
+    </figure>
+    <p>龍樹把緣起、空、假名、中道四個詞畫上等號：</p>
+    <figure class="gatha">
+      <p class="v"><span>眾因緣生法　我說即是無</span><span>亦為是假名　亦是中道義</span></p>
+      <figcaption><span class="src">《中論．觀四諦品》</span>因緣所生的事物，我說它就是空，也只是假立的名稱，這就是中道。大正藏此偈作「無」，校注說明即「空」；後世通行的引文作「因緣所生法，我說即是空」。</figcaption>
+    </figure>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>請替「空」下一個定義，把句子填完再送出。什麼都不填也可以送出。</p></div>
+      <div class="tai-body">
+        <canvas id="cv-kong" class="cv-kong" role="img" aria-label="你填寫的定義會以墨點寫出，隨即散去"></canvas>
+      </div>
+      <div class="tai-foot">
+        <form class="kong-form" id="kong-form">
+          <label for="kong-input">空就是</label>
+          <input type="text" id="kong-input" maxlength="10" autocomplete="off" placeholder="最多十個字">
+          <button type="submit" class="btn" id="kong-go">送出</button>
+        </form>
+        <p class="say" id="kong-say" aria-live="polite" style="flex-basis:100%">到這裡，你會怎麼定義空？</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <div><b>筏</b>過了河，不必把木筏背在身上走。<cite>知我說法，如筏喻者，法尚應捨，何況非法。《金剛經》</cite></div>
+      <div><b>藥</b>藥是治病的。病好了藥還留在肚子裡，藥就成了新的病。<cite>是藥不出，其病轉增。《大寶積經．普明菩薩會》</cite></div>
+      <div><b>指</b>手指指向月亮，是要你看月亮。<cite>如人以指指月以示惑者，惑者視指而不視月。《大智度論》卷九</cite></div>
+    </div>
+  </div>
+  <div class="col">
+    <p>般若經把這一步列為十八種空之一，叫「空空」：</p>
+    <figure class="sutra">
+      <blockquote>何等為空空？一切法空，是空亦空，非常非滅故。何以故？性自爾。是名空空。</blockquote>
+      <figcaption><span class="src">《摩訶般若波羅蜜經．問乘品》</span>什麼是空空？一切事物是空的，這個空也是空的。它的本性就是如此。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 第九觀 源流 -->
+<section class="guan" id="guan-9" data-sec="guan-9">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第九觀　源流</p>
+      <div>
+        <h2>二千五百年，十種說法</h2>
+        <p class="lede">同一個「空」，各個時代、各個學派強調的地方不同。點任何一站，看它空掉什麼、留下什麼。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="liu-map" id="liu-map"></div>
+      <div class="liu-panel" id="liu-panel" aria-live="polite"></div>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>傳統</th><th>空掉的是什麼</th><th>怎麼說「有」</th><th>常用的比喻</th></tr></thead>
+        <tbody>
+          <tr><th>阿含</th><td>我與我所</td><td>五蘊依緣起流轉</td><td>聚沫、芭蕉</td></tr>
+          <tr><th>般若、中觀</th><td>一切法的自性</td><td>假名有，依二諦而說</td><td>夢、幻、水中月</td></tr>
+          <tr><th>唯識</th><td>加在經驗上的能、所二分</td><td>依緣而起的心識如幻而有</td><td>暗處把繩看成蛇</td></tr>
+          <tr><th>如來藏</th><td>遮蔽心性的煩惱</td><td>本具的覺性功德不空</td><td>礦石裡的金</td></tr>
+          <tr><th>華嚴</th><td>孤立自存的事物</td><td>萬物相即相入</td><td>帝釋天的珠網</td></tr>
+          <tr><th>禪</th><td>一切概念上的把捉</td><td>當下的作用</td><td>指月的手指</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="col">
+    <p class="aside">各宗對彼此的說法是否究竟，千年來一直有爭論。這張圖只標出各家的重點，不作裁判。</p>
+  </div>
+</section>
+
+<!-- 第十觀 帝網 -->
+<section class="guan" id="guan-10" data-sec="guan-10">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">第十觀　帝網</p>
+      <div>
+        <h2>一顆珠子裡有整張網</h2>
+        <p class="lede">華嚴宗用一張網作總結。帝釋天的宮殿上張著一張網，每個網結繫一顆明珠，每顆珠子都映著其餘所有的珠子。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tai-top"><b>動手</b><p>點亮任何一顆珠子，看其餘的珠子裡發生什麼。</p></div>
+      <div class="tai-body">
+        <canvas id="cv-net" class="cv-net" role="img" aria-label="一張寶珠結成的網。每顆珠子裡映著其餘所有珠子的影子；點亮一顆，所有珠子裡它的影子同時亮起。"></canvas>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="net-say" aria-live="polite">每顆珠子裡的小點，都是別的珠子。</p>
+        <button type="button" class="btn" id="net-rand">隨機點亮一顆</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <figure class="sutra">
+      <blockquote>然此帝網皆以寶成，以寶明徹，遞相影現，涉入重重，於一珠中同時頓現。</blockquote>
+      <figcaption><span class="src">杜順《華嚴五教止觀》</span>這張網全用寶珠結成。寶珠明澈，互相映現，一重又一重；任何一顆珠子裡，同時現出所有的珠子。</figcaption>
+    </figure>
+    <p>沒有一顆珠子有「自己的」光，你看見的每一點亮，都來自別的珠子。空性從正面看就是這個樣子：沒有孤立的東西，所以一切互相成就。</p>
+    <p>慈悲也從這裡來。既然找不到一個與他人隔絕的「我」，別人的苦就不全是別人的事。大乘佛教因此說，見空的智慧和慈悲是同一隻鳥的兩隻翅膀。</p>
+  </div>
+</section>
+
+<!-- 下座 -->
+<section class="guan" id="xiazuo" data-sec="xiazuo">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">下座　日用</p>
+      <div>
+        <h2>帶回生活裡的四個時刻</h2>
+        <p class="lede">聽懂不等於見到。佛教把學習分成聞、思、修三步，這一頁最多幫到前兩步。下面是可以馬上試的地方。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="tai">
+      <div class="tabs" role="tablist" id="zuo-tabs">
+        <button type="button" role="tab" id="zt-0" aria-selected="true" aria-controls="zuo-panel">被一句話刺傷</button>
+        <button type="button" role="tab" id="zt-1" aria-selected="false" aria-controls="zuo-panel" tabindex="-1">失去</button>
+        <button type="button" role="tab" id="zt-2" aria-selected="false" aria-controls="zuo-panel" tabindex="-1">害怕</button>
+        <button type="button" role="tab" id="zt-3" aria-selected="false" aria-controls="zuo-panel" tabindex="-1">「我就是這種人」</button>
+      </div>
+      <div class="zuo" id="zuo-panel" role="tabpanel" aria-labelledby="zt-0">
+        <div><b>平常的看法</b><span id="zuo-a">那句話本身就是侮辱，他就是針對我。</span></div>
+        <div><b>用空性看</b><span id="zuo-b">那根刺在哪裡？在聲音裡，在字面上，還是要加上我的記憶、我的解讀、我對自己的看法才成立？少了任何一項，同一句話就刺不到人。</span></div>
+        <div><b>試試</b><span id="zuo-c">先別處理那句話。花十秒找一找：被刺到的「我」在身體哪個位置？是什麼形狀？</span></div>
+      </div>
+    </div>
+    <div class="tai">
+      <div class="tai-top"><b>一分鐘</b><p>看一樣東西。手邊任何東西都可以，杯子、手機、自己的手。</p></div>
+      <div class="min1">
+        <div class="breath" id="breath">息</div>
+        <div>
+          <p class="min1-text" id="min1-text" aria-live="polite">六個步驟，每步十秒。圓圈放大時吸氣，縮小時呼氣。</p>
+          <div class="dots" id="min1-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="tai-foot">
+        <p class="say" id="min1-say">準備好就開始。</p>
+        <button type="button" class="btn" id="min1-go">開始</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 結 -->
+<section class="guan" id="jie" data-sec="jie">
+  <div class="col">
+    <div class="guan-head">
+      <p class="guan-no">結　迴向</p>
+      <div>
+        <h2>這一頁也是空的</h2>
+      </div>
+    </div>
+    <p>你剛讀完的這一頁，同樣找不到它自己。它靠螢幕上的光點、電、寫程式的人、一千多年前譯經的鳩摩羅什與玄奘、你學過的中文，還有你此刻的注意力才成立。少了正在讀的你，這裡只有明暗不同的像素。</p>
+  </div>
+  <div class="wide">
+    <canvas id="cv-end" class="cv-end" role="img" aria-label="同一批墨點，輪流聚成「色」字與「空」字"></canvas>
+  </div>
+  <div class="col">
+    <p class="hero-note">同一批墨點，一會兒是「色」，一會兒是「空」。</p>
+    <figure class="gatha">
+      <p class="v"><span>一切有為法　如夢幻泡影</span><span>如露亦如電　應作如是觀</span></p>
+      <figcaption><span class="src">《金剛般若波羅蜜經》</span>一切由條件造成的事物，像夢、像幻術、像水泡、像影子，像露水，也像閃電。應當這樣去看。</figcaption>
+    </figure>
+    <p class="last-q">那麼，正在讀這一行字的，是誰？</p>
+    <figure class="sutra">
+      <blockquote>揭諦揭諦，波羅揭諦，波羅僧揭諦，菩提薩婆訶。</blockquote>
+      <figcaption><span class="src">《般若波羅蜜多心經》流通本咒語</span>去吧，去吧，到彼岸去，大家一起到彼岸去。覺悟，成就。</figcaption>
+    </figure>
+  </div>
+  <footer class="col foot">
+    <h2>經文出處</h2>
+    <ul>
+      <li>《般若波羅蜜多心經》玄奘譯　T251</li>
+      <li>《金剛般若波羅蜜經》鳩摩羅什譯　T235</li>
+      <li>《摩訶般若波羅蜜經》鳩摩羅什譯　T223</li>
+      <li>《雜阿含經》求那跋陀羅譯　T99（第232、262、265、335、1202經）</li>
+      <li>《中阿含經．小空經》僧伽提婆譯　T26</li>
+      <li>《那先比丘經》失譯　T1670</li>
+      <li>《大寶積經．普明菩薩會》失譯　T310</li>
+      <li>《維摩詰所說經》鳩摩羅什譯　T475</li>
+      <li>《勝鬘經》求那跋陀羅譯　T353</li>
+      <li>龍樹《中論》青目釋、鳩摩羅什譯　T1564</li>
+      <li>龍樹《迴諍論》毘目智仙等譯　T1631</li>
+      <li>龍樹《大智度論》鳩摩羅什譯　T1509</li>
+      <li>彌勒《辯中邊論頌》玄奘譯　T1601</li>
+      <li>僧肇《肇論》　T1858</li>
+      <li>智顗《摩訶止觀》　T1911</li>
+      <li>杜順《華嚴五教止觀》　T1867</li>
+      <li>《六祖大師法寶壇經》宗寶本　T2008</li>
+      <li>月稱《入中論》法尊譯</li>
+    </ul>
+    <p>經文依《大正新脩大藏經》（CBETA 電子版）逐字核對，T 為大正藏經號。白話解說與比喻的現代改寫為編者所加，不代表任何宗派的定論。這一頁是入門導覽；要深入，請回到原典與有經驗的老師。</p>
+  </footer>
+</section>
+
+</main>
+
+<script src="js/core.js"></script>
+<script src="js/guan-a.js"></script>
+<script src="js/guan-b.js"></script>
+<script src="js/guan-c.js"></script>
+</body>
+</html>
