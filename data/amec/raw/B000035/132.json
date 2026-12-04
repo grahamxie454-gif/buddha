@@ -1,0 +1,132 @@
+{
+ "id": "volume-15e163d6-65ef-4c34-8183-abb528c2cebe",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.2.1",
+ "timestamp": "2025-12-11T16:33:45Z",
+ "volume": 132,
+ "work": "B000035",
+ "title": "0132　隨分隨力，依靠環境增上",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-2c668a7e-acbf-4a07-9930-7ec39a5c1388",
+   "type": "front",
+   "title": "音檔",
+   "value": "新版 02 30:46 ~ 32:39"
+  },
+  {
+   "id": "volume-front-eba57fc6-60ed-437e-9bc3-efbb85b8285c",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P1-LL1 今勤瑜伽多寡聞……復乏理辯教義力"
+  },
+  {
+   "id": "volume-front-22e26afa-c317-4aab-9e7e-7e8bb080ee1d",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "鳳山寺版：第1冊 P46-LL6 ~ P47-LL7"
+  },
+  {
+   "id": "volume-front-c7375110-19f9-4a91-ab9a-d8bd4fbd012a",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "那麼正規地來說……所以對這件事情看不清楚。"
+  },
+  {
+   "id": "volume-front-2e88d291-45c4-4445-9af7-e8853d64f845",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第3卷 P189 ~ P192"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a",
+   "type": "media",
+   "title": "廣海明月0132音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/132/82f5aec0-5a6c-471f-a25b-3cabfee44df5",
+   "keywords": [],
+   "duration": 357,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-1dad71f8-0243-4678-be59-15ce2be79bec",
+  "duration_start": "2019-07-04",
+  "duration_end": "2019-07-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"132\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"132\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-d0a6f31e-3f52-4b6f-8b9b-82ddab90a105\" data-toc-ids=\"[&quot;toc-d8833413-c007-46e8-b7c1-a6f4be34fe80&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-710f7335-0b14-41fb-813d-a9c37e00552b\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！我們再來聽一段。</p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼正規地來說，剛開始應該廣學多聞，不幸的是「廣聞是不善於修要」，學了很多道理呢，修行不善巧。本來是應該懂得了很多道理，然後呢，照著道理去努力地行持。這個努力行持也並不是等到我念完了再哦，剛開始時已經講過，當我們在學的過程當中，隨分隨力。那也許說：「我現在還沒有懂，怎麼叫隨分隨力？」雖然書本上、理論上不太了解，可是周圍是不是每個人都有──從家庭當中的父母，到兄長、到師友，那他們多多少少會告訴我們。我們應該隨分隨力地在這個圈子裡當中，接受好的這種概念，儘量地把那個壞的漸漸地淨化，這是我們做得到的。特別是學《朗忍》這樣的一個教授，後面非常強調這個特點。那我們能夠做到了，就漸次能夠改善增上，如果做不到，我們始終會停滯在那錯誤的階段。</span><span class=\"seek-to\" id=\"seek-to-78a33192-c2e8-444a-a755-c9a7f01188b1\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"01:22\" data-time=\"82\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那個錯誤的階段，下面就說：「觀視佛語多片眼，復乏理辯教義力。」我們對於佛告訴我們的話，先我們根本不知道；就是知道了，學到了以後──多片眼，我們從一個角度去看。實際上佛要告訴我們的是一個無限地廣的一個面，或者是我們根本沒學到，或者學到了我們會停滯在我們自己這個階段，所以對這件事情看不清楚。</span><span class=\"seek-to\" id=\"seek-to-c5875d99-0992-438f-81b7-ef0e2e501688\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"01:59\" data-time=\"119\" data-is-hide=\"false\"></span></p></blockquote><p>這一小段我先提幾個問題，第一個問題是：師父說「<span class=\"scripture-fangsong\">正規地來說</span>」，正規地，剛開始應該做什麼呢？四個字，叫「<span class=\"scripture-fangsong\">廣學多聞</span>」，正規地學習佛法。但是接著話鋒一轉，「<span class=\"scripture-fangsong\">不幸的是『廣聞是不善於修要』，學了很多道理</span>」，接著怎麼了？「<span class=\"scripture-fangsong\">修行不善巧。本來是應該懂了很多道理</span>」之後「<span class=\"scripture-fangsong\">照著道理去努力地行持。</span>」接著又說這個努力行持也不是等我全部都學完了我才開始，然後師父就引出了下面的觀點叫「<span class=\"scripture-fangsong\">隨分隨力</span>」。<span class=\"seek-to\" id=\"seek-to-f25b485c-40bc-47c9-9d90-09ef316e500c\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"02:46\" data-time=\"166\" data-is-hide=\"false\"></span></p><p>注意喔！這裡邊揭示出：第一個是剛開始要廣學多聞，對不對？剛開始的時候有一個麻煩，就是「今勤瑜伽多寡聞」那個毛病在那兒候著。然後開始能夠學很多之後，又有一個毛病叫什麼？不善巧修行──懂了很多道理，應該照著道理去修，可是卻「廣聞不善於修要」。第二個又攔住了！<span class=\"seek-to\" id=\"seek-to-ea4aed97-da51-4da0-afa6-73c0ea661a47\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"03:07\" data-time=\"187\" data-is-hide=\"false\"></span></p><p>那麼我們修要的時候，是不是等到所有的法都聽完了再去呢？師父說不是這樣的，隨分隨力就可以了！那有人又說了：「如果隨分隨力的話，我都沒懂，我怎麼隨分隨力？我都不懂呀！」然後師父說：雖然經典上、理論上的還不太了解，就是不是很透，可是周圍──師父提出了這個觀點──每個人家裡邊都有父母、兄長、師友啊！提到環境了。這裡說了一個什麼道理？除了從經典上學，還有從哪裡學啊？從周圍的環境上，父母、兄長，然後到師友，說：「<span class=\"scripture-fangsong\">隨分隨力地在這個圈子裡。</span>」注意！下面的抉擇點，那我們在這個圈子裡要做什麼呢？接受好的這種概念，盡量地把壞的漸漸地淨化，而且師父接著說：「<span class=\"scripture-fangsong\">這是我們做得到的。</span>」「<span class=\"scripture-fangsong\">特別是學《朗忍》這樣的一個教授，後面非常強調這個特點。</span>」<span class=\"seek-to\" id=\"seek-to-19d16b64-b0c4-4670-9066-251c782f2125\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"04:05\" data-time=\"245\" data-is-hide=\"false\"></span></p><p>在這裡完全是在講「今勤瑜伽多寡聞，廣聞不善於修要」，在「不善於修要」這個部分，說道理沒懂，那麼我們依靠的是周圍的善友，對吧？師長、父母、同行，依靠這個環境。那麼依靠這個環境做什麼呢？就是接受好的這種概念，把壞的習慣慢慢地淨化。請問什麼是壞的習慣？很多、很多！但是從上面我們聽下來的時候，師父主要講的這壞的習慣是不是抱怨？好的習慣是什麼呀？跟著教典然後來修行，比如說對父母親也不要抱怨，對師長、對同行、對兄弟都不從抱怨的角度，師父說這個是我們隨分隨力可以做得到的。<span class=\"seek-to\" id=\"seek-to-21550c00-205f-4b25-ba6e-f8367aa7a043\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"04:51\" data-time=\"291\" data-is-hide=\"false\"></span></p><p>講到這裡，我們就觀察一下：我們對一個家庭、對一個事業單位、對一個團體……，請問我們的觀點是從抱怨的角度去的，還是從淨化自己的業障、增長自己資糧的角度去觀察的？如果開口就抱怨，反映了我們對這個問題的觀點，對不對？就是我們的一個習慣，它是沒有淨化的習慣。如果是這樣的話，學了這點，其實我們可以看一看，看一看周圍的人有誰在抱怨？你要不要學？要不要學？「有道理呀！他的抱怨跟我一樣啊！我們倆是好朋友，我們有事沒事就在一起喝杯茶、抱怨一下，把家裡的、單位的、團體的所有事情都抱怨一下。」而且抱怨完了還要傳遞給更多的人，大家都覺得這是合理的。師父在這裡明顯地已經指出這種抱怨只會增長驕慢、造很多惡業，不會讓我們這個家庭或者事業、團體能夠走得更好。<span class=\"seek-to\" id=\"seek-to-83c70ba4-ed38-4cc8-9e17-361278f3f0c5\" data-media-id=\"volume-media-26913725-af2f-44d3-9f70-206aa0bfc35a\" data-label=\"05:56\" data-time=\"356\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-6333211f-1681-4b65-9c15-26e2b294a400",
+   "value": "2019-07-04",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-0fe29f12-ce95-4d2b-b4a2-ac4c0fa40248",
+   "value": "2019-07-07",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/132",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "bbfbbbb1-c799-4d46-aedf-29a97c058336",
+   "type": "revisionDesc",
+   "when": "2021-05-22T08:16:36Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "c4c646fb-6449-4658-9eeb-76729a4f244d",
+   "type": "revisionDesc",
+   "when": "2021-05-22T21:57:24Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新破折號"
+  },
+  {
+   "id": "dd5a0e1c-496e-42c0-b474-5515fe5c733e",
+   "type": "revisionDesc",
+   "when": "2025-10-10T17:51:15Z",
+   "version": "1.2",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  },
+  {
+   "id": "8d985280-f914-459a-9073-6b2f0372d891",
+   "type": "revisionDesc",
+   "when": "2025-12-11T16:33:45Z",
+   "version": "1.2.1",
+   "who": "wayneljw",
+   "text": "修正格式"
+  }
+ ]
+}

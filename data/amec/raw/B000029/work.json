@@ -1,0 +1,196 @@
+{
+ "id": "work-1624e8cf-b07d-47d4-9841-51fb1fc48ef2",
+ "type": "work",
+ "timestamp": "2025-06-04T18:16:26Z",
+ "work": "B000029",
+ "title": "菩提道次第廣論四家合註",
+ "fullTitle": "無等至尊宗喀巴大師所著菩提道次第廣論四家合註善解諸難處‧大乘道明炬論",
+ "lang": "zh-hant",
+ "version": 64,
+ "description": "《菩提道次第廣論四家合註》，是《菩提道次第廣論》公認最權威的註釋著作。為巴梭法王、語王堅穩尊者、妙音笑大師及札帝格西四位高僧，各自針對《廣論》所撰寫的箋註，其內容為眾所認可，各家箋註彼此之間不相妨礙、重疊，且能交相輝映、互為補充。後人將此四家彙為一編，以《四家合註》的面貌問世。",
+ "translationCommittee": "哈爾瓦．嘉木樣洛周仁波切、如月格西授義。真如老師總監。主譯譯師釋如法。主校譯師釋如密。主潤譯師釋如吉。審義譯師釋性華。合校潤譯師釋如行。語譯譯師釋性忠。參異譯師釋性柏。考據譯師釋性展、釋性理。譯場行政釋性勇、釋性體、釋性由、釋性回、張承、張波、王士豪。第5冊〈奢摩他〉譯場檀越李玉瑩、舒子正、郭淑娩郭啓東闔家、鄧宏忠尹淑萍闔家、劉冰梅、錢本錚⋅朱希孟、183⋅203親師生、三寶弟子、廖明燦⋅唐啓慧、陳廣儀。第6冊〈毗缽舍那1〉譯場檀越舒子正⋅李玉瑩、李佳盈⋅康詠思、郭淑娩⋅黃詩驊、S19G012C、劉和闔家、張雅雯鄭朵恩闔家、王柏凱、黃顯珺、林禹丞、三寶弟子、林立苹闔家、瞿仁美。",
+ "originalList": [
+  "印度：哲蚌寺果芒僧院圖書館，2005"
+ ],
+ "referenceList": [
+  "中國：甘肅拉卜楞寺長函，1807",
+  "中國：拉薩布達拉宮雪印經院，1946",
+  "印度：哲霍長壽法會小組，2005",
+  "妙音笑大師單註長函，年代不詳"
+ ],
+ "respStmt": [
+  {
+   "id": "work-author-e4cb05c0-3d31-4fed-b780-f26c37db4e3d",
+   "resp": "造論",
+   "name": "宗喀巴・善慧名稱",
+   "name_zh": "宗喀巴・善慧名稱",
+   "name_bo": "ཙོང་ཁ་པ་བློ་བཟང་གྲགས་པ།",
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1357,
+   "deathYear": 1419,
+   "title": "大師",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-28e885d9-32a6-42ba-bd69-4239321af122",
+   "resp": "合註",
+   "name": "巴梭法王",
+   "name_zh": "巴梭法王",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1537,
+   "deathYear": 1605,
+   "title": null,
+   "type": "Author"
+  },
+  {
+   "id": "work-author-815dfc11-b42f-4450-8abd-e8b4303544c7",
+   "resp": "合註",
+   "name": "語王堅穩",
+   "name_zh": "語王堅穩",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": null,
+   "deathYear": null,
+   "title": "尊者",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-647541c2-f95f-4fa1-a76c-7567daea56db",
+   "resp": "合註",
+   "name": "妙音笑・語王精進",
+   "name_zh": "妙音笑・語王精進",
+   "name_bo": "འཇམ་དབྱངས་བཞད་པ ༠༡་ངག་དབང་བརྩོན་འགྲུས།",
+   "name_en": "Jamyang Zhepa 01 Ngawang Tsondru",
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1648,
+   "deathYear": 1721,
+   "title": "大師",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-af09526a-b153-4a27-abd8-3a225c97b7a3",
+   "resp": "合註",
+   "name": "札帝格西・大寶義成",
+   "name_zh": "札帝格西・大寶義成",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1701,
+   "deathYear": 1800,
+   "title": null,
+   "type": "Author"
+  },
+  {
+   "id": "work-author-e0d13c44-e275-4af9-beda-41f796697344",
+   "resp": "總監",
+   "name": "真如",
+   "name_zh": "真如",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": null,
+   "deathYear": null,
+   "title": "老師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-45bde8b9-1d5d-4569-89f1-1d0fbd282a53",
+   "resp": "主譯",
+   "name": "如法",
+   "name_zh": "如法",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1984,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-49ddac56-9751-4996-93f6-501857ceefd5",
+   "resp": "主校",
+   "name": "如密",
+   "name_zh": "如密",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1983,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  }
+ ],
+ "volume": 16,
+ "volumeList": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  27,
+  28,
+  29,
+  30
+ ],
+ "volumeStart": 1,
+ "secret": 0,
+ "permission": "PUBLIC",
+ "catalogs": [
+  "修心道次/道次第"
+ ],
+ "catalogs2": [
+  "道次第修心"
+ ],
+ "coverList": [],
+ "meta_data": [
+  {
+   "id": "work-meta-data-73cb0492-85f9-4aff-8be1-d87592006e58",
+   "value": "[福田書屋-四家合註經典系列](https://store.bwpublish.com/book?category=%E7%A6%8F%E6%99%BA%E6%96%87%E5%8C%96&subCategory=%E5%9B%9B%E5%AE%B6%E5%90%88%E8%A8%BB%E7%B6%93%E5%85%B8%E7%B3%BB%E5%88%97)",
+   "type": "purchase_link",
+   "label": "請購連結"
+  }
+ ],
+ "_style_sheet": [
+  {
+   "id": "work-theme-3796e73e-e755-46e6-bf9f-eaf5269db3f6",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000029/css/dark.css"
+  },
+  {
+   "id": "work-theme-d03e61ef-0020-4f2d-af23-f28219c7fe3e",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000029/css/main.css"
+  }
+ ]
+}

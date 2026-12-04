@@ -1,0 +1,110 @@
+{
+ "id": "work-cca560ed-38b1-428d-a90a-e65e7df3b436",
+ "type": "work",
+ "timestamp": "2023-11-01T05:50:30Z",
+ "work": "B000158",
+ "title": "菩提道次第引導科判",
+ "fullTitle": "菩提道次第引導科判",
+ "lang": "zh-hant",
+ "version": 6,
+ "description": "《菩提道次第引導科判》，至尊宗喀巴大師造，收錄於《宗喀巴大師文集》第14函。此文為大師專就如何引導菩提道次第教授述作科判，俾吾輩學者得依斯文憶持宗要。依之起修，如師父所言：千穩百當。願服膺而行。",
+ "translationCommittee": "大慈恩・月光國際譯經院真如老師總監。如月格西授義。2022年4月底初稿譯師釋性信初稿譯訖，2022年5月17釋性信自行再校一過。2022年7月2日主譯釋如密核對並與初稿譯師釋性信潤飾一遍。2022年11月12日釋如密與主校釋如法會校竟。此文大抵如《廣論》科判，然大師自另著科文一編。今譯雖循尊法師舊文，然亦依譯經院與如月格西審定法相，並從藏文原文所述而略事修訂。譯場檀越楊淑蓉林錫昌闔家、徐增英⋅顧宗光。",
+ "originalList": [
+  "《宗喀巴大師文集》對勘本冊14，印度：父子三尊文集編輯室，2019。"
+ ],
+ "referenceList": [],
+ "respStmt": [
+  {
+   "id": "work-author-d71243c4-deef-492f-aa51-b1a13fbdd30d",
+   "resp": "造",
+   "name": "宗喀巴・善慧名稱",
+   "name_zh": "宗喀巴・善慧名稱",
+   "name_bo": "ཙོང་ཁ་པ་བློ་བཟང་གྲགས་པ།",
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1357,
+   "deathYear": 1419,
+   "title": "大師",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-e9ee5ee2-d709-4601-8594-5965f1abadf2",
+   "resp": "總監",
+   "name": "真如",
+   "name_zh": "真如",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": null,
+   "deathYear": null,
+   "title": "老師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-699de4d6-7094-465a-b6ac-5f7f6e2cbab7",
+   "resp": "主譯",
+   "name": "如密",
+   "name_zh": "如密",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1983,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-487874b7-f7e0-44b7-8e13-7f14ae7eb573",
+   "resp": "主校",
+   "name": "如法",
+   "name_zh": "如法",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1984,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  }
+ ],
+ "volume": 1,
+ "volumeList": [
+  1
+ ],
+ "volumeStart": 1,
+ "secret": 0,
+ "permission": "PUBLIC",
+ "catalogs": [
+  "修心道次/道次第"
+ ],
+ "catalogs2": [
+  "道次第修心",
+  "祖師文集"
+ ],
+ "coverList": [],
+ "meta_data": [],
+ "_style_sheet": [
+  {
+   "id": "work-theme-b7a8bc9a-294f-49de-b86d-1a8222f9ab84",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000158/css/main.css"
+  },
+  {
+   "id": "work-theme-c543f40d-fe3f-4d33-a6b5-36770732a3ac",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000158/css/dark.css"
+  }
+ ]
+}

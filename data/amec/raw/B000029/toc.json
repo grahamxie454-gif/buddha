@@ -1,0 +1,578 @@
+{
+ "toc": [
+  {
+   "id": "toc-12b0cf54-613f-450d-9485-cc1e98f2dc79",
+   "nodeType": "node",
+   "label": "譯場成員",
+   "work": "B000029",
+   "volume": 1,
+   "anchor": "toc-anchor-ea2e6e05-0952-4918-bec6-1bc7c849516c",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-ae4ebb7e-f4af-4934-845a-aec53edbe70b",
+   "nodeType": "node",
+   "label": "日宗仁波切序",
+   "work": "B000029",
+   "volume": 1,
+   "anchor": "toc-anchor-3284ac8d-e6f0-4b82-aa4e-601edb4f8674",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-badaa5ee-c03a-4df5-bce8-f1b7f5d0e0b8",
+   "nodeType": "node",
+   "label": "總監序言",
+   "work": "B000029",
+   "volume": 1,
+   "anchor": "toc-anchor-c243bae1-54e2-459d-9a17-51aa5780f3e5",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-526c0e27-7bd4-4188-9b43-b589a6dd93a0",
+   "nodeType": "node",
+   "label": "出版說明",
+   "work": "B000029",
+   "volume": 1,
+   "anchor": "toc-anchor-42d6fbe6-15e5-4969-9b5d-ad203a01c4de",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-d8206d2d-087c-49e9-8514-4a4c133105ad",
+   "nodeType": "node",
+   "label": "編輯凡例",
+   "work": "B000029",
+   "volume": 1,
+   "anchor": "toc-anchor-ae51ad15-ff4e-435e-af85-119062b83a1a",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-057615ed-2b86-4a4f-9fda-37a15d91b3b7",
+   "nodeType": "node",
+   "label": "箋註序言",
+   "work": "B000029",
+   "volume": 2,
+   "anchor": "toc-anchor-9221427b-e9cb-415b-a74a-34efbc5c988b",
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-10-06T19:17:57Z"
+   }
+  },
+  {
+   "id": "toc-865c54a1-2e55-443e-9eed-34294cbe3b55",
+   "nodeType": "folder",
+   "label": "道前基礎",
+   "work": "B000029",
+   "volume": 2,
+   "anchor": "toc-anchor-6ca8903d-18ef-47c6-b282-06931ed3dac0",
+   "children": [
+    {
+     "id": "toc-d391266f-c3ae-474e-9734-c3508b319eaf",
+     "nodeType": "node",
+     "label": "皈敬頌",
+     "work": "B000029",
+     "volume": 2,
+     "anchor": "toc-anchor-6ca8903d-18ef-47c6-b282-06931ed3dac0",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-10-06T19:17:57Z"
+     }
+    },
+    {
+     "id": "toc-08e54c29-9954-4b85-b18e-d05740668b1f",
+     "nodeType": "node",
+     "label": "造者殊勝",
+     "work": "B000029",
+     "volume": 2,
+     "anchor": "toc-anchor-cba87d55-0483-40d3-8e68-8e4f7f8332a7",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2023-10-06T19:17:57Z"
+     }
+    },
+    {
+     "id": "toc-e8aff1ed-b20f-4c0b-b489-21a7d10cd3a5",
+     "nodeType": "node",
+     "label": "法殊勝",
+     "work": "B000029",
+     "volume": 3,
+     "anchor": "toc-anchor-ed99819a-964d-4c90-ad36-2663aa42df68",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2025-09-22T20:45:57Z"
+     }
+    },
+    {
+     "id": "toc-a6551594-b043-4bb4-a714-2cd11613cfa9",
+     "nodeType": "node",
+     "label": "講聞軌理",
+     "work": "B000029",
+     "volume": 3,
+     "anchor": "toc-anchor-76992145-561e-45a9-9772-9fc884e4e723",
+     "children": [],
+     "meta": {
+      "version": "1.0.1",
+      "timestamp": "2025-09-22T20:45:57Z"
+     }
+    },
+    {
+     "id": "toc-3e451f30-f008-421a-adce-326e62be39ea",
+     "nodeType": "node",
+     "label": "親近善士",
+     "work": "B000029",
+     "volume": 4,
+     "anchor": "toc-anchor-7061e40e-e9a2-491a-9102-f53c381fbdd9",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:39:29Z"
+     }
+    },
+    {
+     "id": "toc-e9bf17c4-7b2c-4920-a28b-792f3d98432a",
+     "nodeType": "node",
+     "label": "修習軌理",
+     "work": "B000029",
+     "volume": 5,
+     "anchor": "toc-anchor-40182816-3c27-4930-b747-524c2f667beb",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:39:58Z"
+     }
+    },
+    {
+     "id": "toc-f43efd9f-a919-456a-9910-de7b51931f1a",
+     "nodeType": "node",
+     "label": "暇滿",
+     "work": "B000029",
+     "volume": 6,
+     "anchor": "toc-anchor-7ea71b80-d534-4c94-a232-7f632418dfcc",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:40:56Z"
+     }
+    },
+    {
+     "id": "toc-9d3d452c-31b8-4627-afc3-a391c8a81cd6",
+     "nodeType": "node",
+     "label": "道總建立",
+     "work": "B000029",
+     "volume": 6,
+     "anchor": "toc-anchor-483555e1-585a-4a1b-8e6e-8462e8616666",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:40:56Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-10-06T19:17:57Z"
+   }
+  },
+  {
+   "id": "toc-e50daf24-df52-4c87-bd1c-2dc1ec10316b",
+   "nodeType": "folder",
+   "label": "共下士道",
+   "work": "B000029",
+   "volume": 7,
+   "anchor": "toc-anchor-427cde1a-106f-4e85-bd1f-08782f1ae49a",
+   "children": [
+    {
+     "id": "toc-545d4af6-c046-44f6-9b6f-26e7ba9cbc6b",
+     "nodeType": "node",
+     "label": "念死無常",
+     "work": "B000029",
+     "volume": 7,
+     "anchor": "toc-anchor-427cde1a-106f-4e85-bd1f-08782f1ae49a",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:42:08Z"
+     }
+    },
+    {
+     "id": "toc-bd51ad99-84dd-46ac-a9cc-c57e98b584c4",
+     "nodeType": "node",
+     "label": "三惡趣苦",
+     "work": "B000029",
+     "volume": 8,
+     "anchor": "toc-anchor-01e286e8-9788-4da2-92c8-0291755bcc7a",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:42:30Z"
+     }
+    },
+    {
+     "id": "toc-01f58f19-1249-4f54-b241-3283e3c49dfa",
+     "nodeType": "node",
+     "label": "皈依三寶",
+     "work": "B000029",
+     "volume": 9,
+     "anchor": "toc-anchor-7ee9e079-0944-4cb5-b59b-aea0cff3661b",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-07-21T04:43:05Z"
+     }
+    },
+    {
+     "id": "toc-90e5c25a-1a83-4921-abe0-f9ada008aaae",
+     "nodeType": "node",
+     "label": "深信業果",
+     "work": "B000029",
+     "volume": 10,
+     "anchor": "toc-anchor-627e733f-102c-4a8b-a864-899d9e8ebde0",
+     "children": [],
+     "meta": {
+      "version": "1.1",
+      "timestamp": "2022-09-21T23:03:39Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:42:08Z"
+   }
+  },
+  {
+   "id": "toc-a36f4e5c-978d-4cdd-a12a-f6fa7ef69e2c",
+   "nodeType": "node",
+   "label": "止觀總說",
+   "work": "B000029",
+   "volume": 27,
+   "anchor": "toc-anchor-5d5e180a-4997-4e2e-9a3f-c507983b27b7",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:56Z"
+   }
+  },
+  {
+   "id": "toc-825d89d4-63d8-43d5-a7b4-2f082e299ad2",
+   "nodeType": "folder",
+   "label": "別學奢摩他法",
+   "work": "B000029",
+   "volume": 27,
+   "anchor": "toc-anchor-16436fc1-e285-4108-abbe-1cf19d4cc41a",
+   "children": [
+    {
+     "id": "toc-e22ad65d-32d4-492c-a7b1-ba6f7084847b",
+     "nodeType": "node",
+     "label": "修止前行、次第",
+     "work": "B000029",
+     "volume": 27,
+     "anchor": "toc-anchor-16436fc1-e285-4108-abbe-1cf19d4cc41a",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:56Z"
+     }
+    },
+    {
+     "id": "toc-4ee0e305-c82c-40f3-8475-2f27c31029f8",
+     "nodeType": "node",
+     "label": "修止所緣",
+     "work": "B000029",
+     "volume": 28,
+     "anchor": "toc-anchor-a9c99b3a-17e4-45d1-9eb1-0f0a9aa11623",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:46Z"
+     }
+    },
+    {
+     "id": "toc-8ce3fa17-384b-4a17-a6ca-1b852e301f9b",
+     "nodeType": "node",
+     "label": "注心之理",
+     "work": "B000029",
+     "volume": 28,
+     "anchor": "toc-anchor-e6a9ebc9-dc0b-4ee5-a59b-d36386d7e757",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:46Z"
+     }
+    },
+    {
+     "id": "toc-a4a40640-5e59-45e9-9e7c-0de934154635",
+     "nodeType": "node",
+     "label": "有無沉掉應如何修",
+     "work": "B000029",
+     "volume": 29,
+     "anchor": "toc-anchor-24b5690c-3b57-49c1-bf32-62d0d9d66990",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:25Z"
+     }
+    },
+    {
+     "id": "toc-c7580dec-2fac-41ab-92da-5f5420d1583b",
+     "nodeType": "node",
+     "label": "依彼引生住心次第",
+     "work": "B000029",
+     "volume": 29,
+     "anchor": "toc-anchor-8af6008f-b6b8-495f-b67b-c4d733bc45c3",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:25Z"
+     }
+    },
+    {
+     "id": "toc-df65361e-77ac-4be6-ae43-6b19e7e84ef5",
+     "nodeType": "node",
+     "label": "寂止成與未成之界限",
+     "work": "B000029",
+     "volume": 30,
+     "anchor": "toc-anchor-a6a9aaae-1862-426e-9f5d-2f505463ca85",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:15Z"
+     }
+    },
+    {
+     "id": "toc-04ca7c00-2dc5-4661-ae01-fdc0cb5972e3",
+     "nodeType": "node",
+     "label": "依奢摩他趣道軌理",
+     "work": "B000029",
+     "volume": 30,
+     "anchor": "toc-anchor-f3291056-8602-49fa-afd6-2ca899f02a01",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2026-06-16T18:33:15Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:56Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-fa001463-8615-4901-9ab0-eb34d19ab150",
+   "nodeType": "node",
+   "label": "前言",
+   "work": "B000029",
+   "volume": 1,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-24T08:35:24Z"
+   }
+  },
+  {
+   "id": "toc-a0354652-5d2e-4382-9b49-207faff721f6",
+   "nodeType": "node",
+   "label": "卷一",
+   "work": "B000029",
+   "volume": 2,
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2023-10-06T19:17:57Z"
+   }
+  },
+  {
+   "id": "toc-cc2363ce-1955-48ec-86f2-43bd753cd612",
+   "nodeType": "node",
+   "label": "卷二",
+   "work": "B000029",
+   "volume": 3,
+   "children": [],
+   "meta": {
+    "version": "1.0.1",
+    "timestamp": "2025-09-22T20:45:57Z"
+   }
+  },
+  {
+   "id": "toc-483f1521-a57a-429a-8ac1-3c41239fdf9d",
+   "nodeType": "node",
+   "label": "卷三",
+   "work": "B000029",
+   "volume": 4,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:39:29Z"
+   }
+  },
+  {
+   "id": "toc-b9486068-5637-4f8f-983a-e3b10438fbe9",
+   "nodeType": "node",
+   "label": "卷四",
+   "work": "B000029",
+   "volume": 5,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:39:58Z"
+   }
+  },
+  {
+   "id": "toc-d5a38def-5ce4-4ccd-a131-861ce13172ed",
+   "nodeType": "node",
+   "label": "卷五",
+   "work": "B000029",
+   "volume": 6,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:40:56Z"
+   }
+  },
+  {
+   "id": "toc-35361f6a-ad91-48b4-9ee9-5dbc35a9a789",
+   "nodeType": "node",
+   "label": "卷六",
+   "work": "B000029",
+   "volume": 7,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:42:08Z"
+   }
+  },
+  {
+   "id": "toc-bccbc852-0075-414b-b5a3-34ed5ebc80cc",
+   "nodeType": "node",
+   "label": "卷七",
+   "work": "B000029",
+   "volume": 8,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:42:30Z"
+   }
+  },
+  {
+   "id": "toc-9494e3ea-488d-4aa3-aa8d-729b9475777a",
+   "nodeType": "node",
+   "label": "卷八",
+   "work": "B000029",
+   "volume": 9,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:43:05Z"
+   }
+  },
+  {
+   "id": "toc-857c530b-68e8-48a5-9f4b-e0d15f773bc1",
+   "nodeType": "node",
+   "label": "卷九",
+   "work": "B000029",
+   "volume": 10,
+   "children": [],
+   "meta": {
+    "version": "1.1",
+    "timestamp": "2022-09-21T23:03:39Z"
+   }
+  },
+  {
+   "id": "toc-f017910c-210c-4ade-9d46-099e104b8b31",
+   "nodeType": "node",
+   "label": "卷十",
+   "work": "B000029",
+   "volume": 11,
+   "children": [],
+   "meta": {
+    "version": "1.1",
+    "timestamp": "2022-09-21T23:05:22Z"
+   }
+  },
+  {
+   "id": "toc-bcc30bab-af58-43d0-b1ff-5e7484513890",
+   "nodeType": "node",
+   "label": "卷十一",
+   "work": "B000029",
+   "volume": 12,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2022-01-04T13:05:52Z"
+   }
+  },
+  {
+   "id": "toc-2301e83c-35ab-4f3f-9d50-82dcf375f588",
+   "nodeType": "node",
+   "label": "卷二十六",
+   "work": "B000029",
+   "volume": 27,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:56Z"
+   }
+  },
+  {
+   "id": "toc-64b5dd03-423f-492a-b0d8-e171f900814d",
+   "nodeType": "node",
+   "label": "卷二十七",
+   "work": "B000029",
+   "volume": 28,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:46Z"
+   }
+  },
+  {
+   "id": "toc-7ed0b152-c953-4330-b0ac-a72a7bf35df2",
+   "nodeType": "node",
+   "label": "卷二十八",
+   "work": "B000029",
+   "volume": 29,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:25Z"
+   }
+  },
+  {
+   "id": "toc-4d0a428b-b7c3-4bff-8c49-ae9a70ca4461",
+   "nodeType": "node",
+   "label": "卷二十九",
+   "work": "B000029",
+   "volume": 30,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2026-06-16T18:33:15Z"
+   }
+  }
+ ]
+}

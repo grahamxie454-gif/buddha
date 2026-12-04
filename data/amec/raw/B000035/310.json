@@ -1,0 +1,152 @@
+{
+ "id": "volume-fc56c768-4f73-4647-acb2-b8e17f66076c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.2",
+ "timestamp": "2026-02-12T22:07:48Z",
+ "volume": 310,
+ "work": "B000035",
+ "title": "0310　以法破除邪解，振興西藏佛教",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-dc2d7551-e3e0-4cae-98ca-3b73dc4dfc3d",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P6-LL5 ~ P6-LL3 此復住於哦日三載……令聖教寶悉離垢染。"
+  },
+  {
+   "id": "volume-front-eacb6927-6b70-43ab-af21-d96973d566af",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P135-LL2 ~ P137-LL7 此復住於阿里三載……泛指印度人。"
+  },
+  {
+   "id": "volume-front-bfc7b4de-fd67-49fe-b72e-57a610b2c633",
+   "type": "front",
+   "title": "備註",
+   "value": "四家合註《白話校註集》第1冊 P138-LL3註釋④ ~ P139-L6註釋⑥完 阿里上部……大約相當於現今日喀則地區。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-8f2a5bd1-fa26-4222-8c3a-1ab045f779b8",
+   "type": "media",
+   "title": "13031001.jpg",
+   "mediaType": "image/jpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/310/929ba51c-674d-4817-97ef-ae3191ee0b09",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-4efc6e13-2f29-410c-af32-361d7a1bcfc0",
+   "type": "media",
+   "title": "13031003.jpg",
+   "mediaType": "image/jpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/310/41e51465-7ef2-4491-8392-f01fb70289a1",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-0a3a49ac-40ee-4b08-ac6d-9a38cc816b5d",
+   "type": "media",
+   "title": "13031004.jpg",
+   "mediaType": "image/jpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/310/88c93817-1b97-40bc-8a3a-2e64e9d44d33",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-cbc6e112-4247-4051-a33e-264e2c561258",
+   "type": "media",
+   "title": "13031002.jpg",
+   "mediaType": "image/jpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/310/81c58b5d-4144-448f-a07e-3df90646a93f",
+   "keywords": [],
+   "duration": null,
+   "fileName": null
+  },
+  {
+   "id": "volume-media-0189f833-b74a-4d91-90f0-c23b8492962c",
+   "type": "media",
+   "title": "廣海明月0310音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/310/63c1fe22-7c38-47ae-b1f4-1b8279a2eb69",
+   "keywords": [],
+   "duration": 487,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-63abb7f0-0715-43fb-b7a9-91397d4b6ee6",
+  "duration_start": "2021-03-18",
+  "duration_end": "2021-03-21"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"310\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"310\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><figure class=\"table\"><table style=\"border-style:solid;border-width:0px;\"><tbody><tr><td style=\"border-style:solid;border-width:0px;text-align:center;\" colspan=\"3\"><figure class=\"image image_resized\" style=\"width:50%;\"><img src=\"https://cdn.amec.amrtf.org/taskMedia/task-3c81ff6c-14e1-44ed-8914-d8cdf364e5dd/64d7eb9f-e9d9-4c2f-9979-e823d93686e3.jpg\"></figure></td></tr><tr><td style=\"border-style:solid;border-width:0px;\"><figure class=\"image\"><img src=\"https://cdn.amec.amrtf.org/taskMedia/task-3c81ff6c-14e1-44ed-8914-d8cdf364e5dd/c9f3c952-80d5-4ca3-ab2e-494e962aacfd.jpg\"></figure></td><td style=\"border-style:solid;border-width:0px;\"><figure class=\"image\"><img src=\"https://cdn.amec.amrtf.org/taskMedia/task-3c81ff6c-14e1-44ed-8914-d8cdf364e5dd/37acc14e-555f-460a-9621-1fa8cb616cbf.jpg\"></figure></td><td style=\"border-style:solid;border-width:0px;\"><figure class=\"image\"><img src=\"https://cdn.amec.amrtf.org/taskMedia/task-3c81ff6c-14e1-44ed-8914-d8cdf364e5dd/2210b20e-aa23-45b7-a958-2f1bf06522b7.jpg\"></figure></td></tr></tbody></table></figure><span class=\"toc-anchor\" id=\"toc-anchor-8dc9e6ef-be2c-4589-abc7-19210f7b670d\" data-toc-ids=\"[&quot;toc-bacb203d-46b2-4996-9705-1671ba1b2c3f&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-2e277f79-bd96-4249-90dd-6498132d517b\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間，請大家把《四家合註入門》翻到 135 頁，看最下面的倒數第 2 行。<span class=\"seek-to\" id=\"seek-to-9ae0c214-f2bf-40fb-bdf9-4116136e8b58\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"00:17\" data-time=\"17\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"scripture-kai\">此復住於阿里三載，聶塘九歲，衛藏餘處五年之中，為諸善士開示經咒教典教授，罄盡無餘。</span><span class=\"scripture-kai super-supannotation-yu\"> </span><span class=\"scripture-kai scripture-supannotation-yu\">《甘丹法源史》謂覺窩尊生於壬午年，五十九歲時自印度啟程，六十歲時抵尼泊爾，六十一歲至阿里，六十三歲至前藏，七十三歲時圓寂於聶塘，駐錫藏地十一載，此為一說。又那措所傳善本方志謂覺窩尊生於庚午年，五十七歲時自印度啟程，當年歲末入藏，甲午年七十三歲圓寂，於藏地駐十七載。二說之中，雖以前說為主，然此《道次第》中所說者，順應後說。尊者駐藏十七載，</span><span class=\"scripture-kai\">聖教規模諸已沒者，重新建樹，諸略存軌，倍令增廣，諸被邪解垢穢染者，皆善治除，令聖教寶悉離垢染。</span><span class=\"seek-to\" id=\"seek-to-9b4e0d3d-30f7-48e7-aa00-fb59810c5dce\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"01:43\" data-time=\"103\" data-is-hide=\"false\"></span></p></blockquote><p>這像一個阿底峽尊者的大事年表。那我們可以看仁波切的講記，說到了西藏以後，「<span class=\"scripture-kai\">此復住於阿里三載，聶塘九歲，衛藏餘處五年之中</span>」，共十七年。在阿里地區住了三年吧！在聶塘住了九年，然後衛藏餘處五年。<span class=\"seek-to\" id=\"seek-to-5685dcb1-5489-4ba7-8952-8d4d9288a537\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"02:12\" data-time=\"132\" data-is-hide=\"false\"></span></p><p>我們先了解一下「阿里」，阿底峽尊者進入西藏的時候是古格王朝所統一的地區；阿里上部就是西藏阿里西部的一個地區的名字，大約相當於現今的扎達縣，有去過朝聖的人應該都知道。「聶塘九歲」，那聶塘也是西藏的一個地名，它靠拉薩很近，是位於拉薩西郊的曲水縣，這個聶塘寺也是阿底峽尊者示寂的地方。種敦巴尊者在此建有度母寺，這個聶塘寺是一個很小的寺院。<span class=\"seek-to\" id=\"seek-to-86a309d5-1141-4e74-8cf7-d352ae3d7840\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"02:57\" data-time=\"177\" data-is-hide=\"false\"></span></p><p>他有五年之中是在「衛藏餘處」。那麼衛藏是在什麼地區呢？也是西藏的一個地區的名字，「衛」是中央的意思，就是指前藏，大約相當於現今的拉薩市，還有山南地區、林芝地區西部，大概都是在拉薩附近這一區。所以在十七年，「<span class=\"scripture-kai\">為諸善士開示經咒教典教授，罄盡無餘</span>」，開示了很多顯密的教法，在這十七年中說法。<span class=\"seek-to\" id=\"seek-to-dc462dd0-04a9-4337-9f21-0d3951867989\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"03:33\" data-time=\"213\" data-is-hide=\"false\"></span></p><p>接著，語王尊者依《甘丹法源史》提出了一個疑點──《甘丹法源史》是福稱大師所著的──這裡邊的疑點是說：覺窩傑生於壬午年，五十九歲的時候從印度啟程，六十歲的時候抵尼泊爾，六十一歲到阿里，六十三歲至前藏，七十三歲的時候圓寂於聶塘，駐錫藏地十一年，這是一個說法。語王尊者把這個註解寫出來，仁波切說這個不是很重要。<span class=\"seek-to\" id=\"seek-to-adbb6aec-5c0b-4e2b-a4c6-422dc34d87fd\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"04:06\" data-time=\"246\" data-is-hide=\"false\"></span></p><p>還有「<span class=\"scripture-supannotation-yu\">那措所傳善本方志</span>」，那措譯師也撰寫了一本遊記，比較有根據，資料是確切的。其中有提到：覺窩傑尊者生於庚午年，五十七歲的時候從印度啟程，也就是五十七歲的時候從印度出發了，在路上。「<span class=\"scripture-supannotation-yu\">當年歲末入藏</span>」，就在那一年的年底蒞臨藏地。走了多久了呀？走了一年喔！「<span class=\"scripture-supannotation-yu\">甲午年</span>」就是木馬年，七十三歲的時候圓寂，於藏地駐十七年。「<span class=\"scripture-supannotation-yu\">二說之中，雖以前說為主</span>」，這是有兩個說法，但是以前面的說法為主。「<span class=\"scripture-supannotation-yu\">然此《道次第》中所說者，順應後說</span>」，《廣論》的文中主要是依據後者的這個十七年的說法。<span class=\"seek-to\" id=\"seek-to-763fb7f2-5355-43cd-afe6-d718ea603bbd\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"05:03\" data-time=\"303\" data-is-hide=\"false\"></span></p><p>「<span class=\"scripture-supannotation-yu\">尊者駐藏十七載，</span><span class=\"scripture-kai\">聖教規模諸已沒者</span>」，就在藏地駐錫十七年的過程中，這個「諸已沒者」是怎麼回事呢？為什麼聖教的規模已經沒了呢？這裡邊就涉及到一個破壞佛教的王──朗達瑪，他破壞佛教，後七十年間隱沒不振的這個道軌──被他破壞得很慘！阿底峽尊者來了之後，就把朗達瑪破壞後的佛教的這個道軌重新地建樹。「<span class=\"scripture-kai\">諸略存軌，倍令增廣，諸被邪解垢穢染者，皆善治除</span>」，就像所謂「藍裙班智達」，還有「紅色阿雜惹」所傳的灌頂和說法，這所有的部分，這些邪解、邪分別的部分都完善地清除，「<span class=\"scripture-kai\">令聖教寶悉離垢染</span>」。<span class=\"seek-to\" id=\"seek-to-62e7d039-e500-47a0-9114-509d44724814\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"05:58\" data-time=\"358\" data-is-hide=\"false\"></span></p><p>大家可以想一下，十七年先要去重新建樹被朗達瑪破壞的這個佛教，已經快隱沒了、非常不振作的這樣的道軌──已經快隱沒的趕快重新建樹。有的是殘缺的、部分的，倍令增廣。還有邪說，不是善知識說的、也不是佛教，染濁了這個道軌，要把它淨化掉、悉離垢染。<span class=\"seek-to\" id=\"seek-to-9fb06691-958e-4278-965e-9e033f6a3413\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"06:25\" data-time=\"385\" data-is-hide=\"false\"></span></p><p>這對我們後學的人來說，阿底峽尊者這個整頓、來拯救是多麼重要的一件事情！不然令染濁的這種道軌傳到現在的話，那真是貽害萬年哪！修行者都會被傳出來的這個染汙的道軌全部毀掉了。好不容易萌生出想要修行的心，想要去了解什麼是佛說，碰到一個這樣的沒有清淨傳承、胡亂解說的邪說，簡直是太殘酷了！<span class=\"seek-to\" id=\"seek-to-1e88ad07-2508-472a-9bfc-408bc0e69477\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"07:01\" data-time=\"421\" data-is-hide=\"false\"></span></p><p>所以，我們能夠學到這個清淨的傳軌──那爛陀寺的清淨傳軌、阿底峽尊者的清淨傳軌，真的要好好地感恩阿底峽尊者。你看！五十七歲啟程，完全到了一個異鄉，到了一個海拔那麼高的地方，而且語言不通，最後把生命獻給了佛教，所以才有今天的傳承未斷，如此清淨的道軌傳到現在。<span class=\"seek-to\" id=\"seek-to-99620c9a-0ec0-4dd2-b505-660ee2187521\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"07:30\" data-time=\"450\" data-is-hide=\"false\"></span></p><p>看他去的時候，那個西藏的佛教是非常慘的，這樣一個大德，就把它全部地整頓好、振作起來。所以師父說：「聖人不出，萬古如長夜！」聖人一出，多麼深的長夜也都會出現日出、出現光明，眾生的迷惘也都會被導正，這真是感銘肺腑的深恩！所以我們要用好好修行、好好聽聞、思惟、修行的這樣一個供養，來報答阿底峽尊者、報答所有的傳承善知識！<span class=\"seek-to\" id=\"seek-to-97d7bc86-dbe7-4586-bfcf-decdfebc3f2a\" data-media-id=\"volume-media-0189f833-b74a-4d91-90f0-c23b8492962c\" data-label=\"08:06\" data-time=\"486\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-fc7d24fc-2245-4b28-b115-cb693590a5bd",
+   "value": "2021-03-18",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-9f75f79a-80c5-4874-930c-3360d3b7ae70",
+   "value": "2021-03-21",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/310",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "d96b6b7d-5d19-4716-80ff-038fc7a1e987",
+   "type": "revisionDesc",
+   "when": "2021-05-18T21:55:26Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "3da1dcc9-91b5-4ef0-ab93-f8ac5502d670",
+   "type": "revisionDesc",
+   "when": "2021-05-19T23:58:27Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新標題"
+  },
+  {
+   "id": "824450eb-b5eb-4858-a06e-805a51beec0b",
+   "type": "revisionDesc",
+   "when": "2026-02-12T22:07:48Z",
+   "version": "1.2",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

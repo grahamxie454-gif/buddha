@@ -1,0 +1,112 @@
+{
+ "id": "volume-4fd18c8e-1c6f-4ba7-ba11-2ee92b590bf8",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.2",
+ "timestamp": "2026-02-10T20:12:30Z",
+ "volume": 307,
+ "work": "B000035",
+ "title": "0307　尊者於大菩提寺三次辯勝外道",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-1f44e9c5-6084-43ff-b5d7-212d4831d17d",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P6-L1 ~ P6-L6 於聖教所作事中分二……一切皆受教。」"
+  },
+  {
+   "id": "volume-front-81232091-b787-4440-9749-af910dd5570f",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P130-L6 ~ P131-L10 於聖教所作事中分二……這是擊敗外道的事蹟。"
+  },
+  {
+   "id": "volume-front-230d7118-d09a-479f-a6d7-5428325e4607",
+   "type": "front",
+   "title": "備註",
+   "value": "四家合註《白話校註集》第1冊 P134-L8註釋① ~ P134-LL1註釋②完 金剛座 佛教聖地之一……寺規嚴明，戒行端肅。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-18eca040-dc10-4832-988e-065a563658e9",
+   "type": "media",
+   "title": "廣海明月0307音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/307/c0193c12-a83a-4900-af92-c856b32b2d83",
+   "keywords": [],
+   "duration": 673,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-3b0931c7-eebd-43f4-9c00-89d92389f226",
+  "duration_start": "2021-03-08",
+  "duration_end": "2021-03-10"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"307\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"307\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-6dd70298-4eb8-44b9-882e-2a4760ee2578\" data-toc-ids=\"[&quot;toc-8db0bb6c-d66b-4861-b70b-4792513324c0&quot;,&quot;toc-7a188f36-d967-4807-925b-2d1be52e52d4&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-e43b171a-f34d-49b1-b9b8-162b81f24a2a\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>在阿底峽尊者獲得了殊勝的功德之後，於聖教所作的事業。請大家翻到《入門》的 130 頁，「<span class=\"scripture-kai\">於聖教所作事中分二</span>」，我們可以看一下原文。<span class=\"seek-to\" id=\"seek-to-b113ca5e-0b1a-4259-84a1-6a50cf89fe48\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"00:23\" data-time=\"23\" data-is-hide=\"false\"></span></p><blockquote><p class=\"no-indent\"><span class=\"scripture-outline\">於聖教所作事中分二：一、於印度所作事理；二、藏中所作事理。今初：</span></p><p><span class=\"scripture-kai\">於勝金剛座大菩提寺，曾經三次以法戰敗外道惡論，住持佛教。即於</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">內道佛乘上部之中觀、唯識；下部之一切有部、經部</span><span class=\"scripture-kai\">自部上下聖教，所有未達、邪解、疑惑諸惡垢穢，亦善除遣，而弘聖教。故一切部，不分黨類奉為頂嚴。如《讚》中云：「於大菩提寺，一切集會中，自部</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">內道</span><span class=\"scripture-kai\">及他部</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">外道</span><span class=\"scripture-kai\">，諸惡宗敵者，以獅吼聲語，一切腦漿崩。」又云：「能飛聚落中，出家二百半，能映覆戒中，出家不滿百，四本部全住，尊部無慠舉。摩羯陀境內，一切寺無餘，成大師</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">比丘、比丘尼、優婆塞、優婆夷</span><span class=\"scripture-kai\">四眾，一切頂上珠。</span><span class=\"scripture-kai super-supannotation-yu\"> </span><span class=\"scripture-kai scripture-supannotation-yu\">覺窩尊乃天佛智足所傳大眾部支派之說出世間部，然不偏黨自部，能不紊雜分辨各部，故</span><span class=\"scripture-kai\">尊居十八部，一切頂中時，一切皆受教。」</span><span class=\"seek-to\" id=\"seek-to-c2dbb84a-f2c5-4be3-b619-1dcd50c441b8\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"02:16\" data-time=\"136\" data-is-hide=\"false\"></span></p></blockquote><p>我們看 131 頁仁波切的講記，第三個科判前面「其身獲得功德事理」已經結束了，這裡是「於聖教所作事業」。「於聖教所作事中分二」，就是阿底峽尊者於聖教所作的事業有兩個科判，第一個就是「<span class=\"scripture-kai\">於印度所作事理</span>」，第二是「<span class=\"scripture-kai\">藏中所作事理。今初</span>」。對聖教所作的事業是以弘化區的地域，比如說印度、西藏這樣來做了科判。那麼在印度對聖教做了什麼事業呢？「<span class=\"scripture-kai\">於勝金剛座大菩提寺</span>」，「大菩提」是聖像的名字，指的是金剛座裡邊的大菩提聖像，就是一尊世尊的聖像。這座寺院因此被稱為大菩提寺。這裡邊記載說：「<span class=\"scripture-kai\">曾經三次以法戰敗外道惡論，住持佛教。</span>」之前外道在印度製造了許多令佛教困擾的事情，如果不能夠辯論勝出外道的話，連同寺院裡的弟子，一切都必須歸入外道的教法，這是非常危險的。尊者在金剛座，三次戰勝很厲害的外道導師而住持佛教，這是擊敗外道的事蹟。<span class=\"seek-to\" id=\"seek-to-0b7c4c01-3957-4442-bf94-5ac114f66233\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"03:50\" data-time=\"230\" data-is-hide=\"false\"></span></p><p>在《師師相承傳》裡邊有這樣一個記載──這個記載是郭和卿居士翻譯的，然後性景法師和性華法師又重新校對了一下──講了阿底峽尊者在發生戰爭的兩個王國中間，阿底峽尊者一直要為對方講和，還去解救很多困於戰亂中的有情。然後再之後就是這一段了。<span class=\"seek-to\" id=\"seek-to-46745b71-8ae7-414e-bcbe-27ae5a84ec8f\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"04:21\" data-time=\"261\" data-is-hide=\"false\"></span></p><p>說阿底峽尊者在金剛座正在繞行、修慈心、悲心、菩提心的時候，從南方來了一個外道的班智達，高撐著十三頂的勝傘──這個勝傘是名譽的一種標誌，每辯論勝，而且是非常大的辯論對手，就是每辯論勝大敵一次，就能夠在頭上再增勝這個傘一頂。所以，他居然高撐著十三頂的勝傘，來到了阿底峽尊者面前，然後就對阿底峽尊者說道：「你是佛教的教主，我是外道的教主，我們兩個人互相辯論，誰勝了，負者當入其教下。」要是辯敗了的話，弟子和他都歸那方了，很嚴重啊！於是就請國王為證明，然後雙方辯論。<span class=\"seek-to\" id=\"seek-to-461f27a8-3c26-40f9-a205-b71aa6a85a28\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"05:25\" data-time=\"325\" data-is-hide=\"false\"></span></p><p>結果阿底峽尊者毫不困難就破倒了對方而獲得了勝利，將十三頂勝傘轉供於阿底峽尊者。這個外道頂戴尊者的雙足，而成了阿底峽尊者的弟子，還有他一切外道的徒眾也都歸入了佛門下。大家可以想像這個辯論對佛教是至關重要的，如果沒有取勝的話，那整個寺院的僧眾都要去學外道。<span class=\"seek-to\" id=\"seek-to-05665fa4-8ff5-4730-9dbd-591e59743f6c\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"05:58\" data-time=\"358\" data-is-hide=\"false\"></span></p><p>接著又在第二年來了一位外道師，這位外道師他擁有八頂勝傘，也如前一樣的結果，就是又跟尊者辯論，又被尊者打敗了。然後又在後年來了一個外道師，擁有五頂勝傘，極善巧精通聲明和因明學處，他也像以前一樣請求辯論，而且立上合約，這個合約大概跟上面是一樣的。阿底峽尊者也答應了，就像他請求的那樣應戰。到了辯論的時候，陳設好問難者與答辯者的座位，聚集了許多班智達還有群眾，聲勢很浩大，然後雙方就辯論起來了。<span class=\"seek-to\" id=\"seek-to-f903dfe7-1cd0-4783-b2bd-ff9b14747f96\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"06:47\" data-time=\"407\" data-is-hide=\"false\"></span></p><p>辯論的那個題，開始的時候有三十位的班智達還能聽得懂；然後辯著、辯著，漸次只有十五位能聽懂；然後又辯著、辯著，深入細微的、精闢的辯論之處就只有十位能懂；再辯下去，僅有五位能懂；漸次、漸次入於最極細微處，也只有他們二人知道──就是辯論的雙方，其他人完全無法知道微細的地方是到一個什麼樣的難度。<span class=\"seek-to\" id=\"seek-to-6c699523-23d7-4b9d-b82c-2cee89973fc3\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"07:29\" data-time=\"449\" data-is-hide=\"false\"></span></p><p>在這時候，這個外道師就提出聲明中的一首四句偈的意義來問難，阿底峽尊者一時不知道這四句偈的意義，就跟外道師說：「你暫時在這裡坐一下。」於是就進入了室內，然後向度母供曼達而祈求加持，結果心中豁然開朗，又回來坐。他這一回答，外道的班智達就被駁倒而失敗了，失敗了就是又得承認在尊者的座下為徒，然後歸入了佛教的門下。<span class=\"seek-to\" id=\"seek-to-8a3e8a8e-e9bf-48c3-af24-6420f058f700\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"08:14\" data-time=\"494\" data-is-hide=\"false\"></span></p><p>所以阿底峽尊者第三次的辯論中，就是度母不可思議的加持力，我們在辯論中也可以學習，當我們遇到難題的時候去請問度母。很多同學比較喜歡問法師，法師的父母在懇親的時候也都來問法師，同學們之間有問題的時候就互相問、問高班的，對吧？還是像阿底峽尊者一樣，可以養成一個向度母祈求的習慣。<span class=\"seek-to\" id=\"seek-to-bdb60d7b-735c-463d-b88a-4620467842d8\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"08:43\" data-time=\"523\" data-is-hide=\"false\"></span></p><p>「金剛座」就是佛教的聖地之一，位於中印度的菩提伽耶，相傳與大地同生同滅，是三千大千世界的中心點。方圓一百多步，下至金輪、上達地面都是金剛構成的，賢劫千佛都在此入金剛喻定成就佛果，所以稱為金剛座。<span class=\"seek-to\" id=\"seek-to-649a2a9b-3522-4ec4-9b48-62e29c8bdef5\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"09:10\" data-time=\"550\" data-is-hide=\"false\"></span></p><p>那麼這個「大菩提寺」，就是佛初成道的時候菩提樹北方的一個寺院的名字，又名摩訶菩提寺。這個寺是怎麼來的呢？有一種說法是認為僧伽羅國王尸迷佉拔摩這個國王所建的。還有一種說法是優波毱多尊者弘化印度的時候──記得優波毱多尊者是誰吧？就是把魔王的脖子上套了一個狗屍的那位成就者──他弘化印度的時候，在摩羯陀的境內有一對母子，他們親見了佛陀的聖顏，由這個母親瞻薩婆羅門女和他的兒子妙善婆羅門所建。<span class=\"seek-to\" id=\"seek-to-f1a11d79-293a-46b8-a1f0-6e3ebb741db5\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"10:01\" data-time=\"601\" data-is-hide=\"false\"></span></p><p>寺院的主體竣工之後，結果天人化現為工匠，應徵前來塑造佛像。因為寺院建完了之後得在裡邊供上佛像，佛像誰來造的？是天人化現的工匠。然後這個母親就仔細地檢視佛像，因為她親見過佛陀。這樣檢查之後發現這個像刻畫入微，惟妙惟肖，與真的佛陀幾乎是相同的。尤其是佛像的眼珠，還有眉間的白毫所嵌的這個寶珠，它非常地神奇，在晚上會發光，就是非常非常地不可思議。然後寺院建築工藝超絕、彩繪非常非常地精妙。這個寺中供奉著如來的肉舍利與骨舍利，裡邊曾有一千多名的僧眾學習大乘和小乘上座部的教法，寺規嚴明、戒行端肅，是非常有名的一個寺院。<span class=\"seek-to\" id=\"seek-to-0da31b61-27fc-493a-9108-379815fdb57d\" data-media-id=\"volume-media-18eca040-dc10-4832-988e-065a563658e9\" data-label=\"11:13\" data-time=\"673\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-beb33b36-1851-4c47-a844-91a3a8aedc95",
+   "value": "2021-03-08",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-ebf7d7d1-e099-406c-a84f-1037f2821b9b",
+   "value": "2021-03-10",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/307",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "3e9d0c44-df5f-40fc-bd3c-792acf68a4f9",
+   "type": "revisionDesc",
+   "when": "2021-05-18T21:49:46Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "c909e9a9-ae60-453c-9cb1-7b72e0a0e419",
+   "type": "revisionDesc",
+   "when": "2021-05-19T23:56:29Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新標題"
+  },
+  {
+   "id": "9bbf4830-2828-4b77-95b9-ce9b4e34ff4d",
+   "type": "revisionDesc",
+   "when": "2026-02-10T20:12:30Z",
+   "version": "1.2",
+   "who": "kerrytsai",
+   "text": "修正格式。\n修正本文：【一時不達其意，這個偈子的意思是什麼？就跟外道師說：】改【就跟外道師說：】。\n修正時間碼：08:18 改 08:14、08:47 改 08:43、09:14 改 09:10、10:05 改 10:01、11:17 改 11:13。\n修正音檔：音檔版本更新。"
+  }
+ ]
+}

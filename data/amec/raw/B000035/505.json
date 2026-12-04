@@ -1,0 +1,110 @@
+{
+ "id": "volume-7faa00a8-b208-42f9-a944-238cd347d5d7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2026-03-05T16:23:35Z",
+ "volume": 505,
+ "work": "B000035",
+ "title": "0505　實修派思路：我是凡夫，要多學",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-e06ab5ea-1e99-4571-becc-29514654b29d",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P13-L2 ~ P13-L4 如敦巴仁……而成過失。"
+  },
+  {
+   "id": "volume-front-6dff7eb0-23b9-4240-8211-2906064302c7",
+   "type": "front",
+   "title": "音檔",
+   "value": "8A 21:07 ~ 8A 23:05"
+  },
+  {
+   "id": "volume-front-383cfc1d-ecee-43ce-bc71-c60362c26281",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P243-L4 ~ P244-LL5　( 2016 南普陀版：P243-L3 ~ P244-LL6 )"
+  },
+  {
+   "id": "volume-front-017b7749-bf78-409d-a5a9-ca7534065dd2",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "下面又說……要靠多學。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9",
+   "type": "media",
+   "title": "廣海明月0505音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/505/f67c84bd-c96d-4078-9e24-e3c85254d524",
+   "keywords": [],
+   "duration": 642,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-45c9c275-bf4d-41c3-894b-7cb4cfb16225",
+  "duration_start": "2024-09-05",
+  "duration_end": "2024-09-11"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"505\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"505\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-2e5b9d16-617c-4d59-995a-9b02ce821fb7\" data-toc-ids=\"[&quot;toc-c0bd34b7-635f-4e99-9aae-9a34e9ef8661&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-3342207d-7355-4757-84bf-4cd4e547fc0e\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>今天我們要一起來學習《廣論》「如敦巴仁波卿云」這一段。請大家端正自己的聞法動機，專注地聽一下師父的開示。<span class=\"seek-to\" id=\"seek-to-b48b1340-8446-4082-9578-0213e8402d8f\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:16\" data-time=\"16\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">下面又說：</span><span class=\"seek-to\" id=\"seek-to-9655efcf-2ad8-4c52-ba00-e940a9e616f8\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:17*\" data-time=\"17\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">如敦巴仁波卿云：</span><span class=\"seek-to\" id=\"seek-to-a29f6c33-26b9-44d1-b4a2-a3fbd63306c6\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:20*\" data-time=\"20\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">下面都是引得祖師的語錄來證成。</span><span class=\"seek-to\" id=\"seek-to-f48e0501-1925-4618-97df-f213419f967f\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:23*\" data-time=\"23\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">「若曾學得眾多法已，更須別求修法軌者，是為錯謬。」</span><span class=\"seek-to\" id=\"seek-to-f0b188a2-a243-4be2-bb5c-577d4252d5b3\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:30*\" data-time=\"30\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">他就說：「喔，你學了很多了，然後就修行了，那我們不談了；現在這要修行了，另外要學一套東西了。唉！這是很錯誤的。」</span><span class=\"seek-to\" id=\"seek-to-05ec6c4f-fd66-43b6-9513-21c571236720\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:39*\" data-time=\"39\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">雖經長時學眾多法，然於修軌全未能知。若欲修法，諸更須從餘求者，亦是未解如前說義而成過失。</span><span class=\"seek-to\" id=\"seek-to-166e7bb4-1a0c-49b6-95bb-dbd720e76741\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"00:52\" data-time=\"52\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">同樣地，修學了很多佛法，但是真正要修行的時候，欸！說還要另外一套，那是錯誤，那是錯誤！所以目前我們的的確確有很多脫節的地方，很多脫節的地方。真正說起來，二十四小時無不在修行。我們現在看，哎喲，這早晚課算；乃至於有很多，早晚課都覺得：唉，這個沒有意義，這不要它，跑得那兒去，大家在那兒徒有形式。你說這個事實對不對？在某些地方，那是事實，可是我們絕對不能說，因為徒有形式，你把它拿掉，那是完全錯了！我是感覺怎麼樣？現在雖然末法了，總算還有個形式在，趁這個形式還沒毀掉之前，趕快把那個內容補足起來，那還有救。如果你把那形式一壞，完了！了解嗎？很重要，很重要哦！</span><span class=\"seek-to\" id=\"seek-to-e5b3afce-aba1-49a0-aff2-ba7381a02ade\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"01:44\" data-time=\"104\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所以佛說得清清楚楚，佛說得清清楚楚。儘管最後什麼都沒有了，那個佛像擺在這裡，大家不知道，你看它一眼還有功德。有這樣，三寶有這麼了不起的意義啊！我們卻輕輕鬆鬆地覺得：哎呀！沒有內容了，你就不要了。害了！這一點我們要特別注意。這個時候如果我們心裡有這種知見的，務必要曉得：我是凡夫，我是凡夫。這個概念太重要了！那麼這一點一定要靠什麼？一定要靠多學，一定要靠多學。</span><span class=\"seek-to\" id=\"seek-to-a0808dd0-d50e-4a82-8591-4c81163450d3\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"02:15\" data-time=\"135\" data-is-hide=\"false\"></span></p></blockquote><p>好！這段文是說：「<span class=\"scripture-kai\">若曾學得眾多法已，更須別求修法軌者，是為錯謬。</span>」師父說：喔！學了很多，然後就修行了，那我們就不談；現在要修行了，另外要學一套東西了。然後師父嘆了一口氣說：這是錯誤的！<span class=\"seek-to\" id=\"seek-to-21577e08-3923-49ee-9a89-36609d76d392\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"02:40\" data-time=\"160\" data-is-hide=\"false\"></span></p><p>然後在下一段，「<span class=\"scripture-kai\">雖經長時學眾多法，然於修軌全未能知。若欲修法，諸更須從餘求者，亦是未解如前說義而成過失。</span>」師父在解釋這一段的時候，就舉了錯誤的現行。這個錯誤的現行是什麼呢？首先說：學了很多佛法，真正修行的時候還要另外一套，那個就是錯誤的。接著師父舉了早晚課對吧？師父說真正二十四小時都要在修行的，那早晚課一定要算的。那有的人就覺得早晚課沒有意義，就不要它，對不對？這裡邊有一個不要早晚課，為什麼呢？他有原因，就是大家在那兒徒有形式。然後師父接著辨析說：你說這個事實對不對呢？在某些地方是事實，可是我們絕對不能說因為徒有形式就把它拿掉。注意喔！改變從這裡開始。<span class=\"seek-to\" id=\"seek-to-4f548218-82d3-47c4-b087-5c4b49c1d958\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"03:51\" data-time=\"231\" data-is-hide=\"false\"></span></p><p>有的人認為：「啊！早晚課不了解其中的內容，只是念啊或者唱而已，好像只有個形式。」所以接著下一個動作是把它拿掉，師父說：「<span class=\"scripture-fangsong\">那是完全錯了！</span>」師父的想法是怎樣呢？說：「<span class=\"scripture-fangsong\">現在雖然末法了，總算還有個形式在。</span>」所以這是一種珍惜，哪怕是形式，也很珍惜佛法的形式。然後接下來：「<span class=\"scripture-fangsong\">趁這個形式還沒毀掉之前，趕快把那個內容補足起來，那還有救。如果你把那形式一壞，完了！</span>」師父說：「<span class=\"scripture-fangsong\">了解嗎？很重要，很重要！</span>」<span class=\"seek-to\" id=\"seek-to-91d1895b-63e1-45e9-8147-8cdb309b0dd0\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"04:39\" data-time=\"279\" data-is-hide=\"false\"></span></p><p>這一段看沒看到？就對早晚課這種現象，有人早課不認真，只留一個形式，有人說：「形式，那你還上它幹什麼？就不要上了！」但師父說：「這是錯的！」就是在早晚課這件事上，如果用一個實修的態度的話，即便是一個形式，那麼還好有個形式，在形式沒有毀掉之前就趕快學，比如說唱誦這一段是什麼意義、那一段是什麼意義，要趕快去學教典。師父說還是有救的。<span class=\"seek-to\" id=\"seek-to-f388ee55-7d07-47c0-b3c5-309645293186\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"05:09\" data-time=\"309\" data-is-hide=\"false\"></span></p><p>所以從這個角度來看，當我們面對錯誤──修行的錯誤的時候，不知道該怎麼樣去改善，說只有一個形式，那就不要形式，這就是一些人的思路。但是師父的方式就是把聖教沒有完備的趕快把它增廣起來，就跟很多祖師的想法是一樣的。這一點就可以看看什麼叫實修，面對這個早晚課的事情，實修派的祖師是怎麼說？像師父就是這樣，形式也要保留！在保留形式狀態下，趕快補足內容，這就叫實修。如果形式你也不珍惜，還要把形式拿掉，那就不是實修，因為見解根本就不對。大家認為呢？<span class=\"seek-to\" id=\"seek-to-79d75c59-4f5b-4591-ad61-b0538815d5a1\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"05:53\" data-time=\"353\" data-is-hide=\"false\"></span></p><p>那師父這樣的作法有依據嗎？師父說：「<span class=\"scripture-fangsong\">所以佛說得清清楚楚，佛說得清清楚楚。</span>」兩個重複。「<span class=\"scripture-fangsong\">儘管最後什麼都沒有了，那個佛像擺在這裡，大家不知道，你看它一眼還有功德。</span>」然後師父說：「<span class=\"scripture-fangsong\">三寶有這麼了不起的意義啊！</span>」什麼都沒有，只有佛像，你看一眼就有功德。然後師父說：這麼了不起的功德、意義的三寶，我們卻輕輕鬆鬆地覺得：啊！沒有內容了，就不要了。然後師父說：「害了！」<span class=\"seek-to\" id=\"seek-to-fef2f17e-9f2a-4b96-b85e-a65cc7b412f0\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"06:29\" data-time=\"389\" data-is-hide=\"false\"></span></p><p>有沒有看到我們的現行？你看祖師的行誼就是哪怕是碎黃布喔，祖師都很珍惜它，把它撿起來放在乾淨的地方，何況是佛像呢？何況早晚課呢？是非常、非常珍惜的！<span class=\"seek-to\" id=\"seek-to-f58e234a-e3bd-4395-a4a0-2fe5d0150a35\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"06:46\" data-time=\"406\" data-is-hide=\"false\"></span></p><p>師父說：這麼美的三寶，你會覺得沒有內容了就不要了，這點我們要特別注意！然後接著這句話──我不知道大家聽的時候有沒有特別、特別認真──「<span class=\"scripture-fangsong\">這個時候如果我們心裡有這種知見的</span>」，就是面對上一個早晚課形式，或者說佛像等等，有人說末法了怎樣、怎樣，有一些悲觀的想法吧！師父說面對這種現象，「<span class=\"scripture-fangsong\">心裡有這種知見的</span>」，下面是「<span class=\"scripture-fangsong\">務必要曉得：</span>」那有個冒號。這個時候要豎起耳朵聽：欸！務必要曉得，曉得什麼呀？師父最常說的：「<span class=\"scripture-fangsong\">我是凡夫，我是凡夫。</span>」又出現這理路！然後師父說：「<span class=\"scripture-fangsong\">這個概念太重要了！</span>」因為我是凡夫，我是凡夫，「<span class=\"scripture-fangsong\">那麼這一點一定要靠什麼？</span>」你們能答上嗎？「<span class=\"scripture-fangsong\">一定要靠多學，一定要靠多學。</span>」有沒有看到？<span class=\"seek-to\" id=\"seek-to-c02a4203-57b9-4960-906a-5d10b588b130\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"07:55\" data-time=\"475\" data-is-hide=\"false\"></span></p><p>所以從對早晚課的形式，還有對於一些知道是錯了，但他沒有去改善這個錯誤，而且把這個錯誤更加加深了，去傷害自己的善根或者傷害佛教。那你看看，師父的做法是什麼呀？反求諸己！一個是為什麼他輕輕鬆鬆地可以認為：「啊，只有形式就不要了！」就是他不了解形式的重要性，而且形式後面補足內容就好了嘛！這個地方是有因果見的，如果你認為唸誦的那些儀軌都沒有什麼意義，其實這應該是有點謗法，這個是很嚴重的罪過啊！後面會學到。因為於正法一四句偈如果你不恭敬的話，其實都會有很大的過失。<span class=\"seek-to\" id=\"seek-to-b81bdd41-5637-4186-a820-22a10492ee19\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"08:44\" data-time=\"524\" data-is-hide=\"false\"></span></p><p>師父在這個地方沒有講，但是這裡邊有很深的業果見在裡邊。所以師父才說：哎呀！要了解這個時候我們心裡有這種知見是為什麼？就是我是凡夫，就是因為是凡夫不了解啊，所以這個時候要怎麼辦？要學呀！要多學！而不是看到什麼就覺得什麼都不對的，要學！所以一旦多學，學了三寶的功德，學了業果的見解，學了真正實修的，師父是怎麼教的──是在一切可能行善的地方，一定要向前去行善，不能是破壞式的。這都是破壞式的想法，要懂得自己增加善根，也令別人增加善根，怎麼樣令三寶綿延不絕。<span class=\"seek-to\" id=\"seek-to-b5ec5143-a925-470d-9007-057e04c8718c\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"09:28\" data-time=\"568\" data-is-hide=\"false\"></span></p><p>所以我覺得在這兩個小段中，師父特別標示出實修派的學習方式，對待這種困境，他的解決之道是什麼非常地清晰──因為我是凡夫，所以一定要多學！沒想到，說：欸，那早晚課只剩形式了怎麼辦？多學！這樣、那樣問題怎麼辦？是不是凡夫？是凡夫要多學。學了就會改善嗎？那一定會改善的。<span class=\"seek-to\" id=\"seek-to-c72a9ac6-87ef-43b9-83b8-17e6eba4cd08\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"09:59\" data-time=\"599\" data-is-hide=\"false\"></span></p><p>在這裡邊可不可以認為：不懂得實修怎麼辦呀？要多學呀！要得到清淨的教授去學習，就知道心對境的時候，面對種種的境界應該如何地用心，才會增加自己的善根，也不會破壞教法，這是非常非常重要的！<span class=\"seek-to\" id=\"seek-to-93f8f2ee-8234-4496-b307-af148fbb1265\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"10:20\" data-time=\"620\" data-is-hide=\"false\"></span></p><p>如果沒有一個善知識對這個林林總總的境一點點教我們，我們其實在這個境中不知道該持什麼樣的心，不知道該如何自救乃至救他。所以看到師父列舉的這個不是實修的做法，和實修的人應該怎麼做，我還是心裡滿感動的！<span class=\"seek-to\" id=\"seek-to-ba8f160c-9db9-4051-82b6-33f34d473b07\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"10:38*\" data-time=\"638\" data-is-hide=\"false\"></span></p><p>你們認為呢？<span class=\"seek-to\" id=\"seek-to-a40ff965-4f24-45cf-bc59-ce78aba5236d\" data-media-id=\"volume-media-0920d265-6af0-4d0c-be22-9344d30bdeb9\" data-label=\"10:41\" data-time=\"641\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-d77a2f59-41d7-4445-a95c-1a3107a1fd48",
+   "value": "2024-09-05",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-787bf4c0-db42-413e-b567-b598524ab57d",
+   "value": "2024-09-11",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/505",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "479b4cc9-10d1-44e2-b1f8-eff04ba45e5e",
+   "type": "revisionDesc",
+   "when": "2024-09-04T18:14:28Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "957cb964-292b-4716-92ba-d9e620075067",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:23:35Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "volume-cd462131-f9dc-4f5f-ad0f-dc311ace898b",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2022-01-23T21:06:19Z",
+ "volume": 397,
+ "work": "B000035",
+ "title": "0397　菩薩利他為勝",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-aebe64cd-452f-4173-a2ed-ba4ce6aacb99",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 26:35 ~ 6A 27:22"
+  },
+  {
+   "id": "volume-front-2d57e56c-eca0-4bc4-8d11-0765ad16a194",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L10 ~ P9-L12 趣入大乘道者……其因相者亦即此也。"
+  },
+  {
+   "id": "volume-front-f2fc0dee-0fb9-4d8a-a6fb-f6120f724bb3",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P176-LL5 ~ P177-L1　( 2015、2016 南普陀版)"
+  },
+  {
+   "id": "volume-front-d04916b3-d0fd-42c3-9f84-3134c3d8d498",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "那麼下面我們看……這個就是它的原因。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76",
+   "type": "media",
+   "title": "廣海明月0397音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/397/5b1d6666-4199-4ad7-9c07-145cebbe1755",
+   "keywords": [],
+   "duration": 484,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-217b03f1-70f6-4c9c-a557-337aeb7a825b",
+  "duration_start": "2022-01-24",
+  "duration_end": "2022-01-26"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"397\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"397\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-01ab04ac-d5b3-4b91-a5ad-1b1f5aec7240\" data-toc-ids=\"[&quot;toc-1144c917-ce6b-458c-bccb-5ba72d945de2&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-a56b5afb-c614-43b0-80c2-8fc45f9c24ce\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"00:00\" data-time=\"0\"></span></p><p>大家好！又到了我們一起學習《廣論》的時間了，請大家殷重地發心。今天我們開始一起再繼續聽師父的帶子，聽的時候大家要專注！<span class=\"seek-to\" id=\"seek-to-b9ca8cde-a7d5-488b-abee-3d531121cc00\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"00:19\" data-time=\"19\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼下面我們看，所以說在這種情況之下，那我們曉得除了這個特別的，為了他急求自利的這個「少事、少業、少希望住」，只管他自己的那個東西以外，其他的小乘人的都要學，都要學。這個是為什麼在大乘，所謂「方廣藏」就是大乘，大乘當中它廣說三藏，照理說它大乘嘛就說大乘的，小乘不要講啊，但是它小乘也講，原因就這個道理。因為你一定要學，學了以後，了解，幫他們，而且你那時候曉得裡邊的差別何在，那這個就是它的原因，這個就是它的原因。</span><span class=\"seek-to\" id=\"seek-to-1ff3907a-3247-4ae3-aecf-e5003b2a062e\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"01:07\" data-time=\"67\"></span></p></blockquote><p>大家還記不記得這一段師父的解釋是解《廣論》哪一段文的？可以和我一起看一下：<span class=\"scripture-kai\">「趣入大乘道者，有共不共二種道。共者即是劣乘藏中所說諸道。此等何因而成應捨，故除少分希求獨自寂靜樂等不共者外，所餘一切，雖大乘人亦應修持。故諸菩薩方廣藏中，廣說三乘，其因相者亦即此也。」</span><span class=\"seek-to\" id=\"seek-to-675ec9aa-79fd-49f0-a9f4-8b94f44c3a84\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"01:59\" data-time=\"119\"></span></p><p>在這裡邊又再再地提到了大小乘的差別。說「<span class=\"scripture-fangsong\">急求自利</span>」，注意！這個「急」字，急著做什麼呀？出離，對吧！急求出離。從哪裡出離？從生死中出離。那麼急求自利，從生死中出離這件事就是利益自己，所以他的利益自己是很高妙的──是針對自利。急於求得自己的利益的，他要「<span class=\"scripture-fangsong\">少事、少業、少希望住</span>」，這一點菩薩不能學。為什麼呢？因為如果在利他的事業中少事、少業、少希望住的話，就幫不到別人了，對吧？這點不能學；但其他小乘人要學的菩薩都要學。所以師父說：「<span class=\"scripture-fangsong\">這個是為什麼在大乘，所謂『方廣藏』就是大乘，大乘當中它廣說三藏，照理說它大乘嘛就說大乘的，小乘不要講啊，但是它小乘也講，原因就這個道理。</span>」<span class=\"seek-to\" id=\"seek-to-9bd414bc-69de-4d7f-bad8-c55088db83ed\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"03:25\" data-time=\"205\"></span></p><p>那菩薩為什麼要學啊？有沒有剛才聽到師父解釋？師父說：「<span class=\"scripture-fangsong\">學了以後</span>」，注意！「<span class=\"scripture-fangsong\">了解，幫他們。</span>」菩薩為什麼要學？不是為了急求自利，是為了了解、幫忙別人。這個別人是指一切有情喔！但是學的時候──學小乘的時候，會不會學少事、少業、少希望住呢？會不會連這個都學？菩薩是不應該學的，在利他中是不應該學的。這裡邊師父把這兩點差別為我們講得還是非常清晰的，有聽清楚吧？<span class=\"seek-to\" id=\"seek-to-c6027a91-a5fc-412c-a023-d2a5fd193be1\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"04:13\" data-time=\"253\"></span></p><p>在宗大師寫的《菩提正道菩薩戒論》──可以簡稱為《菩薩戒品釋》──那裡邊有說到：「<span class=\"scripture-kai\">此中理由，謂諸聲聞自利為勝，修自調伏，不顧利他，故於利他少事住等，可名為妙，非諸菩薩利他為勝，於一切種唯為利樂一切有情，於利他中少事業等，得名為妙。</span>」<span class=\"seek-to\" id=\"seek-to-a9e762b7-0649-483e-93a5-1f339e5cdfe7\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"04:48\" data-time=\"288\"></span></p><p>如果我們理解一下是什麼意思呢？就是聲聞是以自利為主，修習自我調伏，不顧利他，所以對於利他的事情就少事、少業、少希望住，這可名為妙；不像菩薩是以利他為主，在任何情況下唯為利樂一切有情，菩薩如果在利他中少事、少業、少希望住，就不名為妙了。所以這是大乘者和小乘的一個非常大的差別。這個問題在小乘裡可名為很殊妙的，但在大乘裡可能就是會犯戒的、犯到菩薩戒。<span class=\"seek-to\" id=\"seek-to-5ff2e285-531b-4419-9815-4b63f66e10f3\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"05:36\" data-time=\"336\"></span></p><p>那麼「少事、少業、少希望住」是什麼意思呢？在《菩薩戒品釋》中有說：「<span class=\"scripture-kai\">其少事，謂少欲。少業，謂不執持眾多資具。少希望住，是住聖種，謂於少許粗惡衣、食、臥具，便能知足；樂勤修斷，名四聖種。</span>」理解一下：「少事」就是指少欲，少欲知足；「少業」是指不可以擁有眾多的資具；「少希望住」是指安住於聖者的種姓。那麼聖者的種姓就有四個：對於少許粗惡的衣服知足、對於少許粗惡的飲食知足、對於少許粗惡的臥具知足、好樂勤修斷除煩惱，這四個就是聖者的種姓。<span class=\"seek-to\" id=\"seek-to-51bb208f-154c-4c4b-af30-0fadd56d12cf\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"06:41\" data-time=\"401\"></span></p><p>可以看出來他出離心是非常地皎潔，但是菩薩的出離心也是非常非常皎潔，這裡邊這些美好的修道的出世功德菩薩也都是要具備的，因為如果不具備也無法了解和幫忙別人。所以大家可以看到少許粗惡衣服知足、少許粗惡飲食知足、少許粗惡臥具知足，他對這個沒有什麼希求；但是對什麼有求呢？就是勤修斷煩惱這件事他非常非常地好樂，對這些飲食、衣服、臥具，他沒有什麼興趣。這四個就是聖者的種姓，也是很令人欽佩啊！<span class=\"seek-to\" id=\"seek-to-bb8074bd-f842-4aa5-b2e2-a9e642bc3e6d\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"07:28\" data-time=\"448\"></span></p><p>但是這裡邊有一個問題，就是出家菩薩要怎麼做呢？又有比丘戒、比丘尼戒，又有菩薩戒，這個就是要符順於比丘戒和菩薩戒，開遮持犯就要好好學戒。但是這裡邊可能最重要的是，無論在家、出家，「唯為利樂一切有情」這個動機是非常地珍貴而且重要，因為只有這樣的發心才能名為菩薩，才是趣向於大乘人。<span class=\"seek-to\" id=\"seek-to-a9774ade-1514-4fed-b7d8-2dbcee96cf4d\" data-media-id=\"volume-media-abbd5319-55d9-4c2c-94f3-2f32b150ee76\" data-label=\"08:04\" data-time=\"484\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-4880da94-e8b1-4fb4-9a29-a9baf14e7a3c",
+   "value": "2022-01-24",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-6d06d2dd-6071-4c45-b74b-acb92a0ad088",
+   "value": "2022-01-26",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/397",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "4f94372c-7a3c-477b-b0ab-c30cffad5bbc",
+   "type": "revisionDesc",
+   "when": "2022-01-23T20:50:21Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "2e628caf-326c-43fc-9b79-79de38754ec9",
+   "type": "revisionDesc",
+   "when": "2022-01-23T21:06:19Z",
+   "version": "1.0.1",
+   "who": "fn022star",
+   "text": "修正標題：【菩薩利他為勝，得名為妙】改【菩薩利他為勝】。"
+  }
+ ]
+}

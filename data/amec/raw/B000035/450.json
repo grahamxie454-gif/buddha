@@ -1,0 +1,142 @@
+{
+ "id": "volume-882aca8a-ed05-435a-ba05-2c4d8f0064d9",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.5",
+ "timestamp": "2022-08-26T00:50:47Z",
+ "volume": 450,
+ "work": "B000035",
+ "title": "0450　無路可走時，千萬不要放棄希望",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-7169095d-bd5f-43d5-b08f-caf70e1b338e",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P11-L8 ~ P11-L8 諸現未能……即便棄捨。"
+  },
+  {
+   "id": "volume-front-a290a901-e215-4e6a-b8d8-f2fd5bc54c1e",
+   "type": "front",
+   "title": "音檔",
+   "value": "7A 14:19 ~ 7A 17:26"
+  },
+  {
+   "id": "volume-front-9550b32a-5383-4e7e-96c0-c0a2ca43301c",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P205-LL7 ~ P207-L3　( 2015、2016 南普陀版 )"
+  },
+  {
+   "id": "volume-front-b2c49504-b06e-43a2-801a-26b5e124624f",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "在這種情況……就棄捨它！"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d",
+   "type": "media",
+   "title": "廣海明月0450音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/450/651410fd-b284-4011-ad7b-19386132d2d4",
+   "keywords": [],
+   "duration": 388,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-14e0efd2-8811-4e02-b403-8609dee644bd",
+  "duration_start": "2022-07-28",
+  "duration_end": "2022-07-31"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"450\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"450\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-57bc7c74-179f-4d06-b95c-9e79def7c136\" data-toc-ids=\"[&quot;toc-5b8a5ae1-693b-42bd-b797-c33de37646fc&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-8e3fba2b-9f09-4d1b-832d-c828684880dd\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">在這種情況之下，下面怎麼辦呢？</span></p><p><span class=\"scripture-kai\">諸現未能實進止者，亦不應以自未能趣而為因相，即便棄捨。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">其他的部分，我們還沒有能夠真正去做。「進止」的話，就是說該做的做，不該做的不做──取捨，我們說「止、作」。所謂止、作的話，就是持戒的時候，有很多東西你平常不這樣作的，要你做；平常該我們一向習慣這樣做的，這個照著佛戒告訴我們不要這樣做，改變我們以前世俗的習慣。以前世俗的習慣，增長我們世俗的財富，弄到最後輪迴生死；照著佛法的這樣去做的話，你在剛開始的時候，是覺得有一點不大對勁、彆彆扭扭，但是這個正是要你修行。為什麼叫修行呀？修改你以前的行為嘛！以前的行為是染污的，那麼現在這樣子經過了修改了以後就對了。譬如我們現在隨便看，喔！眼前桌子什麼東西，你覺得這地方不對，你要用刨子來刨一刨，要用那斧頭來砍一砍。對那張桌子，假如那桌子像我們一樣的話，當然砍上去會痛嘛，對呀，身體上面會痛，心理上會難受，這是必然的。</span><span class=\"seek-to\" id=\"seek-to-f860ee9e-9a74-49e1-8bfc-db7156c96d2b\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"01:26\" data-time=\"86\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所以我常常說，說我真正一生受用的就是前面那個老師，我現在一生感激不盡的就是這樣。一個頭上幾年動不動嘛開起口來，總一無是處，但是我一心感念不盡，因為他把我的世俗的習氣改過來了。佛法的的確確如此，可是這個也要依靠到善知識啊！普普通通一個人也跟你弄得這麼樣的話，大家冤家對頭，這很麻煩，這個我們要分別得很清楚。所以將來善知識跟這個善學的弟子之間的條件，我們要認識。</span><span class=\"seek-to\" id=\"seek-to-3f492429-0152-4c8d-aaaa-3190661cdad2\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"02:02\" data-time=\"122\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">這個是說，我們對於沒有能真正地實在進止的，那麼這個時候怎麼辦啊？平常我們哪，我們就不管它，乃至於不要它，這個就是已經很糟糕的事情。為什麼說不要它呢？那我們常見的：是！我是參禪的，你那個念佛──那個老公公、老婆婆的事情；然後學教的，他就說那些修行人盲修瞎鍊；然後修行的人，說他是空口說白話。這個是眼前經常碰得見的事情。實際上是嗎？假定說是像你這樣說，佛說那麼多道理幹什麼啊？那不是第一個戲論的，第一個開玩笑的是佛帶的頭嗎？這很明白。所以我們要了解，那時候我們要了解：噢！說我現在條件不夠，我現在進入的地方從這個地方，那麼其他沒有辦法能做的，千萬不要以現在沒有辦法做的原因，不要這個原因就棄捨它！</span><span class=\"seek-to\" id=\"seek-to-89760053-21c3-46ad-870f-38ba1f7e1a2d\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"03:09\" data-time=\"189\"></span></p></blockquote><p>看原文說：「<span class=\"scripture-kai\">諸現未能實進止者</span>」，這個「諸」應該是很多吧！對吧？你不能真實地像要求那樣做的。下面就說：也不應該以自己沒有能夠趣入這樣的一個原因就棄捨它。其實這段話讀完之後，如果沒有聽到師父的解釋，我們會覺得：我做不到就是一個原因，為什麼又不能棄捨？那要讓我怎麼做？我又做不到，我又不能丟掉它，請問有什麼其他的辦法嗎？<span class=\"seek-to\" id=\"seek-to-cbde9ef8-6781-4550-9aa0-b3fca85412bb\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"03:43\" data-time=\"223\"></span></p><p>其實這是一個惱人的問題，這是一個矛盾。那麼這個矛盾在修行中怎麼解決呢？師父就非常耐心地給我們講了進止，就是你該做的──改變習慣，對吧？在這裡邊他有一個切割點：「<span class=\"scripture-fangsong\">以前世俗的習慣，增長我們世俗的財富，弄到最後輪迴生死。</span>」為什麼最後輪迴生死呢？因為一開始他不是對著出離輪迴去的，他只是積累財富；但是佛法一開始是要解除生死輪迴，然後增上生及決定勝，背離了我們原有的習慣。所以當一開始逆風而行的時候，大家會覺得好像什麼都不會做了，彆彆扭扭地什麼都做不來。<span class=\"seek-to\" id=\"seek-to-3ecc41e3-3aba-487e-b0d1-1b966297e7a5\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"04:31\" data-time=\"271\"></span></p><p>那麼對這種怎麼辦呢？師父就說你要痛苦了！對不對？因為你要逆著自己，你要痛苦了。在這個時候，奇怪！善知識出場了。根據原文的話──這個時候你怎麼辦呢？你不能棄捨它。然後往下講就可以了，對不對？應該「<span class=\"scripture-kai\">作是思</span>」：什麼時候「<span class=\"scripture-kai\">願於何時</span>」我做不到的事就能做到呢？生起這樣的念頭跨越過去就可以了，對不對？這是多順山順水的解釋。但師父在這話鋒一轉，好像鏡頭──欸！出現一個老師。說：「<span class=\"scripture-fangsong\">我真正一生受用的就是前面那個老師</span>」，「<span class=\"scripture-fangsong\">一生感激不盡的……。</span>」一開始的經驗困難嗎？痛苦嗎？彆扭嗎？到極點了吧！「<span class=\"scripture-fangsong\">一無是處</span>」！但是師父說：「<span class=\"scripture-fangsong\">我一心感念不盡</span>」，因為都改過來了。<span class=\"seek-to\" id=\"seek-to-11208a1b-adbb-445b-bd5d-f948ed951133\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"05:26\" data-time=\"326\"></span></p><p>這句話給了我們什麼希望呢？如果有個善知識，還有一個善學的弟子，大家這個條件具足了之後，其實是完全可以過得了這一關的！就是把你世俗的習氣全改過來。全改過來意味著什麼？你現在做不了的，其實在他的教導下是可以做的，而且絕對不會這一腳踏空；腳下一定有你該向前邁進的那一步，當下的一步是什麼善知識就會告訴你。但是告訴你的時候，看起來自己見山不是山、見水不是水，自己原來的路也忘記了、腳下的路也沒有，全部地一無是處，因為你還不會嘛！注意喔！師父這麼精彩的人喔！「頭上幾年動不動開起口來，一無是處。」誰開起口來？善知識說他，對不對？一說他就是沒有一件做得對的，全都是不對的。但是師父一心感念不盡啊！<span class=\"seek-to\" id=\"seek-to-d6381385-e122-4ff0-9c9c-1d67d271236b\" data-media-id=\"volume-media-1e6234a6-e11a-4ad9-b701-b6ce4436fa5d\" data-label=\"06:28\" data-time=\"388\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-48bc5ea2-50b4-450e-a0e8-4caa94dfb477",
+   "value": "2022-07-28",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-c153eb3f-3851-4056-8a7c-1ca604e6f7e1",
+   "value": "2022-07-31",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/450",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "fa47cda1-103b-44c3-b33a-33870e435b41",
+   "type": "revisionDesc",
+   "when": "2022-07-27T18:59:52Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "4f651c3b-b9a9-418c-9759-8a9cc15322a2",
+   "type": "revisionDesc",
+   "when": "2022-07-28T21:22:38Z",
+   "version": "1.0.1",
+   "who": "anson8283",
+   "text": "修正本文：【我真正一生受用的就是前面那個老師】改【我真正一生受用就是前面那個老師】。\n修正資訊欄：【然後再下面……地方起步。】改【在這種情況……就棄捨它！】。\n"
+  },
+  {
+   "id": "a7b7aef5-852d-49eb-937a-d978706f107a",
+   "type": "revisionDesc",
+   "when": "2022-07-28T21:27:24Z",
+   "version": "1.0.2",
+   "who": "anson8283",
+   "text": "修正本文：【我真正一生受用的就是前面的那個老師】改【我真正一生受用的就是前面那個老師】。\n\n"
+  },
+  {
+   "id": "aec6d73f-de30-4afb-b467-0bca16ddd33a",
+   "type": "revisionDesc",
+   "when": "2022-07-30T03:50:17Z",
+   "version": "1.0.3",
+   "who": "guopinhon77",
+   "text": "修正音檔：音檔版本更新。"
+  },
+  {
+   "id": "27da22fa-1e92-4030-a04a-befe7ad38111",
+   "type": "revisionDesc",
+   "when": "2022-08-20T22:17:31Z",
+   "version": "1.0.4",
+   "who": "anson8283",
+   "text": "修正音檔：音檔版本更新。"
+  },
+  {
+   "id": "158549e4-f257-4d19-8c42-9be07328738f",
+   "type": "revisionDesc",
+   "when": "2022-08-26T00:50:47Z",
+   "version": "1.0.5",
+   "who": "anson8283",
+   "text": "修正音檔：音檔版本更新。"
+  }
+ ]
+}

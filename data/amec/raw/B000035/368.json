@@ -1,0 +1,126 @@
+{
+ "id": "volume-23419fcb-b258-4c99-901e-afa92a866061",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.3",
+ "timestamp": "2021-10-10T04:25:23Z",
+ "volume": 368,
+ "work": "B000035",
+ "title": "0368　菩薩所求是周遍饒益一切有情",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-40ff8332-9f5b-492a-b0a4-0a0ec3cd2430",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 05:51 ~ 6A 07:39"
+  },
+  {
+   "id": "volume-front-4d82d92c-a7a8-4cba-8a6a-63c0e2bbecbe",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L4 ~ P9-L6 自若未能如實決定……即是成辦菩薩求事所有方便。"
+  },
+  {
+   "id": "volume-front-5fd8706f-fa05-4cdd-b6c1-8ed6bc62afb1",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P165-LL1 ~ P166-LL4　( 2015、2016 南普陀版 )"
+  },
+  {
+   "id": "volume-front-270d6b08-22e5-4d7d-a8fe-c4fb63e7d696",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "所以下面就解說……一個正確的辦法。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16",
+   "type": "media",
+   "title": "廣海明月0368音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/368/3f4c1d8c-4204-4a07-bc85-79f8a409ad57",
+   "keywords": [],
+   "duration": 388,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-1a7b81a7-aa29-476b-b5fd-91e158b9cd40",
+  "duration_end": "2021-10-10",
+  "duration_start": "2021-10-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"368\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"368\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-dd584350-6c1b-4371-bf69-2a5f89e8d713\" data-toc-ids=\"[&quot;toc-6d28ca48-5e51-41b8-8628-429ecdaf7871&quot;,&quot;toc-2473fd15-2933-41bf-86a5-98d93074b38d&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-77c00cb5-a84b-433a-8baf-e8e7ba69f8cf\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">所以下面就解說，</span><span class=\"seek-to\" id=\"seek-to-b422069d-9d06-4e71-b9de-c2147f3f1c13\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"00:03\" data-time=\"3\"></span></p><p><span class=\"scripture-kai\">自若未能如實決定，不能宣說開示他故。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">就是剛才說的這個話。那麼好，現在我們繼續下去，看第二段，第二段。</span><span class=\"seek-to\" id=\"seek-to-9844d3e5-48cd-4705-ab74-42ddc4d3b46e\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"00:15\" data-time=\"15\"></span></p><p class=\"no-indent\"><span class=\"scripture-kai\">了知三乘道者，即是成辦菩薩求事所有方便。</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">說，菩薩要求的，他目的是要遍攝這個各式各樣的根機，所以他要學一切。那麼這個所學的內容呢，也把它分層次，這個層次所謂三乘，這個聲緣根性的等等，聲聞、緣覺、菩薩這樣的根性的人。那麼他每一個不同的根性，有他們相應的道路，這個道路平常我們說道諦，這是修道、修道就是這個，那麼這個東西正是菩薩所要學的善巧、方法。方便就是一種善巧的方法，這個方便，現在我們把它誤解了：開一個方便。這是什麼？走小路。欸，這個是真糟糕，真糟糕。佛法裡邊給我們的方便哪，是一條正確的方法，通達到你要達到地方去的一個正確的辦法。</span><span class=\"seek-to\" id=\"seek-to-9d35513b-45b3-4f11-a3ab-2dea67ddd7a3\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"01:51\" data-time=\"111\"></span></p></blockquote><p>好！在這一段先看第一個，那菩薩要求的是什麼？是遍攝各式各樣的根機，所以他要學一切。其實這句話是可以反覆地看一下的。因為「<span class=\"scripture-kai\">了知三乘道者，即是成辦菩薩求事所有方便</span>」，注意！在這裡邊列出了一個尊貴的名字，就是「菩薩」。菩薩要求的是什麼呢？菩薩要求的是學，學多少？學一切。為什麼要學一切呢？因為要「遍攝」。<span class=\"seek-to\" id=\"seek-to-203b678a-5a05-448d-8eb2-b199c4bafeda\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"02:43\" data-time=\"163\"></span></p><p>大家可以看到「<span class=\"scripture-fangsong\">遍攝各式各樣的根機</span>」，在這個「遍攝」兩個字裡，其實我們可以觀察一下自己，在我們的經驗來說，它應該是比較陌生的吧！因為平常我們跟人打交道都是有一個喜好，就是我偏好什麼類型的人、討厭什麼類型的人，這個觀點和習慣是非常明晰的。而菩薩不是這樣的，他是周遍地攝受各式各樣的根機，就是他是沒有選擇性的，他必須周遍地去饒益一切有情。所以從這樣的一個角度來說，我們可以清楚地看到我們的現行和菩薩要求的事，出發點根本就是不一樣的。<span class=\"seek-to\" id=\"seek-to-e72ca3d3-a152-4608-9127-0e924f5e0e60\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"03:43\" data-time=\"223\"></span></p><p>通常我們還沒有開始練習發心的時候，可能會把自己看得比較重，會特別在意自己喜歡什麼、不喜歡什麼、喜歡學什麼、不喜歡學什麼，這個愛惡親疏是比較明顯的。但是一旦你決定了要利他之後，就要知道為了利他我們需要具備什麼樣的智慧或者善巧方法，那就要學，學一切！那為什麼要學一切呢？因為我們想周遍地把所有的有情離苦得樂的這件事是怎麼做到的都要學會。所以這個「遍攝」這兩個字，我希望大家不要輕鬆地放過，看到這兩個字的時候請專注一下、停頓一下，想一想：這是什麼意思？師父用了「遍攝」，還有「各式各樣的根機」。<span class=\"seek-to\" id=\"seek-to-4cb89526-4901-49e5-9e80-aed0582086e0\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"04:52\" data-time=\"292\"></span></p><p>在這裡邊我們就會看到菩薩要求的事，他要求的事已經完全改變了他自己喜歡什麼、不喜歡什麼──他要求的事就是要令一切眾生離苦得樂。那一切眾生就包含著各式各樣根機的有情，普同地、全部地都要離苦得樂。所以菩薩要做的事情，就是從眾生的痛苦、有多少類型的痛苦，他就要去學多少種解決痛苦的辦法，所以他會遍攝各式各樣的根機。從這樣的角度來看，大家覺得菩薩的心胸是不是非常地遼闊？你說承載宇宙也好，你說承載所有的有情也好，他一出手的時候，胸襟實在是海闊天空，所以他才需要學那麼無邊無際的、那麼廣闊的東西。<span class=\"seek-to\" id=\"seek-to-6d28c81c-99ae-402e-ad46-fc20477c9f3a\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"05:54\" data-time=\"354\"></span></p><p>大家會不會看到這個是非常清楚的？師父在這裡邊，給我們解釋了為什麼了知三乘道者即是成辦菩薩要求的所有方便呢？因為菩薩要面對的是各式各樣的根機，要遍攝各式各樣的根機。那麼要怎麼樣去饒益各種根機的有情呢？就要跟隨佛學習，所以菩薩要學一切饒益眾生的法門。<span class=\"seek-to\" id=\"seek-to-887f202d-0880-4aaf-9594-432e6be9f41c\" data-media-id=\"volume-media-8dd2373e-decb-47ff-9e87-e5db3f809b16\" data-label=\"06:26\" data-time=\"386\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-27a82850-2f06-45c5-8357-8e6ebb9ebc80",
+   "value": "2021-10-10",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-8fb1de00-263f-4314-abc4-3c9ccf63e205",
+   "value": "2021-10-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/368",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "d0dca0c4-f804-41c5-8b6a-247e6dca065f",
+   "type": "revisionDesc",
+   "when": "2021-10-06T20:48:25Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "743346fc-28fa-4b56-876f-a61e99d9f15a",
+   "type": "revisionDesc",
+   "when": "2021-10-06T21:12:48Z",
+   "version": "1.0.1",
+   "who": "fn022star",
+   "text": "修正時間碼：\"改 01:15。"
+  },
+  {
+   "id": "b641fd85-e3a2-47c2-8a48-13c1aca358e0",
+   "type": "revisionDesc",
+   "when": "2021-10-07T21:53:32Z",
+   "version": "1.0.2",
+   "who": "anson8283",
+   "text": "更新目錄錨點"
+  },
+  {
+   "id": "65d4ddb7-f139-4530-8cb1-3fdc48e7d862",
+   "type": "revisionDesc",
+   "when": "2021-10-10T04:25:23Z",
+   "version": "1.0.3",
+   "who": "guopinhon77",
+   "text": "修正資訊欄：講次日期【2021-10-09】改【2021-10-10】。"
+  }
+ ]
+}

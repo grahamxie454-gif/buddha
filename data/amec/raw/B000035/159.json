@@ -1,0 +1,112 @@
+{
+ "id": "volume-8cfe93c0-5ba5-4b77-893a-d525e60bdb43",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1.1",
+ "timestamp": "2026-03-04T22:14:00Z",
+ "volume": 159,
+ "work": "B000035",
+ "title": "0159　大師造論校正修行錯誤",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-1cc17e13-c380-40fa-a362-917f915a6335",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P1-LL1 ~ P2-L1 今勤瑜伽多寡聞……故我心意遍勇喜"
+  },
+  {
+   "id": "volume-front-9fcfc0b7-ba59-44f5-8d51-752034b6a882",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第3卷 P322 ~ P325"
+  },
+  {
+   "id": "volume-front-02483d29-67f0-4dd4-9b0b-38ce4b315118",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P68-L7 ~ P70-L3 其次第二、著作之因者……學修的方法都是錯誤的。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7",
+   "type": "media",
+   "title": "廣海明月0159音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/159/d5f6d052-92f4-47bf-a274-6ad9a2260932",
+   "keywords": [],
+   "duration": 420,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-54e7748d-5365-42b8-a61c-7ca2dc3e6fc5",
+  "duration_start": "2019-10-07",
+  "duration_end": "2019-10-09"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"159\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"159\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-fb182cb0-1485-44bc-9796-ac54b08dedf2\" data-toc-ids=\"[&quot;toc-b4b1ba2d-1561-4880-b6ed-3735676b3cb9&quot;,&quot;toc-a48af995-9fa4-4966-84ed-d5c7ae40d764&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-d91f7a5d-1880-4ce8-bf35-24070295bb07\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>大家好！又到了我們研討《廣論》的時間了，今天我們會一起學習《四家合註入門》。在學習之前，請大家觀察一下自己的內心：我現在的狀態，是否能夠馬上專注在聞法上呢？是以什麼樣的意樂來學習呢？要用專注的心，為了利益無窮無盡的如母有情究竟地離苦、究竟地與樂，為了這樣的目標，我們必須去成就無上正等菩提；為了成就無上正等菩提，我們需要知道成就無上正等菩提的因；為了了解那個因，所以才要聞法。那麼當下的起步點呢，就是在因上努力，就是聽聞。不要散亂、不要昏沉！因為每天我們在正法上聽聞的時間也不是很多，就這麼少的時間，一定要設法讓自己的心能夠專注。<span class=\"seek-to\" id=\"seek-to-36831d26-4732-40f4-bf82-986d24d3abd5\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"01:09\" data-time=\"69\" data-is-hide=\"false\"></span></p><p>好！請大家把書翻到《四家合註入門》六十八頁，看中間彩色字的部分，我先念一下：<span class=\"seek-to\" id=\"seek-to-26c88c36-89b7-41ae-bfab-5fe81759b0ff\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"01:22\" data-time=\"82\" data-is-hide=\"false\"></span></p><blockquote><p><span class=\"super-supannotation-miao scripture-supannotation-miao\">&nbsp;</span><span class=\"scripture-supannotation-miao\">其次第二、著作之因者</span><span class=\"scripture-kai\">：今</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">欣樂且</span><span class=\"scripture-kai\">勤</span><span class=\"scripture-kai sub_\">於</span><span class=\"scripture-supannotation-ba\">﹝</span> <span class=\"scripture-kai\">瑜伽</span><span class=\"scripture-supannotation-ba\">，</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">他派雖說四種，然此係指真實瑜伽止觀雙運，及彼隨順內三摩地。﹞者率</span><span class=\"scripture-kai\">多寡聞，</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">而諸</span><span class=\"scripture-kai\">廣</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">作</span><span class=\"scripture-kai\">聞</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">者亦</span><span class=\"scripture-kai\">不善於修</span><span class=\"scripture-kai sub_\">持</span><span class=\"scripture-kai super-supannotation-ba sub_\"> </span><span class=\"scripture-supannotation-ba\">之</span><span class=\"scripture-kai\">要，</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">當今行者，偏執自所信解講修，故</span><span class=\"scripture-kai\">觀視佛語多</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">成</span><span class=\"scripture-kai\">片眼，復乏理辨教義</span><span class=\"scripture-kai sub_\">之</span><span class=\"scripture-kai super-supannotation-ba sub_\"> </span><span class=\"scripture-supannotation-ba\">慧</span><span class=\"scripture-kai\">力。故</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">遠</span><span class=\"scripture-kai\">離智者歡喜道</span>──<span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">謂得全然</span><span class=\"scripture-kai\">圓滿</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">教證</span><span class=\"scripture-kai\">教</span><span class=\"scripture-kai sub_\">法扼</span><span class=\"scripture-kai\">要</span><span class=\"scripture-kai sub_\">之殊</span><span class=\"scripture-kai\">勝教授，見已</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">而悲憫彼等</span><span class=\"scripture-kai\">，</span><span class=\"scripture-supannotation-ba\">踴躍造論而立誓云：</span><span class=\"scripture-kai\">釋此大車道</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">次第</span><span class=\"scripture-kai\">，我</span><span class=\"scripture-kai super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">傑喇嘛</span><span class=\"scripture-kai\">心全然遍勇喜。</span><span class=\"seek-to\" id=\"seek-to-f195d60f-765e-4c16-8d97-85bd8f3aebb6\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"02:26\" data-time=\"146\" data-is-hide=\"false\"></span></p></blockquote><p>下面我們就可以看講記。那麼「<span class=\"scripture-supannotation-miao\">其次第二、著作之因者</span>」就是第二科判，第二科就是講到了為什麼要著作本論的原因，是什麼呢？又提了一下當時的狀況，說：「<span class=\"scripture-kai\">今勤瑜伽多寡聞</span>」，「瑜伽師」，中文是指修行者。這裡面要解釋瑜伽的意思的話，他派雖說有四種，這四種在《四家合註》當中沒有解釋。密宗對瑜伽的說法，即為四種，而顯教道次第的瑜伽是什麼呢？就是指「<span class=\"scripture-supannotation-ba\">真實瑜伽止觀雙運</span>」，還有「<span class=\"scripture-supannotation-ba\">及彼隨順</span>」，止觀雙運以及不是真實止觀雙運、只是隨順的「<span class=\"scripture-supannotation-ba\">三摩地</span>」也是可以的。所以他這個「<span class=\"scripture-kai\">勤</span>」，就是想要學習並且覺得瑜伽是很好的。這裡面有一種欣樂歡喜，就是非常非常想要。<span class=\"seek-to\" id=\"seek-to-71e38f54-4f2c-4b8c-9e56-ee4f1829c221\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"03:35\" data-time=\"215\" data-is-hide=\"false\"></span></p><p>雖然是這樣，但是他們「<span class=\"scripture-supannotation-ba\">率</span><span class=\"scripture-kai\">多寡聞</span>」，是指他學習的是很少的。當時宗喀巴大師的時代，很多修行者，他們自認為是很大的修行者，可是往往就是缺乏多聞，這是當時的一種現象。那個時候的很多修行者就是非常非常喜歡修習止觀雙運及彼隨順、非常非常愛樂修行，可是對於教典的學習是非常寡少的，缺乏多聞。<span class=\"seek-to\" id=\"seek-to-7b904ebc-c88a-4c97-ad06-1d0e925ad9ba\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"04:08\" data-time=\"248\" data-is-hide=\"false\"></span></p><p>那麼第二種，「<span class=\"scripture-supannotation-ba\">諸</span><span class=\"scripture-kai\">廣</span><span class=\"scripture-supannotation-ba\">作</span><span class=\"scripture-kai\">聞</span><span class=\"scripture-supannotation-ba\">者</span>」，也有一些人聽得很多，但是他們真正在修持的時候，卻沒有很好地理解修持的扼要，沒有達到善巧。「<span class=\"scripture-supannotation-ba\">當今行者</span>」，就在那個時候，行法者、修法者大都是什麼狀況呢？想一想大都是什麼狀況？「<span class=\"scripture-supannotation-ba\">自所信解講修</span>」，對於任何自己所信解的講說及修持，由於「<span class=\"scripture-supannotation-ba\">偏執</span>」，不論是好是壞，都說這個是好的，而沒有遍觀一切佛語，只是少分、少分地觀看之後，就對此產生了愛著。「<span class=\"scripture-supannotation-ba\">故</span><span class=\"scripture-kai\">觀視佛語多</span><span class=\"scripture-supannotation-ba\">成</span><span class=\"scripture-kai\">片眼</span>」，對於薄伽梵所說的教義，自己缺乏理路辨析的能力，缺乏力量，內心沒有這種分辨的「<span class=\"scripture-supannotation-ba\">慧</span><span class=\"scripture-kai\">力</span>」，沒有能力區分，所以對經教的意思無法各別地去區分。各別區分是什麼意思呢？比如這裡是講這個的、那裡是講那個的，要分得很清楚，可是他分辨不出來，不能體會其中的義理。<span class=\"seek-to\" id=\"seek-to-780e77f0-ce46-4285-9cac-1203c8aee04e\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"05:22\" data-time=\"322\" data-is-hide=\"false\"></span></p><p>所以整個的修行過程之中，這第二部分也是很重要的。他當時為什麼要造這個論呢？就由於當時藏地有很多教派，各有自認為好的修行方式，但是在宗大師看來，很多都是不理解真正修行的方法和佛陀的教義。有些人看起來自己是一個很好的修行者，但是他修行的方法很多是錯誤的。在這種狀況下，造這部論是非常具有意義的事情，因為如果不造這部論的話，有很多修行的方便、學修的方法都是錯誤的。最可惜的是，很多人自己都不知道。<span class=\"seek-to\" id=\"seek-to-8b45a9d4-248f-4b83-92f9-ade30e2e4a2e\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"06:09\" data-time=\"369\" data-is-hide=\"false\"></span></p><p>我們會發現在這裡邊講了兩種狀況：愛樂止觀雙運及其隨順的人就寡聞；廣聞的人卻沒有達到修行的扼要。實際上這兩種似乎是很用功修行的、很歡喜修行的人，可是很歡喜修行，修行的方法卻是錯誤的，而這個是誰發現的？是宗大師發現的。宗大師發現了之後，要怎麼辦？他校正這些錯誤，來給這些非常愛樂修行、非常用功修行的人一個正確的修行方法，讓大家一生一世乃至生生世世為了修行所流的汗水和淚水不至於白流，這是非常深的恩德！<span class=\"seek-to\" id=\"seek-to-b8b14d66-00f2-42d6-9b13-306b00ee1af7\" data-media-id=\"volume-media-ccc65372-bc5d-4d32-b96a-57b260e116d7\" data-label=\"06:58\" data-time=\"418\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-8eb071c2-4f25-40bd-8a49-186a9f851914",
+   "value": "2019-10-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-be3c5c83-6e83-4dfd-ac8b-9802647e3a7b",
+   "value": "2019-10-09",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/159",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "df229df3-6644-4dc0-a455-8bee1d347029",
+   "type": "revisionDesc",
+   "when": "2021-05-22T03:28:42Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "a27f2395-32b0-45ac-ab6a-90e24aa059c5",
+   "type": "revisionDesc",
+   "when": "2025-10-08T18:20:10Z",
+   "version": "1.1",
+   "who": "kerrytsai",
+   "text": "修正本文：【即是為四種】改【即為四種】、【就指想要】改【就是想要】。\n修正格式。"
+  },
+  {
+   "id": "9ce73489-05d3-4aca-aa30-a56509df6d2e",
+   "type": "revisionDesc",
+   "when": "2026-03-04T22:14:00Z",
+   "version": "1.1.1",
+   "who": "kerrytsai",
+   "text": "修正格式。"
+  }
+ ]
+}

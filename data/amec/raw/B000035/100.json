@@ -1,0 +1,120 @@
+{
+ "id": "volume-bc89e987-3037-4df8-8a16-57318d11cb2b",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1.2",
+ "timestamp": "2023-04-03T02:22:40Z",
+ "volume": 100,
+ "work": "B000035",
+ "title": "0100　禮敬道次第與諸上師（四家註）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-064dc517-b8ab-4f30-8df9-00929486d0e3",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P1-LL2 遍視無央佛語目……敬禮此諸善知識"
+  },
+  {
+   "id": "volume-front-e0c96a58-fc29-4ee1-9bca-c51b1e0b117b",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第2卷 P347 ~ P353"
+  },
+  {
+   "id": "volume-front-42546603-310a-4310-9456-9b63d844a060",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P63-LL4 ~ P68-L6 其次讚歎尊師自身之親傳上師……就是道次第和自己的善知識。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2",
+   "type": "media",
+   "title": "廣海明月0100音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/100/187bc3af-0f3e-44f5-99d0-96f3e60b7ce2",
+   "keywords": [],
+   "duration": 685,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-bd378b81-1032-4f36-b425-47bc3128cbfb",
+  "duration_start": "2019-03-14",
+  "duration_end": "2019-03-17"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"100\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"100\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-87a63c8b-eea5-474d-b487-823e22f7d541\" data-toc-ids=\"[&quot;toc-aa36004f-dc9e-4ef4-8775-bf632e197d79&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-51407069-b72c-4b08-8167-03a69953486d\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"00:00\" data-time=\"0\"></span></p><p>我們現在要看《四家合註入門》，所以請大家把書翻到六十三頁，還是要看那個紅字、藍字和黑字的部分。<span class=\"seek-to\" id=\"seek-to-1098b580-b842-484d-affa-215b64ab6cba\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"00:13\" data-time=\"13\"></span></p><p>說：「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">其次讚歎尊師自身之親傳上師──虛空幢及法依吉祥賢等：</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">猶如</span><span class=\"scripture-kai\">遍視</span><span class=\"scripture-supannotation-miao\">﹝</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">無邊故為</span><span class=\"scripture-kai\">無央</span><span class=\"scripture-supannotation-miao\">。﹞﹝</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">一切語中最為勝，故為</span><span class=\"scripture-kai\">佛語</span><span class=\"scripture-supannotation-miao\">。﹞</span>」</p><p>這個「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">最為勝</span>」是解釋佛語的。</p><blockquote><p>「<span class=\"scripture-kai\">目</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">之道次第與善知識</span><span class=\"scripture-kai\">，</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">三士道次以及詮說彼諸至言，</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">易於趣入復賜大義，是故猶如</span><span class=\"scripture-kai\">賢種趣脫</span><span class=\"scripture-kai sub_\">之</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">度越輪迴大海</span><span class=\"scripture-kai\">最勝</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">階磴或</span><span class=\"scripture-kai\">津</span><span class=\"scripture-kai sub_\">梁</span><span class=\"scripture-kai\">，</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">而於如此道次第，因由</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-kai scripture-supannotation-ba\">大</span><span class=\"scripture-kai\">悲</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">愍</span><span class=\"scripture-kai sub_\">撼</span><span class=\"scripture-kai\">動</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">其心，</span><span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">令無自在，</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">善</span><span class=\"scripture-kai\">巧</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">於</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">依所化心志三種次第，引導直至佛地之</span><span class=\"scripture-kai sub_\">方</span><span class=\"scripture-kai\">便</span><span class=\"scripture-supannotation-miao\">，</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-jha\">一</span><span class=\"scripture-supannotation-ba\">切時處</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">依道次第之門，由聞思修而</span><span class=\"scripture-kai\">善開顯</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">一切至言文義</span><span class=\"scripture-kai\">，敬禮此諸善知識。</span><span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">此為禮敬其餘此法諸上師。</span>」<span class=\"seek-to\" id=\"seek-to-24933d5a-9943-41ba-bb9f-57d5885124d5\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"01:14\" data-time=\"74\"></span></p></blockquote><p>我們下面看仁波切的講記。語王大師註解說：「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">其次讚歎尊師自身之親傳上師</span>」，「尊師」，指宗喀巴大師，是語王大師對宗大師的敬稱。宗大師是從何處聽聞道次第的呢？洛札大成就者虛空幢上師，和依怙大堪布──「<span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">法依吉祥賢</span>」。宗喀巴大師從這些上師聽聞了道次第，所以他在造《廣論》的時候，禮敬自己的親傳上師。<span class=\"seek-to\" id=\"seek-to-775a4b8e-daed-4dd9-8e53-099d7fa71254\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"01:56\" data-time=\"116\"></span></p><p>「<span class=\"scripture-kai\">遍視無央佛語目</span>」，「無央」就是指「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">無邊</span>」，「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">猶如</span><span class=\"scripture-kai\">遍視</span><span class=\"scripture-kai scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">一切</span><span class=\"scripture-kai\">佛語目</span><span class=\"scripture-kai scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">之道次第與善知識</span>」，這個「目」到底是指什麼呢？「應該理解為道次第」，注意！這是一種解釋，「和自己的善知識」。「<span class=\"scripture-kai\">賢種</span>」就是賢善種性，趣往解脫和一切遍智。「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">度越輪迴大海</span><span class=\"scripture-kai\">最勝</span><span class=\"scripture-kai scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">階磴或</span><span class=\"scripture-kai\">津</span><span class=\"scripture-kai sub_\">梁</span>」，這個「津梁」是指碼頭。所謂的「階磴」，本來是指河壩、高起的台階，但這裡也是指碼頭；這句的意思是具有賢善種姓者從這裡出發，這是能度越輪迴大海最殊勝的入口，是在讚美善知識，也可以說是在讚美道次第、三士道次以及詮說彼諸至言。為什麼這樣講呢？因為道次第是善知識──也只有善知識──能夠傳承給我們的。<span class=\"seek-to\" id=\"seek-to-93ac0831-67ee-44f2-9c60-a971270faa68\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"03:06\" data-time=\"186\"></span></p><p>那麼這裡的階磴或津梁指什麼呢？就是「<span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">三士道次以及詮說彼諸至言</span>」，這是巴梭法王的註解。如果再加上妙音笑大師的註解，這句話可以指道次第與善知識，道次第的部分就包含了三士道次及詮說三士道次的經論。大家可能想說：三士道次及詮說三士道次的經論，有什麼差別呢？在這裡可以理解為，三士道次就是指內心中生起了三士道的證德，是證正法；詮說三士道次的經論，就是教正法。<span class=\"seek-to\" id=\"seek-to-97d9f46b-61e2-476a-9f33-18c87d81d9fb\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"03:54\" data-time=\"234\"></span></p><p>「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">易於趣入復賜大義</span>」，這是妙音笑大師的注釋。「易於趣入」，是指如果修持三士道次第的話，不會走入錯道，非常容易趣往佛地。「復賜大義」，是說如果修持三士道次的話，能夠獲得佛果位的大義利。「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">於如此道次第</span>」，對這樣清淨的至言，「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">因由</span><span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">大</span><span class=\"scripture-kai\">悲</span><span class=\"scripture-kai scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">愍</span><span class=\"scripture-kai sub_\">撼</span><span class=\"scripture-kai\">動</span><span class=\"scripture-kai scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">其心，</span><span class=\"scripture-supannotation-yu super-supannotation-yu\"> </span><span class=\"scripture-supannotation-yu\">令無自在</span>」，就是佛菩薩由於大悲心不能自在。依一切種「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">所化</span>」的眾生的「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">心志</span>」，結合著下、中、上三士夫的根機，三種次第，引導到哪裡呀？直至成佛、佛地的所有方便，而作善巧地宣說。這樣善巧地「<span class=\"scripture-supannotation-ba super-supannotation-ba\"> </span><span class=\"scripture-supannotation-ba\">一切時處</span><span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">依</span>」三士「<span class=\"scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">道次第門，由聞思修而</span><span class=\"scripture-kai\">善開顯</span><span class=\"scripture-kai scripture-supannotation-miao super-supannotation-miao\"> </span><span class=\"scripture-supannotation-miao\">一切至言文義</span><sub>」</sub>，敬禮這樣的善知識！所以「善開顯」，就是由聞思修而開顯道次第的修持，令未解的能夠解，以前不懂道次第的修持，上師宣說之後懂了修持，就是「善開顯」。另外這裡邊還有增廣的這個意思，增廣什麼呢？聞思修的證德。如果在世間的話，有人給我們介紹了一個賺錢的方式，而我們就用這個賺了萬貫家財，簡直是取之不盡，用之不竭；而善知識，善於開顯能夠趣入解脫道和一切智智的方便，就像賜予我們一個如意寶，這個如意寶可以解脫所有的悲愁，賜予最殊勝的快樂。而這種快樂，沒有痛苦煩惱的染雜，一旦得到這種快樂，將永遠不停息地綿延下去，這就是善知識賜給我們的大義，大義是什麼？就是最勝的快樂！<span class=\"seek-to\" id=\"seek-to-b7438a74-7f99-4e2c-a300-cbf48cd24a4c\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"05:53\" data-time=\"353\"></span></p><p>後面又有問題了！說：「『<span class=\"scripture-kai\">敬禮此諸善知識</span>』，是指除了深見派、廣行派、偉大行派，和匯集三派的傳承者阿底峽尊者之外的善知識嗎？」這個前面都講過了，當時我沒聽明白，我又來問。然後仁波切說：「主要是頂禮宗喀巴大師自己的上師──虛空幢及法依吉祥賢。虛空幢所傳的道次第，實際上就是阿底峽尊者所傳的《菩提道炬論》。」<span class=\"seek-to\" id=\"seek-to-0003bc9b-357b-409b-b736-c0cff183f462\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"06:17\" data-time=\"377\"></span></p><p>然後某人就說：「啊，那弟子明白了！我想這三士道，好像只有阿底峽尊者明白地闡述出來，怎麼又有一派祖師闡述出來了？」當然現在我不會有這樣的疑問了。還說：「好像都是道次第？」然後仁波切說：「道次第是自己的上師傳持下來的。道次第也不是宗喀巴大師自己創造出來的，而是從阿底峽尊者一代一代這樣傳下來，一直傳到他自己的上師──虛空幢尊者和法依吉祥賢尊者，所以在這裡面主要是頂禮自己的上師。」<span class=\"seek-to\" id=\"seek-to-2b871a58-4338-4e7d-a5db-8f005903a6d4\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"06:47\" data-time=\"407\"></span></p><p>然後說：「師父，如果是頂禮自己的上師的話，那第一句『遍視無央佛語目』，『遍視』是好像這一切他都看見了，他看見的是什麼呢？整個佛陀的語教嗎？」仁波切說：「對、對、對！透過道次第，八萬四千的法門都容易理解，就像自己的眼睛一樣，大體就是這個意思。」然後說:「『目』在這裡面有一個解釋，就是道次第，還有一個就是善知識。」這裡面就是一些討論。<span class=\"seek-to\" id=\"seek-to-5056a554-4b58-40ef-bc0e-7a71bc432e62\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"07:15\" data-time=\"435\"></span></p><p>後來仁波切又說：「對於自己的上師禮敬這個偈子，要把自己的上師和一切上師都攝入其中。觀視佛語的『目』，要理解為道次第與善知識，善知識是指自己的上師。而『此諸善知識』，指禮敬一切有結法緣的善知識，禮敬一切的善知識！」後來師父又說：「讚歎這個道次第，也是讚歎自己的上師啊！道次第，這個道次第誰來給你傳呢？就是上師傳的呀！需要具足這兩個涵義。所以之前的註解也有提到『道次第與善知識』。」這裡邊還是解釋那個「目」字，就是道次第和自己的善知識要一併禮敬的意思。<span class=\"seek-to\" id=\"seek-to-520e1e35-b617-409e-83bd-0d449dee7864\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"08:02\" data-time=\"482\"></span></p><p>跟隨著善知識們學法的時候，會深刻地發現自己的善知識他們對自己的上師，都有著非常深刻的感恩心，應該說永銘肺腑那樣的一個感動。以前聽仁波切講最初教他《現觀》的老師，還有講教他很多經典的老師、小的時候幫他學習的老師。我記得在很小的時候遇到仁波切的時候，仁波切說：「其實我的上師是一個普通的僧人，沒有什麼名氣，但是我所有的修行的來源都是他恩賜的！」那個時候我還不了解傳承，才剛剛開始跟仁波切學習，仁波切就非常非常感動地跟我講了這句話。當時因為仁波切的表情讓我印象很深刻，所以直到現在還歷歷在目。<span class=\"seek-to\" id=\"seek-to-df0eeec9-ced5-4921-8a87-417b93d7c57f\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"08:58\" data-time=\"538\"></span></p><p>所以當我們接觸到這個傳承的時候，傳承師長就會把對上師一份感恩、滿滿的感恩、深深的尊敬，還有從上師那裡來的加持力，傳遞到我們的身心上。所以在學習的時候，要注意跟自己的善知識好好地祈求，要恭敬虔誠，這樣可以得到所有學法的加持力，乃至源源不絕的動力！<span class=\"seek-to\" id=\"seek-to-7a739db3-e89c-4eeb-85ac-3aa2da2a5aaa\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"09:26\" data-time=\"566\"></span></p><p>〈皈敬頌〉可以總攝整本論的內涵，字數不多，但義理很深！仁波切常說：「學習〈皈敬頌〉主要是要生起信心，生起了信心之後，後面的法類就很容易生起。」要再再地思惟、再再地修才能夠生起。透過憶念善知識的功德、隨念深恩，才能生起。仁波切特別特別強調這一點，很多善知識也極為重視我們的信心。在很多經論裡都用大量的譬喻讚美信心的功德，所以我們在聽聞和學習的時候，最好能夠轉變內心，能令內心發生歡喜、發生感動！<span class=\"seek-to\" id=\"seek-to-f4280fa5-58dc-4a17-b63e-6d0844c8601b\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"10:15\" data-time=\"615\"></span></p><p>為什麼對上師生起信心那麼重要？生起信心，可以得到三寶的加持。上師是一切諸佛的總聚體，透過對上師修習信心、隨念深恩，能夠獲得解脫、一切智智，這是最大的恩德，不是給我們一點點眼前的利益所能相比的。如果對上師習慣觀察過失、常常觀察過失，是很容易生起邪見的。如果生起了邪見，就得不到加持！善知識有很多功德，不是這樣隨便講講說：「啊！善知識很有功德。」應該再再地觀察思惟，沿著〈皈敬頌〉的文句義理，多次反覆地思考、專注思考、凝神思考。如果我們能對善知識生起信心的話，那我們學習《廣論》就太有意義了！最殊勝的修行方法就是這個！<span class=\"seek-to\" id=\"seek-to-090dd835-f059-4c9b-bc92-da5f99080486\" data-media-id=\"volume-media-741b7c23-fa75-4c8e-ae8e-21cd73c08af2\" data-label=\"11:23\" data-time=\"683\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-4111edf2-09e1-43b3-bffb-24dfdadfbf33",
+   "value": "2019-03-14",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-cdd199be-a97d-4d21-ad0d-b91a79c1f195",
+   "value": "2019-03-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/100",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "1eb61e7e-ec47-4ba4-aca9-3d3c8f56eda7",
+   "type": "revisionDesc",
+   "when": "2021-05-21T03:57:47Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "c77c87ba-dc15-4830-a66a-f70ba2c38625",
+   "type": "revisionDesc",
+   "when": "2021-05-22T12:30:23Z",
+   "version": "1.1",
+   "who": "anson8283",
+   "text": "更新破折號"
+  },
+  {
+   "id": "fd5d88c0-47ff-46ce-a6e4-86d0cfcd1511",
+   "type": "revisionDesc",
+   "when": "2022-11-25T08:35:34Z",
+   "version": "1.1.1",
+   "who": "fn022star",
+   "text": "修正本文：【其次讚歎】改【(語)其次讚歎】、【猶如遍視﹝無邊故為無央】改【(妙)猶如遍視﹝(妙)無邊故為無央】、【一切語中最為勝】改【(妙)一切語中最為勝】、【最為勝】改【(妙)最為勝】、【法依吉祥賢】改【(語)法依吉祥賢】、【就是指「無邊」】改【就是指「(妙)無邊」】、【猶如遍視一切佛語目之道次第與善知識】改【(妙)猶如遍視(妙)一切佛語目(妙)之道次第與善知識】、【度越輪迴大海最勝階磴或津梁】改【(妙)度越輪迴大海最勝(妙)階磴或津梁】、【渡越】改【度越】、【三士道次以及詮說彼諸至言】改【(巴)三士道次以及詮說彼諸至言】、【易於趣入復賜大義】改【(妙)易於趣入復賜大義】、【註釋】改【注釋】、【於如此道次第】改【(妙)於如此道次第】、【因由大悲愍撼動其心，】改【(妙)因由(巴)大悲(巴)愍撼動(妙)其心，(語)】、【所化】改【(妙)所化】、【心志】改【(妙)心志】、【這樣善巧地於「一切時處依】改【這樣善巧地「(巴)一切時處(妙)依】、【三士「道次第門】改【三士「(妙)道次第門】、【由聞思修而善開顯一切至言文義】改【由聞思修而善開顯(妙)一切至言文義】。\n修正格式。"
+  },
+  {
+   "id": "a968be05-58aa-4c0e-89d8-beb9100f7324",
+   "type": "revisionDesc",
+   "when": "2023-04-03T02:22:40Z",
+   "version": "1.1.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

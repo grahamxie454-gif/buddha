@@ -1,0 +1,104 @@
+{
+ "id": "volume-a017a695-5699-4cf4-b75e-ff0a29adee65",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2025-10-22T13:28:58Z",
+ "volume": 182,
+ "work": "B000035",
+ "title": "0182　持續學習，成為聽聞廣論的具器者",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-34ff9dc4-60b8-48c6-a132-265916e70887",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P2-L2 諸有偏執暗未覆……諸具善者專勵聽"
+  },
+  {
+   "id": "volume-front-79c5ebe5-640d-47d3-a99d-7a68f09d7c4e",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第3卷 P431 ~ P435"
+  },
+  {
+   "id": "volume-front-f2bdd027-605a-4dbd-bb8e-ae559ec76033",
+   "type": "front",
+   "title": "入門段落",
+   "value": "第1冊 P77-L6 ~ P78-LL5 第三、勸勵具器人應聽聞者……因為是具器者。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d",
+   "type": "media",
+   "title": "廣海明月0182音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/182/7b4a7d08-022a-496e-a071-d46d4c461d7e",
+   "keywords": [],
+   "duration": 415,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-98ad5fc6-7590-472e-b4be-0255ddfc35c7",
+  "duration_start": "2019-12-26",
+  "duration_end": "2019-12-29"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"182\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"182\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-f1df3b4b-478d-430c-b860-6226adfb4d15\" data-toc-ids=\"[&quot;toc-974a53a0-1732-4989-85cc-78156ebe6497&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-faa9c725-e786-40e5-b135-758901f6609c\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"00:00\" data-time=\"0\"></span></p><p>請把《四家合註入門》翻到77頁，看中間的藍字和黑字。</p><blockquote><p><span class=\"super-supannotation-miao scripture-supannotation-miao\">&nbsp;</span><span class=\"scripture-supannotation-miao\">第三、勸勵具器人應聽聞者：</span><span class=\"super-supannotation-ba scripture-supannotation-miao\"> </span><span class=\"scripture-supannotation-ba\">謂</span><span class=\"scripture-kai\">諸有偏執暗未覆，具辨善惡妙慧力，欲令暇身不唐捐，諸具善者專勵聽。</span><span class=\"seek-to\" id=\"seek-to-a5829bf0-cf48-45f1-bf4f-11dd8f4c2477\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"00:27\" data-time=\"27\"></span></p></blockquote><p>現在我們講到妙音笑大師的第三個科判，從巴梭法王的科判來看它也是第三科，兩個注釋的內涵是一樣的──「勸勵具器人應聽聞」，就是規勸具足這種根器的人要好好地聽聞。那麼接下來有一偈說：「<span class=\"scripture-kai\">諸有偏執暗未覆，具辨善惡妙慧力，欲令暇身不唐捐，諸具善者專勵聽。</span>」請問什麼是「偏執」呢？不了解圓滿教法的扼要，只執持片面的，把這一點比擬為「暗」。<span class=\"seek-to\" id=\"seek-to-851adb48-9186-4aff-b9c6-dc9ae709e964\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"01:09\" data-time=\"69\"></span></p><p>如果為這個暗所覆蓋，比如沒有燈，黑暗籠罩了這個房子的話，其實除了黑什麼都看不到了，「偏執」就像黑暗覆蓋一樣。那麼如同這樣，去除黑暗後，就將此道的扼要完全地光顯，就是「暗未覆」。所以「<span class=\"scripture-kai\">諸有偏執暗未覆</span>」，這裡邊解釋了「暗」是什麼、「未覆」又是什麼──去除了那個過失的。<span class=\"seek-to\" id=\"seek-to-003f0a3c-2887-442c-bd5e-5793b385f5a8\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"01:45\" data-time=\"105\"></span></p><p>那麼「<span class=\"scripture-kai\">具辨善惡妙慧力</span>」，就要具備辨別什麼呀？正確與不正確的清晰慧力。大家有沒有注意到，善惡和正確、不正確連在一塊兒了，為什麼呢？那麼善的是正確的否？惡的是不正確的否？為什麼呢？因為善的會達到快樂，所有的眾生都希望離苦得樂，惡的會讓人痛苦，所以要具備能夠辨別什麼是苦樂的因、苦樂的果，對吧？辨別善惡妙慧力。欲令賢善的所依暇身具義而不唐捐的這些具善緣的人們，對於此論應該專一、勵力地聽聞！這個就是「<span class=\"scripture-kai\">勸勵具器人應聽聞</span>」。後面仁波切講一句：「如果不是器，就不會這樣說。」很顯然是對於具器的人、能聽聞此論的人說的。<span class=\"seek-to\" id=\"seek-to-b7f2b0c6-b445-4116-b514-b00e26e3a030\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"02:59\" data-time=\"179\"></span></p><p>下面有一個問答，他的問題是說：「具善」就是指具器嗎？然後仁波切說：「是的。『具善』就是指具有修習此論的善緣。」注意！它後兩個字是「善緣」。什麼樣的善緣呢？就是具有修習此論的善緣，也就是此論的具器者、此論的所化機。什麼樣是此論的所化機呢？就是指遠離前面所講述的那個過失的人。什麼過失啊？偏執一方啊！他就會說：「大乘有問題」、「小乘又怎麼怎麼樣」這種偏執。<span class=\"seek-to\" id=\"seek-to-acdd38d0-fcc8-4f0e-a7b5-9129c73ef06d\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"03:35\" data-time=\"215\"></span></p><p>具足沒有被這類黑暗蒙蔽的功德，還要具足什麼呀？分辨善惡妙慧力；還有那個欲令暇身不唐捐的善緣者，擁有上述功德的人才能將法聽進耳朵裡。不是這樣的人，根本聽不進去。雖然不是不能聽，但是不具信心、不具器、有偏執、又不具備分辨善惡慧力的人，即使講給他們聽也聽不進去，無法利益到他們。因此，聽聞《廣論》應該具備這些功德，能具足這些就能有所饒益。為什麼？因為是具器者、具善者，對吧？<span class=\"seek-to\" id=\"seek-to-2af529e1-9865-4bed-aff8-a7d8e5f951af\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"04:23\" data-time=\"263\"></span></p><p>像有的同學學《廣論》都三十年了，我們不是有那個徽章嗎？我給二十年、三十年的都發了那個徽章──還沒有去臺灣發，以後去臺灣發。這麼長時間持續地學習《廣論》，持續地聞、思、修。我們是不是大師在這裡邊指出的所謂具器者呢？能夠聽聞《廣論》的，能夠按照《廣論》聞、思、修的這樣的人呢？具備這些。那麼具備這些就會被《廣論》饒益到，因為是《廣論》的所化機。<span class=\"seek-to\" id=\"seek-to-eff0f951-dfc9-406f-87cd-bbef8636c6e4\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"04:58\" data-time=\"298\"></span></p><p>所以想一想廣論班的那些所有的居士，還有青少年班有在學，園區也在學，大專班這些所有的同學們，能夠具足這樣的善根聽聞道次第，這是一個多麼大的福報！不然的話，是沒法聽的。這件事，沒有善知識這樣認真地告訴我們的話，我們也會覺得好像隨隨便便地就遇到了，有人介紹我就來聽了；一聽很歡喜，就離不開《廣論》了！有的人會相見恨晚，有的人會覺得找到了一生的皈依，簡直是太好了！但這一切，這裡邊說──具器人，遠離了某些過失、具足了這些功德的人，才能夠受用這樣的法，才能夠有善緣聽聞這樣的法。<span class=\"seek-to\" id=\"seek-to-329846ba-0a97-412e-a2ca-84384f909120\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"05:51\" data-time=\"351\"></span></p><p>那再想一想：如果善知識不是生生世世地引領我們，還有我們的父母親要不是把我們養大，讓我們擁有很多很多的能力，我們也沒法學習。想一想能夠成熟我具足能夠聽聞《廣論》的善根的所有善知識、父母親，還有我的恩人，也就一併地感恩他們。<span class=\"seek-to\" id=\"seek-to-3aeae737-6294-48c1-97ce-67895eff457b\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"06:12\" data-time=\"372\"></span></p><p>所以能聽聞《廣論》、能具足聽聞《廣論》的條件、能具有這樣的善根，確實是來之不易的！大家要好好地珍惜、好好地聽聞！所以宗大師才在〈皈敬頌〉裡邊勸勵具器人能夠聽聞，說：「<span class=\"scripture-kai\">諸有偏執暗未覆，具辨善惡妙慧力，欲令暇身不唐捐，諸具善者專勵聽。</span>」這是宗大師對我們的教誨，也是所有的傳承上師對我們的深恩！所以大家好好地珍惜學習《廣論》的機會，一起努力學下去！<span class=\"seek-to\" id=\"seek-to-7e5845ec-fe1c-46fa-8c74-d1e7c9dee13b\" data-media-id=\"volume-media-49accf50-a664-4ab2-a617-ac9d21bbae5d\" data-label=\"06:54\" data-time=\"414\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-e41c56d0-d7ee-4270-993e-4446245aa4f7",
+   "value": "2019-12-26",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-d0ec8383-a24d-4447-818d-23510a4ea3cc",
+   "value": "2019-12-29",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/182",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "35eeb9c1-3cac-4800-927b-3c79e77ff539",
+   "type": "revisionDesc",
+   "when": "2021-05-21T06:37:25Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "9d534fb6-fb84-42b9-8a70-63489f4affea",
+   "type": "revisionDesc",
+   "when": "2025-10-22T13:28:58Z",
+   "version": "1.1",
+   "who": "kerrytsai",
+   "text": "修正本文：【註釋】改【注釋】。\n修正格式。"
+  }
+ ]
+}

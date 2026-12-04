@@ -1,0 +1,110 @@
+{
+ "id": "volume-2a33e38a-0567-45c8-ab47-db34a4425001",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.1",
+ "timestamp": "2022-11-04T11:13:32Z",
+ "volume": 42,
+ "work": "B000035",
+ "title": "0042　十七部論內涵略講（一）",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-9a7609fe-46d7-42e0-a660-2a0edd44225b",
+   "type": "front",
+   "title": "音檔",
+   "value": "2A 00:00 ~ 04:02"
+  },
+  {
+   "id": "volume-front-4597cd97-ffcb-4bab-b3f3-3e51f88db20f",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P35-L1 ~ P37-L1　( 2016 南普陀版：第1冊 P35-L1 ~ P36-LL1 )"
+  },
+  {
+   "id": "volume-front-bafeb13a-aa1e-4d17-a50f-adcc6dcfb110",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "好，我們現在繼續下去……非常簡單的說明啊！"
+  },
+  {
+   "id": "volume-front-e5c64b6c-a874-48a6-b99d-9d4876922729",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第2卷 P21 ~ P24"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-8ad7168e-6232-4aed-9399-861449da23b9",
+   "type": "media",
+   "title": "廣海明月0042音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/42/2e1cd355-e5a3-4bda-aaf5-3ef722ee4868",
+   "keywords": [],
+   "duration": 371,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-8f82981f-8457-4cc7-ac13-65dad73ea859",
+  "duration_start": "2018-08-23",
+  "duration_end": "2018-08-26"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"42\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"42\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-ef432455-e4b0-4dec-86c1-528befeb38db\" data-toc-ids=\"[&quot;toc-36b04ea5-be6f-41b3-8d69-13d3f64e8428&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-659c0416-7a03-415d-8d97-08d4237c542e\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"00:00\" data-time=\"0\"></span></p><p>在這裡邊講的第一部就是《釋量論》，為大家介紹一下好不好？你們會不會想聽呢？還是只要聽到論的名字就好了呢？應該是想聽一聽吧！那我略講一下。《釋量論》是法稱論師所造，主要的所詮就是「推理八句義」：「正現前識」──認識的「識」、「相似現前識」；「正比量」、「相似比量」；「正能破」、「相似能破」──有沒有發現都有一個正的和相似的；「正能立語」、「相似能立語」，是說自己透過比量了解取捨，進而現證，之後再透過能破與能立語令他人了解。不僅僅是自己了解，透過比量了解了取捨，然後也可以令他人能夠了解。<span class=\"seek-to\" id=\"seek-to-43016fb2-15b9-4541-b9f4-f4edfc654bf0\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"00:54\" data-time=\"54\"></span></p><p>所以第一品是講比量，第二品特別解釋《集量論》的〈皈敬頌〉。在這裡邊又非常重要地成立前後世，以及佛陀是正量士夫，就是我們為什麼要皈依佛、要皈依三寶，說成立佛陀是正量士夫。宗大師閱讀完就信淚長流。第三品講現量，第四品講能破與能立語。這是《釋量論》。大家可以想想，這是理路非常非常嚴密的一部論著。這是第一本對吧？這是第一本吧！<span class=\"seek-to\" id=\"seek-to-9ad3ea11-0366-4976-993a-9f4c27635f57\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"01:32\" data-time=\"92\"></span></p><p>第二本是《現觀莊嚴論》，就是我們今年夏天學的。以後你們也會學到，好好發願喔！好好發願！真的太好聽了，太好聽了！《現觀莊嚴論》是至尊慈氏所造，主要是講「八事七十義」，清楚地闡釋了──注意──《般若經》的隱義現觀道次第。大家都知道《般若經》是解釋空性的，被稱為經中之王。為什麼被稱為經中之王呢？因為《般若經》的出現，就是為了解決眾生最深的痛苦──生老病死的痛苦，而《般若經》所解釋的空性，就是正解決眾生的生老病死。但是，如果沒有這個《現觀》解釋，我們不知道《般若經》裡面還有隱義的現觀次第。所以它清楚地闡釋了《般若經》的隱義現觀次第，這裡邊提出了一切相智、道相智、基智，這就是我們最終的目標──獲得一切相智；進而修行正等加行、頂加行、漸次加行、剎那加行，最終會獲得果位的法身。這是《現觀》。<span class=\"seek-to\" id=\"seek-to-eb277651-20d9-40c1-b80d-676fdc3bac8f\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"02:40\" data-time=\"160\"></span></p><p>大家都知道《現觀莊嚴論》是無著菩薩到天上聽至尊彌勒講的，所以這是百分之百的天書。今年夏季我們就學了這本天書，還是滿接地氣的，非常地令人震撼。想想天人和我們都學一本書，好像也挺好的！然後又想想：哇！在天上是不是也有很多我的同班同學？想想滿高興的！這是宗大師講的第二本。<span class=\"seek-to\" id=\"seek-to-1cddbc89-8b79-4454-9aa2-bcbf18f26a7d\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"03:16\" data-time=\"196\"></span></p><p>第三本書就是《阿毗達磨集論》，這個也是無著菩薩所造的，又名《上部對法》。它是從大乘共通宗義的角度，解釋了五蘊、四諦、三藏、修道的補特伽羅等諸法的名相。<span class=\"seek-to\" id=\"seek-to-74367a8f-0979-441d-9ee7-65479b59f065\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"03:34\" data-time=\"214\"></span></p><p>第四部是《俱舍論》，對吧？《俱舍論》是世親菩薩造的，又名《下部對法》；《阿毗達磨集論》是上部，它是《下部對法》。它主要是從有部宗的角度，解釋了五蘊、十二處、十八界、二十二根乃至靜慮等諸法名相的內涵。《阿毗達磨集論》和《俱舍論》，一千多年前玄奘大師就翻譯過來了。我們寺院的很多同學也學完《俱舍論》了，隨喜呀！隨喜，你們要隨喜哦！<span class=\"seek-to\" id=\"seek-to-0b7e16e8-07ee-4a62-9479-4cab1824ca4a\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"04:13\" data-time=\"253\"></span></p><p>接下來是《律經根本文》，這個現在還沒有漢譯本，它是功德光論師所造的。它是將律典中的內涵編排為三個部分：第一個是未得戒者如何才能受戒；第二個是已得戒律者如何守護；第三個是假設不慎違犯，那麼如何懺悔還淨，用什麼樣的方式懺悔還淨。其中清楚地解釋了每一條戒的內涵，包括依止阿闍黎、結夏、解夏、還淨的作法等等。這個我們寺院有一些同學，最高班的也學完了，隨喜！這是宗大師講的第五部了，十七部中的第五部。聽聽哦！把一部論學明白都是要很辛苦的哦！注意！現在才五部。<span class=\"seek-to\" id=\"seek-to-b5a47717-ddfd-48fe-b307-070560070559\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"05:06\" data-time=\"306\"></span></p><p>然後第六部是《經莊嚴論》，也是至尊彌勒造的，慈氏五論之一，引用了許多佛經，廣泛開示道的扼要。《經莊嚴論》，這是不是也是天書啊？也是天書哦！是無著菩薩到天上聽來的，他聽了好幾本天書哦！<span class=\"seek-to\" id=\"seek-to-776d5202-09fc-4b9c-a565-780f4d3bbf9a\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"05:30\" data-time=\"330\"></span></p><p>下一本是《寶性論》，也是至尊彌勒造的，慈氏五論之一。從中觀宗的角度抉擇心無諦實，闡釋了心之上的空性即是如來藏，所以一切眾生皆可成佛。聽著的你別忘了，在這經典裡說：「一切眾生皆可成佛。」包括你我嗎？可以歡喜一下！一聽到至尊慈氏所造，就知道是誰聽來的啊？那個會飛上天的無著菩薩，又聽來了這本天書！然後我們在地上又聽到了天書，很神話吧！<span class=\"seek-to\" id=\"seek-to-8520d1ac-6b99-4eac-b989-6c389d24034c\" data-media-id=\"volume-media-8ad7168e-6232-4aed-9399-861449da23b9\" data-label=\"06:10\" data-time=\"370\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-18ac65c2-e118-4b82-bd49-d1d6e4d0466e",
+   "value": "2018-08-23",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-78f27505-a343-4fbf-ba5a-142ab0851bd2",
+   "value": "2018-08-26",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/42",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "b652d6c9-9057-4489-960f-ce95df44c73d",
+   "type": "revisionDesc",
+   "when": "2021-05-18T07:06:30Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "f0cee74b-9edf-4bbf-b2a5-0779e01886a3",
+   "type": "revisionDesc",
+   "when": "2022-11-04T11:13:32Z",
+   "version": "1.0.1",
+   "who": "anson8283",
+   "text": "修正本文：【闡示】改【闡釋】。\n修正格式。\n"
+  }
+ ]
+}

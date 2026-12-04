@@ -1,0 +1,126 @@
+{
+ "id": "volume-5b8b3795-b4a2-4f70-a494-b7b1c3efc784",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.3",
+ "timestamp": "2026-03-05T16:20:53Z",
+ "volume": 499,
+ "work": "B000035",
+ "title": "0499　依師口訣，才能把握經論要義",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-2e518325-35c9-4fce-b118-de88c23181ef",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P12-LL4 ~ P12-LL3 然由自慧……尋求定解。"
+  },
+  {
+   "id": "volume-front-410afc9a-3a17-4d48-bc9e-ced2e0017669",
+   "type": "front",
+   "title": "音檔",
+   "value": "8A 10:29 ~ 8A 12:46"
+  },
+  {
+   "id": "volume-front-7e247383-9b92-43fb-8651-db21e4f75515",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P236-LL5 ~ P237-LL1　( 2016 南普陀版：P236-LL3 ~ P238-L1 )"
+  },
+  {
+   "id": "volume-front-2f3ca71b-427a-4c5a-904a-10b3b73c94ab",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "我們應該……知識的心等等。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-273306ca-2901-4725-b4be-37f3efb00d16",
+   "type": "media",
+   "title": "廣海明月0499音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/499/88f5e06a-5637-43d2-93b8-3d174661daa7",
+   "keywords": [],
+   "duration": 738,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-13950cb3-91b2-43aa-8122-2d876ddddc07",
+  "duration_start": "2024-07-11",
+  "duration_end": "2024-07-17"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"499\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"499\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-283274e9-952b-4763-b8da-b5dfba58057e\" data-toc-ids=\"[&quot;toc-811e8dd4-2c4a-4e22-8637-e8564df579c0&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-45b51be1-eaf2-4836-ad03-5ea0f2455121\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>師父說：「<span class=\"scripture-fangsong\">我們應該這樣想，說：諸大經大論，對於我們真正求解脫的人，是千真萬確，實實在在，是一點都不錯的最殊勝的精要。但是為什麼得不到呀？</span>」然後接著今天我們學的，請大家聽師父的帶子：<span class=\"seek-to\" id=\"seek-to-0416f858-2a4e-45e7-9c60-1d422cdcf94f\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"00:27\" data-time=\"27\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">我們應該這麼樣想，說：諸大經大論，對於我們真正求解脫的人，是千真萬確，實實在在，是一點都不錯的最殊勝的精要。但是為什麼得不到呀？</span><span class=\"seek-to\" id=\"seek-to-465118ac-79ba-4dc9-a02f-76a62e1a448d\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"00:45*\" data-time=\"45\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">然由自慧微劣等因，唯依是諸教典，不能定知是勝教授，</span><span class=\"seek-to\" id=\"seek-to-bf4611e8-6362-4baa-8087-62e73355eb0c\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"00:52*\" data-time=\"52\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">哦，原來這個原因是這樣，是我們的自己的智慧太差，太差！這個原因還有其他的因素等等──智慧嘛又差，再加上這執著又重，唉，那個固執得不得了！而那麼再至於其他的人，外面的人推波助瀾，有種種的惡友等等。害了！所以單單在這種狀態當中，看那個經教，沒有辦法真正了解它裡邊的宗要。</span><span class=\"seek-to\" id=\"seek-to-9ad24627-c64a-41ba-af5d-b2da346e871f\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"01:24\" data-time=\"84\" data-is-hide=\"false\"></span></p></blockquote><p>聽完之後，好像原因很簡單，就是我們自己的智慧太差──「<span class=\"scripture-kai\">然由自慧微劣等因</span>」，因為「智慧太差」，師父在這裡邊加了一個「執著又重」，所以「固執得不得了」，還有加上「外面的人推波助瀾，種種惡友等等」，所以害了！單單是在這種狀態中，注意喔！出現一個結果，就是看經典的時候，沒有辦法真正了解它裡邊的宗要。就是自己慧力差，看不出來──看到了經典上這樣寫，但是也看不出來。<span class=\"seek-to\" id=\"seek-to-91b33b92-56ba-4220-840e-e5d72c8da903\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"02:10\" data-time=\"130\" data-is-hide=\"false\"></span></p><p>對什麼看不出來呢？就是「<span class=\"scripture-kai\">唯依是諸教典</span>」，只有依靠教典的話，我們不能知道是勝教授。那是對什麼的勝教授呢？就是對我們真正求解脫的人，經典才是最勝的教授，教授我們什麼呀？離苦得樂，最究竟地離苦得樂。那個道路是在經典裡指示給我們的，但是我們只有看這樣的經典能不能認知到：哇！這就是最寶貝的！這就是離苦得樂唯一的一條路，真實的一條路，能不能得到這樣的知見呢？是得不到的！原因就是「自慧微劣等因」。<span class=\"seek-to\" id=\"seek-to-bdd85cc3-053d-4014-92da-94bcc9a66036\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"02:58\" data-time=\"178\" data-is-hide=\"false\"></span></p><p>大家看一看，其實這樣的現狀──看經典看不懂，好像是滿慘、滿悲哀的，但是有沒有辦法呢？下面馬上就有辦法了，可以往下聽：<span class=\"seek-to\" id=\"seek-to-a2748f1a-4c69-4884-b70b-ef0bc283741a\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"03:12\" data-time=\"192\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">所以</span>，<span class=\"seek-to\" id=\"seek-to-2cb3f13a-3c38-49ba-8240-1fbdab830401\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"03:14*\" data-time=\"194\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">故應依止善士教授，於是等中尋求定解。</span><span class=\"seek-to\" id=\"seek-to-4871fc7b-f3ac-4baa-825b-b3dfcd536f08\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"03:19*\" data-time=\"199\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所以才必須要依靠善知識，從善知識的教授當中，然後把經論當中的重要的精義把握住，得到確定不疑的認識。你這一個認識了，認識了走上去，那這一條就是直路──增上生。你真正能夠增上生了以後，我們眼前什麼都不怕。為什麼呀？那很簡單啊！現在我們有沒有怕我們的人身啊？我們對這現在的人身並沒有太怕，只是：唉唷！將來死了以後墮落才怕。假定再改善一點的話，現在已經覺得：喔唷，滿歡喜的，放不下，再如果改善一點，當然覺得更歡喜嘛！然後你這樣地改善，一步步向上的話……。所以這個真正的可怕，不是這個可怕處，問題在哪裡？就是我們沒有把握住這個重點。你只要把握住重點，一步步上升的話，那自然好。這詳細的概念以後說，以後說。主要的原因始終把持住：我們沒有得到正確的正知見；所以沒有得到正確的正知見──缺乏善知識；所以沒有善知識──自己條件不夠，不認識善知識，以及沒有求善知識的心等等</span>。<span class=\"seek-to\" id=\"seek-to-0152c6a5-b354-497a-8a9b-9562df0e190b\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"04:34\" data-time=\"274\" data-is-hide=\"false\"></span></p></blockquote><p>說：沒有辦法！「<span class=\"scripture-kai\">故應依止善士教授，於是等中尋求定解。</span>」注意喔！答案和出路來了，解藥來了！看不懂怎麼辦呀？這個光明之路就擺在眼前──走不上去，因為看不懂，那就依止善士教授、就依止善士的口訣，我們在這個口訣裡面尋求定解。對什麼定解？對經典是諸欲求解脫者最勝的教授這點要得到定解。注意！它有一個「尋求定解」，尋求是什麼意思？是不是反覆地探索，然後來回研究，想法達到一個目的，就是要定解。<span class=\"seek-to\" id=\"seek-to-ce3e6821-9966-41ea-8d18-4f5ba40801c1\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"05:18\" data-time=\"318\" data-is-hide=\"false\"></span></p><p>然後師父說：「<span class=\"scripture-fangsong\">所以才必須要依靠善知識。</span>」這裡邊用了一個「必須」，有沒有可能不依靠善知識自己得到定解呢？「<span class=\"scripture-kai\">然由自慧微劣等因</span>」，所以必須要依靠善知識，「<span class=\"scripture-fangsong\">從善知識的教授當中，然後把經論當中的最重要的精義把握住，得到</span>」──注意喔！那個定解就是「<span class=\"scripture-fangsong\">得到確定不疑的認識</span>」。然後師父說：「<span class=\"scripture-fangsong\">你這一個認識了</span>」，認識之後接著就開始什麼了？開始改變了！就開始走上去。「<span class=\"scripture-fangsong\">就是一條直路──增上生。</span>」<span class=\"seek-to\" id=\"seek-to-e80be25b-b14e-4311-a496-736bc675cade\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"06:04\" data-time=\"364\" data-is-hide=\"false\"></span></p><p>然後下面這一大段話，我不知道大家反覆地看了沒？師父說：「你真正地獲得了增上生之後，我們眼前什麼都不怕。」注意喔！比如說：我們這一生現在得到了人身，能夠值遇宗大師教法、值遇到師父，有這樣一個非常好的學法環境，可能就是我們過去生拼來的，對不對？因為這麼清淨圓滿的教授，有這樣一個學法的環境，有師、有友，還吃、穿不愁，對不對？可以學習。<span class=\"seek-to\" id=\"seek-to-1616276e-a6fc-4359-ba67-b77a29a4924d\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"06:37\" data-time=\"397\" data-is-hide=\"false\"></span></p><p>「<span class=\"scripture-fangsong\">我們眼前什麼都不怕</span>」，我們眼前什麼都不怕嗎？我們害怕各種東西，對不對？怕氣候、怕病，也怕死。那怎麼理解師父這句話呢？師父說：「<span class=\"scripture-fangsong\">為什麼呀？那很簡單啊！現在我們有沒有怕我們的人身啊？我們對現在的人身並沒有太怕，只是：將來死了以後墮落才怕。</span>」<span class=\"seek-to\" id=\"seek-to-3e2942ad-c39f-4077-94c0-0e93bd320ff4\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"07:08\" data-time=\"428\" data-is-hide=\"false\"></span></p><p>這裡邊大家有沒有觀察？說「我們眼前什麼都不怕」是特指什麼？是特指我們不會害怕我們這個人身，最怕的東西是沒有這個人身。所以沒有這個人身的話，一切美好的都將不復存在，對不對？因為墮落了，都不復存在。<span class=\"seek-to\" id=\"seek-to-106337b5-9d6e-4725-8f7b-108b42170641\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"07:32\" data-time=\"452\" data-is-hide=\"false\"></span></p><p>所以這裡邊最怕的是墮落，得到了人身是不怕，因為就可以學法增上了嘛！師父說：「假定再改善一點的話，我們已經覺得：欸！滿歡喜的。」就是已經放不下這個人身給我們帶來的一切美好、繁榮，比如說：最珍貴的就是和善知識的相遇、得到善知識的悲憫和攝受，這是真放不下，這生生世世都要追求的。所以最怕的是墮落惡道，我們怎麼值遇善知識、怎麼再學習教法呢？<span class=\"seek-to\" id=\"seek-to-0acee8a0-412f-4c96-9408-f39cd71c602d\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"08:05\" data-time=\"485\" data-is-hide=\"false\"></span></p><p>在這裡邊師父舉這個增上生之後，我們要是得到定解的話，就是對此生最怕的是失去人身，但是我們已經得到人身了，把這個時間線往前拉長的話，就是來生。那麼對我們的來生來說，我們最怕的是什麼？是沒有人身。所以應該在我們這一生已經得到人身之後，把來生的人身一定要賺到！賺到之後來世就無憂，因為可以繼續修行。<span class=\"seek-to\" id=\"seek-to-dd0a89f1-fed8-4c44-94ef-6234f767c8a5\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"08:37\" data-time=\"517\" data-is-hide=\"false\"></span></p><p>然後師父說：把握這個重點的話，那一步步上升，自然好。<span class=\"seek-to\" id=\"seek-to-d14c0d4c-6028-4644-a4a2-85469f0b355c\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"08:42*\" data-time=\"522\" data-is-hide=\"false\"></span></p><p>師父說：細緻的概念以後說。我們可以在暇滿無常裡仔細再討論。<span class=\"seek-to\" id=\"seek-to-7e4ab01a-f365-451d-b455-2e069f494e65\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"08:49\" data-time=\"529\" data-is-hide=\"false\"></span></p><p>這裡邊注意喔！師父是要講這是一個舉例，他舉的主要的就是原因始終要把握住：我們沒有得到正確的正知見！我們沒有得到正確的正知見是什麼原因呢？是缺乏善知識。那麼，為什麼你會缺乏善知識呢？所以沒有善知識，是因為自己的條件不夠，自己條件不夠不認識善知識，以及還沒有希求善知識的心。就是認識了，但是他不希求，這也是一種條件不夠，對不對？<span class=\"seek-to\" id=\"seek-to-82aaa77c-2e1a-4447-8c6c-d9c634b35b52\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"09:28\" data-time=\"568\" data-is-hide=\"false\"></span></p><p>所以，這一段討論完了之後，前面一開始我們提的那個問題，「是故應須作如是思而尋教授」，這一大串就是要「思」什麼呀？要對經典得到這樣的定解：一定要親近善知識，依止善知識的教授，於是等中尋求定解。是這樣吧？對不對？這個「思」要思這個，是不是？思考要依止善士的教授，然後在善士的教授得到對經典堅定不移的這樣一個正知見，就是這一段整個要講給我們的。<span class=\"seek-to\" id=\"seek-to-de334075-5724-4c8d-8731-0e75f61309ff\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"10:05\" data-time=\"605\" data-is-hide=\"false\"></span></p><p>所以《廣論》原文的這個三、四行要上下文結合起來看，也要把師父講的這三大段通篇地看，然後才會對「應作如是思」，思的到底是什麼──思的是：「要親近善知識，才能對經典得出這樣的看法。」不然我們不知道。善知識要不教我們，我們只看教典的話，無法知道諸大經論對於諸欲求解脫者的我「實是無欺最勝教授」這一點，我們得不到定解的！就一定要善知識手把手地教，甚至是在每一個對境上、在每個取捨的難點上，善知識要指導我們有沒有皈依法吧！對不對？<span class=\"seek-to\" id=\"seek-to-af7aff04-683a-4c4b-b8a7-7d82e1d67b3e\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"10:46\" data-time=\"646\" data-is-hide=\"false\"></span></p><p>我們看我們的現行就知道我們是不是那麼樣地依止教典來達成離苦得樂？但凡有一點路子，我們就要自己想辦法，我們是不會靠佛說的辦法，走投無路了才去找佛，是這樣嗎？平常看看自己的想法。<span class=\"seek-to\" id=\"seek-to-2c973ce9-0b50-4ca4-888a-cccfa33986d4\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"11:04\" data-time=\"664\" data-is-hide=\"false\"></span></p><p>所以，「諸欲求解脫」就是從苦中解脫嘛，對不對？從繫縛中解脫，從那個苦的狀態裡解脫。這個解脫的方便唯有佛知道，也唯有佛完成了，所以一定要依靠他的教授才能得到。但是我們的起心動念之中還是強烈地要依靠自己，或者依靠自己周圍的人；在周圍人裡面，我們不會認為好像佛在我周圍，即便遇到了善知識也很難生起視師如佛的心。<span class=\"seek-to\" id=\"seek-to-27dea759-d391-43f7-ae8a-8ff85792c560\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"11:34\" data-time=\"694\" data-is-hide=\"false\"></span></p><p>所以，怎麼樣把經典真的、真的認識到每一步的離苦得樂都要嚴格地，或者說貼切地像經典那樣，得到這樣的定解是不是一定要依止善知識？從善知識的口訣教授中非常認真地修行。什麼是苦、什麼是樂、什麼是苦因、什麼是樂因，這些正知見都得到之後，然後在每一步的行持中，也要依靠善知識的口訣教授，不然當下取什麼、捨什麼也是不了解的。<span class=\"seek-to\" id=\"seek-to-21f2ebb4-afd8-47d1-8426-155da96a29df\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"12:08\" data-time=\"728\" data-is-hide=\"false\"></span></p><p>師父這一段有沒有強調：學教典要學得明白，一定要依止善士的口訣？<span class=\"seek-to\" id=\"seek-to-adbcb863-d8ee-46ad-9823-52f957937b1a\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"12:14*\" data-time=\"734\" data-is-hide=\"false\"></span></p><p>是不是這樣？你們覺得呢？<span class=\"seek-to\" id=\"seek-to-5df20393-9849-43f5-b7bb-20cdb139866b\" data-media-id=\"volume-media-273306ca-2901-4725-b4be-37f3efb00d16\" data-label=\"12:17\" data-time=\"737\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3ed752c1-4eaa-4803-9fdf-ce3923a1d3f7",
+   "value": "2024-07-11",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-e47b6642-955e-4a7b-aa7d-44a80410474c",
+   "value": "2024-07-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/499",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "5ee06200-e025-4d5f-ba6f-fad3042850c9",
+   "type": "revisionDesc",
+   "when": "2024-07-10T03:16:30Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "981014f5-f2d3-4ebb-b1c3-1271fbeadf7b",
+   "type": "revisionDesc",
+   "when": "2024-07-10T13:41:16Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "6d2c6a93-4979-42dc-af67-a9a95daa46bc",
+   "type": "revisionDesc",
+   "when": "2024-07-10T16:11:42Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "0ab9058e-d727-41af-bf4f-5a3b77fb65b1",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:20:53Z",
+   "version": "1.0.3",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

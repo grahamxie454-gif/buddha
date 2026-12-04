@@ -1,0 +1,108 @@
+{
+ "id": "volume-21f389b8-85d4-49ce-af1c-c1f9b4d296e7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2021-05-22T08:07:32Z",
+ "volume": 135,
+ "work": "B000035",
+ "title": "0135　真理越辯越明",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-55c21bc3-5b35-4f0c-83f2-dfaa32f20168",
+   "type": "front",
+   "title": "音檔",
+   "value": "3A 06:57 ~ 09:46"
+  },
+  {
+   "id": "volume-front-3ca94695-7d3c-4ec0-8afc-ff0a1e4da330",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P1-LL1 今勤瑜伽多寡聞……復乏理辯教義力"
+  },
+  {
+   "id": "volume-front-8b0aba74-2700-4e96-bb4e-13faa7a2f1e7",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P70-L1 ~ P71-L2　( 2016 南普陀版：第1冊 P70-L1 ~ P71-L1 )"
+  },
+  {
+   "id": "volume-front-3cc328e9-0e8a-4cb5-83a0-fb8f6f8355fe",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "不單是自己的......離開了智者歡喜的道路。"
+  },
+  {
+   "id": "volume-front-2fd03c87-3a79-4abe-8bc6-038abdaf36cf",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第3卷 P204 ~ P207"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-9491144a-9381-4378-ba75-35652340c7ad",
+   "type": "media",
+   "title": "廣海明月0135音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/135/f1963c51-f466-41d4-ad06-6cc569e963da",
+   "keywords": [],
+   "duration": 354,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-5281170d-6261-4edf-9ed4-18cc7e19296a",
+  "duration_end": "2019-07-17",
+  "duration_start": "2019-07-15"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"135\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"135\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-11e455a7-4681-4d8c-91a8-611bd3720fbf\" data-toc-ids=\"[&quot;toc-180728f7-7bf5-49c2-9997-c00c14675103&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-984ce055-9b53-45c9-81c2-daa5644f1099\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">不單是自己的對認識方面是這樣，而且自己的理智上面，又是沒有力量能夠善巧地辨別完整的這個佛法的道理。本來這個理解、辨別，應該是說兩點，就是理智的辨別。這個地方用「言」字，這個有它的道理的，簡單地說一下。通常我們作學問常常有一句話叫「真理越辯越明」。是！你一個人也可以思惟、觀察、辨別，可是的的確確不如在學者彼此之間共同論辯、往復推敲這樣好，往復推敲這樣好。我們不要說作學問吧！譬如我們世間平常自己也感受得到，一個人坐在這個地方，也許你覺得沒勁，但是兩個人碰在一塊兒，如果談什麼問題啊，大家辯起來，平常我們常常說「抬槓子」，或者佛門當中叫「沖殼子」。哎呀，這個抬起槓子來，沖起殼子來，是越沖越起勁，越抬越起勁，這勁就提起來了。</span><span class=\"seek-to\" id=\"seek-to-3016abf5-aec8-4164-9598-515087de15be\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"01:23\" data-time=\"83\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼修學佛法的人亦復如是，我們能夠善巧利用這個特長的話，我們可以產生更深遠的功效。不過這個辯論哪也要有它一套很完整的方法，譬如我們現在經過陳那、法稱兩位菩薩進化以後了所謂因明之學，這就是非常善巧的一個辯論的方法，那這個是在修學佛法當中一個最好的工具。那是所以這個地方所以說，我們理智上面的辨別能力也沒有，修學上面的這樣的學辯的力量也缺乏。因為這樣，自己又不能完整地把握得住佛法的中心，像瞎子摸象一樣；又不能善巧地去辨別這個完整的教義，所以總歸走偏、走錯。因此，對這個圓滿的道路，這個佛指示我們正確的這個，我們就走錯了，所以下面說，離開了智者歡喜的道路。</span><span class=\"seek-to\" id=\"seek-to-d3b15465-dbfe-4087-be17-38b6ef7b1738\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"02:49\" data-time=\"169\"></span></p></blockquote><p>大家有沒有聽到這一段師父是不是主要都是在講用什麼樣的方法越辯越明？用什麼樣的方法？是辯論對吧！介紹了一種學習方法。「<span class=\"scripture-kai\">觀視佛語多片眼，復乏理辯教義力</span>」，如果說缺乏了「理辯教義力」的話，那麼就用辯論的方法把它補起來，所以這一段師父都是在講辯論。是不是這樣？在多少年前講辯論啊？三十年前講喔！像那時候可能我們連「辯論」這兩個字都想不到，看這一段就覺得：喔，大家在一起討論比較好！所以才在這裡邊說：「<span class=\"scripture-fangsong\">一個人也可以思惟、觀察、辨別，可是的的確確不如在學者彼此之間共同論辯、往復推敲這樣好</span>」，然後師父又重複一遍：「<span class=\"scripture-fangsong\">往復推敲這樣好。</span>」<span class=\"seek-to\" id=\"seek-to-e5365107-5c66-43dc-bda7-90403ecd5cbd\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"03:44\" data-time=\"224\"></span></p><p>這裡邊講了一下我們的習慣，或者說我們的習氣。一個人討論一個問題，和兩個人討論問題，說：「抬槓子」和「沖殼子」對吧？這個師父在《備覽》裡還有一大段在講。說：抬起槓子、沖起殼子，越沖越起勁，越抬越起勁。這個「勁」是什麼啊？歡喜心對不對？和力道，就提起來了。一旦把我們生命裡對某一部分跟別人討論問題那個力道提起來，用在佛法上的時候，能夠善巧地利用這個特長的話，那麼可能就不會「復乏理辯教義力」，就不會缺乏這個特點。<span class=\"seek-to\" id=\"seek-to-3a8bb6c9-5364-4bc8-af19-59aabd0d3fa1\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"04:23\" data-time=\"263\"></span></p><p>所以從這樣的一個角度，師父居然給我們介紹了什麼？因明啊！陳那和法稱兩位菩薩的因明之學，說是非常好的一個辯論的方法。現在大家都知道了，從《攝類學》開始，對吧？我們就學習辯論的格式、辯論的方法、幾種回答等等。現在想想，如果師父知道我們這麼多人在學習，他應該會非常非常開心吧！三十年前師父就期待我們能夠這樣地學習。那如果我們這樣地學習，是不是已經學得很好了？不會呀！剛剛開始。那大家沿著這樣的理路學下去就好了！<span class=\"seek-to\" id=\"seek-to-eabc5c20-0c8a-4e50-9394-9d9ed6e4c9ee\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"05:01\" data-time=\"301\"></span></p><p>這裡邊提出了所謂「因明」，因明的意涵就是指明了原因，而這些量學的論典，也是從正因的角度讓我們明了取捨的主要方法。那麼應該以什麼樣的方式去學習教典呢？師父在《備覽》裡邊有講經典上很多時候都是佛陀和他的弟子問答問題，就是有人提問題、有人回答。後來又講了禪宗祖師也是這樣的，有人提問題、有人回答。有的時候是弟子問，有的時候是善知識問，互相問的。有的時候一個答案，有的人就大徹大悟了。大家也知道果芒派被稱為「多門札倉」，辯論、辯論，辯論的人就從牆出去了，就是他開悟了。但是不是所有開悟的人都可以從牆出去？也不一定！有個這樣的傳說。<span class=\"seek-to\" id=\"seek-to-97169960-86ed-40d7-88db-9d85c333cb4d\" data-media-id=\"volume-media-9491144a-9381-4378-ba75-35652340c7ad\" data-label=\"05:53\" data-time=\"353\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-3f724715-c73b-4c24-b249-4b780d633d60",
+   "value": "2019-07-17",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-b2468b45-f938-4ce1-9137-76424ca6dd1c",
+   "value": "2019-07-15",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/135",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "36824391-6561-4ddd-a0bb-afa8c39a385e",
+   "type": "revisionDesc",
+   "when": "2021-05-22T08:07:32Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  }
+ ]
+}

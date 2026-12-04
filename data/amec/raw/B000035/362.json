@@ -1,0 +1,102 @@
+{
+ "id": "volume-2f269eb7-cfda-42c9-9cda-daee3df4e96c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2021-09-15T20:48:44Z",
+ "volume": 362,
+ "work": "B000035",
+ "title": "0362　彼方便生因，不現彼難宣",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-455dc11d-d843-410d-94ec-061801dec13e",
+   "type": "front",
+   "title": "音檔",
+   "value": "6A 00:04 ~ 6A 03:22"
+  },
+  {
+   "id": "volume-front-2fa5ccca-70cf-4578-9421-37f41c4652f6",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P9-L4 釋量亦云……不現彼難宣。」"
+  },
+  {
+   "id": "volume-front-05ae8fcd-8451-4bb9-8563-da6530868ab0",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P163-L1 ~ P164-LL3　( 2015、2016 南普陀版 )"
+  },
+  {
+   "id": "volume-front-e6a5cacc-e8dd-4716-998c-62320db2c559",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "那麼下面是……所以叫不現彼難宣。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7",
+   "type": "media",
+   "title": "廣海明月0362音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/362/9391ba2e-9d7a-45fb-af63-c5fe7e1f2a14",
+   "keywords": [],
+   "duration": 592,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-bb943fa9-699c-4f2a-8d3d-297929c677df",
+  "duration_end": "2021-09-19",
+  "duration_start": "2021-09-16"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"362\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"362\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-faaec19a-ac03-4f54-a39a-9550c0d17025\" data-toc-ids=\"[&quot;toc-c0403acc-06b8-4dae-b711-37b12f84c1fa&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-219a74f5-3d05-4363-9fbf-3bfc7a2070c7\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"00:00\" data-time=\"0\"></span></p><p>好！我們接著往下聽：<span class=\"seek-to\" id=\"seek-to-b49bae86-eb3f-4da0-8614-f813b53e1d06\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"00:04\" data-time=\"4\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">那麼下面是</span></p><p><span class=\"scripture-kai\">《釋量》亦云：</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">「釋量」是《釋量論》，釋量是《釋量論》，它那個下面有兩句話，</span><span class=\"seek-to\" id=\"seek-to-51eeb25f-e94f-4537-8866-d99db64a2fd6\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"00:13\" data-time=\"13\"></span></p><p><span class=\"scripture-kai\">「彼方便生因，不現彼難宣。」</span></p><p class=\"indent\"><span class=\"scripture-fangsong\">這個《釋量論》當中，實際上一個偈子四句，四句的一個偈子。說「具悲摧苦故，勤修諸方便，彼方便生因，不現彼難宣。」說真正的菩薩，具有悲心的菩薩，為了幫助自、他一切人哪，摧伏這個煩惱痛苦的關係呀，他要勤學、勤修種種正確的方法，正確的方法。那麼你要學這個方法，為什麼呀？因為你必須要學了以後，你才能夠幫助別人哪，幫助別人哪，才能夠啟發他們，讓他們了解如何學習，就這樣。所以這個啟發他們認識佛法的這個種種的道理，這個因，這個方法，如果是你自己本身不了解的話，你沒有辦法說得清楚。因為這種道理，這種道理啊，是很不容易懂的，這個道理不是我們眼前看得見的。</span><span class=\"seek-to\" id=\"seek-to-5a2c6b0d-f001-4512-aaf9-8bdce9795344\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"01:44\" data-time=\"104\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">那麼什麼道理呢？譬如告訴你，這個是苦，這個苦還勉強可以，經過了說明，眼前可以體會得到。說這個是集，這苦的原因，那下我們就看不見了，那下我們看不見了。就是它不是眼前的，所以這個「不現彼難宣」哪！這個東西很難體會得到的，是業感緣起，大家都在這兒說，或者是因果報應，可是它這個因怎麼感得這個果呀？這個業又怎麼樣地產生這個果呀？這個不是眼前看得見的東西。所以在這種情況之下你要幫助別人，你非自己要親自地體會得到，眼前當下認識。在這種狀態之下，你就沒有辦法說得清楚，沒辦法說得清楚，這樣。所以修學佛法的種種，這個說方便，生起修學佛法的種種方便的認識也好，然後呢道理也好，這個就是它的因。這個因很深細，普通看不見，也說不明白。一直要等到你自己有了正確的認識，親自體驗、現證了，你才能夠說得清楚，所以叫不現彼難宣。</span><span class=\"seek-to\" id=\"seek-to-b2eb8c7e-3dc2-4e4a-8d1d-ce054258fa43\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"03:20\" data-time=\"200\"></span></p></blockquote><p>可不可以請大家先背一下《釋量論》的這四句：「<span class=\"scripture-kai\">具悲摧苦故，勤修諸方便，彼方便生因，不現彼難宣。</span>」<span class=\"seek-to\" id=\"seek-to-7116bcfa-b2f0-4cfb-9aac-1ab8adbf9dca\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"03:33\" data-time=\"213\"></span></p><p>師父在這一段的講解中說：「<span class=\"scripture-fangsong\">他要勤學</span>」，他指誰？「<span class=\"scripture-fangsong\">真正的菩薩</span>」。勤學什麼？摧伏自他煩惱痛苦的方法。為什麼一定要學習？因為自他痛苦，如果不摧伏痛苦，也談不到幫忙別人；如果不幫忙一切有情，不名為菩薩。為什麼要勤學？因為自己本身不了解的話，就沒辦法說清楚，「彼方便生因，不現彼難宣」。那了解什麼呢？了解苦樂以及苦樂的原因，師父說：「<span class=\"scripture-fangsong\">這個不是眼前看得見的東西。所以在這種情況之下你要幫助別人，你非自己要親自地體會得到，眼前當下認識。</span>」師父說：修學佛法的種種方便，認識它以後才能夠說得清楚。<span class=\"seek-to\" id=\"seek-to-0b7d9d9d-ce0e-48ce-a19a-e880d1948f09\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"04:43\" data-time=\"283\"></span></p><p>師父又說：「<span class=\"scripture-fangsong\">所以這個『不現彼難宣』哪！這個東西很難體會得到的，是業感緣起，大家都在這兒說，或者是因果報應，可是它這個因怎麼感得這個果呀？這個業又怎麼樣地產生這個果呀？</span>」在這裡邊提到了業感緣起和因果報應，這是佛教一個很深的真理，透過勤學、勤修，才能夠了解這個方便、為他人宣說，完成摧伏自他苦因及苦果的使命。<span class=\"seek-to\" id=\"seek-to-6ac18c67-35de-4dc2-9b95-a2374ca5d71a\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"05:17\" data-time=\"317\"></span></p><p>那麼我們看第一個「彼」——「彼方便生因」的「彼」，第一個「彼」指方便所生，就是自己已經證得、了解的東西，用此對他人宣說。證得經論的內涵叫「方便」，為人宣說是「方便所生」，自己了解就是為人宣說的「因」。所以第一個「彼」字是指「方便所生」，就是為人宣說，這個要依賴於「方便」。方便是什麼？聞思啊！沒有聞思，就不可能會為他人宣說。<span class=\"seek-to\" id=\"seek-to-0be48629-d8c1-429b-a10c-9d5133dbb53e\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"05:53\" data-time=\"353\"></span></p><p>那麼「不現彼難宣」，這個第二個「彼」，指的是「方便生因」。什麼是「方便所生的因」？《四家合註》裡面有解釋說：「方便所生的因」指的就是方便本身。那麼什麼是「方便」，就是前面所說的「自己了解了意涵」。自己了解了什麼意涵？所有聲聞、獨覺、菩薩三乘經論的內涵。凡有所說，必須先了解經論，自己不了解，就不能為他人宣說，所以「不現彼難宣」的意思，就是下面宗大師說的：「<span class=\"scripture-kai\">自若未能如實決定，不能宣說開示他故。</span>」意思就是說自己如果不能真正地了解意涵，就無法為他人宣說開示；自己如果不能如實地了知經論，不管是哪一部經論，也都沒有能力為他人宣說。<span class=\"seek-to\" id=\"seek-to-ff74c45e-563f-4513-9852-6de864a7e21f\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"06:48\" data-time=\"408\"></span></p><p>那麼回到開始，勤學什麼？佛菩薩的經論。對不對？真正的菩薩應該勤學經論、善巧經論，因為經論裡才有佛陀所宣說的摧滅苦因和苦果的清淨方法。聞思了解這樣的方法，宣說這樣的方法，實踐這樣的方法──聞思經論、宣說經論、實修經論──才是具悲心的人最應該做的，唯此才是摧滅苦因和苦果的康莊大道！<span class=\"seek-to\" id=\"seek-to-ec7d29dc-942a-4ed3-bc20-3b2fc9c609b7\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"07:24\" data-time=\"444\"></span></p><p>今天再來讀到《釋量論》的這個偈子以及師父的解釋，覺得比很多年前看到這個偈子，和看到師父的這一段解釋的時候，我的感動有變得更深；然後會想到：萬一沒有這樣的道，我們想要去摧滅自他的苦因和苦果可怎麼辦？我們要成為那個拓荒者再去找一條路。可是如果憑藉自己的力量去找一條路的話，那就是佛陀走的路啊！怎麼能夠在這麼多、這麼多的學問之中，完全從內心開始，然後去找答案，而且最後徹底走成功，然後說法四十九年，講了這麼多的教典。然後還有這麼多頂級精彩的菩薩、祖師，他們解釋佛陀留下了這麼多論典。<span class=\"seek-to\" id=\"seek-to-734c7617-3b67-4a9e-bbd8-09f0f5e54326\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"08:23\" data-time=\"503\"></span></p><p>所以對於我們這些後來的人來說，我們想要摧伏自他的苦因和苦果這件事，就變得有路可以走、有教典可以依靠，有這些大教典可以學，還有善知識可以問。對我們來說，雖然教典也不是很好學，但至少不是每一步都缺氧、每一步都是攀絕壁的感覺。因為已經有祖師在前邊，後面也有，佛陀已經走完了這條路。<span class=\"seek-to\" id=\"seek-to-232f3713-0e35-430c-af02-48a9abcd95c2\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"08:51\" data-time=\"531\"></span></p><p>所以當我想到這一點的時候，就會覺得《釋量論》的這個偈子好像是在講皈依，如果我們沒有去內心中皈依佛、皈依佛所說的法、再皈依這些助伴，實際上我們也沒法走完想要摧伏自他苦因和苦果的這條路。<span class=\"seek-to\" id=\"seek-to-a634a79e-6c3d-4f02-b4a2-43ceae7ea9af\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"09:10\" data-time=\"550\"></span></p><p>所以《釋量論》是完全能夠激起我們內心中的信心，如果我們的心是一個海的話，它完全是可以讓我們這個心海波濤洶湧的，會現起那種對佛菩薩的強烈感恩心──幸虧您指出了這條路，幸虧您走通了這條路，您留下了這麼多的教典，給我們這些後來想要走同樣路的弟子們學。所以真的、真的很感恩佛陀，也很感恩這些祖師，也非常非常地感恩師父能給我們講，這真是難可值遇啊！你們認為呢？<span class=\"seek-to\" id=\"seek-to-42637fd8-1c39-4329-9fa9-e8f730947998\" data-media-id=\"volume-media-31c6b5ca-115b-42b2-8919-4c3f8b3bfce7\" data-label=\"09:50\" data-time=\"590\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-bc41cde5-2723-4098-9fb3-01eae8555ebf",
+   "value": "2021-09-19",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-ccc1c4f4-f084-4ca1-849e-6b63afa7c1ca",
+   "value": "2021-09-16",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/362",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "5a4ce77b-ee4f-4c47-8f42-be450b00cfb4",
+   "type": "revisionDesc",
+   "when": "2021-09-15T20:48:44Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  }
+ ]
+}

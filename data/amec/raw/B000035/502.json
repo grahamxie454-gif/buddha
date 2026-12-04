@@ -1,0 +1,118 @@
+{
+ "id": "volume-a4a6ce99-f6dc-4385-8892-881fb235e47a",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0.2",
+ "timestamp": "2026-03-05T16:22:04Z",
+ "volume": 502,
+ "work": "B000035",
+ "title": "0502　一切至言皆是教授",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-1006b234-cb0f-4683-8f82-e22e58c95370",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P12-LL1 ~ P13-L1 大瑜伽師……皆是教授。」"
+  },
+  {
+   "id": "volume-front-c219280b-c5f9-49a5-aac7-2d69fffb623a",
+   "type": "front",
+   "title": "音檔",
+   "value": "8A 15:32 ~ 8A 17:51"
+  },
+  {
+   "id": "volume-front-f3a80286-a45b-4d56-9217-246095082b90",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P239-LL4 ~ P241-L4　( 2015、2016 南普陀版 )"
+  },
+  {
+   "id": "volume-front-da51a813-67f0-453b-bba6-75e046ca5630",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "下面繼續……要了解的。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b",
+   "type": "media",
+   "title": "廣海明月0502音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/502/b69f268e-53ce-4e61-aa38-3d48de5a26d9",
+   "keywords": [],
+   "duration": 415,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-60b65093-3836-40b9-9a90-9d654a655228",
+  "duration_start": "2024-08-15",
+  "duration_end": "2024-08-21"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"502\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"502\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-24244c8d-ef64-42ba-be7a-5313595e625e\" data-toc-ids=\"[&quot;toc-d19ce72b-d3a4-4a33-a104-f5c4bae99aec&quot;,&quot;toc-eebad170-53f5-460a-9531-412c80e3ed96&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-c9fc6b03-c46b-48a8-9b0c-62153ed3ca5c\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:00\" data-time=\"0\" data-is-hide=\"false\"></span></p><p>好！今天我們要繼續向下學。「<span class=\"scripture-kai\">大瑜伽師菩提寶云：『言悟入教授者，非說僅於量如掌許一小函卷而得定解。是說了解一切至言皆是教授。』</span>」聽聽這一段師父的開示。<span class=\"seek-to\" id=\"seek-to-871b56d4-d7de-4728-8bc6-d7e7f9d1226e\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:20\" data-time=\"20\" data-is-hide=\"false\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">下面繼續下去。</span><span class=\"seek-to\" id=\"seek-to-f6b4d745-2a5e-4a6b-b076-26c0ae7f7d18\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:22*\" data-time=\"22\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">大瑜伽師菩提寶云：</span><span class=\"seek-to\" id=\"seek-to-cc60b417-9f74-46cf-a9e2-57e28f4040eb\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:25*\" data-time=\"25\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">喏，這個就是尊者主要的弟子當中的一個，他是康地人。那個大瑜伽師是尊者的侍者，一生都侍候他，到了西藏以後。這個人真了不起。</span><span class=\"seek-to\" id=\"seek-to-fee304d2-36c6-42c8-8f2e-d46cdb59f1e5\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:37*\" data-time=\"37\" data-is-hide=\"false\"></span></p><p><span class=\"scripture-kai\">「言悟入教授者，非說僅於量如掌許一小函卷而得定解。是說了解一切至言皆是教授。」</span><span class=\"seek-to\" id=\"seek-to-199e96ca-0a7c-4d1d-8190-35d8a66bef45\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"00:46*\" data-time=\"46\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">不但前面引經、引論，乃至於祖師。因為這個大瑜伽師這個人地位非常高，如果拿我們中國來說的話，那是也的確非常了不起的一個大祖師。譬如天台來說，那個人的地位，至少不亞於「灌頂章安尊者」。喔，這個我們說起來這個人好了不起！這樣的一個了不起的人，他就這麼說：「你要曉得真正地『悟入教授』（那個悟入教授對我們來說叫大開圓解），你要曉得，你要真正地這樣地認識的話，不是說：啊，我現在對這麼一點點量如掌許（就是像你手掌大，換句話說這一本書）這得到了定解了：『啊！我確定。』（這定解是說，喔！不但認識而且有修行驗證的功夫。）這個不夠。是說『一切至言皆是教授』，你要了解這個，要了解這個。」</span><span class=\"seek-to\" id=\"seek-to-1367712b-53ba-4daa-8c5e-86883d64edcb\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"01:42\" data-time=\"102\" data-is-hide=\"false\"></span></p><p class=\"indent\"><span class=\"scripture-fangsong\">所以我們平常，常常說一句話：「一經通，經經通。」有的人只通一經，餘經不通，這兩個就差別了。是，沒錯！你能夠廣博地認識了以後，它精要總是相順的幾樣東西，你從這一門深入，當深入了以後，其他的，欸，你都能夠把握得住；如果你要細部的時候，你可以處處體會，乃至廣用一切。但是另外一類的話，他就抱住這一樣的東西，就這麼就這一個了！是，這種狀態，哪一宗、哪一派當中都有這個現象。學得好的，哪一宗、哪一派都可以包含一切；學不好的，哪一宗、哪一派都執著在自己上頭。本來華嚴跟天台──教下，它是含攝一切的，結果跑到日蓮宗，到日本去了以後，他說什麼都不要了，只要五個字，那不是很明白的例子嗎？這個我們是要了解的。</span><span class=\"seek-to\" id=\"seek-to-a2120ef6-0a73-4b03-8960-bc08d06b6bea\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"02:39\" data-time=\"159\" data-is-hide=\"false\"></span></p></blockquote><p>好！「言悟入教授者」，就是大瑜伽師菩提寶所云，他是阿底峽尊者的弟子，一生都在他旁邊，師父說他很了不起！他說了什麼話呢？翻成白話就是「大瑜伽師菩提寶曾經說過：『所謂的悟入教授，並不是僅僅對於手掌大小般的經函得到了確定的認知，而是能夠了解一切如來言教都是教授。』」「悟入教授」，師父這裡邊用了四個字叫「大開圓解」。就是說這裡邊出現了兩個對比，你知道能用一小函經論來修心，這是不是悟入教授呢？不是！悟入教授是指了解到什麼？一切佛所說的都是什麼？都是教授，一切如來的語教都是教授。那教授什麼？就是引領一個有情走向成佛之路的教授。<span class=\"seek-to\" id=\"seek-to-1ceda313-2770-40d2-8d3b-e65103740d2d\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"03:48\" data-time=\"228\" data-is-hide=\"false\"></span></p><p>我們可以考慮一下：記得釋迦牟尼佛的四弘誓願就有個「無量法門誓願學」。如果悟入教授了之後，我們會有一個這樣的看法，認為一切如來的語教都是教授。如果認為一切如來的語教都是教授的話，我們對佛所說的法便沒有什麼？我要學這個、不要學那個，就像釋迦佛一樣你都要學，這才叫什麼？「悟入教授」。其實這就是釐清一個概念，不是說只就你學的那一本得到定解，而是要定解一切如來的語教都是一個修行者在修行的過程中──從凡夫到佛地──完全、完全不能缺少的。<span class=\"seek-to\" id=\"seek-to-ebedf5de-53c7-4e8d-9185-615aed19fa5e\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"04:32\" data-time=\"272\" data-is-hide=\"false\"></span></p><p>師父在第一段裡首先說了這個量，就是他不是對一本書，而是對一切如來語教。接著師父解釋說：不但認識這樣的看法，還要有修行驗證的功夫。師父向下引了一遍，因為悟入教授你一定會有這樣的見解，而且有這樣的希願，就是要有修行驗證的功夫。<span class=\"seek-to\" id=\"seek-to-3cb387c9-af42-40fa-a790-308cf2614328\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"04:56\" data-time=\"296\" data-is-hide=\"false\"></span></p><p>接下來師父在第二段裡講了：那是不是我學一本就可以一經通、經經通呢？如果你學的是《般若經》的話有可能，但是如果你學的是一個講無常的經典，無常連空性都不一定通到，對不對？如果是一個主講厭離三界的一段，它沒有講菩提心，那你怎麼可能了解全部的佛語呢？而且全部的佛語由顯入密，太浩瀚了！所以一定要在聽聞的時候，對一切的佛語做廣泛地聽聞。<span class=\"seek-to\" id=\"seek-to-08ca67f8-c941-4b23-8171-34641561f37b\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"05:29\" data-time=\"329\" data-is-hide=\"false\"></span></p><p>然後你會說：「啊！那我怎麼樣把那麼多的經典全部都聽到呢？」先發願嘛！先聽到諸法的大綱，像《菩提道次第》就對所有的經典，由出離心、菩提心、空性攝。傑仁波切兩本道次第──《菩提道次第廣論》和《密宗道次第廣論》可以攝《大藏經》，然後你就會知道哪一部到哪一個地方去找。所以一經通和經經通的話，那就不是說他看了一個經就不去看其他經；正因為經經通所以他更想要學廣泛的，看看那部經典怎麼講的。所以對於學經典的人來說，他這個「通」就不是說學了一個就迷在裡邊，他通達了什麼？在此處應該是說：一切如來的語教都是我需要的。應該是通這個，對不對？在此處應該是通這個。<span class=\"seek-to\" id=\"seek-to-7ae50695-dab0-4a85-9306-8ef8e8f93aa9\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"06:15\" data-time=\"375\" data-is-hide=\"false\"></span></p><p>師父舉了我們漢人常用的這個，「悟入教授」就是「大開圓解」，或者說「一經通，經經通」，對我們做這樣一個解釋。那我們現在如果聽到了《廣論》的話，比如說三主要道攝一切佛語，因為《廣論》對善知識的選擇，就是一定要從凡夫到成佛這個所有的過程都能夠引領我們的善知識，所以他一定是一個大乘的善知識，從一開始就是走這樣一條路，比較不容易貪著自己的法脈，瞋恨別人的，因為只要是佛語、只要有清淨傳承，我們都什麼？一併恭敬、一併學習。<span class=\"seek-to\" id=\"seek-to-1c3297a3-5e80-464e-ac53-56dff3c6a577\" data-media-id=\"volume-media-8e3409e7-a61a-46e2-839f-ec48b5ab145b\" data-label=\"06:55\" data-time=\"415\" data-is-hide=\"false\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-56d16d4c-2147-4e97-9f78-44fc642035f0",
+   "value": "2024-08-15",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-6fe371d6-60b2-47f2-8e55-6ea6b4fe75af",
+   "value": "2024-08-21",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/502",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "daa3b63f-f470-4483-950c-78eeedc9f8a0",
+   "type": "revisionDesc",
+   "when": "2024-08-14T19:19:22Z",
+   "version": "1.0",
+   "who": "wayneljw",
+   "text": "初版"
+  },
+  {
+   "id": "8ea2eb9c-27f7-4cfd-8f87-8b95596fbd31",
+   "type": "revisionDesc",
+   "when": "2024-08-20T04:24:18Z",
+   "version": "1.0.1",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  },
+  {
+   "id": "624b6ad2-7b5e-4e01-a06d-cd465db81cfe",
+   "type": "revisionDesc",
+   "when": "2026-03-05T16:22:04Z",
+   "version": "1.0.2",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

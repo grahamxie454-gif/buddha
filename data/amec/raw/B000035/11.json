@@ -1,0 +1,104 @@
+{
+ "id": "volume-d13bda43-6a58-42a9-91fe-e79ee0bbf700",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "2.0",
+ "timestamp": "2021-09-01T13:34:16Z",
+ "volume": 11,
+ "work": "B000035",
+ "title": "0011　法尊法師譯經──滴滴心血化為字",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-6bf01968-8f0b-4e08-943f-42d862909668",
+   "type": "front",
+   "title": "音檔",
+   "value": "1A 27:23 ~ 1B 00:50"
+  },
+  {
+   "id": "volume-front-c2e03bb0-4c72-4a1b-a64a-60fbe2f6ce0e",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P14-LL3 ~ P15-L4　( 2016 南普陀版：第1冊 P14-LL5 ~ P15-L3 )"
+  },
+  {
+   "id": "volume-front-511a2689-f356-4564-b06c-999deac33d34",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "所以像虛大師這種菩薩再來人……就是那「尊法師」。"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa",
+   "type": "media",
+   "title": "廣海明月0011音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/11/8f84459a-2717-4b97-b97f-e7ebcbc7692f",
+   "keywords": [],
+   "duration": 388,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-6484d02c-6e13-4e70-9d8f-27369f8088ea",
+  "duration_end": "2018-05-09",
+  "duration_start": "2018-05-07"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"11\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"11\">\n        <span class=\"toc-anchor\" id=\"toc-anchor-abea34ca-0df2-446b-ba63-89f1cd4d0f7a\" data-toc-ids=\"[&quot;toc-f9599c15-8e18-436b-9873-6c45a0496dae&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-494a97fb-7209-4f2d-8e9f-c8f520fce307\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"00:00\" data-time=\"0\"></span></p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">所以像虛大師這種菩薩再來人，他有這樣的願心，結果他門下的弟子，除了我們本來有的台、賢、性、相各方面，以及所謂禪、淨等等。關於密教部分，在我們中國內地，已經失傳很久；以前有，偏於宮廷方面，元、明以來，一直都是這個樣。後來虛大師就為了學這個，派了幾個弟子，一部分向東去學東密，當年的時候是大勇法師什麼，還有呢，後來大勇法師也到西藏去。那麼另外呢，跟大勇法師去，是現在本論的作者──法尊法師。實際上真正到西藏去學藏密的還是有一堆人，而這個裡邊，結果對目前介紹這個藏密過來的，最了不起的一個大功臣，就是那「尊法師」。</span><span class=\"seek-to\" id=\"seek-to-c18931da-f41b-4892-8884-981a62333bf9\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"01:14\" data-time=\"74\"></span></p></blockquote><p>剛才我們聽這一段，說像虛大師這種菩薩的再來人，師父在這一段講了：「密教的部分，在中國內地已經失傳了很久了；以前有，是在宮廷裡邊傳的。」然後講到太虛大師派了幾個弟子去學習密法，其中就有大勇法師啊，然後還有誰呀？就是現在本論的翻譯者──法尊法師。但是師父說真正去學習的還有很多人，這裡邊對目前把藏傳佛教介紹過來的，最了不起的大功臣就是「尊法師」！<span class=\"seek-to\" id=\"seek-to-3bac3db6-4522-4ed7-8287-89ca617eeef0\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"01:59\" data-time=\"119\"></span></p><p>提到尊法師，新的同學不知道熟不熟悉，老同學都非常熟了。其實他翻譯了很多很多我們漢傳裡邊沒有的。我今天講一下大家比較熟悉的，譬如說：《菩提道次第廣論》、《菩提道次第略論》、《勝集密教王五次第教授善顯炬論》、《集密五次第教授攝要》，還有《菩提道次第攝頌》、《辨了義不了義善說藏論》、《辨了義不了義善說藏論釋難論》、宗大師寫的《緣起讚》、《菩薩戒品釋》──就是專門解釋菩薩戒的，然後《地道建立》、《二十種菩提心法》、〈十萬頌般若經中一百零八句法的略解〉，還有《上師薈供法》等等。法尊法師也曾被譽為是現在的玄奘大師！當然這裡邊還有《現觀莊嚴論》、《辨法法性論》、《七十空性論》、《精研論》、《四百論》、《入中論》、《入中論善顯密意疏》、《入中論疏》，還有《阿毘達磨俱舍論釋．開顯解脫道論》等等。<span class=\"seek-to\" id=\"seek-to-bec1ddf1-b177-40eb-bbd5-ee01261f529e\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"03:09\" data-time=\"189\"></span></p><p>可以想像一個人一生啊，從去學藏文到精通藏文、到開始翻譯。他為什麼要翻譯呢？就是為了我們這些漢土的有情能夠了解藏傳佛法，然後做了這麼多辛苦的翻譯呀！現在我們寺院的法師們也在翻譯，我也有參與過一些。在翻譯的時候可以看到真的是滿辛苦的，說「滴滴心血化為字」一點都不過分！有的時候他們都是在學習五大論、辯論完了，早晚課之後再開始翻譯。<span class=\"seek-to\" id=\"seek-to-25792ce4-820c-4220-93f6-6b937a3e9e45\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"03:46\" data-time=\"226\"></span></p><p>像有的同學從練習翻譯開始，其實都有二十多年的學習生涯了。因為從十多歲到寺院，現在我們譯經院的法師都快四十歲了，所以學了二十多年的藏文。有法師們傳聞說，有的法師做夢都在用藏文說夢話，所以是非常熟練的。但是大家翻譯的時候，還是會遇到比如他們當地的土話呀，我們就不明白了，覺得是什麼意思呢？然後就要請問仁波切呀、請問格西呀，問了之後才會知道當地人都明白的一件事，但是我們漢族人就不懂這是什麼了。可能就像我是東北人嘛！東北人都明白的一句話，要是講給台灣人的話，台灣人完全不知道是怎麼回事；同樣，台灣人講一句話講去東北，東北人也不曉得是怎麼回事。因為有地域的隔閡、語言的隔閡，所以譯師、去求法的譯師，就對佛教的弘揚發展，應該說建立了豐功偉績呀！<span class=\"seek-to\" id=\"seek-to-34b3d210-fe24-4b28-a74c-1fbe53bbf6ac\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"04:48\" data-time=\"288\"></span></p><p>像以前聽說也有一位去求法的法師，沒有吃的，就只有幾粒豆子，然後每天吃一粒豆子，堅持學習、堅持翻譯，就這樣過了一週啊！所以去求法的時候，比如說去藏地求法的話，首先就是高山症，再一個就是飲食習慣，然後語言關、你的體力、環境各方面的挑戰，這都是譯師們要穿越的。我們寺院的法師，好就好在沒有去很遠的地方學習，就在自己的寺院裡學會了藏文，然後集體翻譯。所以這要感謝師父的恩德、感謝廣大居士的這種護持吧，才有今天的譯經院。<span class=\"seek-to\" id=\"seek-to-30e9dba0-0041-4a9a-a4e5-00a75af293d5\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"05:40\" data-time=\"340\"></span></p><p>提到譯經院，大家就會想到玄奘大師啊，想到義淨大師啊、鳩摩羅什大師啊，然後現代的法尊法師、大勇法師等等，這些了不起的譯師。他們辛辛苦苦地用自己生命點點滴滴的心血，描繪了這個傳承的美麗畫卷，讓我們看起來非常非常地絢麗和感動。所以現在再看到師父介紹：「最了不起的大功臣，就是那『尊法師』！」唸到這「尊法師」的時候，心裡一陣的感動、一陣的溫暖，因為他對我們來說，再也不是一個很陌生的譯師，他是我們生命裡的大恩人！<span class=\"seek-to\" id=\"seek-to-1477e9f6-1247-4376-89ce-36ac21446e92\" data-media-id=\"volume-media-74cc3e17-90f3-45a0-a5c9-c9bcf4651efa\" data-label=\"06:28\" data-time=\"388\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-9b3960b7-c4b9-444d-9bc4-fd9338a512bd",
+   "value": "2018-05-09",
+   "type": "duration_end",
+   "label": "截止日期"
+  },
+  {
+   "id": "volume-meta-data-bc203800-e8a9-4227-ba01-6dc0ceb75269",
+   "value": "2018-05-07",
+   "type": "duration_start",
+   "label": "開始日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/11",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "d8772a06-9fc4-432a-a943-d18cf36eee2b",
+   "type": "revisionDesc",
+   "when": "2021-05-18T06:00:46Z",
+   "version": "1.0",
+   "who": "fn022star",
+   "text": "初版"
+  },
+  {
+   "id": "e2ad56be-b98f-469a-9198-358643257fdd",
+   "type": "revisionDesc",
+   "when": "2021-09-01T13:34:16Z",
+   "version": "2.0",
+   "who": "wayneljw",
+   "text": "修正格式。"
+  }
+ ]
+}

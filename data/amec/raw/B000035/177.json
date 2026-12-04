@@ -1,0 +1,116 @@
+{
+ "id": "volume-3bafc8ef-4e08-49f7-b20a-3481053788b7",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.1",
+ "timestamp": "2025-10-20T20:23:38Z",
+ "volume": 177,
+ "work": "B000035",
+ "title": "0177　「浮泛聽聞」與「專勵聽聞」的行相",
+ "lang": "zh-hant",
+ "front": [
+  {
+   "id": "volume-front-713c43b5-3ce5-4806-a1a4-f82d86aea609",
+   "type": "front",
+   "title": "音檔",
+   "value": "3B 07:41 ~ 08:24"
+  },
+  {
+   "id": "volume-front-331c507b-1a85-4a0b-a0c8-8b8fc3abaff0",
+   "type": "front",
+   "title": "廣論段落",
+   "value": "P2-L2 諸有偏執暗未覆……諸具善者專勵聽"
+  },
+  {
+   "id": "volume-front-6244750b-2faf-4165-8446-b57c793575c4",
+   "type": "front",
+   "title": "手抄頁/行",
+   "value": "第1冊 P84-L7 ~ P84-LL5　( 2016 南普陀版：第1冊 P84-L7 ~ P84-LL5 )"
+  },
+  {
+   "id": "volume-front-e5057045-47e5-42fb-808b-c7e63f88e3ac",
+   "type": "front",
+   "title": "手抄段落",
+   "value": "聽聞這東西的話……一定要這兩個條件。"
+  },
+  {
+   "id": "volume-front-1fdbe823-99cb-42cd-9e67-1319ae685ea1",
+   "type": "front",
+   "title": "廣海明月",
+   "value": "第3卷 P406 ~ P410"
+  }
+ ],
+ "media": [
+  {
+   "id": "volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c",
+   "type": "media",
+   "title": "廣海明月0177音檔",
+   "mediaType": "audio/mpeg",
+   "src": "https://cdn.amec.amrtf.org/volumeMedia/B000035/177/662d6961-9197-4e70-9e90-7d97fa39db5e",
+   "keywords": [],
+   "duration": 428,
+   "fileName": null
+  }
+ ],
+ "meta": {
+  "id": "volume-meta-data-4221bfa2-ee91-421c-a987-3436661e800a",
+  "duration_start": "2019-12-09",
+  "duration_end": "2019-12-11"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000035\"><meta name=\"volume\" content=\"177\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000035\" data-volume=\"177\">\n        <meta name=\"lang-toggle-version\" content=\"1.0\"><span class=\"toc-anchor\" id=\"toc-anchor-11525b63-0a15-463e-bf00-c1b7fff85a02\" data-toc-ids=\"[&quot;toc-efd0103e-e257-477a-b5cd-06dcc6e13336&quot;,&quot;toc-d8ef6699-dfb7-4624-b521-f963ba049b82&quot;]\"></span><p class=\"no-indent\"><span class=\"seek-to\" id=\"seek-to-908b8ac0-c074-4695-9112-23d6f9689921\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"00:00\" data-time=\"0\"></span></p><p>現在我們要聽下一段。在聽聞之前，大家還是要策勵一下自己的動機，這件事要常常提醒自己，不要沒有特別策勵發心就聽。養成習慣，當我們開始要聽聞佛法的時候，一定要一個大乘的發心──為利益無窮無盡的如母有情，我必須去證得正等覺的佛果，因為只有那樣我才會有能力去饒益一切如母有情。<span class=\"seek-to\" id=\"seek-to-b6ba915c-9f35-4ecb-b04d-cd5ad59cfdf1\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"00:36\" data-time=\"36\"></span></p><p>當這樣造作的大乘發心發下去之後，成為一個強烈的牽引力，也是一個習氣，有一天我們就會對這個目標產生真實的渴仰，會覺得那是我一定要得到、一定要那樣做的一件事，變成自己的生命計畫本身，非常地親切、務實。就好像我們每天做的行程規畫一樣，幾點到幾點做什麼、幾點到幾點做什麼；我的生命一定要走大乘、一定要去證得佛果，用這樣的修心的方式，去得到正遍知這樣的一個果位，來幫助對我有恩的所有如母有情。<span class=\"seek-to\" id=\"seek-to-1a8332a4-56fc-4e0c-91b2-3fc459f7e180\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"01:23\" data-time=\"83\"></span></p><p>好！那我們就接著聽舊版的師父講的《廣論》。</p><blockquote><p class=\"indent\"><span class=\"scripture-fangsong\">聽聞這東西的話，還要一個條件，要怎麼辦？「專、勵」，要專心、要努力。平常的時候我們聽哪，浮浮泛泛的話，這個聽沒有用，種一個善根。就種善根來說，有用的，用在什麼時候呢？等到無量阿僧祇劫以後，轉了一個大圈子，最後還是要等到這個種子起現行的時候成就。所以真正地聽到了，馬上緊跟著一步上去的話，這個浮浮泛泛不行，要專心！專心聽完了以後，還要什麼？努力！一定要這兩個條件。</span><span class=\"seek-to\" id=\"seek-to-e61aded7-932e-4f14-b5e9-2493456b8f84\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"02:15\" data-time=\"135\"></span></p></blockquote><p>這一小段很短，師父強調了聽聞要有一個條件，就是那兩個字叫「<span class=\"scripture-fangsong\">專、勵</span>」，說：「具善者專勵聽」，「<span class=\"scripture-fangsong\">要專心、要努力。</span>」師父說平常我們的聽聞狀態浮浮泛泛，請問浮浮泛泛是一種什麼狀態呢？要自己想一下。應該是沒有全神貫注吧！沒有用自己全部的心去傾聽，也沒有投入情感、投入全部的力量。浮浮泛泛的，應該印象不深刻吧？師父說：「<span class=\"scripture-fangsong\">這個聽沒有用，種一個善根。</span>」沒有用是就某個角度說的，種善根是有用的。種善根什麼時候有用呢？就是等到特別特別漫長的時間之後，譬如無量阿僧祇劫以後，不知道多久多久的時間，轉了一個大圈子，最後種這個善根的種子起現行的時候就成就了。這是浮浮泛泛聽的一個狀況──他從種下善根的種子到有一天發芽、開花、結果，中間經歷的時間實在是太過漫長！那麼在下一段，師父會分析這漫長的時間我們都在哪裡、都在做什麼，能不能承受？所以這麼漫長的時間才有收穫，就是浮浮泛泛地聽聞感得的結果嗎？大家要思考一下。<span class=\"seek-to\" id=\"seek-to-02105640-53c2-47f5-9eff-8cbdb7a1fa2a\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"04:04\" data-time=\"244\"></span></p><p>為什麼不能浮浮泛泛地聽呢？浮浮泛泛就那麼長、那麼長的時間才有收穫嗎？那麼不是浮浮泛泛的狀態是什麼樣呢？師父說：「<span class=\"scripture-fangsong\">真正地聽到了，馬上緊跟著一步上去的話，這個浮浮泛泛不行，要專心！</span>」專心聽完了之後，還要努力！一定要這兩個條件。說真正聽到了之後，我們的心力就要跟上去，就是馬上要向內調伏。我們的內心會有一種渴望，渴望我的心成為我所聽聞的法，變成那個樣子。所以當自己用全神貫注的注意力在聽聞的時候，有的時候感覺不到時光的流逝，你感覺不到有什麼東西打擾自己，彷彿只有師父的法音，好像自己都不存在了！其實那樣的時光是很澄澈的，有深度的寧靜和投入，我們心裡的諸多牽掛也都放下了。<span class=\"seek-to\" id=\"seek-to-d78bf73e-9dd4-4769-bd4c-ba78a7b19789\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"05:15\" data-time=\"315\"></span></p><p>在全神貫注的時候，其實是會有一種愉悅。這種愉悅感只要專心致志聽法就能得到，是非常容易得到的，如果我們真正地按照師父的要求去做的話──永不停息地訓練自己要專心聞法，在聽法的時候要斷除不在意的、散亂的，覺得好像沒有什麼特別珍貴的那些需要被對治的心態；每一次聽聞的時候，要產生極其稀有的、難可值遇的，就像於正法聽聞作五想：光明想、無罪想，還有眼目想……，所以內心裡會產生一個非常非常大的珍惜的感覺；每一秒鐘都不想讓它空過，都不想讓法音空過，都不想讓自己的注意力流散在其他地方，想全部地注意傾聽師父在講什麼、《廣論》在講什麼？<span class=\"seek-to\" id=\"seek-to-79c44558-6932-4a5e-8389-6c396b672cae\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"06:20\" data-time=\"380\"></span></p><p>記得《略論釋》總是有一個譬喻，說全神貫注地聽法的狀態是什麼呢？「猶如野獸乍聞聲」，走在曠野裡的一個小動物，突然聽到一個霹靂，牠整個都全神貫注在聽，什麼其他的注意都沒有，只有聽到那個聲音。所以「專勵」，專心勵力這樣的一個聽聞狀態，就是我們要達到的一個狀態。那麼現在對比那樣的狀態，可能很多時候我們是有參差的，甚至有很大的參差、很大的一個距離。怎麼辦呢？就是不要讓這種不專心的狀態一天比一天嚴重，要去對治！<span class=\"seek-to\" id=\"seek-to-5fe84663-8b1b-4af1-a73f-dc31ec96c268\" data-media-id=\"volume-media-1ab1f8cd-1743-426d-8a7c-b4ddc3eb259c\" data-label=\"07:07\" data-time=\"427\"></span></p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [
+  {
+   "id": "volume-meta-data-15e80835-9e43-43a4-9860-279fb9b2ae01",
+   "value": "2019-12-09",
+   "type": "duration_start",
+   "label": "開始日期"
+  },
+  {
+   "id": "volume-meta-data-955c200b-7ca6-4f86-8cf0-b7cfbbc3dd3c",
+   "value": "2019-12-11",
+   "type": "duration_end",
+   "label": "截止日期"
+  }
+ ],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000035/177",
+ "_style_sheet": [
+  {
+   "id": "work-theme-69f2b33d-c14c-4041-b725-301ec7fe9d1b",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/main.css"
+  },
+  {
+   "id": "work-theme-91c4a506-4b6f-4d18-b0a4-0f92b8730e23",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000035/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "8b33e326-c0d2-44fb-8b4e-0d098f5edc8c",
+   "type": "revisionDesc",
+   "when": "2021-05-21T09:35:31Z",
+   "version": "1.0",
+   "who": "anson8283",
+   "text": "初版"
+  },
+  {
+   "id": "c1087149-c345-4dbb-8b79-ba65e4bae8c8",
+   "type": "revisionDesc",
+   "when": "2025-10-20T20:23:38Z",
+   "version": "1.1",
+   "who": "kerrytsai",
+   "text": "修正本文：【規劃】改【規畫】。\n修正格式。"
+  }
+ ]
+}
