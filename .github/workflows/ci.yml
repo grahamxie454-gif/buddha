@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # 整合測試連 service container；測試會為每個檔案建立獨立資料庫
+      TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 驗證 compose 設定
+        run: |
+          cp .env.example .env
+          docker compose config --quiet
+      - name: 建置映像並啟動
+        run: |
+          sed -i 's/^SESSION_SECRET=.*/SESSION_SECRET=ci-session-secret-0123456789abcdef0123456789/' .env
+          docker compose up -d --build --wait
+          curl -fsS http://127.0.0.1:3000/healthz
+      - name: db 不對主機開連接埠
+        run: |
+          ports="$(docker compose ps db --format '{{.Ports}}')"
+          echo "db ports: '$ports'"
+          ! echo "$ports" | grep -q -- '->'
+      - name: 清理
+        if: always()
+        run: docker compose down -v

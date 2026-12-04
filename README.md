@@ -21,3 +21,20 @@ python tools/build_segments.py
 ```
 
 文本取自[大慈恩月光藏](https://amec.amrtf.org/)，依其[智慧財產權聲明](https://amec.amrtf.org/copyright)作非營利使用，內容未經增刪。
+
+## 開發與測試指令（server/）
+
+伺服器版（Node.js 22 + PostgreSQL 16，見 `docs/ARCHITECTURE.md`）放在 `server/`。
+
+```
+cd server
+npm ci
+npm run lint        # ESLint + Prettier
+npm run build       # TypeScript 編譯到 dist/
+npm test            # Vitest；整合測試需要真的 PostgreSQL
+npm run migrate     # 套用 migrations/
+```
+
+- 測試資料庫：若設定 `TEST_DATABASE_URL` 就用它；否則測試會用本機的 PostgreSQL 16 程式（`initdb`）建立暫存叢集，結束後刪除。
+- 本機以 Docker 啟動：`cp .env.example .env`，填入 `POSTGRES_PASSWORD`、`SESSION_SECRET` 等，再 `docker compose up -d --build`；網站綁在 `127.0.0.1:3000`，`/healthz` 可檢查狀態。
+- GitHub Actions（`.github/workflows/ci.yml`）在每次推送執行 lint、build、test。

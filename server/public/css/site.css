@@ -1,0 +1,138 @@
+/* 全站樣式：沿用心經頁／廣論頁的深藍金色配色（ADR 0018），依系統設定自動切換深淺色。 */
+:root {
+  --kon: #0a0f2e;
+  --ink: #11173a;
+  --kin: #d9b66e;
+  --kin-hi: #f4e0b0;
+  --gin: #c9cfe3;
+  --mist: #8d96ba;
+  --shu: #e3573c;
+
+  --bg: #f6f4ee;
+  --paper: #fffdf8;
+  --fg: #1d2340;
+  --soft: #5d658c;
+  --rule: rgba(17, 23, 58, 0.14);
+  --accent: #7c5e17;
+
+  --serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', 'Source Han Serif TC', serif;
+  --sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0f2e;
+    --paper: #11173a;
+    --fg: #e4e7f2;
+    --soft: #8d96ba;
+    --rule: rgba(201, 207, 227, 0.16);
+    --accent: #d9b66e;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.site-header {
+  background: var(--kon);
+  color: var(--gin);
+  padding: 0.8rem 1.2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.site-header .brand {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--kin-hi);
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+.site-header .sub {
+  color: var(--mist);
+  font-size: 0.85rem;
+}
+
+.site-main {
+  flex: 1;
+  width: 100%;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.2rem 3rem;
+}
+.site-main h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin: 0.5rem 0 1rem;
+}
+.lead {
+  color: var(--soft);
+}
+
+.card-list {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+.card {
+  display: block;
+  padding: 0.9rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.card strong {
+  display: block;
+  font-family: var(--serif);
+  color: var(--accent);
+}
+.card span {
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+.card:hover {
+  border-color: var(--accent);
+}
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: 1rem 1.2rem 1.5rem;
+  text-align: center;
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+.site-footer p {
+  margin: 0.2rem 0;
+}
+.site-footer .small {
+  font-size: 0.8rem;
+}

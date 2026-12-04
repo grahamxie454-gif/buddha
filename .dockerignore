@@ -1,0 +1,17 @@
+# 建置情境是 repo 根目錄（見 server/Dockerfile）；只留下映像需要的檔案
+.git
+.github
+.env
+.env.*
+!.env.example
+**/node_modules
+**/dist
+data
+docs
+lamrim
+tools
+null
+/index.html
+server/test
+server/playwright-report
+server/test-results
