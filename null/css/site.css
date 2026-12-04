@@ -79,11 +79,9 @@ button,input{font:inherit;color:inherit}
 h3{font:400 22px/1.5 var(--f-display);letter-spacing:.05em;margin:2.6rem 0 .9rem;text-wrap:balance}
 
 /* 經文 */
-.gatha{margin:2.2rem 0;display:grid;gap:.9rem}
-.gatha .v{writing-mode:vertical-rl;font:400 21px/2.05 var(--f-sutra);letter-spacing:.17em;margin:0;border-right:2px solid var(--gold);padding-right:.9rem;justify-self:start;max-width:100%;overflow-x:auto}
-.gatha .v span{display:block;white-space:nowrap}
-.sutra{margin:2rem 0;padding-left:1.1rem;border-left:2px solid var(--gold)}
-.sutra blockquote{margin:0 0 .6rem;font:400 20px/1.9 var(--f-sutra);letter-spacing:.04em}
+.gatha,.sutra{margin:2rem 0;padding-left:1.1rem;border-left:2px solid var(--gold)}
+.gatha .v,.sutra blockquote{writing-mode:horizontal-tb;margin:0 0 .6rem;font:400 20px/1.9 var(--f-sutra);letter-spacing:.04em}
+.gatha .v span{display:block}
 .gatha figcaption,.sutra figcaption{font-size:14.5px;color:var(--mute);line-height:1.75}
 .src{display:block;color:var(--gold);letter-spacing:.04em}
 
