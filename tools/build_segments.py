@@ -3,7 +3,7 @@
 用法：python tools/build_segments.py
 需要先執行 tools/fetch_amec.py。只用 Python 標準函式庫。
 """
-import html, json, os, re, sys
+import difflib, html, json, os, re, sys
 from html.parser import HTMLParser
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -156,7 +156,7 @@ def walk(nodes, parents=()):
         yield from walk(n.get("children", []), parents + (n,))
 
 
-SQUEEZE = re.compile(r"[\s‧　，、。；：「」『』（）()﹙﹚…]")
+SQUEEZE = re.compile(r"[\s‧　，、。；：「」『』（）()﹙﹚…《》〈〉！？]")
 
 
 def squeeze(s):
@@ -182,12 +182,12 @@ def range_info(front):
     for f in front or []:
         if f.get("title") == "廣論段落":
             v = f.get("value") or ""
-            m = re.match(r"\s*P(\d+)-L+\d+\s*~\s*P(\d+)-L+\d+\s*(.*)", v)
+            m = re.match(r"\s*P(\d+)-L+\d+(?:\s*~\s*P(\d+)-L+\d+)?\s*(.*)", v)
             if not m:
                 return None, v
             quote = m.group(3)
             parts = re.split(r"…+|⋯+", quote)
-            return (int(m.group(1)), int(m.group(2)), parts[0].strip(), parts[-1].strip(" 。")), v
+            return (int(m.group(1)), int(m.group(2) or m.group(1)), parts[0].strip(), parts[-1].strip(" 。")), v
     return None, None
 
 
@@ -225,29 +225,38 @@ def main():
         b = min(x for x in bounds if x > a)
         seg_range[s["id"]] = (a, b)
 
-    # ---- 四家合註：在「僅原文」文字中找同樣起句 ----
+    # ---- 四家合註：以序列比對把原文位置對應到合註中的原文 ----
     hz_info = load("B000029", "work")
     hz_vols = [load("B000029", str(v)) for v in (2, 3, 4, 5, 6)]
     hz = flatten([v["body"] for v in hz_vols])
-    hz_starts, cur = {}, 0
-    for n in nodes:
-        if n.get("startPhrase") is None:
-            continue
-        j = find_phrase(hz.root, n["startPhrase"], cur)
-        if j < 0:
-            report["missing"].append(("合註", n["id"], n["startPhrase"]))
-            continue
-        hz_starts[n["id"]] = hz.root_map[j]
-        cur = j
-    # 合註段落起點：該段起句之前最近的箋註也一併歸入（取前一個原文字元之後）
+    sa, ak = squeeze(yw.full)
+    sb, bk = squeeze(hz.root)
+    blocks = difflib.SequenceMatcher(None, sa, sb, autojunk=False).get_matching_blocks()
+
+    def to_hz(off):
+        ia = next((k for k, x in enumerate(ak) if x >= off), len(ak))
+        for bl in blocks:
+            if bl.size and bl.a <= ia < bl.a + bl.size:
+                ib = bl.b + (ia - bl.a)
+                break
+            if bl.a > ia:
+                ib = bl.b
+                break
+        else:
+            return None
+        if ib >= len(bk):
+            return None
+        r = bk[ib]
+        return hz.root_map[r - 1] + 1 if r > 0 else 0
+
     hz_bounds = {}
     for s in segs:
-        if s["id"] == "0":
-            hz_bounds[s["id"]] = 0
-        elif s["id"] in hz_starts:
-            hz_bounds[s["id"]] = hz_starts[s["id"]]
-    hz_end = find_phrase(hz.root, "第二正取心要分三")
-    hz_end = hz.root_map[hz_end] if hz_end >= 0 else len(hz.full)
+        x = to_hz(seg_range[s["id"]][0])
+        if x is None:
+            report["missing"].append(("合註", s["id"], s.get("startPhrase")))
+        else:
+            hz_bounds[s["id"]] = x
+    hz_end = to_hz(end_all) or len(hz.full)
     hz_points = sorted(set(hz_bounds.values())) + [hz_end]
 
     # ---- 講記與廣海明月：依「廣論段落」掛到段 ----
@@ -264,11 +273,19 @@ def main():
         d = os.path.join(RAW, work)
         vols = sorted(int(f[:-5]) for f in os.listdir(d) if f[:-5].isdigit())
         unmapped = 0
+        last = ["0"] if key == "ghmy" else None
         for vn in vols:
             v = load(work, str(vn))
             r, raw = range_info(v.get("front"))
             if not r:
-                unmapped += 1
+                ids = tape_segments(v.get("front"))
+                if ids:
+                    add(work, key, info, vn, v, ids)
+                    last = ids
+                elif key == "ghmy" and last:
+                    add(work, key, info, vn, v, last, inferred=True)
+                else:
+                    unmapped += 1
                 continue
             p0, p1, q0, q1 = r
             if p0 > 74:
@@ -277,7 +294,10 @@ def main():
             lo = next((e[2] for e in yw.ev if e[0] == "page" and e[1] == p0), 0)
             i = find_phrase(yw.full, q0, max(0, lo - 400)) if q0 else -1
             if i < 0:
-                unmapped += 1
+                if key == "ghmy" and last:
+                    add(work, key, info, vn, v, last, inferred=True)
+                else:
+                    unmapped += 1
                 continue
             j = find_phrase(yw.full, q1, i) if q1 else i
             ids = []
@@ -285,13 +305,34 @@ def main():
                 a, b = seg_range[s["id"]]
                 if a <= (j if j >= 0 else i) and i < b:
                     ids.append(s["id"])
-            media = (v.get("media") or [{}])[0]
-            item = {"title": v.get("title"), "range": front_text(v.get("front")),
-                    "audio": media.get("src"), "html": clean_lecture(v["body"]),
-                    "source": source(work, vn, v, info)}
-            for sid in ids:
-                lectures[sid][key].append(item)
+            if not ids:
+                unmapped += 1
+                continue
+            add(work, key, info, vn, v, ids)
+            last = ids
+            if key == "jiangji":
+                tape_map[v.get("title")] = ids
         report["unmapped"][work] = unmapped
+
+    tape_map = {}
+
+    def tape_segments(front):
+        for f in front or []:
+            if f.get("title") == "音檔":
+                m = re.match(r"\s*(\d+)([AB])", f.get("value") or "")
+                if m:
+                    return tape_map.get(f"{int(m.group(1)):03d}{m.group(2)}")
+        return None
+
+    def add(work, key, info, vn, v, ids, inferred=False):
+        media = (v.get("media") or [{}])[0]
+        item = {"title": v.get("title"), "range": front_text(v.get("front")),
+                "audio": media.get("src"), "html": clean_lecture(v["body"]),
+                "source": source(work, vn, v, info)}
+        if inferred:
+            item["range"] = ("（未標廣論段落，依前一講次歸入本段）" + (item["range"] or "")).strip()
+        for sid in ids:
+            lectures[sid][key].append(item)
 
     if os.path.isdir(os.path.join(RAW, "B000027")):
         attach("B000027", "jiangji", load("B000027", "work"))
