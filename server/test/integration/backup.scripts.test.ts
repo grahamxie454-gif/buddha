@@ -556,6 +556,20 @@ exec ${real} "$@"`,
     expect(sh('backup-entrypoint.sh', ['health'], c.env).code).toBe(0);
   });
 
+  it('rclone 把提示（NOTICE：找不到設定檔）寫到標準錯誤時，上傳後的大小比對仍正確（CI 真實 Docker 曾因此誤判失敗）', () => {
+    const real = REAL_RCLONE;
+    const PATH = fakeBin(
+      'rclone',
+      `echo "2026/12/05 06:49:22 NOTICE: Config file \\"/config/rclone/rclone.conf\\" not found - using defaults" >&2
+exec ${real} "$@"`,
+    );
+    const c = newCase({ PATH });
+    const r = sh('backup.sh', ['run'], c.env);
+    expect(r.code, r.out + r.err).toBe(0);
+    expect(status(c)).toMatchObject({ status: 'ok', cloud: 'ok' });
+    expect(ages(c.cloud)).toHaveLength(1);
+  });
+
   it('密碼認證失敗：原因文字（FATAL: password authentication failed）完整保留，密碼本身不出現在輸出、日誌、狀態檔或雲端副本', () => {
     const secret = 'hunter2-top-secret-pw';
     const PATH = fakeBin(

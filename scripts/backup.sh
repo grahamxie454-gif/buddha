@@ -268,8 +268,9 @@ run_backup() {
     # move：上傳成功才刪本機暫存；先前失敗而留下的檔案也會一併補傳
     _err=$(rclone move "$PENDING_DIR" "$RCLONE_REMOTE" --include 'buddha-*.dump.age' --retries 3 2>&1) ||
       fail 5 upload "rclone 上傳失敗：$_err"
-    _remote_size=$(rclone lsf --format s --files-only --include "$ST_AGE" "$RCLONE_REMOTE" 2>&1) ||
-      fail 5 upload "上傳後無法在雲端確認檔案：$_remote_size"
+    # 只取標準輸出：rclone 的提示（例如找不到設定檔的 NOTICE）走標準錯誤，混進來會讓大小比對誤判
+    _remote_size=$(rclone lsf --format s --files-only --include "$ST_AGE" "$RCLONE_REMOTE" 2>/dev/null) ||
+      fail 5 upload "上傳後無法在雲端確認檔案（rclone lsf 失敗）"
     if [ "$_remote_size" != "$ST_AGE_BYTES" ]; then
       fail 5 upload "雲端檔案大小（${_remote_size:-找不到}）與本機（$ST_AGE_BYTES）不符"
     fi
