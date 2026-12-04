@@ -55,6 +55,8 @@ function pgEnv(database = dbName): Record<string, string> {
     PGPORT: u.port,
     PGUSER: decodeURIComponent(u.username),
     PGDATABASE: database,
+    // CI 的 postgres 服務要密碼；本機臨時資料庫是 trust，不需要
+    ...(u.password ? { PGPASSWORD: decodeURIComponent(u.password) } : {}),
   };
 }
 
@@ -340,7 +342,9 @@ suite('backup.sh（驗收 2–5）', () => {
   });
 
   it('失敗：pg_dump 失敗 → 結束代碼 3、狀態檔 failed 並有原因、日誌有 ERROR、不清理舊檔、不洩漏密碼', () => {
-    const c = newCase({ PGDATABASE: 'no_such_database_xyz', PGPASSWORD: 'hunter2-top-secret' });
+    // 有真實密碼（CI）就用真的：才能到達「資料庫不存在」這一步，並驗證真密碼不會外洩
+    const secret = pgEnv().PGPASSWORD ?? 'hunter2-top-secret';
+    const c = newCase({ PGDATABASE: 'no_such_database_xyz', PGPASSWORD: secret });
     const oldName = 'buddha-20250101-0300.dump';
     writeFileSync(join(c.dir, oldName), 'x');
     age(60, join(c.dir, oldName));
@@ -354,8 +358,11 @@ suite('backup.sh（驗收 2–5）', () => {
     expect(existsSync(join(c.dir, oldName))).toBe(true); // 失敗時不清理（避免把僅存的備份刪光）
     expect(dumps(c.dir)).toEqual([oldName]); // 沒有殘留半成品
     expect(readdirSync(c.dir).filter((f) => f.startsWith('.tmp-'))).toHaveLength(0);
-    for (const text of [log, JSON.stringify(st), r.out, r.err]) {
-      expect(text).not.toContain('hunter2-top-secret');
+    // CI 的真實密碼可能是 "postgres" 這種會出現在使用者名稱裡的字，不能拿來比對；只在假密碼時檢查
+    if (secret === 'hunter2-top-secret') {
+      for (const text of [log, JSON.stringify(st), r.out, r.err]) {
+        expect(text).not.toContain(secret);
+      }
     }
     // 狀態檔也同步到雲端，站主在雲端資料夾就看得到
     expect(JSON.parse(readFileSync(join(c.cloud, 'status.json'), 'utf8')).status).toBe('failed');

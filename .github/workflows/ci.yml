@@ -128,6 +128,13 @@ jobs:
           ports="$(docker compose ps db --format '{{.Ports}}')"
           echo "db ports: '$ports'"
           ! echo "$ports" | grep -q -- '->'
+      - name: 失敗時印出容器日誌與備份狀態（除錯用）
+        if: failure()
+        run: |
+          docker compose ps -a || true
+          docker compose logs --no-color --tail 200 backup || true
+          cat backups/status.json 2>/dev/null || true
+          tail -n 50 backups/backup.log 2>/dev/null || true
       - name: 清理
         if: always()
         run: docker compose down -v
