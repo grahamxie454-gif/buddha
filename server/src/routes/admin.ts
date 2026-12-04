@@ -1,33 +1,358 @@
 import type { FastifyPluginAsync, FastifyReply, FastifyRequest } from 'fastify';
 import { createGuards } from '../auth/guards.js';
-import { adminHomePage } from '../views/admin.js';
-import { notFoundPage } from '../views/errors.js';
+import { setFlash, takeFlash, type Flash } from '../auth/flash.js';
+import {
+  getClass,
+  listAudit,
+  listAuditActors,
+  listBookChoices,
+  listClassesForAdmin,
+  listClassScriptureWeekly,
+  listMembers,
+  listUsersForAdmin,
+  type ClassRow,
+} from '../db/queries/admin.js';
+import type { Viewer } from '../services/access.js';
+import {
+  addMember,
+  addUserByAdmin,
+  clearWeekly,
+  createClass,
+  removeMember,
+  renameClass,
+  renameUser,
+  setClassArchived,
+  setClassBooks,
+  setMemberRole,
+  setUserStatus,
+  setWeekly,
+  type Actor,
+  type OpResult,
+} from '../services/adminOps.js';
+import { notFoundPage, errorPage } from '../views/errors.js';
+import {
+  adminHomePage,
+  auditPage,
+  classesPage,
+  classPage,
+  usersPage,
+  type SegmentGroup,
+} from '../views/admin/pages.js';
 import type { RouteDeps } from './deps.js';
 
+type Body = Record<string, unknown>;
+const bodyOf = (req: FastifyRequest): Body =>
+  req.body && typeof req.body === 'object' ? (req.body as Body) : {};
+
+/** 路徑中的 id：只接受十進位正整數，其餘當作不存在。 */
+function parseId(raw: string): number | null {
+  return /^[1-9]\d{0,14}$/.test(raw) ? Number(raw) : null;
+}
+
+const HTML = 'text/html; charset=utf-8';
+
 /**
- * /admin 的存取守衛（內容於第 6 里程碑）。守衛掛在整個 /admin 範圍，
- * 之後新增的後台路由自動受保護：訪客 302 到登入、一般成員 403、站主與班長通過。
+ * 後台（架構 §6.4）。整個 /admin 範圍掛 onRequest 守衛：訪客 302 到登入、一般成員 403、站主與班長通過。
+ * 其後每個路由各有自己的角色守衛（preHandler，排在全站 CSRF 檢查之後）：
+ *   owner       只有站主；班長一律 403。
+ *   classLeader 站主，或「該班」的班長；他班與不存在的班一律 404（不洩漏存在，M6-16）。
+ *   classOwner  站主；班長對自己班 403、對他班 404。
+ * 所有寫入走 services/adminOps.ts：變更與 audit_log 在同一交易。
  */
 export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
   const guards = createGuards(deps.getViewer);
   // onRequest：在解析請求本文之前就擋下訪客
   app.addHook('onRequest', guards.requireAdminEntry);
 
-  const home = async (req: FastifyRequest, reply: FastifyReply) => {
+  const me = async (req: FastifyRequest): Promise<Viewer> => (await deps.getViewer(req))!;
+  const actorOf = (v: Viewer): Actor => ({
+    id: v.id,
+    isOwner: v.isOwner,
+    label: `${v.displayName}（${v.email ?? v.id}）`,
+  });
+  const page = (reply: FastifyReply, status: number, body: string) => {
     reply.header('cache-control', 'no-store');
-    const viewer = (await deps.getViewer(req))!;
-    return reply.type('text/html; charset=utf-8').send(adminHomePage(viewer));
+    return reply.code(status).type(HTML).send(body);
   };
+  const notFound = async (req: FastifyRequest, reply: FastifyReply) =>
+    page(reply, 404, notFoundPage({ viewer: await deps.getViewer(req) }));
+  const forbidden = (reply: FastifyReply, viewer: Viewer) =>
+    page(reply, 403, errorPage(403, '你沒有權限使用這個頁面。', viewer));
+
+  /** 越權：不改資料、只寫伺服器日誌（M6-14） */
+  const denied = (req: FastifyRequest, why: string, extra: Record<string, unknown> = {}) =>
+    req.log.warn(
+      { path: req.url.split('?')[0], method: req.method, why, ...extra },
+      '後台：越權，已拒絕',
+    );
+
+  // ---- 角色守衛（preHandler）----
+  const classOf = new WeakMap<FastifyRequest, ClassRow>();
+
+  const owner = async (req: FastifyRequest, reply: FastifyReply) => {
+    const v = await me(req);
+    if (!v.isOwner) {
+      denied(req, '只有站主可以', { userId: v.id });
+      return forbidden(reply, v);
+    }
+  };
+
+  const classScope =
+    (mode: 'classLeader' | 'classOwner') => async (req: FastifyRequest, reply: FastifyReply) => {
+      const v = await me(req);
+      const id = parseId((req.params as { id?: string }).id ?? '');
+      const cls = id === null ? null : await getClass(deps.pool, id);
+      const leads =
+        id !== null && v.classes?.some((c) => c.id === id && c.role === 'leader') === true;
+      if (!cls || (!v.isOwner && !leads)) {
+        if (cls) denied(req, '不是該班班長', { userId: v.id, classId: id });
+        return notFound(req, reply);
+      }
+      if (mode === 'classOwner' && !v.isOwner) {
+        denied(req, '只有站主可以', { userId: v.id, classId: id });
+        return forbidden(reply, v);
+      }
+      classOf.set(req, cls);
+    };
+  const classLeader = { preHandler: classScope('classLeader') };
+  const classOwner = { preHandler: classScope('classOwner') };
+  const ownerOnly = { preHandler: owner };
+
+  // ---- 操作結果：成功轉址（PRG）＋一次性訊息；失敗記日誌並以原頁面加錯誤訊息重新顯示 ----
+  async function finish(
+    req: FastifyRequest,
+    reply: FastifyReply,
+    result: OpResult,
+    location: string,
+    rerender: (flash: Flash) => Promise<string>,
+  ) {
+    if (result.ok) {
+      setFlash(reply, deps.baseUrl, { kind: result.kind, message: result.message });
+      reply.header('cache-control', 'no-store');
+      return reply.redirect(location, 303);
+    }
+    const v = await me(req);
+    req.log.warn(
+      { userId: v.id, path: req.url.split('?')[0], status: result.status, message: result.message },
+      '後台：操作失敗',
+    );
+    return page(reply, result.status, await rerender({ kind: 'error', message: result.message }));
+  }
+
+  // ---- 頁面資料 ----
+  const leaderClassIds = (v: Viewer) =>
+    (v.classes ?? []).filter((c) => c.role === 'leader').map((c) => c.id);
+  const classList = (v: Viewer) =>
+    listClassesForAdmin(deps.pool, v.isOwner ? undefined : leaderClassIds(v));
+
+  const renderHome = async (req: FastifyRequest, flash?: Flash | null) => {
+    const v = await me(req);
+    return adminHomePage(v, await classList(v), flash);
+  };
+  const renderUsers = async (req: FastifyRequest, flash?: Flash | null) =>
+    usersPage(await me(req), await listUsersForAdmin(deps.pool), flash);
+  const renderClasses = async (req: FastifyRequest, flash?: Flash | null) => {
+    const v = await me(req);
+    return classesPage(v, await classList(v), flash);
+  };
+  const renderClass = async (req: FastifyRequest, flash?: Flash | null) => {
+    const v = await me(req);
+    // 重新讀取（可能剛被改名／封存）
+    const cls = (await getClass(deps.pool, classOf.get(req)!.id)) ?? classOf.get(req)!;
+    const [members, scriptures, books] = await Promise.all([
+      listMembers(deps.pool, cls.id),
+      listClassScriptureWeekly(deps.pool, cls.id),
+      v.isOwner ? listBookChoices(deps.pool, cls.id) : Promise.resolve(null),
+    ]);
+    const withGroups = await Promise.all(
+      scriptures.map(async (s) => {
+        const catalog = await deps.catalog.get(s.code);
+        const groups: SegmentGroup[] = (catalog?.sections ?? []).map((sec) => ({
+          sectionTitle: sec.title,
+          segments: sec.segments.map((g) => ({ segId: g.segId, title: g.title })),
+        }));
+        return { ...s, groups };
+      }),
+    );
+    return classPage({ viewer: v, cls, members, scriptures: withGroups, books, flash });
+  };
+
+  // ---- 首頁 ----
+  const home = async (req: FastifyRequest, reply: FastifyReply) =>
+    page(reply, 200, await renderHome(req, takeFlash(req, reply, deps.baseUrl)));
   app.get('/admin', home);
   app.get('/admin/', home);
 
-  // 尚未實作的 /admin/... 對有權者回 404，對其他人仍先經過守衛（不洩漏哪些路徑存在）
+  // ---- 使用者（站主）----
+  app.get('/admin/users', ownerOnly, async (req, reply) =>
+    page(reply, 200, await renderUsers(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  app.post('/admin/users', ownerOnly, async (req, reply) => {
+    const b = bodyOf(req);
+    const r = await addUserByAdmin(deps.pool, actorOf(await me(req)), {
+      email: b.email,
+      displayName: b.displayName,
+    });
+    return finish(req, reply, r, '/admin/users', (f) => renderUsers(req, f));
+  });
+  const withUser =
+    (
+      op: (req: FastifyRequest, userId: number) => Promise<OpResult>,
+    ): ((req: FastifyRequest, reply: FastifyReply) => Promise<unknown>) =>
+    async (req, reply) => {
+      const id = parseId((req.params as { id: string }).id);
+      if (id === null) return notFound(req, reply);
+      const r = await op(req, id);
+      if (!r.ok && r.status === 404) return notFound(req, reply);
+      return finish(req, reply, r, '/admin/users', (f) => renderUsers(req, f));
+    };
+  app.post(
+    '/admin/users/:id',
+    ownerOnly,
+    withUser(async (req, id) =>
+      renameUser(deps.pool, actorOf(await me(req)), id, bodyOf(req).displayName),
+    ),
+  );
+  app.post(
+    '/admin/users/:id/status',
+    ownerOnly,
+    withUser(async (req, id) =>
+      setUserStatus(deps.pool, actorOf(await me(req)), id, bodyOf(req).status),
+    ),
+  );
+
+  // ---- 班級 ----
+  app.get('/admin/classes', async (req, reply) =>
+    page(reply, 200, await renderClasses(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  app.post('/admin/classes', ownerOnly, async (req, reply) => {
+    const r = await createClass(deps.pool, actorOf(await me(req)), bodyOf(req).name);
+    return finish(req, reply, r, '/admin/classes', (f) => renderClasses(req, f));
+  });
+
+  const classId = (req: FastifyRequest) => classOf.get(req)!.id;
+  const here = (req: FastifyRequest) => `/admin/classes/${classId(req)}`;
+  const classAction =
+    (
+      op: (req: FastifyRequest, actor: Actor, id: number) => Promise<OpResult>,
+    ): ((req: FastifyRequest, reply: FastifyReply) => Promise<unknown>) =>
+    async (req, reply) => {
+      const r = await op(req, actorOf(await me(req)), classId(req));
+      return finish(req, reply, r, here(req), (f) => renderClass(req, f));
+    };
+
+  app.get('/admin/classes/:id', classLeader, async (req, reply) =>
+    page(reply, 200, await renderClass(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  app.post(
+    '/admin/classes/:id',
+    classOwner,
+    classAction((req, a, id) => renameClass(deps.pool, a, id, bodyOf(req).name)),
+  );
+  app.post(
+    '/admin/classes/:id/archive',
+    classOwner,
+    classAction((_req, a, id) => setClassArchived(deps.pool, a, id, true)),
+  );
+  app.post(
+    '/admin/classes/:id/unarchive',
+    classOwner,
+    classAction((_req, a, id) => setClassArchived(deps.pool, a, id, false)),
+  );
+
+  // 成員
+  app.post(
+    '/admin/classes/:id/members',
+    classLeader,
+    classAction((req, a, id) => addMember(deps.pool, a, id, bodyOf(req).email)),
+  );
+  app.post('/admin/classes/:id/members/:userId/remove', classLeader, async (req, reply) => {
+    const uid = parseId((req.params as { userId: string }).userId);
+    if (uid === null) return notFound(req, reply);
+    const r = await removeMember(deps.pool, actorOf(await me(req)), classId(req), uid);
+    if (!r.ok && r.status === 404) return notFound(req, reply);
+    return finish(req, reply, r, here(req), (f) => renderClass(req, f));
+  });
+  app.post('/admin/classes/:id/members/:userId/role', classOwner, async (req, reply) => {
+    const uid = parseId((req.params as { userId: string }).userId);
+    if (uid === null) return notFound(req, reply);
+    const r = await setMemberRole(
+      deps.pool,
+      actorOf(await me(req)),
+      classId(req),
+      uid,
+      bodyOf(req).role,
+    );
+    if (!r.ok && r.status === 404) return notFound(req, reply);
+    return finish(req, reply, r, here(req), (f) => renderClass(req, f));
+  });
+
+  // 研讀的經典與層（僅站主）
+  app.post(
+    '/admin/classes/:id/books',
+    classOwner,
+    classAction((req, a, id) =>
+      setClassBooks(deps.pool, a, id, {
+        scripture: bodyOf(req).scripture,
+        layer: bodyOf(req).layer,
+      }),
+    ),
+  );
+
+  // 本週研討段
+  app.post(
+    '/admin/classes/:id/weekly',
+    classLeader,
+    classAction((req, a, id) =>
+      setWeekly(deps.pool, a, id, {
+        scripture: bodyOf(req).scripture,
+        segment: bodyOf(req).segment,
+      }),
+    ),
+  );
+  app.post(
+    '/admin/classes/:id/weekly/clear',
+    classLeader,
+    classAction((req, a, id) => clearWeekly(deps.pool, a, id, bodyOf(req).scripture)),
+  );
+
+  // ---- 操作紀錄（站主）----
+  const PAGE_SIZE = 100;
+  app.get('/admin/audit', ownerOnly, async (req, reply) => {
+    const q = req.query as Record<string, unknown>;
+    const num = (v: unknown) => (typeof v === 'string' ? parseId(v) : null) ?? undefined;
+    const classIdFilter = num(q.class);
+    const actorId = num(q.actor);
+    const pageNo = Math.min(num(q.page) ?? 1, 10_000);
+    const [rows, classes, actors] = await Promise.all([
+      listAudit(deps.pool, {
+        classId: classIdFilter,
+        actorId,
+        limit: PAGE_SIZE + 1,
+        offset: (pageNo - 1) * PAGE_SIZE,
+      }),
+      listClassesForAdmin(deps.pool),
+      listAuditActors(deps.pool),
+    ]);
+    return page(
+      reply,
+      200,
+      auditPage({
+        viewer: await me(req),
+        rows: rows.slice(0, PAGE_SIZE),
+        classes: classes.map((c) => ({ id: c.id, name: c.name })),
+        actors,
+        filter: { classId: classIdFilter, actorId },
+        page: pageNo,
+        hasNext: rows.length > PAGE_SIZE,
+      }),
+    );
+  });
+
+  // 其他 /admin/...：對有權進入者回 404（訪客與一般成員已在 onRequest 守衛處理）
   app.route({
     method: ['GET', 'POST'],
     url: '/admin/*',
-    handler: async (req, reply) => {
-      const viewer = await deps.getViewer(req);
-      return reply.code(404).type('text/html; charset=utf-8').send(notFoundPage({ viewer }));
-    },
+    handler: notFound,
   });
 };

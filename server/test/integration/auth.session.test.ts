@@ -432,14 +432,14 @@ describe('守衛與 /api/me（M4-12）', () => {
     expect((await l.get('/admin')).statusCode).toBe(403);
   });
 
-  it('/admin 底下尚未實作的路徑：訪客 302、成員 403、站主 404（守衛涵蓋整個 /admin）', async () => {
-    expect((await env.browser().get('/admin/users')).statusCode).toBe(302);
+  it('/admin 底下不存在的路徑：訪客 302、成員 403、站主 404（守衛涵蓋整個 /admin）', async () => {
+    expect((await env.browser().get('/admin/not-a-page')).statusCode).toBe(302);
     const m = env.browser();
     await m.testLogin('member@example.com');
-    expect((await m.get('/admin/users')).statusCode).toBe(403);
+    expect((await m.get('/admin/not-a-page')).statusCode).toBe(403);
     const o = env.browser();
     await o.testLogin('owner@example.com');
-    expect((await o.get('/admin/users')).statusCode).toBe(404);
+    expect((await o.get('/admin/not-a-page')).statusCode).toBe(404);
   });
 
   it('GET /api/me：訪客 401；登入者 200，含角色與班級清單（不含已封存班級）', async () => {

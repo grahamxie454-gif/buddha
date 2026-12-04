@@ -21,18 +21,21 @@ import { scriptureRoutes } from './routes/scripture.js';
 import { segmentRoutes } from './routes/segment.js';
 import type { GetViewer } from './services/access.js';
 import { CatalogStore } from './services/catalogStore.js';
+import { parseForm } from './auth/form.js';
 import { errorPage, notFoundPage } from './views/errors.js';
 
 declare module 'fastify' {
   interface FastifyInstance {
     /** 經典目錄快取（測試與匯入後可呼叫 clear()） */
     catalog: CatalogStore;
+    /** 已註冊的路由（方法＋路徑），供「每個寫入路由都有 CSRF 與權限」的遍歷測試使用 */
+    routeTable: Array<{ method: string; url: string }>;
   }
 }
 
 export interface AppDeps {
   config: Config;
-  pool: Pick<pg.Pool, 'query'>;
+  pool: Pick<pg.Pool, 'query' | 'connect'>;
   publicDir?: string;
   heartsutraDir?: string;
   /** 取得目前登入者；預設依 session cookie。測試可注入固定身分。 */
@@ -45,6 +48,8 @@ export interface AppDeps {
   authRateLimit?: { max: number; timeWindowMs: number };
   /** 筆記與進度寫入的速率限制（預設每來源每分鐘 120 次）；測試可調低 */
   notesRateLimit?: { max: number; timeWindowMs: number };
+  /** 日誌輸出目的地（預設 stdout）；測試用來檢查「越權與失敗只寫日誌」 */
+  logStream?: { write: (msg: string) => void };
 }
 
 /** 建立 Fastify 實例（不監聽連接埠）；測試以 app.inject() 共用。 */
@@ -56,6 +61,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   const app = Fastify({
     logger: {
       level: config.LOG_LEVEL,
+      ...(deps.logStream ? { stream: deps.logStream } : {}),
       serializers: {
         // 不把 OAuth 的 code／state 寫進日誌
         req(req) {
@@ -75,6 +81,12 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
       typeof config.TRUST_PROXY === 'number'
         ? (_addr: string, hop: number) => hop < (config.TRUST_PROXY as number)
         : config.TRUST_PROXY,
+  });
+
+  const routeTable: Array<{ method: string; url: string }> = [];
+  app.decorate('routeTable', routeTable);
+  app.addHook('onRoute', (r) => {
+    for (const method of ([] as string[]).concat(r.method)) routeTable.push({ method, url: r.url });
   });
 
   const isHttps = config.BASE_URL.startsWith('https://');
@@ -110,7 +122,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     'application/x-www-form-urlencoded',
     { parseAs: 'string', bodyLimit: 100 * 1024 },
     (_req, body, done) => {
-      done(null, Object.fromEntries(new URLSearchParams(body as string)));
+      done(null, parseForm(body as string));
     },
   );
 

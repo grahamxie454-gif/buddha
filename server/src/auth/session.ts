@@ -1,5 +1,5 @@
 import type pg from 'pg';
-import { listClassesOf } from '../db/queries/portal.js';
+import { listClassScriptureIdsOf, listClassesOf } from '../db/queries/portal.js';
 import type { Viewer } from '../services/access.js';
 import { hashToken, newToken } from './tokens.js';
 
@@ -72,7 +72,10 @@ export async function loadSession(
     [idHash, ttlDays],
   );
   const userId = Number(r.id);
-  const classes = await listClassesOf(db, userId);
+  const [classes, classScriptureIds] = await Promise.all([
+    listClassesOf(db, userId),
+    listClassScriptureIdsOf(db, userId),
+  ]);
   return {
     extended: upd.rowCount === 1,
     viewer: {
@@ -83,6 +86,7 @@ export async function loadSession(
       isLeader: r.is_leader,
       csrfToken: r.csrf_token,
       classes,
+      classScriptureIds,
     },
   };
 }

@@ -1,6 +1,8 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { listProgressOf } from '../db/queries/notes.js';
+import { getWeeklyOfClass } from '../db/queries/portal.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
+import { currentClassOf } from '../services/portal.js';
 import { notFoundPage } from '../views/errors.js';
 import { scripturePage } from '../views/scripture.js';
 import type { RouteDeps } from './deps.js';
@@ -20,7 +22,9 @@ export const scriptureRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) 
     if (!catalog || !canReadScripture(catalog.scripture, viewer)) {
       return reply.code(404).type('text/html; charset=utf-8').send(notFoundPage());
     }
-    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer);
+    const cls = await currentClassOf(deps.pool, viewer, req);
+    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer, cls?.id ?? null);
+    const weekly = cls ? await getWeeklyOfClass(deps.pool, cls.id, catalog.scripture.id) : null;
     const lectureLayers = new Set(
       layers.others.filter((l) => l.kind === 'lecture').map((l) => l.code),
     );
@@ -35,6 +39,7 @@ export const scriptureRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) 
         catalog,
         viewer,
         lectureLayers,
+        weekly,
         resume: progress ? { segId: progress.segId, title: progress.title } : null,
       }),
     );

@@ -82,3 +82,47 @@ export async function listClassScriptures(db: Db, classId: number): Promise<Scri
     segmentCount: Number(r.segments),
   }));
 }
+
+/** 使用者所屬、未封存班級研讀的經典 id（讀取非公開經典的依據；架構 §5.2）。 */
+export async function listClassScriptureIdsOf(db: Db, userId: number): Promise<number[]> {
+  const { rows } = await db.query<{ scripture_id: string }>(
+    `SELECT DISTINCT cs.scripture_id
+       FROM class_members m
+       JOIN classes c ON c.id = m.class_id AND c.archived_at IS NULL
+       JOIN class_scriptures cs ON cs.class_id = m.class_id
+      WHERE m.user_id = $1`,
+    [userId],
+  );
+  return rows.map((r) => Number(r.scripture_id));
+}
+
+/**
+ * 該班在某經典勾選的層 id。空陣列＝沒有任何勾選，應採公開預設（ADR 0035）。
+ * 只有「原文」被勾選時回傳含原文的一列，右欄就不會有任何對照層。
+ */
+export async function listClassLayerIds(
+  db: Db,
+  classId: number,
+  scriptureId: number,
+): Promise<number[]> {
+  const { rows } = await db.query<{ layer_id: string }>(
+    `SELECT cl.layer_id FROM class_layers cl JOIN layers l ON l.id = cl.layer_id
+      WHERE cl.class_id = $1 AND l.scripture_id = $2`,
+    [classId, scriptureId],
+  );
+  return rows.map((r) => Number(r.layer_id));
+}
+
+/** 該班在某經典的本週研討段（科判編號與標題）；沒有則 null。 */
+export async function getWeeklyOfClass(
+  db: Db,
+  classId: number,
+  scriptureId: number,
+): Promise<{ segId: string; title: string } | null> {
+  const { rows } = await db.query<{ seg_id: string; title: string }>(
+    `SELECT g.seg_id, g.title FROM weekly_study w JOIN segments g ON g.id = w.segment_id
+      WHERE w.class_id = $1 AND w.scripture_id = $2`,
+    [classId, scriptureId],
+  );
+  return rows[0] ? { segId: rows[0].seg_id, title: rows[0].title } : null;
+}

@@ -30,6 +30,8 @@ export interface PaneTab {
 }
 
 export interface SegmentPageData {
+  /** 目前班級的本週研討段（抽屜科判樹標示）；沒有則 null */
+  weekly?: { segId: string; title: string } | null;
   catalog: ScriptureCatalog;
   seg: SegmentInfo;
   viewer: Viewer | null;
@@ -168,7 +170,13 @@ export function segmentPage(d: SegmentPageData): string {
     <meta property="og:url" content="${url}" />`;
 
   const tree = kepanTree(
-    { catalog, mode: 'drawer', current: seg.node, lectureLayers: d.lectureLayers },
+    {
+      catalog,
+      mode: 'drawer',
+      current: seg.node,
+      lectureLayers: d.lectureLayers,
+      badges: d.weekly ? new Map([[d.weekly.segId, '本週研討']]) : undefined,
+    },
     3,
   );
 

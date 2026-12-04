@@ -1,0 +1,175 @@
+/* 後台頁面（M6）：沿用 site.css 的色彩變數，表格在窄螢幕可橫向捲動。 */
+.page-admin {
+  --err: #a3231a;
+  --ok: #1d6b3a;
+}
+@media (prefers-color-scheme: dark) {
+  .page-admin {
+    --err: #ff9d8a;
+    --ok: #8fd9a8;
+  }
+}
+.page-admin .site-main {
+  max-width: 64rem;
+}
+.admin-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.admin-nav a {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.admin-nav a[aria-current='page'] {
+  background: var(--paper);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.flash {
+  margin: 0 0 1rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--rule);
+  border-left-width: 5px;
+  border-radius: 6px;
+  background: var(--paper);
+}
+.flash-ok {
+  border-left-color: var(--ok);
+}
+.flash-info {
+  border-left-color: var(--accent);
+}
+.flash-error {
+  border-left-color: var(--err);
+  color: var(--err);
+  font-weight: 600;
+}
+.admin-form p {
+  margin: 0.5rem 0;
+}
+.admin-form label {
+  display: inline-block;
+  min-width: 7rem;
+  margin-right: 0.4rem;
+}
+.admin input:not([type='checkbox']),
+.admin select {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.6rem;
+  font: inherit;
+  color: var(--fg);
+  background: var(--paper);
+  border: 1px solid var(--mist);
+  border-radius: 6px;
+  max-width: 100%;
+}
+.admin input[type='checkbox'] {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+.admin .btn {
+  min-height: 2.75rem;
+}
+.admin .btn-small {
+  min-height: 2.75rem;
+  padding: 0.2rem 0.8rem;
+}
+.inline-form {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin: 0.15rem 0;
+}
+.actions {
+  white-space: nowrap;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.admin-table th,
+.admin-table td {
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--rule);
+}
+.mono {
+  font-family: ui-monospace, monospace;
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+.muted,
+.hint {
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+.tag {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+.tag-ok {
+  color: var(--ok);
+  border-color: var(--ok);
+}
+.tag-off {
+  color: var(--err);
+  border-color: var(--err);
+}
+.admin fieldset {
+  margin: 0.8rem 0;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+.check-list {
+  margin: 0;
+  padding: 0 0 0 1.2rem;
+  list-style: none;
+}
+.weekly-block {
+  margin: 0.8rem 0 1.2rem;
+  padding: 0.6rem 1rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+.detail {
+  max-width: 28rem;
+  max-height: 14rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-size: 0.8rem;
+}
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  align-items: end;
+}
+.pager {
+  display: flex;
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+.crumb {
+  margin: 0;
+}

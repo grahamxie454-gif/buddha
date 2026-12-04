@@ -1,7 +1,9 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { layerSizes, loadContent, type ContentRow, type LayerRow } from '../db/queries/books.js';
 import { listNotesOfSegment } from '../db/queries/notes.js';
+import { getWeeklyOfClass } from '../db/queries/portal.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
+import { currentClassOf } from '../services/portal.js';
 import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { html, type Raw } from '../views/html.js';
 import { layerPanelBody } from '../views/components/layerPanel.js';
@@ -45,7 +47,9 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         .send(html404(`/${r.catalog.scripture.code}/`));
     }
     const { catalog, viewer, seg } = r;
-    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer);
+    const cls = await currentClassOf(deps.pool, viewer, req);
+    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer, cls?.id ?? null);
+    const weekly = cls ? await getWeeklyOfClass(deps.pool, cls.id, catalog.scripture.id) : null;
     if (!layers.yuanwen) throw new Error(`經典 ${catalog.scripture.code} 沒有原文層`);
     const sizes = new Map((await layerSizes(deps.pool, seg.id)).map((s) => [s.layerId, s]));
 
@@ -112,6 +116,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         ),
         paneFooter,
         defaultTab,
+        weekly,
       }),
     );
   });
@@ -124,12 +129,17 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     const r = await resolve(req.params.code, req.params.segId, req);
     if (!r?.seg) return reply.code(404).type('text/html; charset=utf-8').send(html404());
     const { catalog, viewer, seg } = r;
-    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer);
+    const cls = await currentClassOf(deps.pool, viewer, req);
+    const layers = await visibleLayers(deps.pool, catalog.scripture.id, viewer, cls?.id ?? null);
     const layer: LayerRow | undefined = layers.others.find((l) => l.code === req.params.layerCode);
     if (!layer) return reply.code(404).type('text/html; charset=utf-8').send(html404());
     const items = await loadContent(deps.pool, seg.id, [layer.id]);
     const panel = layerPanelBody(layer, items);
-    reply.header('x-robots-tag', 'noindex').header('cache-control', 'private, max-age=300');
+    // 內容隨登入者與所屬班級而異：不可跨使用者重用快取
+    reply
+      .header('x-robots-tag', 'noindex')
+      .header('cache-control', 'private, no-cache')
+      .header('vary', 'Cookie');
     if (req.query.fragment === '1') {
       return reply.type('text/html; charset=utf-8').send(panel.value);
     }
