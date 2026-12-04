@@ -61,6 +61,9 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     }
   });
 
+  // 文字回應壓縮（講記層片段可達 MB 級，壓縮後約 1/4）；須在靜態檔之前註冊才會套用
+  await app.register(compress, { threshold: 1024 });
+
   await app.register(fastifyStatic, {
     root: publicDir,
     prefix: '/static/',
@@ -74,9 +77,6 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   });
 
   app.get('/heartsutra', (_req, reply) => reply.redirect('/heartsutra/', 301));
-
-  // 文字回應壓縮（講記層片段可達 MB 級，壓縮後約 1/4）
-  await app.register(compress, { threshold: 1024 });
 
   const catalog = new CatalogStore(pool);
   const routeDeps = {

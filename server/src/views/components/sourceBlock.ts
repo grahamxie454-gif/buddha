@@ -1,5 +1,5 @@
 import type { LayerRow } from '../../db/queries/books.js';
-import { parseSource, type SourceInfo } from '../../services/format.js';
+import { parseSource, safeHttpUrl, type SourceInfo } from '../../services/format.js';
 import { COPYRIGHT_URL } from './footer.js';
 import { html, type Raw } from '../html.js';
 
@@ -28,7 +28,7 @@ export function sourceLine(source: Record<string, unknown>, label = '出處'): R
 export function layerNotice(
   layer: Pick<LayerRow, 'sourceTitle' | 'noticeText' | 'noticeUrl'>,
 ): Raw {
-  const url = layer.noticeUrl ?? COPYRIGHT_URL;
+  const url = safeHttpUrl(layer.noticeUrl) ?? COPYRIGHT_URL;
   return html`<div class="notice">
     ${layer.sourceTitle ? html`<p>本層資料來源：${layer.sourceTitle}。</p>` : ''}
     ${layer.noticeText ? html`<p>${layer.noticeText}</p>` : ''}

@@ -29,6 +29,15 @@ describe('站台骨架', () => {
   });
 
   describe('GET /healthz（M1-1）', () => {
+    it('靜態檔也會壓縮（gzip）', async () => {
+      const res = await app.inject({
+        url: '/static/css/reader.css',
+        headers: { 'accept-encoding': 'gzip' },
+      });
+      expect(res.statusCode).toBe(200);
+      expect(res.headers['content-encoding']).toBe('gzip');
+    });
+
     it('200，含 DB 檢查結果，不含敏感資訊', async () => {
       const res = await app.inject('/healthz');
       expect(res.statusCode).toBe(200);
