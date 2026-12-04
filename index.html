@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心經二百六十字</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@300;500;700;900&display=swap">
+<style>
+:root{
+  /* 紺紙金泥: the indigo-dyed, gold-ink sutra manuscript. Indigo ground, gold script, silver rules, one vermilion seal.
+     Layout: full-height scenes on a vertical snap scroller. Scripture is set in Ming type and gold; commentary in sans and silver.
+     The last scene inverts to moon-white paper: the far shore at dawn. */
+  --kon:#0a0f2e; --kon-2:#121943; --kon-3:#1d2760;
+  --kin:#d9b66e; --kin-hi:#f4e0b0; --kin-lo:#8d7440;
+  --gin:#c9cfe3; --mist:#8d96ba; --shu:#e3573c;
+  --paper:#e8ecf1; --ink:#11173a;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU","Source Han Serif TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif;
+  --latin:"EB Garamond","Noto Serif TC",Georgia,"Times New Roman",serif;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{height:100%;font-size:clamp(13px,min(1.05vw,1.85vh),20px);-webkit-text-size-adjust:100%}
+body{
+  height:100%;margin:0;overflow:hidden;background:var(--kon);
+  font:400 1rem/1.85 var(--sans);-webkit-font-smoothing:antialiased;
+  --ui-accent:var(--kin);--ui-soft:var(--mist);--ui-rule:rgba(217,182,110,.42);--ui-bg:var(--kon);
+}
+body.dawn{--ui-accent:#7c5e17;--ui-soft:#5d658c;--ui-rule:rgba(17,23,58,.3);--ui-bg:var(--paper)}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(120% 95% at 28% 18%,#18225c 0%,var(--kon) 52%,#060921 100%);
+}
+h1,h2,h3,p,ol,ul,blockquote,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--kin-hi);outline-offset:4px;border-radius:2px}
+::selection{background:rgba(217,182,110,.4);color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* ---------- deck ---------- */
+#deck{position:relative;z-index:1;height:100%;overflow:hidden auto;scroll-snap-type:y mandatory;overscroll-behavior:none;scrollbar-width:none;outline:0}
+#deck::-webkit-scrollbar{display:none}
+.scene{
+  --fg:var(--gin);--fg-soft:var(--mist);--head:#eef0f8;--accent:var(--kin);--accent-hi:var(--kin-hi);
+  --rule:rgba(201,207,227,.17);--bg-solid:var(--kon);--p:0;--a:0;
+  position:relative;min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;
+  display:flex;align-items:center;overflow:hidden;color:var(--fg);
+  padding:4.6rem clamp(1.25rem,7vw,8rem) 4.2rem;
+}
+.stage{position:relative;width:100%;max-width:82rem;margin:0 auto;
+  transform:translate3d(0,calc(var(--p)*5rem),0);opacity:calc(1 - var(--a)*1.1)}
+.field{opacity:calc(1 - var(--a)*1.2)}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5.5rem);align-items:center}
+.ghost{position:absolute;right:-5vw;top:50%;font:900 min(88vh,56vw)/1 var(--serif);color:transparent;
+  -webkit-text-stroke:1px rgba(217,182,110,.1);transform:translate3d(0,calc(-50% + var(--p)*-9rem),0);
+  pointer-events:none;user-select:none;opacity:calc(1 - var(--a))}
+.ghost.l{right:auto;left:-5vw}
+
+[data-r]{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);
+  transition-delay:calc(var(--i,0)*85ms + 140ms)}
+.js .scene:not(.is-seen) [data-r]{opacity:0;transform:translateY(1.6rem)}
+
+/* ---------- type ---------- */
+.eyebrow{display:flex;align-items:center;gap:.9em;font:500 .82rem/1 var(--sans);letter-spacing:.42em;color:var(--accent);margin-bottom:1.3rem}
+.eyebrow .no{display:inline-grid;place-items:center;min-width:2em;height:2em;padding:0 .5em;border:1px solid currentColor;border-radius:99px;
+  font:700 .82rem/1 var(--serif);letter-spacing:.06em}
+.nb{white-space:nowrap}
+.h{font:500 2.65rem/1.34 var(--serif);letter-spacing:.05em;color:var(--head);text-wrap:balance;margin-bottom:1.3rem}
+.h.xl{font-weight:700;font-size:4.4rem;letter-spacing:.1em}
+p{font-size:1.02rem;max-width:36em}
+.soft{color:var(--fg-soft)}
+.small{font-size:.88rem}
+.sutra{font-family:var(--serif);font-weight:500;color:var(--accent)}
+.skt{font-family:var(--latin);font-style:italic;letter-spacing:.02em}
+.q{font:500 1.22rem/2 var(--serif);letter-spacing:.1em;color:var(--accent);margin:1.3rem 0;padding-top:1.2rem;border-top:1px solid var(--rule);max-width:34em}
+.q cite{display:block;margin-top:.5rem;font:400 .84rem/1.6 var(--sans);font-style:normal;letter-spacing:.24em;color:var(--fg-soft)}
+.btn{display:inline-flex;align-items:center;padding:.72em 1.5em .72em 1.78em;border:1px solid var(--accent);border-radius:99px;
+  font:500 .95rem/1 var(--serif);letter-spacing:.28em;color:var(--accent-hi);transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--accent);color:var(--bg-solid)}
+.btn.quiet{border-color:var(--rule);color:var(--fg-soft)}
+.btn.quiet:hover{background:transparent;border-color:var(--accent);color:var(--accent-hi)}
+.btn.quiet[aria-pressed="true"]{border-color:var(--accent);color:var(--accent-hi)}
+.link{font-size:.9rem;color:var(--accent);text-decoration:underline;text-underline-offset:.3em;margin-left:.6em}
+.fig{display:grid;justify-items:center;gap:1.1rem}
+.figcap{font:500 1.08rem/1.7 var(--serif);letter-spacing:.08em;color:var(--head);text-align:center;text-wrap:balance;min-height:3.4em;max-width:30em}
+
+/* ---------- chrome ---------- */
+.progress{position:fixed;z-index:5;left:0;top:0;width:100%;height:2px}
+.progress i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(var(--prog,0));background:linear-gradient(90deg,var(--kin-lo),var(--kin-hi))}
+.chrome{position:fixed;z-index:5;left:clamp(1.25rem,3vw,2.4rem);top:1.35rem;display:flex;align-items:baseline;gap:1.1rem;font-family:var(--serif)}
+.mark{font-weight:700;font-size:1.05rem;letter-spacing:.34em;color:var(--ui-accent);transition:color .8s}
+.now{font-size:.82rem;letter-spacing:.34em;color:var(--ui-soft);transition:color .8s}
+.rail{position:fixed;z-index:5;right:clamp(.5rem,1.4vw,1.4rem);top:50%;transform:translateY(-50%);display:flex;flex-direction:column}
+.rail button{position:relative;display:flex;align-items:center;justify-content:flex-end;width:2.4rem;height:1.3rem}
+.rail button::before{content:"";width:.7rem;height:1px;background:var(--ui-soft);transition:width .4s,background .4s,height .4s}
+.rail button:hover::before{width:1.25rem;background:var(--ui-accent)}
+.rail button[aria-current="true"]::before{width:2rem;height:2px;background:var(--ui-accent)}
+.rail span{position:absolute;right:2.9rem;white-space:nowrap;font:500 .8rem/1 var(--serif);letter-spacing:.26em;color:var(--ui-accent);
+  opacity:0;transform:translateX(.4rem);transition:opacity .3s,transform .3s;pointer-events:none}
+.rail button:hover span,.rail button:focus-visible span{opacity:1;transform:none}
+.pager{position:fixed;z-index:5;left:clamp(1.25rem,3vw,2.4rem);bottom:1.2rem;display:flex;align-items:center;gap:.7rem;
+  font:500 .86rem/1 var(--serif);letter-spacing:.22em;color:var(--ui-soft);transition:color .8s}
+.pager b{color:var(--ui-accent);font-weight:700}
+.pager .count{min-width:5.2em}
+.pager button{display:grid;place-items:center;width:2.2rem;height:2.2rem;border:1px solid var(--ui-rule);border-radius:50%;color:var(--ui-accent);transition:background .3s,color .3s,opacity .3s}
+.pager button:hover{background:var(--ui-accent);color:var(--ui-bg)}
+.pager button:disabled{opacity:.3;pointer-events:none}
+.pager svg{width:.9rem;height:.9rem;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 0 cover ---------- */
+.cover{align-items:stretch}
+.cover .stage{display:grid;grid-template-columns:minmax(14rem,19rem) minmax(0,1fr) auto;gap:2rem;align-items:center}
+.cover-copy{align-self:end;padding-bottom:.6rem}
+.cover-copy .skt{font-size:1.55rem;color:var(--kin);margin-bottom:1rem}
+.lede{font:300 1.3rem/1.95 var(--serif);letter-spacing:.1em;color:var(--head)}
+.hint{display:flex;align-items:center;gap:.9em;margin-top:2.2rem;font-size:.8rem;letter-spacing:.32em;color:var(--fg-soft)}
+.hint::before{content:"";width:2.6rem;height:1px;background:currentColor}
+.orb{position:relative;justify-self:center;width:min(66vh,100%);aspect-ratio:1;transform:translate3d(0,calc(var(--p)*-3rem),0)}
+.orb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orb circle{fill:none;stroke:var(--kin);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.45}
+.orb .arc{stroke:var(--kin-hi);opacity:.95;stroke-dasharray:1395 1860;transform:rotate(-205deg);transform-origin:50% 50%;
+  animation:draw 3.6s cubic-bezier(.6,0,.2,1) .2s both}
+@keyframes draw{from{stroke-dashoffset:1395}to{stroke-dashoffset:0}}
+.orb canvas{position:absolute;left:-40%;top:-40%;width:180%;height:180%}
+.orb b{position:absolute;inset:0;display:grid;place-items:center;font:700 min(34vh,24vw)/1 var(--serif);color:var(--kin);opacity:.5;transition:opacity 1.6s}
+.orb.ready b{opacity:0}
+.cover-title{writing-mode:vertical-rl;height:38rem}
+.cover h1{font:700 3.4rem/1.25 var(--serif);letter-spacing:.33em;color:var(--kin-hi);white-space:nowrap}
+.cover h1 span{display:inline-block;animation:inkIn 1.3s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.5s + var(--i)*.13s)}
+@keyframes inkIn{from{opacity:0;filter:blur(8px);transform:translateY(-.35em)}to{opacity:1;filter:blur(0);transform:none}}
+.by{display:flex;justify-content:space-between;align-items:center;margin-block-start:1.5rem;padding-block:0}
+.by p{font:500 .95rem/1.4 var(--serif);letter-spacing:.5em;color:var(--fg);padding-inline-start:6.5rem;animation:inkIn 1.4s 1.8s both}
+.seal{display:inline-block;padding:.55rem .34rem .3rem;background:var(--shu);color:#fff0e6;border-radius:3px;
+  font:700 1.12rem/1.1 var(--serif);letter-spacing:.14em;transform:rotate(2deg);animation:stamp .7s cubic-bezier(.3,1.4,.5,1) 2.5s both}
+@keyframes stamp{from{opacity:0;transform:scale(1.7) rotate(-9deg)}to{opacity:1;transform:scale(1) rotate(2deg)}}
+
+/* ---------- 1 title ---------- */
+.parse{display:grid;grid-template-columns:2.2fr 3.6fr 1.7fr 1.7fr;margin:2.4rem 0 2.2rem;border-top:1px solid var(--rule)}
+.seg{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;padding:1.9rem 1.5rem 0;border-left:1px solid var(--rule);transition:opacity .5s}
+.seg:first-child{border-left:0;padding-left:0}
+.parse:hover .seg:not(:hover){opacity:.4}
+.seg-han{font:700 min(5rem,5.6vw)/1.1 var(--serif);letter-spacing:.14em;color:var(--kin-hi);white-space:nowrap}
+.seg-skt{font:italic 400 1.4rem/1.3 var(--latin);color:var(--kin)}
+.seg-gloss{font:500 1.2rem/1.4 var(--serif);letter-spacing:.22em;color:var(--head);margin-top:.5rem}
+.seg-note{font-size:.95rem;line-height:1.8}
+.read{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5rem 1.5rem;font-size:.86rem;letter-spacing:.34em;color:var(--fg-soft);max-width:none}
+.read b{font:500 1.7rem/1.4 var(--serif);letter-spacing:.14em;color:var(--head)}
+
+/* ---------- 2 full text ---------- */
+.scroll{display:flex;flex-direction:row-reverse;justify-content:center;gap:1.1rem}
+.scroll-title{writing-mode:vertical-rl;font:700 calc(var(--col)*.62)/1 var(--serif);letter-spacing:.55em;color:var(--kin-hi);padding-top:.6rem;--col:clamp(1.3rem,2.3vw,2.15rem)}
+.sutra-grid{--col:clamp(1.3rem,2.3vw,2.15rem);--cell:calc(var(--col)*.87);
+  display:grid;grid-template-rows:repeat(17,var(--cell));grid-auto-flow:column;grid-auto-columns:var(--col);direction:rtl;
+  width:max-content;border-block:2px solid var(--kin-lo);border-right:1px solid rgba(201,207,227,.13);padding-block:.5rem}
+.ch{direction:ltr;display:grid;place-items:center;font:500 calc(var(--col)*.62)/1 var(--serif);color:var(--kin);
+  border-left:1px solid rgba(201,207,227,.13);cursor:default;transition:color .45s,text-shadow .45s}
+.sutra-grid.dim .ch{color:rgba(217,182,110,.26)}
+.sutra-grid.dim .ch.on{color:var(--kin-hi);text-shadow:0 0 .8em rgba(244,224,176,.55)}
+.parts{display:grid;gap:.1rem;margin:1.3rem 0 1.1rem}
+.parts button{display:grid;grid-template-columns:1.5rem 5.4rem minmax(0,1fr) 3.4rem;align-items:center;gap:.9rem;width:100%;
+  padding:.5rem .6rem;text-align:left;border-radius:.3rem;transition:background .3s}
+.parts button.hot,.parts button[aria-pressed="true"]{background:rgba(217,182,110,.1)}
+.parts .n{font:700 .9rem/1 var(--serif);color:var(--kin)}
+.parts .nm{font:500 1.06rem/1.3 var(--serif);letter-spacing:.12em;color:var(--head)}
+.bar{display:block;height:.55rem;background:rgba(201,207,227,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:calc(var(--v)*100%);background:linear-gradient(90deg,var(--kin-lo),var(--kin));
+  transform-origin:0 50%;transition:transform 1.3s cubic-bezier(.2,.7,.2,1) .5s}
+.js .scene:not(.is-seen) .bar i{transform:scaleX(0)}
+.ct{font:400 1.05rem/1 var(--latin);font-variant-numeric:tabular-nums;text-align:right;color:var(--fg)}
+.part-note{min-height:5.6em;padding-top:1rem;border-top:1px solid var(--rule)}
+.part-note b{display:block;font-size:1.1rem;letter-spacing:.14em;margin-bottom:.2rem}
+
+/* ---------- 3 frequency ---------- */
+.stat{display:flex;align-items:baseline;gap:1rem;margin:.2rem 0 .8rem;max-width:none}
+.stat b{font:500 5.2rem/1 var(--latin);color:var(--shu);font-variant-numeric:tabular-nums}
+.stat span{font:400 1.2rem/1 var(--latin);letter-spacing:.1em;color:var(--fg-soft)}
+.freq{display:grid;gap:.1rem;margin:1.2rem 0 .9rem;max-width:30rem}
+.freq button{display:grid;grid-template-columns:1.7rem minmax(0,1fr) 2rem;align-items:center;gap:.8rem;padding:.16rem .45rem;border-radius:.3rem;transition:background .3s}
+.freq .c{font:700 1.14rem/1.3 var(--serif);color:var(--kin-hi)}
+.freq .bar{height:.6rem}
+.freq .bar i{background:var(--kin)}
+.freq .ph .c{color:var(--mist)}
+.freq .ph .bar i{background:var(--mist);opacity:.6}
+.freq button[aria-pressed="true"]{background:rgba(227,87,60,.13)}
+.freq button[aria-pressed="true"] .bar i{background:var(--shu);opacity:1}
+.freq button[aria-pressed="true"] .c{color:#ffd9cf}
+.matrix{container-type:inline-size;display:grid;grid-template-columns:repeat(20,minmax(0,1fr));width:100%;max-width:35rem;justify-self:center}
+.matrix span{display:grid;place-items:center;aspect-ratio:1;font:500 3cqw/1 var(--serif);color:rgba(201,207,227,.36);transition:color .5s,transform .5s,text-shadow .5s}
+.matrix span.on{color:#ff8a6e;font-weight:700;text-shadow:0 0 1.1em rgba(227,87,60,.9);transform:scale(1.3)}
+
+/* ---------- 4 lamp ---------- */
+.lamp{position:absolute;inset:0;pointer-events:none;opacity:calc(1 - var(--a));
+  background:radial-gradient(circle 26rem at var(--mx,68%) var(--my,42%),rgba(244,224,176,.14),transparent 72%)}
+.lamp-glyph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;user-select:none;
+  font:900 min(92vh,60vw)/1 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(244,224,176,.36);opacity:calc(1 - var(--a));
+  -webkit-mask-image:radial-gradient(circle 21rem at var(--mx,68%) var(--my,42%),#000 0%,transparent 100%);
+  mask-image:radial-gradient(circle 21rem at var(--mx,68%) var(--my,42%),#000 0%,transparent 100%)}
+.steps3{display:grid;margin-top:1.6rem}
+.steps3 li{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:1.4rem;padding:1.25rem 0;border-top:1px solid var(--rule)}
+.steps3 b{font:700 2.3rem/1.15 var(--serif);letter-spacing:.08em;color:var(--kin-hi)}
+.steps3 h3{font:500 1.16rem/1.5 var(--serif);letter-spacing:.14em;color:var(--head);margin-bottom:.25rem}
+.vquote{writing-mode:vertical-rl;height:31rem;justify-self:center;font:500 2.5rem/2.1 var(--serif);letter-spacing:.3em;color:var(--kin)}
+
+/* ---------- 5 skandha ---------- */
+.sk-svg{width:min(100%,36rem);overflow:visible}
+.sk{cursor:pointer;transition:transform 1.6s cubic-bezier(.65,0,.2,1)}
+.sk circle{fill:rgba(217,182,110,.12);stroke:rgba(217,182,110,.75);stroke-width:1.2;transition:fill .5s,stroke .5s}
+.sk text{font:700 30px/1 var(--serif);fill:var(--kin-hi);text-anchor:middle;dominant-baseline:central;transition:transform 1.6s cubic-bezier(.65,0,.2,1)}
+.sk.sel circle{fill:rgba(244,224,176,.3);stroke:var(--kin-hi)}
+.sk:focus-visible{outline:0}
+.sk:focus-visible circle{stroke:#fff;stroke-width:2}
+.self{font:900 50px/1 var(--serif);fill:#fff8e6;text-anchor:middle;dominant-baseline:central;transition:opacity 1s;pointer-events:none}
+.hole{fill:none;stroke:var(--mist);stroke-width:1.2;stroke-dasharray:3 6;opacity:0;transition:opacity 1s .7s}
+.apart .self{opacity:0}
+.apart .hole{opacity:.9}
+.sk-list{display:grid;margin:1.1rem 0 .8rem;border-top:1px solid var(--rule)}
+.sk-list button{display:grid;grid-template-columns:2.4rem 7rem minmax(0,1fr);align-items:baseline;gap:.9rem;width:100%;padding:.42rem .5rem;
+  text-align:left;border-bottom:1px solid var(--rule);transition:background .3s}
+.sk-list button[aria-pressed="true"]{background:rgba(217,182,110,.1)}
+.sk-list .c{font:700 1.35rem/1.3 var(--serif);color:var(--kin-hi)}
+.sk-list .skt{font-size:1.12rem;color:var(--kin)}
+.sk-list .g{font:500 1rem/1.4 var(--serif);letter-spacing:.1em;color:var(--head)}
+.sk-detail{min-height:3.8em;margin-bottom:1rem}
+
+/* ---------- 6 form / emptiness ---------- */
+.form .field{position:absolute;inset:0;width:100%;height:100%}
+.form .stage{display:grid;grid-template-columns:minmax(0,31rem) 1fr;pointer-events:none}
+.form-copy{pointer-events:auto}
+.sutra-lg{font:700 2.35rem/1.9 var(--serif);letter-spacing:.2em;color:var(--kin-hi)}
+.cap{min-height:5.7em;margin:1.4rem 0 1.5rem;font-size:1.08rem;max-width:25em;color:var(--head)}
+.slider{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1.2rem;max-width:27rem;margin-bottom:1.1rem}
+.slider .sutra{font-size:1.9rem;font-weight:700;line-height:1}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2.2rem;margin:0;background:transparent;cursor:ew-resize}
+input[type=range]::-webkit-slider-runnable-track{height:1px;background:linear-gradient(90deg,var(--kin),var(--mist),var(--kin))}
+input[type=range]::-moz-range-track{height:1px;background:var(--kin)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:1.35rem;height:1.35rem;margin-top:-.68rem;border-radius:50%;
+  background:var(--kon);border:1.5px solid var(--kin-hi);box-shadow:0 0 0 .4rem rgba(217,182,110,.16)}
+input[type=range]::-moz-range-thumb{width:1.2rem;height:1.2rem;border-radius:50%;background:var(--kon);border:1.5px solid var(--kin-hi);box-shadow:0 0 0 .4rem rgba(217,182,110,.16)}
+
+/* ---------- 7 dependent arising ---------- */
+.yq-svg{width:min(100%,40rem);overflow:visible}
+.yq-svg line{stroke:var(--kin);stroke-width:1;opacity:.6;transition:opacity .8s}
+.yq-svg line.off{opacity:.07}
+.cond{cursor:pointer}
+.cond circle{fill:var(--kon-2);stroke:var(--kin);stroke-width:1.2;transition:fill .4s,stroke .4s}
+.cond text{font:500 21px/1 var(--serif);fill:var(--kin-hi);text-anchor:middle;dominant-baseline:central;transition:fill .4s,opacity .4s}
+.cond:hover circle{fill:var(--kon-3)}
+.cond:focus-visible{outline:0}
+.cond:focus-visible circle{stroke:#fff;stroke-width:2}
+.cond.off circle{fill:transparent;stroke:var(--mist);stroke-dasharray:3 6}
+.cond.off text{fill:var(--mist);opacity:.65}
+.core{transition:opacity .9s}
+.core circle{fill:rgba(217,182,110,.15);stroke:var(--kin-hi);stroke-width:1.4}
+.core.void circle{stroke-dasharray:4 7}
+.core text{font:900 64px/1 var(--serif);fill:var(--kin-hi);text-anchor:middle;dominant-baseline:central}
+
+/* ---------- 8 waves ---------- */
+.waves{align-items:flex-start;padding-top:6rem}
+.waves .field{position:absolute;left:0;bottom:0;width:100%;height:54%}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2rem;border-top:1px solid var(--rule)}
+.tri article{padding:1.5rem 1.8rem 0;border-left:1px solid var(--rule)}
+.tri article:first-child{padding-left:0;border-left:0}
+.tri h3{font:700 2.1rem/1.3 var(--serif);letter-spacing:.2em;color:var(--kin-hi)}
+.tri .k{font:500 .8rem/1 var(--sans);letter-spacing:.42em;color:var(--kin);margin:.6rem 0 .75rem}
+.wave-note{position:absolute;right:clamp(3.4rem,7vw,8rem);bottom:1.5rem;text-align:right}
+
+/* ---------- 9 mandala ---------- */
+.md-svg{width:min(100%,41rem)}
+.ring{cursor:pointer}
+.ring:focus-visible{outline:0}
+.ring path{fill:rgba(217,182,110,var(--f,.12));stroke:var(--kon);stroke-width:1.6;transition:fill .6s,stroke .6s}
+.ring text{font-family:var(--serif);font-weight:500;fill:var(--kin-hi);text-anchor:middle;dominant-baseline:central;pointer-events:none;transition:opacity .6s}
+.ring.hot path,.ring:focus-visible path{fill:rgba(244,224,176,.36)}
+.ring.gone path{fill:rgba(217,182,110,.015);stroke:rgba(141,150,186,.4);stroke-width:.8;stroke-dasharray:2 5}
+.ring.gone text{opacity:.24}
+.md-core circle{fill:var(--kon-2);stroke:var(--kin);stroke-width:1;transition:fill 1s}
+.md-core text{font:900 56px/1 var(--serif);fill:var(--kin);opacity:.3;text-anchor:middle;dominant-baseline:central;transition:opacity 1.2s,fill 1.2s}
+.released .md-core text{opacity:1;fill:var(--kin-hi)}
+.released .md-core circle{fill:rgba(217,182,110,.2)}
+.md-list{display:grid;margin:1rem 0 .9rem;border-top:1px solid var(--rule)}
+.md-list button{display:grid;grid-template-columns:5.6rem 1.8rem minmax(0,1fr);align-items:baseline;gap:.8rem;width:100%;padding:.32rem .5rem;
+  text-align:left;border-bottom:1px solid var(--rule);transition:background .3s}
+.md-list button.hot{background:rgba(217,182,110,.1)}
+.md-list .k{font:500 1.05rem/1.4 var(--serif);letter-spacing:.12em;color:var(--head);transition:color .5s}
+.md-list .n{font:400 1.05rem/1 var(--latin);font-variant-numeric:tabular-nums;text-align:right;color:var(--kin)}
+.md-list .s{font:400 .9rem/1.5 var(--serif);color:var(--kin)}
+.md-list button.gone .k{color:var(--fg-soft);text-decoration:line-through;text-decoration-color:var(--shu);text-decoration-thickness:1.5px}
+.md-detail{min-height:3.8em;margin-bottom:.9rem;color:var(--head)}
+.md-detail .sutra{font-size:1.15rem;letter-spacing:.1em;color:var(--kin-hi);margin-right:.5em}
+
+/* ---------- 10 freedom ---------- */
+#free{--tone:var(--shu);--tone-hi:#ffb3a1}
+#free.released{--tone:var(--kin);--tone-hi:var(--kin-hi)}
+.free-head{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.thread-wrap{position:relative;margin-top:1rem}
+.thread{display:block;width:100%;height:9rem;overflow:visible}
+.thread path{fill:none;stroke:var(--tone);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:stroke 1.4s}
+.dots i{position:absolute;top:50%;width:.9rem;height:.9rem;margin:-.45rem 0 0 -.45rem;border-radius:50%;background:var(--kon);border:1.6px solid var(--tone);transition:border-color 1.4s}
+.dots i:nth-child(1){left:10%}.dots i:nth-child(2){left:30%}.dots i:nth-child(3){left:50%}.dots i:nth-child(4){left:70%}.dots i:nth-child(5){left:90%}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.chain li{padding:.4rem .8rem 0;text-align:center;transition:opacity .5s}
+.chain.swap li{opacity:0}
+.chain h3{font:700 1.4rem/1.45 var(--serif);letter-spacing:.06em;color:var(--tone-hi);transition:color 1.4s}
+.chain p{font-size:.92rem;line-height:1.75;margin:.45rem auto 0;max-width:13em}
+.q.wide{max-width:none;margin:1.8rem 0 0;font-size:1.1rem}
+
+/* ---------- 11 mantra ---------- */
+.mantra-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}
+.mantra-head .h{margin-bottom:.9rem}
+.mantra-ctl{display:flex;gap:.8rem;flex:none;padding-bottom:.3rem}
+.river{display:block;width:100%;height:auto;margin:.8rem 0 .4rem;overflow:visible}
+.river .bank{fill:var(--kon-3);transition:fill 1.8s}
+#mantra[data-step="4"] .river .bank.far{fill:var(--kin-lo)}
+.river .far-glow{opacity:var(--glow,.12);transition:opacity 1.8s}
+.river .water path{fill:none;stroke:var(--gin);stroke-width:1}
+.river .lbl{font:500 22px/1 var(--serif);letter-spacing:.2em;fill:var(--mist);text-anchor:middle}
+.river .lbl.far{fill:var(--kin-hi)}
+#trav{transition:transform 1.7s cubic-bezier(.5,0,.2,1)}
+#trav .comp circle{opacity:0;transition:opacity 1.2s}
+#mantra[data-step="3"] #trav .comp circle,#mantra[data-step="4"] #trav .comp circle{opacity:1}
+.mantra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.mantra button{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;padding:1.2rem 1.2rem .9rem;text-align:left;
+  border-left:1px solid var(--rule);transition:opacity .8s,background .4s}
+.mantra button:first-child{border-left:0;padding-left:0}
+.mantra button:hover{background:rgba(217,182,110,.06)}
+.mantra.playing button:not(.lit){opacity:.3}
+.mantra .han{font:700 min(2rem,2.6vw)/1.3 var(--serif);letter-spacing:.14em;color:var(--kin-hi);white-space:nowrap}
+.mantra .skt{font-size:1.28rem;line-height:1.3;color:var(--kin)}
+.mantra .zh{font-size:1rem;color:var(--head)}
+
+/* ---------- 12 reminders ---------- */
+.pillars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:1.8rem;border-top:1px solid var(--rule)}
+.pillars li{display:flex;flex-direction:column;gap:.9rem;padding:1.5rem 1.25rem 0;border-left:1px solid var(--rule);transition:opacity .5s}
+.pillars li:first-child{padding-left:0;border-left:0}
+.pillars:hover li:not(:hover){opacity:.42}
+.pillars .no{font:700 .9rem/1 var(--serif);color:var(--kin)}
+.pillars .ph{writing-mode:vertical-rl;align-self:flex-start;height:16rem;font:700 1.95rem/1.2 var(--serif);letter-spacing:.3em;color:var(--kin-hi)}
+.pillars h3{font:500 1.18rem/1.5 var(--serif);letter-spacing:.08em;color:var(--head)}
+.pillars li>p:last-child{font-size:.93rem;line-height:1.8}
+
+/* ---------- 13 far shore ---------- */
+.dawn{background:var(--paper);--fg:#2a3157;--fg-soft:#5d658c;--head:var(--ink);--accent:#7c5e17;--accent-hi:#5f4710;
+  --rule:rgba(17,23,58,.18);--bg-solid:var(--paper)}
+.dawn .btn:hover{color:var(--paper)}
+.dawn .ghost{-webkit-text-stroke:1px rgba(17,23,58,.07)}
+.dawn .stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:5rem;align-items:center}
+.dawn ::selection{background:rgba(124,94,23,.3);color:var(--ink)}
+.end-actions{margin:1.6rem 0 1.4rem}
+.breath-fig{display:grid;justify-items:center;gap:1.6rem}
+.breath{position:relative;display:grid;place-items:center;width:min(100%,23rem);aspect-ratio:1}
+.breath i{position:absolute;inset:0;border:1px solid var(--accent);border-radius:50%;animation:breathe 5s ease-in-out infinite alternate}
+.breath i:nth-child(2){inset:9%;opacity:.55;animation-delay:-.35s}
+.breath i:nth-child(3){inset:18%;opacity:.3;border:0;background:radial-gradient(circle,rgba(217,182,110,.55),rgba(217,182,110,0) 70%);animation-delay:-.7s}
+@keyframes breathe{from{transform:scale(.7)}to{transform:scale(1)}}
+.breath span{grid-area:1/1;font:500 1.3rem/1 var(--serif);letter-spacing:.5em;text-indent:.5em;color:var(--ink)}
+.breath .in{animation:lblA 10s linear infinite}
+.breath .out{animation:lblB 10s linear infinite}
+@keyframes lblA{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+@keyframes lblB{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.breath-fig p{font:500 1.05rem/1.9 var(--serif);letter-spacing:.1em;text-align:center;color:var(--fg)}
+
+/* ---------- narrow / short ---------- */
+@media (max-height:640px){#deck{scroll-snap-type:y proximity}.scene{scroll-snap-stop:normal}}
+@media (max-width:860px){
+  html{font-size:15px}
+  #deck{scroll-snap-type:y proximity}
+  .scene{padding:4.6rem 1.25rem 5.4rem;scroll-snap-stop:normal}
+  .rail,.ghost,.thread-wrap{display:none}
+  .h{font-size:1.9rem}.h.xl{font-size:2.8rem}
+  .split,.dawn .stage,.form .stage{grid-template-columns:minmax(0,1fr);gap:2.4rem}
+  .cover .stage{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"orb title" "copy copy";align-content:center;gap:1.6rem 1rem}
+  .cover-copy{grid-area:copy}.orb{grid-area:orb;width:100%}.cover-title{grid-area:title;height:25rem}
+  .cover h1{font-size:2.2rem}.by p{padding-inline-start:3rem;font-size:.82rem}
+  .orb b{font-size:34vw}
+  .parse{grid-template-columns:1fr 1fr}
+  .seg{padding:1.3rem 1rem 1.2rem 0;border-left:0;border-bottom:1px solid var(--rule)}
+  .seg-han{font-size:2.5rem}
+  .sutra-grid,.scroll-title{--col:1.3rem}
+  .scroll{gap:.5rem}
+  .vquote{height:21rem;font-size:1.65rem}
+  .form{align-items:flex-end}
+  .form .stage{margin-top:44vh}
+  .sutra-lg{font-size:1.5rem}
+  .tri,.chain{grid-template-columns:1fr}
+  .tri article{padding:1.2rem 0;border-left:0;border-bottom:1px solid var(--rule)}
+  .waves .field{height:26%}
+  .wave-note{position:static;margin:1rem 1.25rem 0;text-align:left}
+  .waves{flex-direction:column}
+  .free-head,.mantra-head{flex-direction:column;align-items:flex-start;gap:1rem}
+  .chain li{padding:.9rem 0;text-align:left;border-bottom:1px solid var(--rule)}
+  .chain p{margin-left:0}
+  .mantra,.pillars{grid-template-columns:1fr 1fr}
+  .mantra button,.mantra button:first-child{padding:1rem .8rem 1rem 0;border-left:0;border-bottom:1px solid var(--rule)}
+  .mantra .han{font-size:1.4rem}
+  .pillars li,.pillars li:first-child{padding:1.2rem .8rem 1.2rem 0;border-left:0;border-bottom:1px solid var(--rule)}
+  .pillars .ph{height:12rem;font-size:1.45rem}
+  .md-list .s{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .stage,.orb,.ghost{transform:none}
+  .ghost{top:auto;bottom:-4vh}
+  .breath .out{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><i></i></div>
+<header class="chrome">
+  <button type="button" class="mark" id="home" aria-label="回到封面">心經</button>
+  <span class="now" id="now"></span>
+</header>
+
+<main id="deck" tabindex="-1">
+
+<!-- 0 封面 -->
+<section class="scene cover is-seen" id="cover" data-title="封面">
+  <div class="stage">
+    <div class="cover-copy">
+      <p class="skt" lang="sa-Latn">Prajñāpāramitā-hṛdaya</p>
+      <p class="lede">二百六十個字，<br>教人看清楚，然後放手。</p>
+      <p class="hint">向下滾動，或按 ↓ 鍵</p>
+    </div>
+    <div class="orb" aria-hidden="true">
+      <svg viewBox="0 0 600 600"><circle cx="300" cy="300" r="282"/><circle class="arc" cx="300" cy="300" r="296"/></svg>
+      <b>心</b>
+      <canvas id="fx-heart"></canvas>
+    </div>
+    <div class="cover-title">
+      <h1>般若波羅蜜多心經</h1>
+      <div class="by"><p>唐　三藏法師玄奘　譯</p><span class="seal" aria-hidden="true">照見</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 1 經題 -->
+<section class="scene" id="title" data-title="經題">
+  <span class="ghost" aria-hidden="true">般</span>
+  <div class="stage">
+    <p class="eyebrow" data-r>經題</p>
+    <h2 class="h" data-r>八個字的題目，已經把話說完</h2>
+    <div class="parse" data-r>
+      <div class="seg"><span class="seg-han">般若</span><span class="seg-skt" lang="sa-Latn">prajñā</span><span class="seg-gloss">智慧</span><p class="seg-note">不是知識的累積，是直接看見實相的明白。玄奘保留音譯，古人的理由是「般若尊重，智慧輕淺」。</p></div>
+      <div class="seg"><span class="seg-han">波羅蜜多</span><span class="seg-skt" lang="sa-Latn">pāramitā</span><span class="seg-gloss">到彼岸</span><p class="seg-note">從煩惱的此岸，渡到解脫的彼岸。漢譯也作「度」。</p></div>
+      <div class="seg"><span class="seg-han">心</span><span class="seg-skt" lang="sa-Latn">hṛdaya</span><span class="seg-gloss">心要</span><p class="seg-note">心臟，也是核心。般若經典浩繁，玄奘所譯《大般若經》就有六百卷，這一篇是它的心要。</p></div>
+      <div class="seg"><span class="seg-han">經</span><span class="seg-skt" lang="sa-Latn">sūtra</span><span class="seg-gloss">貫串的線</span><p class="seg-note">把教法串在一起，不使散失。</p></div>
+    </div>
+    <p class="read" data-r>連起來讀<b>以智慧到達彼岸的核心教法</b></p>
+  </div>
+</section>
+
+<!-- 2 全文 -->
+<section class="scene" id="text" data-title="全文">
+  <div class="stage split">
+    <div class="scroll" data-r>
+      <p class="scroll-title" aria-hidden="true">般若波羅蜜多心經</p>
+      <div id="sutra" class="sutra-grid" aria-hidden="true"></div>
+      <p class="sr-only" id="sutra-plain"></p>
+    </div>
+    <div>
+      <p class="eyebrow" data-r>全文</p>
+      <h2 class="h" data-r>二百六十字，分成六段</h2>
+      <p class="soft" data-r>依唐代寫經的規矩，排成每行十七字。指向任何一段，看它在全經裡的位置與份量。</p>
+      <ol id="parts" class="parts" data-r></ol>
+      <p id="part-note" class="part-note" data-r>長條是各段的字數。後三段佔了全經七成以上：先破，後立，最後收成一句咒。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 字頻 -->
+<section class="scene" id="wu" data-title="無">
+  <span class="ghost l" aria-hidden="true">無</span>
+  <div class="stage split">
+    <div>
+      <p class="eyebrow" data-r>字頻</p>
+      <h2 class="h" data-r>出現最多的字，是「無」</h2>
+      <p class="stat" data-r><b id="wu-n">21</b><span>／ 260 字</span></p>
+      <p data-r>平均每<span id="wu-every">十二</span>個字就有一個「無」。心經用否定句說話；它否定的不是世界，是我們對世界的抓取。</p>
+      <div id="freq" class="freq" data-r></div>
+      <p class="soft small" data-r>前十名。灰色是音譯用字（波羅蜜多等），只記聲音，不取字義。點選任一列，看它落在經文的哪些位置。</p>
+    </div>
+    <div id="matrix" class="matrix" data-r aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- 4 照見 -->
+<section class="scene" id="guan" data-title="照見">
+  <div class="lamp" aria-hidden="true"></div>
+  <div class="lamp-glyph" aria-hidden="true">觀</div>
+  <div class="stage split">
+    <div>
+      <p class="eyebrow" data-r>總綱</p>
+      <h2 class="h" data-r>第一句就是結論</h2>
+      <ol class="steps3" data-r>
+        <li><b>觀</b><div><h3>向內看</h3><p>把注意力從外面的事，轉回經驗本身。玄奘把這位菩薩的名字譯作「觀自在」：觀照而得自在。</p></div></li>
+        <li><b>照見</b><div><h3>直接看見</h3><p>不是推論出來的道理。像燈照進暗室，東西原本的樣子自己顯出來。</p></div></li>
+        <li><b>度</b><div><h3>渡過，不是逃離</h3><p>經文沒有說苦厄消失。它說看清楚了，就渡得過去。</p></div></li>
+      </ol>
+      <p class="soft small" data-r>移動游標，照亮這一頁。</p>
+    </div>
+    <blockquote class="vquote" data-r>觀自在菩薩<br>行深般若波羅蜜多時<br>照見五蘊皆空<br>度一切苦厄</blockquote>
+  </div>
+</section>
+
+<!-- 5 五蘊 -->
+<section class="scene" id="skandha" data-title="五蘊">
+  <span class="ghost" aria-hidden="true">蘊</span>
+  <div class="stage split">
+    <figure class="fig" data-r>
+      <svg id="sk" class="sk-svg" viewBox="0 0 600 600" role="group" aria-label="五個圓代表五蘊，重疊最亮處標為「我」"></svg>
+      <figcaption id="sk-cap" class="figcap"></figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow" data-r>五蘊</p>
+      <h2 class="h" data-r><span class="nb">「我」是五堆經驗的</span><span class="nb">暫時聚合</span></h2>
+      <p data-r>「蘊」是堆、積聚。佛教把一個人的全部經驗分成五堆。照見五蘊皆空，是看見每一堆都在變、都靠條件維持，沒有一堆是固定的主人。</p>
+      <ul id="sk-list" class="sk-list" data-r></ul>
+      <p id="sk-detail" class="sk-detail" data-r></p>
+      <p data-r><button type="button" class="btn" id="sk-btn">拆開來看</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 色即是空 -->
+<section class="scene form" id="form" data-title="色即是空">
+  <canvas class="field" id="fx-form" aria-hidden="true"></canvas>
+  <div class="stage">
+    <div class="form-copy">
+      <p class="eyebrow" data-r>色空不二</p>
+      <h2 class="sutra-lg" data-r>色不異空　空不異色<br>色即是空　空即是色</h2>
+      <p id="form-cap" class="cap" data-r>色：有形有相的一切。看起來堅實、獨立，好像它就是它自己。</p>
+      <div class="slider" data-r>
+        <span class="sutra" aria-hidden="true">色</span>
+        <input type="range" id="form-t" min="0" max="1000" value="0" aria-label="在色與空之間移動">
+        <span class="sutra" aria-hidden="true">空</span>
+      </div>
+      <p class="soft small" data-r>拖動滑桿。同一把金粉，寫得出「色」，也寫得出「空」；粉沒有多，也沒有少。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 緣起 -->
+<section class="scene" id="yuanqi" data-title="緣起">
+  <span class="ghost l" aria-hidden="true">緣</span>
+  <div class="stage split">
+    <div>
+      <p class="eyebrow" data-r>緣起</p>
+      <h2 class="h" data-r>空，是因為一切相依而有</h2>
+      <p data-r>花裡找不到一個叫「花自己」的成分，只有非花的條件暫時相聚。佛教稱之為緣起。空，是緣起的另一個名字。</p>
+      <blockquote class="q" data-r>此有故彼有，此起故彼起。<br>此無故彼無，此滅故彼滅。<cite>《雜阿含經》</cite></blockquote>
+      <p data-r>所以空不是虛無。正因為沒有固定不變的本體，改變才有可能。</p>
+    </div>
+    <figure class="fig" data-r>
+      <svg id="yq" class="yq-svg" viewBox="0 0 640 560" role="group" aria-label="一朵花，與它所依賴的八個條件"></svg>
+      <figcaption class="figcap"><span id="yq-cap"></span><button type="button" class="link" id="yq-reset" hidden>全部放回</button></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 8 六不 -->
+<section class="scene waves" id="liubu" data-title="六不">
+  <canvas class="field" id="fx-wave" aria-hidden="true"></canvas>
+  <div class="stage">
+    <p class="eyebrow" data-r>諸法空相</p>
+    <h2 class="h" data-r>浪有起落，水沒有生滅</h2>
+    <div class="tri" data-r>
+      <article><h3>不生不滅</h3><p class="k">存在</p><p>浪生起，浪消失，水一直是水。生與滅說的是形狀，不是本質。</p></article>
+      <article><h3>不垢不淨</h3><p class="k">價值</p><p>濁浪清浪是同一片海。垢與淨是比較出來的標籤；離開比較，事物只是如其所是。</p></article>
+      <article><h3>不增不減</h3><p class="k">數量</p><p>浪高浪低，海沒有多一滴，也沒有少一滴。得與失只在局部成立。</p></article>
+    </div>
+  </div>
+  <p class="wave-note soft small">左右移動游標，浪會變大變小。虛線是水平面，它不動。</p>
+</section>
+
+<!-- 9 空中無 -->
+<section class="scene" id="mandala" data-title="空中無">
+  <div class="stage split">
+    <figure class="fig" data-r>
+      <svg id="md" class="md-svg" viewBox="0 0 720 720" role="group" aria-label="由內而外六圈：五蘊、十二處、十八界、十二因緣、四聖諦、智與得"></svg>
+    </figure>
+    <div>
+      <p class="eyebrow" data-r>空中無</p>
+      <h2 class="h" data-r>連地圖也要放下</h2>
+      <p data-r>這張圖是佛教分析經驗的整套工具，由內而外五十三格。心經用六句話，從最裡圈一路「無」到最外圈。</p>
+      <ul id="md-list" class="md-list" data-r></ul>
+      <p id="md-detail" class="md-detail" data-r>指向任何一圈，看它是什麼。</p>
+      <p data-r><button type="button" class="btn" id="md-btn">依經文逐圈放下</button></p>
+      <p class="soft small" data-r style="margin-top:1rem">這不是說教法錯了。它們是渡河的船；上了岸，不必背著船走。《金剛經》：「法尚應捨，何況非法。」</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 無罣礙 -->
+<section class="scene" id="free" data-title="無罣礙">
+  <span class="ghost" aria-hidden="true">礙</span>
+  <div class="stage">
+    <p class="eyebrow" data-r>無所得</p>
+    <h2 class="h" data-r>恐懼從抓取而來</h2>
+    <div class="free-head" data-r>
+      <p>經文用三個「故」字，把因果串成一條線。下面先是平常的我們；按下按鈕，看同一條線鬆開之後的樣子。</p>
+      <button type="button" class="btn" id="free-btn">放手</button>
+    </div>
+    <div class="thread-wrap" data-r aria-hidden="true">
+      <svg class="thread" viewBox="0 0 1000 160" preserveAspectRatio="none"><path id="thread-path" d="M0 80L1000 80"/></svg>
+      <div class="dots"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <ol id="chain" class="chain" data-r></ol>
+    <blockquote class="q wide" data-r>以無所得故，菩提薩埵，依般若波羅蜜多故，心無罣礙。無罣礙故，無有恐怖，遠離顛倒夢想，究竟涅槃。</blockquote>
+  </div>
+</section>
+
+<!-- 11 般若咒 -->
+<section class="scene" id="mantra" data-title="般若咒" data-step="0">
+  <span class="ghost l" aria-hidden="true">諦</span>
+  <div class="stage">
+    <div class="mantra-head">
+      <div>
+        <p class="eyebrow" data-r>般若咒</p>
+        <h2 class="h" data-r>最後十八個字，是出發的口令</h2>
+        <p data-r>前面二百四十二字是地圖。咒語照例只記音、不翻譯，字面的意思其實很白。</p>
+      </div>
+      <div class="mantra-ctl" data-r>
+        <button type="button" class="btn" id="chant">誦一遍</button>
+        <button type="button" class="btn quiet" id="snd" aria-pressed="false">磬聲　關</button>
+      </div>
+    </div>
+    <svg class="river" viewBox="0 0 1200 250" role="img" aria-label="一點光從此岸渡向彼岸，途中有更多光點加入" data-r>
+      <defs><radialGradient id="rg"><stop offset="0" stop-color="#f4e0b0" stop-opacity=".9"/><stop offset="1" stop-color="#f4e0b0" stop-opacity="0"/></radialGradient></defs>
+      <ellipse class="far-glow" cx="1120" cy="120" rx="340" ry="170" fill="url(#rg)"/>
+      <path class="bank" d="M0 250V120q60-14 104 22t62 108z"/>
+      <path class="bank far" d="M1200 250V96q-70-12-118 30t-66 124z"/>
+      <g class="water" id="water"></g>
+      <text class="lbl" x="58" y="98">此岸</text>
+      <text class="lbl far" x="1140" y="72">彼岸</text>
+      <g id="trav"><g transform="translate(120 118)">
+        <g class="comp" fill="#d9b66e">
+          <circle cx="-30" cy="-14" r="3.2"/><circle cx="-48" cy="9" r="3.2" style="transition-delay:.15s"/><circle cx="-72" cy="-7" r="3.2" style="transition-delay:.3s"/>
+          <circle cx="-92" cy="13" r="3.2" style="transition-delay:.45s"/><circle cx="-114" cy="-12" r="3.2" style="transition-delay:.6s"/><circle cx="-26" cy="18" r="3.2" style="transition-delay:.75s"/>
+          <circle cx="-136" cy="6" r="3.2" style="transition-delay:.9s"/>
+        </g>
+        <circle r="28" fill="url(#rg)" opacity=".55"/><circle r="6" fill="#f4e0b0"/>
+      </g></g>
+    </svg>
+    <div id="mantra-steps" class="mantra" data-r>
+      <button type="button"><span class="han">揭諦揭諦</span><span class="skt" lang="sa-Latn">gate gate</span><span class="zh">去吧，去吧</span></button>
+      <button type="button"><span class="han">波羅揭諦</span><span class="skt" lang="sa-Latn">pāragate</span><span class="zh">到彼岸去</span></button>
+      <button type="button"><span class="han">波羅僧揭諦</span><span class="skt" lang="sa-Latn">pārasaṃgate</span><span class="zh">大家一同到彼岸去</span></button>
+      <button type="button"><span class="han">菩提薩婆訶</span><span class="skt" lang="sa-Latn">bodhi svāhā</span><span class="zh">覺悟，圓滿成就</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 12 提醒 -->
+<section class="scene" id="reminders" data-title="提醒">
+  <div class="stage">
+    <p class="eyebrow" data-r>提醒</p>
+    <h2 class="h" data-r>心經留給世人的六個提醒</h2>
+    <ol class="pillars" data-r>
+      <li><span class="no">一</span><p class="ph">照見五蘊皆空</p><h3>你不等於你的念頭</h3><p>念頭和感受來了會走。看著它，不必跟著它跑。</p></li>
+      <li><span class="no">二</span><p class="ph">色即是空</p><h3>沒有什麼是固定的</h3><p>再堅固的困境，也是條件湊成的。條件變了，它就變。</p></li>
+      <li><span class="no">三</span><p class="ph">不垢不淨</p><h3>標籤是心貼上去的</h3><p>好壞、成敗、得失，先看清楚，再下判斷。</p></li>
+      <li><span class="no">四</span><p class="ph">無智亦無得</p><h3>少抓一點</h3><p>成長不一定是得到更多，常常是放下不必要的。</p></li>
+      <li><span class="no">五</span><p class="ph">心無罣礙</p><h3>恐懼有根</h3><p>害怕的時候，問自己正抓著什麼。鬆開手，恐懼就失去立足點。</p></li>
+      <li><span class="no">六</span><p class="ph">波羅僧揭諦</p><h3>一起走</h3><p>彼岸不是一個人的終點。看清楚之後，智慧要化成對他人的慈悲。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 13 彼岸 -->
+<section class="scene dawn" id="shore" data-title="彼岸">
+  <span class="ghost" aria-hidden="true">岸</span>
+  <div class="stage">
+    <div>
+      <p class="eyebrow" data-r>彼岸</p>
+      <h2 class="h xl" data-r>彼岸不在別處</h2>
+      <blockquote class="q" data-r>著境生滅起，如水有波浪，即名為此岸；<br>離境無生滅，如水常通流，即名為彼岸。<cite>《六祖壇經・般若品》</cite></blockquote>
+      <p data-r>心經沒有要人離開這個世界。它要人換一種方式站在這裡：看清楚，少抓一點，然後和別人一起走。</p>
+      <p class="end-actions" data-r><button type="button" class="btn" id="again">回到開頭</button></p>
+      <p class="soft small" data-r>經文採唐・玄奘譯本。白話釋義是入門整理，歷代註家的解讀各有側重。</p>
+    </div>
+    <figure class="breath-fig" data-r>
+      <div class="breath" aria-hidden="true"><i></i><i></i><i></i><span class="in">吸氣</span><span class="out">呼氣</span></div>
+      <p>吸氣，知道自己在吸氣。<br>呼氣，放下一樣正抓著的東西。</p>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<nav class="rail" id="rail" aria-label="章節"></nav>
+<div class="pager">
+  <span class="count"><b id="cur">序</b>／<span id="tot"></span></span>
+  <button type="button" id="prev" aria-label="上一幕"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10l5-5 5 5"/></svg></button>
+  <button type="button" id="next" aria-label="下一幕"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></button>
+</div>
+
+<script>
+(()=>{
+'use strict';
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+root.classList.add('js');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const small=matchMedia('(max-width: 860px)').matches;
+const NS='http://www.w3.org/2000/svg';
+const svgEl=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;};
+const DIG='〇一二三四五六七八九';
+const han=n=>n<10?DIG[n]:n<20?'十'+(n%10?DIG[n%10]:''):DIG[(n/10)|0]+'十'+(n%10?DIG[n%10]:'');
+const f2=n=>(+n).toFixed(2);
+
+/* ================= the text ================= */
+const SUTRA=[
+ {name:'總綱',text:'觀自在菩薩，行深般若波羅蜜多時，照見五蘊皆空，度一切苦厄。',gloss:'結論先說：觀自在菩薩照見五蘊皆空，度一切苦厄。'},
+ {name:'色空不二',text:'舍利子，色不異空，空不異色，色即是空，空即是色，受想行識，亦復如是。',gloss:'對舍利子說明：色與空不是兩件事，受、想、行、識也一樣。'},
+ {name:'諸法空相',text:'舍利子，是諸法空相，不生不滅，不垢不淨，不增不減。',gloss:'在實相裡，沒有生滅、垢淨、增減這三組對立。'},
+ {name:'空中無',text:'是故空中無色，無受想行識，無眼耳鼻舌身意，無色聲香味觸法，無眼界，乃至無意識界，無無明，亦無無明盡，乃至無老死，亦無老死盡。無苦集滅道，無智亦無得。',gloss:n=>`蘊、處、界、因緣、四諦、智與得，逐一放下。這一段就用了${han(n)}個「無」。`},
+ {name:'無所得',text:'以無所得故，菩提薩埵，依般若波羅蜜多故，心無罣礙，無罣礙故，無有恐怖，遠離顛倒夢想，究竟涅槃。三世諸佛，依般若波羅蜜多故，得阿耨多羅三藐三菩提。',gloss:'因為無所得，心無罣礙。菩薩依此究竟涅槃，諸佛依此成就無上正覺。'},
+ {name:'般若咒',text:'故知般若波羅蜜多，是大神咒，是大明咒，是無上咒，是無等等咒，能除一切苦，真實不虛。故說般若波羅蜜多咒，即說咒曰：揭諦揭諦，波羅揭諦，波羅僧揭諦，菩提薩婆訶。',gloss:'讚歎般若，再把全經收成一句咒：去吧，一同到彼岸。'}
+];
+const CHARS=[];
+SUTRA.forEach((p,i)=>{p.chars=[...p.text.replace(/[，。：；、\s]/g,'')];p.chars.forEach(c=>CHARS.push({c,s:i}));
+  if(typeof p.gloss==='function')p.gloss=p.gloss(p.chars.filter(c=>c==='無').length);});
+$('#sutra-plain').textContent=SUTRA.map(p=>p.text).join('');
+
+/* ================= scenes, navigation ================= */
+const deck=$('#deck'), scenes=$$('.scene',deck), rail=$('#rail');
+const railBtns=scenes.map((s,i)=>{
+  $$('[data-r]',s).forEach((n,k)=>n.style.setProperty('--i',k));
+  const eb=$('.eyebrow',s);
+  if(eb){const no=document.createElement('span');no.className='no';no.textContent=han(i);eb.prepend(no);}
+  const b=document.createElement('button');b.type='button';
+  b.setAttribute('aria-label',i?`第${han(i)}幕：${s.dataset.title}`:'封面');
+  const sp=document.createElement('span');sp.textContent=s.dataset.title;b.appendChild(sp);
+  b.addEventListener('click',()=>go(i));rail.appendChild(b);return b;
+});
+$('#tot').textContent=han(scenes.length-1);
+let active=-1, pending=0;
+const lastP=new Array(scenes.length).fill(null);
+function go(i){
+  i=Math.max(0,Math.min(scenes.length-1,i));
+  deck.scrollTo({top:scenes[i].offsetTop,behavior:reduced?'auto':'smooth'});
+}
+function measure(){
+  pending=0;
+  const h=deck.clientHeight||1, top=deck.scrollTop, mid=top+h/2; let cur=0;
+  scenes.forEach((s,i)=>{
+    const a=s.offsetTop, b=a+s.offsetHeight; let p=0;
+    if(a>top)p=(a-top)/h; else if(b<top+h)p=(b-top-h)/h;
+    p=Math.max(-1,Math.min(1,p));
+    const key=p.toFixed(3);
+    if(key!==lastP[i]){lastP[i]=key;s.style.setProperty('--p',key);s.style.setProperty('--a',Math.abs(p).toFixed(3));
+      s.classList.toggle('is-near',Math.abs(p)<1);}
+    if(Math.abs(p)<.5)s.classList.add('is-seen');
+    if(mid>=a&&mid<b)cur=i;
+  });
+  const max=deck.scrollHeight-h;
+  root.style.setProperty('--prog',max>0?(top/max).toFixed(4):'0');
+  if(cur!==active){
+    active=cur;const s=scenes[cur];
+    railBtns.forEach((b,k)=>b.setAttribute('aria-current',k===cur?'true':'false'));
+    $('#now').textContent=cur?s.dataset.title:'';
+    $('#cur').textContent=cur?han(cur):'序';
+    document.body.classList.toggle('dawn',s.classList.contains('dawn'));
+    $('#prev').disabled=cur===0;$('#next').disabled=cur===scenes.length-1;
+  }
+}
+const queue=()=>{if(!pending)pending=requestAnimationFrame(measure);};
+deck.addEventListener('scroll',queue,{passive:true});
+addEventListener('resize',queue);
+$('#prev').addEventListener('click',()=>go(active-1));
+$('#next').addEventListener('click',()=>go(active+1));
+$('#home').addEventListener('click',()=>go(0));
+$('#again').addEventListener('click',()=>go(0));
+addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  const tag=e.target.tagName;
+  if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+  const onBtn=tag==='BUTTON'||tag==='A'||e.target.getAttribute('role')==='button';
+  let d=0;
+  switch(e.key){
+    case 'ArrowDown':case 'PageDown':case 'ArrowRight':d=1;break;
+    case 'ArrowUp':case 'PageUp':case 'ArrowLeft':d=-1;break;
+    case ' ':if(onBtn)return;d=e.shiftKey?-1:1;break;
+    case 'Home':e.preventDefault();go(0);return;
+    case 'End':e.preventDefault();go(scenes.length-1);return;
+    default:return;
+  }
+  e.preventDefault();go(active+d);
+});
+function fromHash(){const i=scenes.findIndex(s=>s.id===location.hash.slice(1));if(i>=0)deck.scrollTo({top:scenes[i].offsetTop});}
+addEventListener('hashchange',fromHash);
+
+/* shared animation loop: a ticker runs only while its scene is on screen */
+const tick=[];
+function frame(ts){
+  const t=reduced?0:ts/1000;
+  for(const k of tick)if(!k.s||k.s.classList.contains('is-near'))k.f(t,ts);
+  requestAnimationFrame(frame);
+}
+/* make an SVG group behave as a button */
+function asButton(g,fn){
+  g.addEventListener('click',fn);
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();fn();}});
+}
+
+/* ================= ambient gold dust ================= */
+(function(){
+  const c=$('#dust'), g=c.getContext('2d'); let W=0,H=0,dpr=1,P=[];
+  function size(){
+    dpr=Math.min(2,window.devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;
+    c.width=Math.max(1,Math.round(W*dpr));c.height=Math.max(1,Math.round(H*dpr));
+    const n=Math.round(Math.min(130,W*H/15000));
+    P=Array.from({length:n},()=>({x:Math.random(),y:Math.random(),r:.4+Math.random()*1.2,v:.004+Math.random()*.012,ph:Math.random()*6.283,tw:.3+Math.random()*.9}));
+  }
+  new ResizeObserver(size).observe(c);size();
+  tick.push({f(t){
+    if(document.body.classList.contains('dawn'))return;
+    g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+    for(const p of P){
+      const y=(((p.y-t*p.v)%1)+1)%1, x=p.x+Math.sin(t*.2+p.ph)*.012;
+      g.globalAlpha=.1+.32*(.5+.5*Math.sin(t*p.tw+p.ph));
+      g.fillStyle='#f4e0b0';g.beginPath();g.arc(x*W,y*H,p.r,0,6.283);g.fill();
+    }
+    g.globalAlpha=1;
+  }});
+})();
+
+/* ================= glyph particle field ================= */
+function sampleGlyph(ch,n){
+  const S=280,c=document.createElement('canvas');c.width=c.height=S;
+  const x=c.getContext('2d',{willReadFrequently:true});
+  x.fillStyle='#fff';x.textAlign='center';x.textBaseline='alphabetic';
+  x.font='700 '+Math.round(S*.78)+'px "Noto Serif TC","Songti TC","PMingLiU",serif';
+  x.fillText(ch,S/2,S*.78);
+  const d=x.getImageData(0,0,S,S).data,px=[];let x0=S,x1=0,y0=S,y1=0;
+  for(let j=0;j<S;j++)for(let i=0;i<S;i++)if(d[(j*S+i)*4+3]>110){px.push(j*S+i);if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j;}
+  const out=new Float32Array(n*2),m=px.length;if(!m)return out;
+  const cx=(x0+x1)/2,cy=(y0+y1)/2,k=1/Math.max(x1-x0,y1-y0,1);
+  const pick=new Uint32Array(n);for(let i=0;i<n;i++)pick[i]=px[(Math.random()*m)|0];pick.sort();
+  for(let i=0;i<n;i++){const p=pick[i];out[i*2]=((p%S)+Math.random()-.5-cx)*k;out[i*2+1]=(((p/S)|0)+Math.random()-.5-cy)*k;}
+  return out;
+}
+function makeField(canvas,n,geo){
+  const g=canvas.getContext('2d');let W=0,H=0,dpr=1,ok=false;
+  const A=new Float32Array(n*2),B=new Float32Array(n*2),S=new Float32Array(n*2),ph=new Float32Array(n),sz=new Float32Array(n);
+  for(let i=0;i<n;i++){const a=Math.random()*6.2832,r=Math.sqrt(Math.random())*.78;S[i*2]=Math.cos(a)*r;S[i*2+1]=Math.sin(a)*r;ph[i]=Math.random()*6.2832;sz[i]=.9+Math.random()*1.5;}
+  const ptr={x:0,y:0,on:false};
+  const size=()=>{dpr=Math.min(2,window.devicePixelRatio||1);W=canvas.clientWidth;H=canvas.clientHeight;
+    canvas.width=Math.max(1,Math.round(W*dpr));canvas.height=Math.max(1,Math.round(H*dpr));};
+  new ResizeObserver(size).observe(canvas);size();
+  const COL=['rgba(217,182,110,.66)','rgba(244,224,176,.88)','rgba(182,146,82,.55)'];
+  return{
+    ptr,
+    get ready(){return ok;},
+    set(a,b){A.set(a);B.set(b||a);ok=true;},
+    point(e){const r=canvas.getBoundingClientRect();ptr.x=e.clientX-r.left;ptr.y=e.clientY-r.top;ptr.on=true;},
+    draw(t,mix,sc){
+      if(!ok||W<2)return;
+      g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);g.globalCompositeOperation='lighter';
+      const q=geo(W,H),e=mix*mix*(3-2*mix),R=q.size*.17,R2=R*R,wob=.0035+.05*sc;
+      for(let b=0;b<3;b++){
+        g.fillStyle=COL[b];
+        for(let i=b;i<n;i+=3){
+          const j=i*2,p=ph[i];
+          let x=q.cx+(A[j]+(B[j]-A[j])*e+S[j]*sc+Math.cos(t*.33+p*1.7)*wob)*q.size;
+          let y=q.cy+(A[j+1]+(B[j+1]-A[j+1])*e+S[j+1]*sc+Math.sin(t*.47+p)*wob)*q.size;
+          if(ptr.on){const dx=x-ptr.x,dy=y-ptr.y,d2=dx*dx+dy*dy;
+            if(d2<R2){const d=Math.sqrt(d2)||1,f=1-d/R;x+=dx/d*f*f*R*.6;y+=dy/d*f*f*R*.6;}}
+          const s=sz[i];g.fillRect(x,y,s,s);
+        }
+      }
+      g.globalCompositeOperation='source-over';
+    }
+  };
+}
+
+/* cover: dust gathers into 心 */
+const coverEl=$('#cover'), heartN=small?2000:3600;
+const heart=makeField($('#fx-heart'),heartN,(W,H)=>({cx:W/2,cy:H/2,size:W/1.8*.5}));
+coverEl.addEventListener('pointermove',e=>heart.point(e));
+coverEl.addEventListener('pointerleave',()=>{heart.ptr.on=false;});
+let h0=-1;
+tick.push({s:coverEl,f(t,ts){
+  if(!heart.ready)return;
+  if(h0<0)h0=ts;
+  const u=reduced?1:Math.min(1,(ts-h0)/3600);
+  heart.draw(t,0,Math.pow(1-u,3)*1.25+.008);
+}});
+const h1=$('.cover h1');
+h1.setAttribute('aria-label',h1.textContent);
+h1.innerHTML=[...h1.textContent].map((c,i)=>`<span aria-hidden="true" style="--i:${i}">${c}</span>`).join('');
+
+/* form ⇄ emptiness: one handful of dust, two characters */
+const formEl=$('#form'), formN=small?2400:5200;
+const form=makeField($('#fx-form'),formN,(W,H)=>W<860?{cx:W/2,cy:H*.25,size:Math.min(W*.6,H*.32)}:{cx:W*.68,cy:H*.5,size:Math.min(H*.6,W*.4)});
+formEl.addEventListener('pointermove',e=>form.point(e));
+formEl.addEventListener('pointerleave',()=>{form.ptr.on=false;});
+(function(){
+  const input=$('#form-t'), cap=$('#form-cap');
+  const CAPS=['色：有形有相的一切。看起來堅實、獨立，好像它就是它自己。',
+              '靠近看，只有條件在聚散，找不到一個固定的核。',
+              '空：不是沒有。是沒有哪一個形狀，是這把金粉固定不變的本體。'];
+  /* one cycle: rest on 色, pour across, rest on 空, pour back */
+  const PERIOD=22; let ft=0, auto=!reduced, touched=0, phase=null, band=0;
+  const s5=x=>x*x*x*(x*(x*6-15)+10);
+  const cyc=u=>u<.2?0:u<.5?s5((u-.2)/.3):u<.7?1:1-s5((u-.7)/.3);
+  const inv=v=>{let lo=0,hi=1;for(let i=0;i<22;i++){const m=(lo+hi)/2;if(s5(m)<v)lo=m;else hi=m;}return .2+.3*(lo+hi)/2;};
+  const hold=()=>{auto=false;touched=performance.now();};
+  input.addEventListener('input',()=>{ft=input.value/1000;hold();});
+  ['pointerdown','keydown','focus'].forEach(ev=>input.addEventListener(ev,hold));
+  tick.push({s:formEl,f(t){
+    if(phase===null)phase=t;
+    if(!auto&&!reduced&&performance.now()-touched>9000&&document.activeElement!==input){
+      auto=true;phase=t-inv(ft)*PERIOD;
+    }
+    if(auto){ft=cyc((((t-phase)/PERIOD)%1+1)%1);input.value=Math.round(ft*1000);}
+    const b=ft<.22?0:ft>.78?2:1;
+    if(b!==band){band=b;cap.textContent=CAPS[b];}
+    form.draw(t,ft,Math.pow(Math.sin(Math.PI*ft),1.5)*.8+.008);
+  }});
+})();
+
+const fontReady=Promise.race([
+  (document.fonts&&document.fonts.load?document.fonts.load('700 120px "Noto Serif TC"','心色空'):Promise.resolve()).catch(()=>{}),
+  new Promise(r=>setTimeout(r,3500))
+]);
+fontReady.then(()=>{
+  heart.set(sampleGlyph('心',heartN));$('.orb').classList.add('ready');
+  form.set(sampleGlyph('色',formN),sampleGlyph('空',formN));
+  queue();
+});
+
+/* ================= 2 · full text and its six parts ================= */
+(function(){
+  const grid=$('#sutra'), list=$('#parts'), note=$('#part-note'), DEF=note.textContent;
+  const max=Math.max(...SUTRA.map(p=>p.chars.length)); let lock=-1;
+  const cells=CHARS.map(o=>{const s=document.createElement('span');s.className='ch';s.textContent=o.c;s.dataset.s=o.s;grid.appendChild(s);return s;});
+  for(let i=CHARS.length;i%17;i++){const s=document.createElement('span');s.className='ch';grid.appendChild(s);}
+  const btns=SUTRA.map((p,i)=>{
+    const li=document.createElement('li'), b=document.createElement('button');
+    b.type='button';b.setAttribute('aria-pressed','false');
+    b.innerHTML=`<span class="n">${han(i+1)}</span><span class="nm">${p.name}</span><span class="bar"><i style="--v:${(p.chars.length/max).toFixed(3)}"></i></span><span class="ct">${p.chars.length} 字</span>`;
+    li.appendChild(b);list.appendChild(li);return b;
+  });
+  function show(i){
+    grid.classList.toggle('dim',i>=0);
+    cells.forEach(c=>c.classList.toggle('on',+c.dataset.s===i));
+    btns.forEach((b,k)=>b.classList.toggle('hot',k===i));
+    if(i<0)note.textContent=DEF;
+    else{note.textContent='';const b=document.createElement('b');b.className='sutra';b.textContent=SUTRA[i].name;note.append(b,SUTRA[i].gloss);}
+  }
+  function toggle(i){lock=lock===i?-1:i;btns.forEach((b,k)=>b.setAttribute('aria-pressed',k===lock?'true':'false'));show(lock);}
+  btns.forEach((b,i)=>{
+    b.addEventListener('pointerenter',()=>show(i));b.addEventListener('pointerleave',()=>show(lock));
+    b.addEventListener('focus',()=>show(i));b.addEventListener('blur',()=>show(lock));
+    b.addEventListener('click',()=>toggle(i));
+  });
+  grid.addEventListener('pointerover',e=>{const c=e.target.closest('.ch');if(c&&c.dataset.s!==undefined)show(+c.dataset.s);});
+  grid.addEventListener('pointerleave',()=>show(lock));
+  grid.addEventListener('click',e=>{const c=e.target.closest('.ch');if(c&&c.dataset.s!==undefined)toggle(+c.dataset.s);});
+})();
+
+/* ================= 3 · character frequency ================= */
+(function(){
+  const freq=new Map();CHARS.forEach(o=>freq.set(o.c,(freq.get(o.c)||0)+1));
+  const top=[...freq].sort((a,b)=>b[1]-a[1]).slice(0,10), max=top[0][1];
+  const PHON=new Set([...'般若波羅蜜多揭諦僧薩婆訶菩提埵阿耨藐']);
+  const mx=$('#matrix'), fq=$('#freq');
+  const cells=CHARS.map(o=>{const s=document.createElement('span');s.textContent=o.c;mx.appendChild(s);return s;});
+  const btns=top.map(([c,n])=>{
+    const b=document.createElement('button');b.type='button';if(PHON.has(c))b.className='ph';
+    b.setAttribute('aria-label',`「${c}」出現 ${n} 次${PHON.has(c)?'，音譯用字':''}`);b.setAttribute('aria-pressed','false');
+    b.innerHTML=`<span class="c">${c}</span><span class="bar"><i style="--v:${(n/max).toFixed(3)}"></i></span><span class="ct">${n}</span>`;
+    b.addEventListener('click',()=>pick(c));b.addEventListener('pointerenter',()=>pick(c));
+    fq.appendChild(b);return b;
+  });
+  function pick(c){
+    cells.forEach((s,i)=>s.classList.toggle('on',CHARS[i].c===c));
+    btns.forEach((b,i)=>b.setAttribute('aria-pressed',top[i][0]===c?'true':'false'));
+  }
+  pick('無');
+  const n=freq.get('無');
+  $('#wu-n').textContent=n;
+  $('#wu-every').textContent=han(Math.round(CHARS.length/n));
+})();
+
+/* ================= 4 · the lamp ================= */
+(function(){
+  const sc=$('#guan'); let user=0;
+  sc.addEventListener('pointermove',e=>{
+    const r=sc.getBoundingClientRect();
+    sc.style.setProperty('--mx',(e.clientX-r.left).toFixed(0)+'px');
+    sc.style.setProperty('--my',(e.clientY-r.top).toFixed(0)+'px');
+    user=performance.now();
+  });
+  tick.push({s:sc,f(t){
+    if(reduced||performance.now()-user<3000)return;
+    sc.style.setProperty('--mx',(50+30*Math.sin(t*.33)).toFixed(2)+'%');
+    sc.style.setProperty('--my',(48+26*Math.sin(t*.47+1)).toFixed(2)+'%');
+  }});
+})();
+
+/* ================= 5 · five aggregates ================= */
+(function(){
+  const SK=[
+    ['色','rūpa','身體與物質','看得見、摸得著的部分，包括這副身體。'],
+    ['受','vedanā','感受','每個經驗帶來的第一手觸感：舒服、不舒服、不好不壞。'],
+    ['想','saṃjñā','取相、辨認','把經驗認出來、貼上名字：「這是花」「他在生氣」。'],
+    ['行','saṃskāra','意志與習性','推著人去反應的力量：意圖、情緒、慣性。'],
+    ['識','vijñāna','了別','知道「有經驗正在發生」的那份覺知。']
+  ];
+  const svg=$('#sk'), list=$('#sk-list'), cap=$('#sk-cap'), btn=$('#sk-btn'), det=$('#sk-detail');
+  let apart=false;
+  const gs=SK.map((d,i)=>{
+    const g=svgEl('g',{class:'sk',tabindex:'0',role:'button','aria-label':`${d[0]}蘊：${d[2]}`},svg);
+    svgEl('circle',{cx:300,cy:300,r:104},g);
+    svgEl('text',{x:300,y:300},g).textContent=d[0];
+    asButton(g,()=>pick(i));return g;
+  });
+  svgEl('circle',{class:'hole',cx:300,cy:300,r:30},svg);
+  svgEl('text',{class:'self',x:300,y:302},svg).textContent='我';
+  const rows=SK.map((d,i)=>{
+    const li=document.createElement('li'), b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
+    b.innerHTML=`<span class="c">${d[0]}</span><span class="skt" lang="sa-Latn">${d[1]}</span><span class="g">${d[2]}</span>`;
+    b.addEventListener('click',()=>pick(i));b.addEventListener('pointerenter',()=>pick(i));
+    li.appendChild(b);list.appendChild(li);return b;
+  });
+  function pick(i){
+    gs.forEach((g,k)=>g.classList.toggle('sel',k===i));
+    rows.forEach((r,k)=>r.setAttribute('aria-pressed',k===i?'true':'false'));
+    det.textContent=SK[i][3];
+  }
+  function place(){
+    gs.forEach((g,i)=>{
+      const a=-Math.PI/2+i*Math.PI*2/5, R=apart?186:66, L=apart?0:58;
+      g.style.transform=`translate(${f2(R*Math.cos(a))}px,${f2(R*Math.sin(a))}px)`;
+      g.lastChild.style.transform=`translate(${f2(L*Math.cos(a))}px,${f2(L*Math.sin(a))}px)`;
+    });
+    svg.classList.toggle('apart',apart);
+    cap.textContent=apart?'五堆都還在。中間那個「我」，卻找不到了。':'五蘊疊在一起，中間最亮的地方，我們叫它「我」。';
+    btn.textContent=apart?'合起來':'拆開來看';
+  }
+  btn.addEventListener('click',()=>{apart=!apart;place();});
+  place();pick(0);
+})();
+
+/* ================= 7 · dependent arising ================= */
+(function(){
+  const CONDS=['陽光','雨水','土壤','種子','空氣','時間','蜜蜂','觀者'];
+  const svg=$('#yq'), cap=$('#yq-cap'), reset=$('#yq-reset'), cx=320, cy=280, off=new Set();
+  const pos=CONDS.map((_,i)=>{const a=-Math.PI/2+Math.PI/8+i*Math.PI/4;return[cx+236*Math.cos(a),cy+206*Math.sin(a)];});
+  const lines=pos.map(([x,y])=>{const d=Math.hypot(x-cx,y-cy),ux=(x-cx)/d,uy=(y-cy)/d;
+    return svgEl('line',{x1:f2(cx+ux*76),y1:f2(cy+uy*76),x2:f2(x-ux*48),y2:f2(y-uy*48)},svg);});
+  const core=svgEl('g',{class:'core'},svg);
+  svgEl('circle',{cx,cy,r:68},core);svgEl('text',{x:cx,y:cy+3},core).textContent='花';
+  const nodes=pos.map(([x,y],i)=>{
+    const g=svgEl('g',{class:'cond',tabindex:'0',role:'button','aria-pressed':'false','aria-label':`條件：${CONDS[i]}`},svg);
+    svgEl('circle',{cx:f2(x),cy:f2(y),r:42},g);svgEl('text',{x:f2(x),y:f2(y+1)},g).textContent=CONDS[i];
+    asButton(g,()=>{off.has(i)?off.delete(i):off.add(i);upd();});return g;
+  });
+  function upd(){
+    const k=off.size;
+    nodes.forEach((g,i)=>{g.classList.toggle('off',off.has(i));g.setAttribute('aria-pressed',off.has(i)?'true':'false');lines[i].classList.toggle('off',off.has(i));});
+    core.style.opacity=k===0?1:k===1?.34:k===2?.2:.1;core.classList.toggle('void',k>0);
+    const names=[...off].slice(0,3).map(i=>'「'+CONDS[i]+'」').join('、')+(k>3?'等':'');
+    cap.textContent=k?`拿走${names}，花就不成其為花。`:'八個條件俱足，花才是花。點一下任何條件，把它拿走。';
+    reset.hidden=!k;
+  }
+  reset.addEventListener('click',()=>{off.clear();upd();});
+  upd();
+})();
+
+/* ================= 8 · waves and water ================= */
+(function(){
+  const sc=$('#liubu'), c=$('#fx-wave'), g=c.getContext('2d'); let W=0,H=0,dpr=1,k=.5,target=.5,user=0;
+  const size=()=>{dpr=Math.min(2,window.devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;
+    c.width=Math.max(1,Math.round(W*dpr));c.height=Math.max(1,Math.round(H*dpr));};
+  new ResizeObserver(size).observe(c);size();
+  sc.addEventListener('pointermove',e=>{const r=sc.getBoundingClientRect();target=(e.clientX-r.left)/r.width;user=performance.now();});
+  tick.push({s:sc,f(t){
+    if(W<2)return;
+    if(!reduced&&performance.now()-user>4000)target=.5+.32*Math.sin(t*.25);
+    k+=(target-k)*.045;
+    g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+    const y0=H*.44, amp=H*.25*(.12+.88*k);
+    for(let L=4;L>=0;L--){
+      const ph=L*.9;
+      g.beginPath();
+      for(let x=0;x<=W+6;x+=6){
+        const u=x/W, y=y0+amp*(1-L*.12)*(.62*Math.sin(u*7.2+t*.9+ph)+.38*Math.sin(u*15.5-t*.6+ph*2.1));
+        x?g.lineTo(x,y):g.moveTo(x,y);
+      }
+      g.strokeStyle=`rgba(217,182,110,${(.8-L*.14).toFixed(2)})`;g.lineWidth=L?1:1.6;g.stroke();
+      if(L===0){g.lineTo(W,H);g.lineTo(0,H);g.closePath();
+        const gr=g.createLinearGradient(0,y0-amp,0,H);gr.addColorStop(0,'rgba(217,182,110,.18)');gr.addColorStop(1,'rgba(217,182,110,0)');
+        g.fillStyle=gr;g.fill();}
+    }
+    g.setLineDash([2,7]);g.strokeStyle='rgba(201,207,227,.7)';g.lineWidth=1;
+    g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();g.setLineDash([]);
+  }});
+})();
+
+/* ================= 9 · the map that is let go ================= */
+(function(){
+  const RINGS=[
+    {k:'五蘊',r0:64,r1:116,fs:22,s:'是故空中無色，無受想行識',d:'構成「我」的五堆經驗：色、受、想、行、識。',items:['色','受','想','行','識']},
+    {k:'十二處',r0:120,r1:168,fs:17,s:'無眼耳鼻舌身意，無色聲香味觸法',d:'六根與六塵。經驗進來的十二個入口。',items:['眼','耳','鼻','舌','身','意','色','聲','香','味','觸','法']},
+    {k:'十八界',r0:172,r1:232,fs:13.5,s:'無眼界，乃至無意識界',d:'六根、六塵，再加上六識。認識活動的完整拆解。',
+      items:['眼界','耳界','鼻界','舌界','身界','意界','色界','聲界','香界','味界','觸界','法界','眼識界','耳識界','鼻識界','舌識界','身識界','意識界']},
+    {k:'十二因緣',r0:236,r1:288,fs:16,s:'無無明，亦無無明盡，乃至無老死，亦無老死盡',d:'從無明到老死，苦一環扣一環生起的過程。經文連「無明盡」也不取：滅盡同樣不可抓。',
+      items:['無明','行','識','名色','六入','觸','受','愛','取','有','生','老死']},
+    {k:'四聖諦',r0:292,r1:326,fs:18,s:'無苦集滅道',d:'苦、集、滅、道。佛陀最初轉法輪所說。',items:['苦','集','滅','道']},
+    {k:'智與得',r0:330,r1:354,fs:15,s:'無智亦無得',d:'能證的智慧，所得的果位。修行人最後還抓著的兩樣。',items:['智','得']}
+  ];
+  const wrap=$('#mandala'), svg=$('#md'), list=$('#md-list'), det=$('#md-detail'), btn=$('#md-btn'), DEF=det.textContent, C=360;
+  const pt=(r,a)=>f2(C+r*Math.cos(a))+' '+f2(C+r*Math.sin(a));
+  let released=false, timers=[];
+  const groups=RINGS.map((R,ri)=>{
+    const g=svgEl('g',{class:'ring',tabindex:'0',role:'button','aria-label':`${R.k}：${R.d}`},svg);
+    g.style.setProperty('--f',ri%2?'.12':'.23');
+    const n=R.items.length, step=Math.PI*2/n, lg=step>Math.PI?1:0;
+    R.items.forEach((label,i)=>{
+      const a0=-Math.PI/2+i*step, a1=a0+step;
+      svgEl('path',{d:`M${pt(R.r1,a0)}A${R.r1} ${R.r1} 0 ${lg} 1 ${pt(R.r1,a1)}L${pt(R.r0,a1)}A${R.r0} ${R.r0} 0 ${lg} 0 ${pt(R.r0,a0)}Z`},g);
+      const m=(R.r0+R.r1)/2, am=a0+step/2;
+      svgEl('text',{x:f2(C+m*Math.cos(am)),y:f2(C+m*Math.sin(am)+1),'font-size':R.fs},g).textContent=label;
+    });
+    g.addEventListener('pointerenter',()=>hot(ri));g.addEventListener('pointerleave',()=>hot(-1));
+    g.addEventListener('focus',()=>hot(ri));g.addEventListener('blur',()=>hot(-1));
+    asButton(g,()=>hot(ri));
+    return g;
+  });
+  const core=svgEl('g',{class:'md-core'},svg);
+  svgEl('circle',{cx:C,cy:C,r:58},core);svgEl('text',{x:C,y:C+3},core).textContent='空';
+  const rows=RINGS.map((R,ri)=>{
+    const li=document.createElement('li'), b=document.createElement('button');b.type='button';
+    b.innerHTML=`<span class="k">${R.k}</span><span class="n">${R.items.length}</span><span class="s">${R.s}</span>`;
+    b.addEventListener('pointerenter',()=>hot(ri));b.addEventListener('pointerleave',()=>hot(-1));
+    b.addEventListener('focus',()=>hot(ri));b.addEventListener('blur',()=>hot(-1));b.addEventListener('click',()=>hot(ri));
+    li.appendChild(b);list.appendChild(li);return b;
+  });
+  function hot(i){
+    groups.forEach((g,k)=>g.classList.toggle('hot',k===i));
+    rows.forEach((r,k)=>r.classList.toggle('hot',k===i));
+    if(i>=0)det.textContent=RINGS[i].d;else if(!released)det.textContent=DEF;
+  }
+  function say(sutra,rest){det.textContent='';const s=document.createElement('span');s.className='sutra';s.textContent=sutra;det.append(s,rest||'');}
+  btn.addEventListener('click',()=>{
+    timers.forEach(clearTimeout);timers=[];
+    if(released){
+      released=false;wrap.classList.remove('released');
+      groups.forEach(g=>g.classList.remove('gone'));rows.forEach(r=>r.classList.remove('gone'));
+      btn.textContent='依經文逐圈放下';det.textContent=DEF;return;
+    }
+    released=true;btn.textContent='復原';
+    const gap=reduced?0:1050;
+    RINGS.forEach((R,i)=>timers.push(setTimeout(()=>{groups[i].classList.add('gone');rows[i].classList.add('gone');say(R.s);},i*gap+150)));
+    timers.push(setTimeout(()=>{wrap.classList.add('released');say('以無所得故。','圖還在，只是不再抓著它。');},RINGS.length*gap+350));
+  });
+})();
+
+/* ================= 10 · the thread that lets go ================= */
+(function(){
+  const sc=$('#free'), path=$('#thread-path'), btn=$('#free-btn'), chain=$('#chain');
+  const CHAIN=[
+    [['有所得','總想抓住些什麼'],['無所得','沒有一樣東西抓得住，也不需要抓']],
+    [['心有罣礙','怕失去，心被勾住'],['心無罣礙','罣是牽掛，礙是阻擋。心不再被勾住']],
+    [['恐怖','不安如影隨形'],['無有恐怖','沒有要守的，就沒有怕失去的']],
+    [['顛倒夢想','把無常看成常，把聚合看成我'],['遠離顛倒夢想','看見事物本來的樣子']],
+    [['苦厄','於是受苦'],['究竟涅槃','煩惱的火熄了。涅槃的原意就是熄滅']]
+  ];
+  const items=CHAIN.map(()=>{const li=document.createElement('li'),h=document.createElement('h3'),p=document.createElement('p');li.append(h,p);chain.appendChild(li);return[h,p];});
+  const N=520, base=[];
+  for(let i=0;i<=N;i++){const u=i/N, env=Math.pow(Math.cos(Math.PI*5*u),2);
+    base.push([u*1000,58*Math.sin(u*88+1)*env,(50*Math.sin(u*58.4)+17*Math.sin(u*144.5+2))*env]);}
+  let k=0, raf=0, released=false, swapT=0;
+  function render(){const m=1-k;let d='';for(const b of base)d+=(d?'L':'M')+(b[0]+b[1]*m).toFixed(1)+' '+(80+b[2]*m).toFixed(1);path.setAttribute('d',d);}
+  function text(){const j=released?1:0;items.forEach(([h,p],i)=>{h.textContent=CHAIN[i][j][0];p.textContent=CHAIN[i][j][1];});btn.textContent=released?'再抓住':'放手';}
+  function run(to){
+    cancelAnimationFrame(raf);const from=k,t0=performance.now(),D=reduced?1:1500;
+    const step=now=>{const u=Math.min(1,(now-t0)/D),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;k=from+(to-from)*e;render();if(u<1)raf=requestAnimationFrame(step);};
+    raf=requestAnimationFrame(step);
+  }
+  btn.addEventListener('click',()=>{
+    released=!released;sc.classList.toggle('released',released);run(released?1:0);
+    clearTimeout(swapT);chain.classList.add('swap');
+    swapT=setTimeout(()=>{text();chain.classList.remove('swap');},reduced?0:480);
+  });
+  render();text();
+})();
+
+/* ================= 11 · the mantra ================= */
+(function(){
+  const sc=$('#mantra'), wrap=$('#mantra-steps'), btns=$$('button',wrap), trav=$('#trav'), chant=$('#chant'), snd=$('#snd'), water=$('#water');
+  for(let i=0;i<6;i++){
+    const y=170+i*14, x0=172-i*4, seg=56+i*5; let d=`M${x0} ${y}q${seg/2} ${-5-i} ${seg} 0`;
+    for(let x=x0+seg;x<1030+i*4;x+=seg)d+=`t${seg} 0`;
+    svgEl('path',{d,opacity:(.42-i*.05).toFixed(2)},water);
+  }
+  const X=[0,250,520,770,968], Y=[0,38,44,38,-14], GLOW=[.12,.22,.4,.65,1], NOTE=[196,220,246.94,293.66];
+  let timers=[], AC=null, sound=false;
+  function audio(){if(!sound)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();}catch(e){AC=null;}}
+  function bowl(f){
+    if(!sound||!AC)return;
+    try{
+      const t=AC.currentTime,out=AC.createGain();out.connect(AC.destination);
+      out.gain.setValueAtTime(.0001,t);out.gain.exponentialRampToValueAtTime(.2,t+.03);out.gain.exponentialRampToValueAtTime(.0001,t+4.4);
+      [[1,1],[2.71,.4],[4.95,.18],[7.6,.07]].forEach(([m,a])=>{
+        const o=AC.createOscillator(),gn=AC.createGain();o.type='sine';o.frequency.value=f*m;o.detune.value=(Math.random()-.5)*8;
+        gn.gain.value=a;o.connect(gn);gn.connect(out);o.start(t);o.stop(t+4.6);
+      });
+    }catch(e){}
+  }
+  function set(n,ring){
+    sc.dataset.step=n;sc.style.setProperty('--glow',GLOW[n]);
+    trav.style.transform=`translate(${X[n]}px,${Y[n]}px)`;
+    btns.forEach((b,i)=>b.classList.toggle('lit',i<n));
+    if(ring&&n)bowl(NOTE[n-1]);
+  }
+  const stop=()=>{timers.forEach(clearTimeout);timers=[];};
+  btns.forEach((b,i)=>b.addEventListener('click',()=>{stop();audio();wrap.classList.add('playing');set(i+1,true);}));
+  chant.addEventListener('click',()=>{
+    stop();audio();wrap.classList.add('playing');set(0);
+    const gap=reduced?900:1900;
+    [0,1,2,3].forEach(i=>timers.push(setTimeout(()=>set(i+1,true),500+i*gap)));
+    timers.push(setTimeout(()=>wrap.classList.remove('playing'),500+4*gap+1500));
+  });
+  snd.addEventListener('click',()=>{
+    sound=!sound;snd.setAttribute('aria-pressed',sound?'true':'false');snd.textContent=sound?'磬聲　開':'磬聲　關';
+    if(sound){audio();bowl(196);}
+  });
+  set(0);
+})();
+
+/* ================= go ================= */
+measure();fromHash();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(queue);
+addEventListener('load',queue);
+requestAnimationFrame(frame);
+if(CHARS.length!==260)console.warn('sutra length',CHARS.length);
+})();
+</script>
+</body>
+</html>
