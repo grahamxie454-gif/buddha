@@ -5,26 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>空性十觀</title>
 <link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&amp;family=LXGW+WenKai+TC&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=2">
 </head>
 <body>
 
 <div class="bar">
   <a class="bar-name" href="#xu">空性十觀</a>
-  <nav class="bar-nav" aria-label="章節">
-    <a href="#xu" data-nav="xu">序</a>
-    <a href="#guan-1" data-nav="guan-1">一</a>
-    <a href="#guan-2" data-nav="guan-2">二</a>
-    <a href="#guan-3" data-nav="guan-3">三</a>
-    <a href="#guan-4" data-nav="guan-4">四</a>
-    <a href="#guan-5" data-nav="guan-5">五</a>
-    <a href="#guan-6" data-nav="guan-6">六</a>
-    <a href="#guan-7" data-nav="guan-7">七</a>
-    <a href="#guan-8" data-nav="guan-8">八</a>
-    <a href="#guan-9" data-nav="guan-9">九</a>
-    <a href="#guan-10" data-nav="guan-10">十</a>
-    <a href="#xiazuo" data-nav="xiazuo">下座</a>
-    <a href="#jie" data-nav="jie">結</a>
+  <button type="button" class="chapter-toggle" aria-expanded="false" aria-controls="chapter-nav" hidden>
+    <span>章節</span><span class="chapter-current">序</span>
+  </button>
+  <nav id="chapter-nav" class="bar-nav" aria-label="章節">
+    <a href="#xu" data-nav="xu"><span class="chapter-short" aria-hidden="true">序</span><span class="chapter-label">序</span></a>
+    <a href="#guan-1" data-nav="guan-1"><span class="chapter-short" aria-hidden="true">一</span><span class="chapter-label">第一觀　正名</span></a>
+    <a href="#guan-2" data-nav="guan-2"><span class="chapter-short" aria-hidden="true">二</span><span class="chapter-label">第二觀　析車</span></a>
+    <a href="#guan-3" data-nav="guan-3"><span class="chapter-short" aria-hidden="true">三</span><span class="chapter-label">第三觀　緣起</span></a>
+    <a href="#guan-4" data-nav="guan-4"><span class="chapter-short" aria-hidden="true">四</span><span class="chapter-label">第四觀　無我</span></a>
+    <a href="#guan-5" data-nav="guan-5"><span class="chapter-short" aria-hidden="true">五</span><span class="chapter-label">第五觀　八不</span></a>
+    <a href="#guan-6" data-nav="guan-6"><span class="chapter-short" aria-hidden="true">六</span><span class="chapter-label">第六觀　二諦</span></a>
+    <a href="#guan-7" data-nav="guan-7"><span class="chapter-short" aria-hidden="true">七</span><span class="chapter-label">第七觀　妙有</span></a>
+    <a href="#guan-8" data-nav="guan-8"><span class="chapter-short" aria-hidden="true">八</span><span class="chapter-label">第八觀　空空</span></a>
+    <a href="#guan-9" data-nav="guan-9"><span class="chapter-short" aria-hidden="true">九</span><span class="chapter-label">第九觀　源流</span></a>
+    <a href="#guan-10" data-nav="guan-10"><span class="chapter-short" aria-hidden="true">十</span><span class="chapter-label">第十觀　帝網</span></a>
+    <a href="#xiazuo" data-nav="xiazuo"><span class="chapter-short" aria-hidden="true">下座</span><span class="chapter-label">下座　日用</span></a>
+    <a href="#jie" data-nav="jie"><span class="chapter-short" aria-hidden="true">結</span><span class="chapter-label">結　迴向</span></a>
   </nav>
   <div class="bar-tools">
     <button type="button" class="tool" id="tool-bell" aria-pressed="false">鐘聲</button>
@@ -710,7 +713,7 @@
 
 </main>
 
-<script src="js/core.js"></script>
+<script src="js/core.js?v=2"></script>
 <script src="js/guan-a.js"></script>
 <script src="js/guan-b.js"></script>
 <script src="js/guan-c.js"></script>

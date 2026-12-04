@@ -1,7 +1,7 @@
 :root{
   /* 紺紙金泥：靛藍紙上以金泥寫經。晝用月白紙、紺墨；夜用紺紙、金字。
      版面：一條窄欄正文向下展開，每一觀在中段開一座較寬的「觀台」讓人動手。
-     經文直排、楷體；章名直排、金字；說明橫排、黑體。 */
+     經文橫排、楷體；章名直排、金字；說明橫排、黑體。 */
   --ground:#edf1f0;
   --panel:#e0e7e6;
   --ink:#14203c;
@@ -53,11 +53,45 @@ button,input{font:inherit;color:inherit}
 .bar-nav::-webkit-scrollbar{display:none}
 .bar-nav a{flex:none;min-width:2em;padding:.1em .3em;text-align:center;color:var(--mute);text-decoration:none;font-family:var(--f-display);border-radius:2px}
 .bar-nav a:hover{color:var(--ink)}
-.bar-nav a[aria-current="true"]{color:var(--ground);background:var(--gold)}
+.bar-nav a[aria-current="page"]{color:var(--ground);background:var(--gold)}
 .bar-tools{flex:none;display:flex;gap:.4rem}
 .tool{border:1px solid var(--line);background:none;border-radius:2px;padding:.1em .6em;font-size:13px;cursor:pointer;color:var(--mute)}
 .tool:hover,.tool[aria-pressed="true"]{color:var(--gold);border-color:var(--gold)}
-@media (max-width:640px){.bar-name{display:none}.bar-nav{justify-content:flex-start}}
+.chapter-toggle{display:none}
+.chapter-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:700px){
+  .bar-name{display:none}
+  .bar-nav{justify-content:flex-start}
+  .bar-tools{margin-inline-start:auto}
+  .chapter-toggle:not([hidden]){
+    display:flex;align-items:center;gap:.65rem;min-width:0;min-height:44px;
+    padding:.25rem .65rem;border:1px solid var(--line);border-radius:3px;
+    background:var(--panel);color:var(--ink);cursor:pointer;white-space:nowrap
+  }
+  .chapter-toggle::after{
+    content:"";flex:none;width:.45rem;height:.45rem;border-right:1px solid currentColor;
+    border-bottom:1px solid currentColor;transform:translateY(-.1rem) rotate(45deg)
+  }
+  .chapter-toggle[aria-expanded="true"]::after{transform:translateY(.1rem) rotate(225deg)}
+  .chapter-current{overflow:hidden;text-overflow:ellipsis;color:var(--gold)}
+  .chapter-toggle:not([hidden]) + .bar-nav{
+    display:none;position:absolute;inset-block-start:calc(100% + .25rem);inset-inline-start:.5rem;
+    width:min(17rem,calc(100vw - 1rem));max-height:calc(100vh - 4rem);
+    max-height:calc(100dvh - 4rem);overflow:auto;overscroll-behavior:contain;
+    flex-direction:column;align-items:stretch;padding:.3rem;border:1px solid var(--line);
+    border-radius:3px;background:var(--ground);box-shadow:0 .4rem 1.2rem #0003
+  }
+  .chapter-toggle[aria-expanded="true"] + .bar-nav{display:flex}
+  .chapter-toggle:not([hidden]) + .bar-nav a{
+    display:flex;align-items:center;min-height:44px;padding:.4rem .75rem;text-align:start
+  }
+  .chapter-toggle:not([hidden]) + .bar-nav .chapter-short{display:none}
+  .chapter-toggle:not([hidden]) + .bar-nav .chapter-label{
+    position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal
+  }
+}
+
+main > [data-sec][hidden]{display:none}
 
 /* 序 */
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(1rem,4vw,3rem);align-items:center;width:min(100% - 2rem,68rem);margin-inline:auto;padding-block:clamp(1.5rem,5vw,3.5rem)}

@@ -37,6 +37,7 @@
     const paint = dt => { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); o.draw(ctx, w, h, dt, performance.now() / 1000); };
     const size = () => {
       const r = canvas.getBoundingClientRect();
+      if (!r.width || !r.height) return;
       const nw = Math.max(1, Math.round(r.width)), nh = Math.max(1, Math.round(r.height));
       if (nw === w && nh === h) return;
       w = nw; h = nh; dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -122,20 +123,66 @@
     root.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
   });
 
-  /* 章節導覽：標出目前所在的一觀 */
-  const links = {};
-  K.$$('[data-nav]').forEach(a => { links[a.dataset.nav] = a; });
-  const io = new IntersectionObserver(es => {
-    es.forEach(e => {
-      if (!e.isIntersecting) return;
-      Object.keys(links).forEach(k => links[k].removeAttribute('aria-current'));
-      const a = links[e.target.dataset.sec];
-      if (a) {
-        a.setAttribute('aria-current', 'true');
-        const nav = a.parentElement;
-        if (nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - nav.clientWidth / 2, behavior: 'auto' });
-      }
-    });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  K.$$('[data-sec]').forEach(s => io.observe(s));
+  /* 章節導覽：用網址片段記錄目前顯示的一觀 */
+  const bar = K.$('.bar');
+  const nav = K.$('#chapter-nav');
+  const toggle = K.$('.chapter-toggle');
+  const currentLabel = K.$('.chapter-current');
+  const mobile = matchMedia('(max-width: 700px)');
+  const chapters = new Map(K.$$('[data-sec]').map(section => [section.id, section]));
+  const links = new Map(K.$$('[data-nav]', nav).map(link => [link.dataset.nav, link]));
+  const menuIsOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+  function closeMenu(returnFocus = false) {
+    if (!menuIsOpen()) return;
+    toggle.setAttribute('aria-expanded', 'false');
+    if (returnFocus) toggle.focus();
+  }
+
+  function showChapter(hash, focusHeading = false) {
+    const id = chapters.has(hash) ? hash : 'xu';
+    for (const [key, section] of chapters) {
+      section.hidden = key !== id;
+    }
+    for (const [key, link] of links) {
+      if (key === id) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    currentLabel.textContent = K.$('.chapter-label', links.get(id)).textContent;
+    closeMenu();
+    if (focusHeading) {
+      const heading = K.$('h1, h2', chapters.get(id));
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  bar.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    showChapter(link.hash.slice(1), true);
+  });
+  toggle.addEventListener('click', () => {
+    if (menuIsOpen()) closeMenu();
+    else {
+      toggle.setAttribute('aria-expanded', 'true');
+      K.$('[aria-current="page"]', nav).focus();
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menuIsOpen()) {
+      event.preventDefault();
+      closeMenu(true);
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (menuIsOpen() && !nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+  mobile.addEventListener('change', () => closeMenu());
+  window.addEventListener('hashchange', () => showChapter(location.hash.slice(1)));
+  toggle.hidden = false;
+  showChapter(location.hash.slice(1));
 })();
