@@ -7,6 +7,20 @@ export function saveProgress(code, id, title) {
   } catch {
     // 無痕模式或儲存空間已滿：略過，不影響閱讀
   }
+  syncToServer(code, id);
+}
+
+/** 登入者（頁面有 CSRF meta）另外記到伺服器，換裝置也接得上；失敗不影響閱讀。 */
+function syncToServer(code, id) {
+  const token = document.querySelector('meta[name="csrf-token"]')?.content;
+  if (!token) return;
+  fetch('/api/progress', {
+    method: 'PUT',
+    credentials: 'same-origin',
+    keepalive: true,
+    headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': token },
+    body: JSON.stringify({ scripture: code, segment: id }),
+  }).catch(() => {});
 }
 
 export function readProgress(code) {

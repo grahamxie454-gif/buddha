@@ -102,7 +102,8 @@ export function initTabs(defaultLayer) {
   const hasContent = (c) => !tabs.find((t) => t.dataset.layer === c)?.classList.contains('is-empty');
   let start = defaultLayer;
   if (fromHash && usable(fromHash)) start = fromHash;
-  else if (stored && usable(stored) && hasContent(stored)) start = stored;
+  // 「我的筆記」不當作預設分頁（否則點過一次後每段都先開筆記）
+  else if (stored && stored !== 'notes' && usable(stored) && hasContent(stored)) start = stored;
   if (start && usable(start)) select(start, { hash: Boolean(fromHash), store: false });
   else if (current) loadPanel(panels.get(current));
 

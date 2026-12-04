@@ -1,4 +1,5 @@
 import type { FastifyPluginAsync } from 'fastify';
+import { listProgressOf } from '../db/queries/notes.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
 import { notFoundPage } from '../views/errors.js';
 import { scripturePage } from '../views/scripture.js';
@@ -23,8 +24,19 @@ export const scriptureRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) 
     const lectureLayers = new Set(
       layers.others.filter((l) => l.kind === 'lecture').map((l) => l.code),
     );
-    return reply
-      .type('text/html; charset=utf-8')
-      .send(scripturePage({ catalog, viewer, lectureLayers }));
+    // 登入者的「繼續閱讀」取伺服器值（M5）；沒有紀錄時由 scripture.js 退回瀏覽器本機的值
+    const progress = viewer
+      ? (await listProgressOf(deps.pool, viewer.id)).find(
+          (p) => p.scriptureCode === catalog.scripture.code,
+        )
+      : undefined;
+    return reply.type('text/html; charset=utf-8').send(
+      scripturePage({
+        catalog,
+        viewer,
+        lectureLayers,
+        resume: progress ? { segId: progress.segId, title: progress.title } : null,
+      }),
+    );
   });
 };

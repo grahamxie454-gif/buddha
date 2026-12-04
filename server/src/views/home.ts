@@ -10,24 +10,41 @@ function intro(c: ScriptureCard): string {
   return `${parts ? `${parts}，` : ''}共 ${c.segmentCount} 段；逐段對讀原文、合註與講記。`;
 }
 
-function scriptureCard(c: ScriptureCard): Raw {
+/** 登入者在伺服器上的繼續閱讀位置：經典代號 → 段 */
+export type ResumeMap = ReadonlyMap<string, { segId: string; title: string }>;
+
+function scriptureCard(c: ScriptureCard, resume?: ResumeMap): Raw {
+  const r = resume?.get(c.code);
   return html`<li class="card">
     <h3><a href="/${c.code}/">${c.title}</a></h3>
     <p>${intro(c)}</p>
-    <p class="resume" data-resume-for="${c.code}" hidden>繼續閱讀：<a href="/${c.code}/"></a></p>
+    ${
+      r
+        ? html`<p class="resume" data-resume-for="${c.code}" data-server="1">
+            繼續閱讀：<a href="/${c.code}/${r.segId}/">〈${r.title}〉</a>
+          </p>`
+        : html`<p class="resume" data-resume-for="${c.code}" hidden>
+            繼續閱讀：<a href="/${c.code}/"></a>
+          </p>`
+    }
   </li>`;
 }
 
-function scriptureList(heading: string, id: string, cards: ScriptureCard[]): Raw {
+function scriptureList(
+  heading: string,
+  id: string,
+  cards: ScriptureCard[],
+  resume?: ResumeMap,
+): Raw {
   return html`<section aria-labelledby="${id}">
     <h2 id="${id}">${heading}</h2>
     <ul class="card-list">
-      ${cards.map(scriptureCard)}
+      ${cards.map((c) => scriptureCard(c, resume))}
     </ul>
   </section>`;
 }
 
-function memberSections(p: PortalData): Raw {
+function memberSections(p: PortalData, resume?: ResumeMap): Raw {
   if (p.classes.length === 0) {
     return html`<p class="notice-box">尚未加入班級，請聯絡班長。</p>`;
   }
@@ -73,18 +90,18 @@ function memberSections(p: PortalData): Raw {
     </section>
     ${
       p.classScriptures.length > 0
-        ? scriptureList('班級研讀的經典', 'h-class-books', p.classScriptures)
+        ? scriptureList('班級研讀的經典', 'h-class-books', p.classScriptures, resume)
         : ''
     }`;
 }
 
 /** 福智研討班入口（ADR 0036）。訪客：公開經典；登入者：班級、本週研討段、班級經典與公開經典。 */
-export function homePage(portal: PortalData, viewer: Viewer | null): string {
+export function homePage(portal: PortalData, viewer: Viewer | null, resume?: ResumeMap): string {
   const body = html`<div class="portal">
     <h1>${SITE_NAME}</h1>
     <p class="lead">逐段對讀廣論原文、合註與講記，歡迎自學與研討。</p>
-    ${viewer ? memberSections(portal) : ''}
-    ${scriptureList('公開經典', 'h-public', portal.publicScriptures)}
+    ${viewer ? memberSections(portal, resume) : ''}
+    ${scriptureList('公開經典', 'h-public', portal.publicScriptures, resume)}
   </div>`;
   return renderPage({
     title: SITE_NAME,

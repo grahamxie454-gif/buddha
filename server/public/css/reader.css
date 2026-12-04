@@ -537,6 +537,7 @@ details[open] > summary.kp-label::before {
   background: var(--paper);
 }
 .tabs {
+  position: relative; /* 分頁內的隱藏說明（絕對定位）不撐出整頁橫向捲軸 */
   display: flex;
   gap: 0.2rem;
   padding: 0.3rem 0.6rem 0;
@@ -727,4 +728,137 @@ html.js .js-fallback {
   .btn {
     min-height: 44px;
   }
+}
+
+/* 我的筆記（M5） */
+.notes-hint {
+  margin: 0.2rem 0 0.8rem;
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+.note-form {
+  margin: 0 0 1rem;
+}
+.note-label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+.note-input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  font-size: 1rem; /* 至少 16px，iOS 聚焦時不會自動放大 */
+  line-height: 1.7;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  resize: vertical;
+  scroll-margin-block: 5rem; /* 窄螢幕：避開置頂的分頁列與鍵盤 */
+}
+.note-input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.note-counter {
+  margin: 0.3rem 0;
+  color: var(--soft);
+  font-size: 0.88rem;
+}
+.note-counter.is-over {
+  color: var(--accent);
+  font-weight: 700;
+}
+.note-error {
+  margin: 0.4rem 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--fg);
+  font-size: 0.92rem;
+}
+.note-error[hidden] {
+  display: none;
+}
+.note-form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+.note-save:disabled {
+  opacity: 1;
+  background: var(--paper);
+  color: var(--soft);
+  border-color: var(--rule);
+  cursor: not-allowed;
+}
+.note-list {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.note {
+  padding: 0.7rem 0.9rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+.note-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+.note-meta {
+  margin: 0.4rem 0 0;
+  color: var(--soft);
+  font-size: 0.85rem;
+}
+.note-edited {
+  margin-left: 0.5em;
+}
+.note-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.note-confirm {
+  font-size: 0.92rem;
+}
+.note .note-form {
+  margin-top: 0.6rem;
+}
+
+/* /me/notes */
+.my-notes-seg h3 {
+  margin: 1rem 0 0.3rem;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+.my-notes-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.my-notes-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+.my-note-excerpt {
+  overflow-wrap: anywhere;
 }

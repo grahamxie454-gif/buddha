@@ -1,9 +1,11 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { layerSizes, loadContent, type ContentRow, type LayerRow } from '../db/queries/books.js';
+import { listNotesOfSegment } from '../db/queries/notes.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
 import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { html, type Raw } from '../views/html.js';
 import { layerPanelBody } from '../views/components/layerPanel.js';
+import { notesPanel } from '../views/components/notesPanel.js';
 import { notFoundPage } from '../views/errors.js';
 import { renderPage } from '../views/layout.js';
 import { segmentPage, type PaneTab } from '../views/segment.js';
@@ -77,6 +79,19 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         lazySrc: `/${catalog.scripture.code}/${seg.segId}/layer/${l.code}/`,
       };
     });
+    // 預設分頁只看對照層（筆記分頁排在最後，不搶預設）
+    const defaultTab = tabs.find((t) => t.count > 0)?.code ?? null;
+    if (viewer) {
+      // 筆記只在登入者的 HTML 裡，且只查本人的（M5）
+      const notes = await listNotesOfSegment(deps.pool, viewer.id, seg.id);
+      tabs.push({
+        code: 'notes',
+        label: '我的筆記',
+        count: notes.length,
+        notes: true,
+        panel: notesPanel({ scripture: catalog.scripture.code, segId: seg.segId, notes }),
+      });
+    }
     const loginHref = `/auth/login?next=${encodeURIComponent(`/${catalog.scripture.code}/${seg.segId}/`)}`;
     const paneFooter = viewer
       ? html``
@@ -96,7 +111,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
           layers.others.filter((l) => l.kind === 'lecture').map((l) => l.code),
         ),
         paneFooter,
-        defaultTab: tabs.find((t) => t.count > 0)?.code ?? null,
+        defaultTab,
       }),
     );
   });

@@ -13,6 +13,7 @@ import { createSessionGetViewer, memoizeViewer, registerSessionRefresh } from '.
 import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { meRoutes } from './routes/me.js';
+import { notesRoutes } from './routes/notes.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
 import { robotsRoutes } from './routes/robots.js';
@@ -42,6 +43,8 @@ export interface AppDeps {
   oidcIssuer?: string;
   /** /auth/* 速率限制（預設每來源每分鐘 60 次）；測試調低 */
   authRateLimit?: { max: number; timeWindowMs: number };
+  /** 筆記與進度寫入的速率限制（預設每來源每分鐘 120 次）；測試可調低 */
+  notesRateLimit?: { max: number; timeWindowMs: number };
 }
 
 /** 建立 Fastify 實例（不監聽連接埠）；測試以 app.inject() 共用。 */
@@ -198,6 +201,10 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     rateLimit: deps.authRateLimit ?? { max: 60, timeWindowMs: 60_000 },
   });
   await app.register(meRoutes, routeDeps);
+  await app.register(notesRoutes, {
+    ...routeDeps,
+    writeRateLimit: deps.notesRateLimit ?? { max: 120, timeWindowMs: 60_000 },
+  });
   await app.register(adminRoutes, routeDeps);
   await app.register(homeRoutes, routeDeps);
   // 書本頁（/:code/、/:code/:segId/）放在固定路徑之後；固定路徑在路由器中優先於參數路徑

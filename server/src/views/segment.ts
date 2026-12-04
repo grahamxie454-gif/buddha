@@ -25,6 +25,8 @@ export interface PaneTab {
   lazySrc?: string;
   /** 講記類（分頁上顯示則數） */
   lecture?: boolean;
+  /** 「我的筆記」分頁（M5）：沒有筆記時也不淡色，則數隨新增／刪除由 notes.js 更新 */
+  notes?: boolean;
 }
 
 export interface SegmentPageData {
@@ -99,7 +101,7 @@ function tabButton(t: PaneTab, active: boolean): Raw {
   return html`<button
     type="button"
     role="tab"
-    class="tab${t.count === 0 ? ' is-empty' : ''}"
+    class="tab${t.count === 0 && !t.notes ? ' is-empty' : ''}"
     id="${layerTabId(t.code)}"
     aria-controls="${layerPanelId(t.code)}"
     aria-selected="${active ? 'true' : 'false'}"
@@ -107,13 +109,18 @@ function tabButton(t: PaneTab, active: boolean): Raw {
     data-layer="${t.code}"
   >
     ${t.label}${
-      t.lecture && t.count > 0
-        ? html`<span class="tab-count"
-            ><span class="visually-hidden">，共 </span>${t.count}<span class="visually-hidden"
-              >則</span
-            ></span
+      t.notes
+        ? html`<span class="tab-count" id="notes-count" ${t.count > 0 ? '' : html`hidden`}
+            ><span class="visually-hidden">，共 </span><span class="n">${t.count}</span
+            ><span class="visually-hidden">則</span></span
           >`
-        : ''
+        : t.lecture && t.count > 0
+          ? html`<span class="tab-count"
+              ><span class="visually-hidden">，共 </span>${t.count}<span class="visually-hidden"
+                >則</span
+              ></span
+            >`
+          : ''
     }
   </button>`;
 }

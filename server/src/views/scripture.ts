@@ -24,6 +24,8 @@ export interface ScripturePageData {
   lectureLayers: ReadonlySet<string>;
   /** 本週研討標記（M6）：科判編號 → 文字；null＝沒有 */
   weekly?: { segId: string; title: string } | null;
+  /** 登入者在伺服器上的繼續閱讀位置（M5）；null＝沒有，交給瀏覽器本機的紀錄 */
+  resume?: { segId: string; title: string } | null;
 }
 
 /** 經典首頁（ADR 0014）：標題、繼續閱讀橫幅、篇章卡片、科判樹。 */
@@ -42,9 +44,17 @@ export function scripturePage(d: ScripturePageData): string {
           </p>`
         : ''
     }
-    <p class="resume" id="resume" hidden>
-      繼續閱讀上次的段：<a href="/${code}/" id="resume-link"></a>
-    </p>
+    ${
+      d.resume
+        ? html`<p class="resume" id="resume" data-server="1">
+            繼續閱讀上次的段：<a href="/${code}/${d.resume.segId}/" id="resume-link"
+              >〈${d.resume.title}〉</a
+            >
+          </p>`
+        : html`<p class="resume" id="resume" hidden>
+            繼續閱讀上次的段：<a href="/${code}/" id="resume-link"></a>
+          </p>`
+    }
     <section aria-labelledby="h-sections">
       <h2 id="h-sections">篇章</h2>
       <ul class="section-cards">
