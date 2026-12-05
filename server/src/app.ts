@@ -133,10 +133,20 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   // 文字回應壓縮（講記層片段可達 MB 級，壓縮後約 1/4）；須在靜態檔之前註冊才會套用
   await app.register(compress, { threshold: 1024 });
 
+  // 程式與樣式（js、css）每次都向伺服器確認有沒有更新（ETag，沒變就回 304），
+  // 否則更新網站後，瀏覽器最多一小時仍用舊程式，出現新舊混用的怪現象。其他靜態檔仍快取 1 小時。
   await app.register(fastifyStatic, {
     root: publicDir,
     prefix: '/static/',
-    maxAge: config.NODE_ENV === 'production' ? '1h' : 0,
+    cacheControl: false,
+    setHeaders(res, filePath) {
+      res.header(
+        'cache-control',
+        /\.(js|css)$/.test(filePath) || config.NODE_ENV !== 'production'
+          ? 'no-cache'
+          : 'public, max-age=3600',
+      );
+    },
   });
   await app.register(fastifyStatic, {
     root: heartsutraDir,

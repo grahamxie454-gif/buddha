@@ -487,6 +487,17 @@ describe('安全與標頭', () => {
     expect((await get('/static/css/reader.css')).statusCode).toBe(200);
   });
 
+  it('程式與樣式每次都向伺服器確認更新（no-cache + ETag，沒變回 304），更新網站後不會混用舊程式', async () => {
+    for (const u of ['/static/js/lecture.js', '/static/css/reader.css']) {
+      const r = await get(u);
+      expect(r.headers['cache-control'], u).toBe('no-cache');
+      const etag = String(r.headers.etag);
+      expect(etag, u).toBeTruthy();
+      const again = await get(u, { 'if-none-match': etag });
+      expect(again.statusCode, u).toBe(304);
+    }
+  });
+
   it('字型：楷體與明體字型堆疊（ADR 0031）', async () => {
     const css = (await get('/static/css/site.css')).body;
     expect(css).toMatch(/--kai:\s*'Kaiti TC',\s*'BiauKai',\s*'DFKai-SB',\s*'KaiTi',\s*'STKaiti'/);
