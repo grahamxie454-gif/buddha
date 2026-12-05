@@ -125,7 +125,7 @@ export function contentHash(c: {
     .digest('hex');
 }
 
-/** 講記一講的時間區塊 [起秒, 終秒|null, 有無文字(1/0), 結尾未說完(1/0)]，供播放列使用（ADR 0046）。沒有時間點標記者不加。 */
+/** 講記一講的時間區塊 [起秒, 終秒|null, 有無文字(1/0), 引文：0 無、1 引文加其他文字、2 純引文]，供播放列使用（ADR 0046）。沒有時間點標記者不加。 */
 function withBlocks(it: ContentItemData): Record<string, unknown> {
   const parsed = parseLecture(
     it.html,
@@ -134,7 +134,12 @@ function withBlocks(it: ContentItemData): Record<string, unknown> {
   if (parsed.markers === 0) return it.meta;
   return {
     ...it.meta,
-    blocks: parsed.blocks.map((b) => [b.start, b.end, b.hasText ? 1 : 0, b.openEnd ? 1 : 0]),
+    blocks: parsed.blocks.map((b) => [
+      b.start,
+      b.end,
+      b.hasText ? 1 : 0,
+      b.pureQuote ? 2 : b.hasQuote ? 1 : 0,
+    ]),
   };
 }
 

@@ -4,6 +4,7 @@ import {
   hanOnly,
   parseLecture,
   tagLectureRefs,
+  unitStartBlock,
 } from '../../src/importer/alignLecture.js';
 
 const tape = (...parts: string[]): string => parts.join('');
@@ -37,17 +38,55 @@ describe('parseLecture', () => {
     expect(p.blocks[3]!.end).toBeNull();
   });
 
-  it('區塊最後一個字不是句末標點時 openEnd 為真（A 面結尾語句沒說完）', () => {
-    const p = parseLecture(
+  it('標出哪些區塊有引文；單位從一次讀誦開始、到下一次讀誦之前', () => {
+    const q = parseLecture(
       tape(
-        `<p>${tc(5)}說到一半的話<em>還沒</em>${tc(60)}完整的一句話。</p>`,
-        `<p>「引號結尾」${tc(90)}</p>`,
+        `<p>${tc(5)}</p>`,
+        quote('甲乙丙丁戊己庚。'),
+        `<p>${tc(10)}</p>`,
+        quote('辛壬癸子丑寅卯。'),
+        `<p>${tc(20)}講解甲。${tc(30)}講解乙，還沒說完${tc(40)}</p>`,
+        quote('丑寅卯辰巳午未。'),
       ),
-      200,
+      100,
     );
-    expect(p.blocks.map((b) => b.openEnd)).toEqual([false, true, false, false]);
-    const q = parseLecture(`<p>${tc(5)}前面的話，接著說。</p>`, 100);
-    expect(q.blocks.map((b) => b.openEnd)).toEqual([false, false]);
+    // 區塊：0 空、1 引文、2 引文、3 講解、4 講解、5 引文
+    expect(q.blocks.map((b) => [b.hasText, b.hasQuote, b.pureQuote])).toEqual([
+      [false, false, false],
+      [true, true, true],
+      [true, true, true],
+      [true, false, false],
+      [true, false, false],
+      [true, true, true],
+    ]);
+    // 連續讀誦（1、2）是同一個單位，起點是 1；講解 3、4 屬於它
+    expect([1, 2, 3, 4].map((k) => unitStartBlock(q.blocks, k))).toEqual([1, 1, 1, 1]);
+    expect(unitStartBlock(q.blocks, 5)).toBe(5);
+    // 引文後面同一區塊還有講解：不是純引文，下一次引文是新的單位
+    const mixed = parseLecture(
+      tape(
+        `<p>${tc(5)}</p>`,
+        quote('甲乙丙丁戊己庚。'),
+        `<p>講解。${tc(30)}</p>`,
+        quote('辛壬癸子丑寅卯。'),
+        `<p>${tc(50)}</p>`,
+      ),
+      80,
+    );
+    expect(mixed.blocks.map((b) => [b.hasQuote, b.pureQuote])).toEqual([
+      [false, false],
+      [true, false],
+      [true, true],
+      [false, false],
+    ]);
+    expect(unitStartBlock(mixed.blocks, 2)).toBe(2);
+    expect(unitStartBlock(mixed.blocks, 1)).toBe(1);
+    // 這一講前面沒有讀誦：講解維持原區塊（接續上一面）
+    const head = parseLecture(
+      `<p>${tc(5)}上一面的後半。${tc(9)}</p>${quote('甲乙丙丁戊己庚。')}`,
+      50,
+    );
+    expect(unitStartBlock(head.blocks, 1)).toBe(1);
   });
 
   it('沒有標記時只有一個區塊', () => {

@@ -22,8 +22,10 @@ export interface LectureBlock {
   end: number | null;
   /** 區塊內是否有文字 */
   hasText: boolean;
-  /** 區塊最後一個字不是句末標點（語句在區塊結尾還沒說完，例如 A 面結尾接 B 面開頭） */
-  openEnd: boolean;
+  /** 區塊內有引文（老和尚讀誦原文）。一個「單位」從讀誦開始，到下一次讀誦之前（ADR 0049）。 */
+  hasQuote: boolean;
+  /** 區塊只有引文、沒有講解（連續讀誦的中間段） */
+  pureQuote: boolean;
 }
 
 export interface LectureQuote {
@@ -39,8 +41,6 @@ export interface LectureParse {
 }
 
 const HAN = /\p{Script=Han}/u;
-/** 句末標點（含右引號、右括號）。 */
-const SENTENCE_END = /[。！？!?…」』）)”’]/;
 
 /** 只留漢字。 */
 export function hanOnly(s: string): string {
@@ -49,11 +49,41 @@ export function hanOnly(s: string): string {
   return out;
 }
 
+/**
+ * 一個區塊所屬「單位」在這一講裡的起點區塊（ADR 0049）：
+ * 引文區塊 → 往前連到同一次讀誦的第一個引文區塊（前面的區塊只有引文、沒有講解，才算同一次）；
+ * 講解區塊 → 往前找到最近一次讀誦的起點；這一講裡前面沒有讀誦（接續上一面）就維持原區塊。
+ * 沒有文字的區塊不打斷連續讀誦。
+ */
+export function unitStartBlock(
+  blocks: ReadonlyArray<{ hasText: boolean; hasQuote: boolean; pureQuote: boolean }>,
+  block: number,
+): number {
+  const b = blocks[block];
+  if (!b) return block;
+  let i = block;
+  if (!b.hasQuote) {
+    // 講解：往前找最近的引文區塊
+    while (i >= 0 && !blocks[i]!.hasQuote) i--;
+    if (i < 0) return block;
+  }
+  // 引文：往前連到同一次讀誦的起點（前面是純引文才算同一次）
+  let start = i;
+  for (let k = i - 1; k >= 0; k--) {
+    const x = blocks[k]!;
+    if (!x.hasText) continue;
+    if (x.pureQuote) start = k;
+    else break;
+  }
+  return start;
+}
+
 /** 解析一講的 HTML：時間區塊與引文。 */
 export function parseLecture(html: string, durationSec: number | null): LectureParse {
   const times: number[] = [];
   const blockText: boolean[] = [false];
-  const blockLast: string[] = [''];
+  const blockQuote: boolean[] = [false];
+  const blockOther: boolean[] = [false]; // 引文以外的漢字
   const quotes: LectureQuote[] = [];
   let quoteDepth = 0;
   let quoteBuf = '';
@@ -66,12 +96,14 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
           if (Number.isFinite(t) && t >= 0) {
             times.push(t);
             blockText.push(false);
-            blockLast.push('');
+            blockQuote.push(false);
+            blockOther.push(false);
           }
           return;
         }
         if (name === 'blockquote') {
           if (quoteDepth === 0) {
+            blockQuote[blockQuote.length - 1] = true;
             quoteBuf = '';
             quoteBlock = times.length;
           }
@@ -79,9 +111,10 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
         }
       },
       ontext(text) {
-        if (HAN.test(text)) blockText[blockText.length - 1] = true;
-        const trimmed = text.trim();
-        if (trimmed !== '') blockLast[blockLast.length - 1] = trimmed.slice(-1);
+        if (HAN.test(text)) {
+          blockText[blockText.length - 1] = true;
+          if (quoteDepth === 0) blockOther[blockOther.length - 1] = true;
+        }
         if (quoteDepth > 0) quoteBuf += text;
       },
       onclosetag(name) {
@@ -101,7 +134,8 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
     start: j === 0 ? 0 : times[j - 1]!,
     end: j < times.length ? times[j]! : durationSec,
     hasText,
-    openEnd: hasText && !SENTENCE_END.test(blockLast[j] ?? ''),
+    hasQuote: blockQuote[j] ?? false,
+    pureQuote: (blockQuote[j] ?? false) && !(blockOther[j] ?? false),
   }));
   return { blocks, quotes, markers: times.length };
 }
@@ -188,7 +222,12 @@ export function alignLecture(
         end = x + f.length;
       }
       if (!ok) continue;
-      anchors.push({ start: sentOf(p), end: sentOf(end - 1), ord: lec.ord, block: q.block });
+      anchors.push({
+        start: sentOf(p),
+        end: sentOf(end - 1),
+        ord: lec.ord,
+        block: unitStartBlock(parsed.blocks, q.block),
+      });
       cursor = end;
     }
   }

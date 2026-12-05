@@ -179,31 +179,41 @@ test('上一段／下一段、快進快退、重播本段', async ({ page }) => 
   ).toBe(min0);
 });
 
-test('A 面結尾語句沒說完：播到面尾自動換 B 面接著播，到 B 面第一段結尾才暫停；兩段一起標亮', async ({
+test('單位跨到下一面：播到面尾自動換面接著播，到單位結尾才暫停；原文與講記整個單位一起標亮', async ({
   page,
 }) => {
-  type Tr = { ord: number; title: string; audioUrl: string; blocks: number[][] };
-  const tracks: Tr[] = JSON.parse(
-    (await page.locator('#lect-bar').getAttribute('data-tracks')) ?? '[]',
-  );
-  const i = tracks.findIndex((t, k) => {
-    const last = t.blocks[t.blocks.length - 1];
-    return k < tracks.length - 1 && last?.[2] === 1 && last?.[3] === 1;
+  // 找一個跨兩面、而且有原文句子對到的單位
+  const found = await page.evaluate(async () => {
+    const url = '/static/js/lectureUnits.js';
+    const { buildUnits } = await import(/* @vite-ignore */ url);
+    const tracks = JSON.parse(document.getElementById('lect-bar')!.dataset.tracks ?? '[]');
+    const { units } = buildUnits(tracks);
+    for (const u of units) {
+      if (u.parts.length < 2) continue;
+      const key = `${u.parts[0].ord}.${u.parts[0].from}`;
+      if (document.querySelector(`#yuanwen-content .sn[data-j="${key}"]`)) {
+        const t = (o: number) => tracks.find((x: { ord: number }) => x.ord === o);
+        return {
+          key,
+          a: t(u.parts[0].ord),
+          b: t(u.parts[1].ord),
+          bStart: u.parts[1].t0,
+          bEnd: u.parts[1].t1,
+        };
+      }
+    }
+    return null;
   });
-  if (i < 0) test.skip(true, '本段沒有「面尾語句未說完」的講次');
-  const a = tracks[i]!;
-  const b = tracks[i + 1]!;
-  const firstText = b.blocks.findIndex((x) => x[2] === 1);
-  // 點選落在 A 面的任一句，再用「下一段」走到 A 面最後一塊
-  const sent = page.locator(`#yuanwen-content .sn[data-j^="${a.ord}."]`).first();
-  if ((await sent.count()) === 0) test.skip(true, '沒有句子對到這一講');
-  await sent.click();
-  for (let k = 0; k < a.blocks.length + 2; k++) {
-    if ((await page.locator('#lb-label').textContent())?.includes('播完會接續')) break;
-    await page.locator('#lb-next').click();
-  }
+  if (!found) test.skip(true, '本段沒有跨面的單位');
+  const { key, a, b, bStart } = found!;
+  const sents = page.locator(`#yuanwen-content .sn[data-j="${key}"]`);
+  await sents.first().click();
   await expect(page.locator('#lb-label')).toContainText(`播完會接續 ${b.title}`);
-  // 兩塊一起標亮
+  // 同一單位的原文句子一起標亮
+  expect(
+    await page.locator('#yuanwen-content .is-lect-sel, #yuanwen-content .is-lect-unit').count(),
+  ).toBeGreaterThan(0);
+  // 講記：兩面各一塊一起標亮
   await page.getByRole('tab', { name: /日常老和尚講記/ }).click();
   await expect
     .poll(() =>
@@ -220,20 +230,19 @@ test('A 面結尾語句沒說完：播到面尾自動換 B 面接著播，到 B 
     (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
   }, aEnd);
   await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(1.5));
-  // 換到 B 面的音檔、仍在播放，並停在 B 面第一段的起點附近
+  // 換到 B 面的音檔、仍在播放，並從 B 面接續處開始
   await expect(page.locator('#lb-label')).toContainText(`講記 ${b.title}`);
   await expect(page.locator('#lb-label')).toContainText(`接續 ${a.title}`);
   await expect(page.locator('#lb-play')).toHaveText('暫停');
   expect(
     await page.evaluate(() => (document.getElementById('lect-audio') as HTMLAudioElement).src),
   ).toBe(b.audioUrl);
-  const bStart = b.blocks[firstText]![0]!;
   expect(
     await page.evaluate(
       () => (document.getElementById('lect-audio') as HTMLAudioElement).currentTime,
     ),
   ).toBe(bStart);
-  // 播到 B 面第一段結尾就暫停
+  // 播到單位結尾就暫停
   const bEnd = Number(await page.locator('#lb-seek').getAttribute('max'));
   await page.evaluate((e) => {
     (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
@@ -243,8 +252,42 @@ test('A 面結尾語句沒說完：播到面尾自動換 B 面接著播，到 B 
   await expect(page.locator('#lb-live')).toContainText('本段講記播完');
   if (SHOTS) {
     mkdirSync(SHOTS, { recursive: true });
-    await page.screenshot({ path: join(SHOTS, 'lecture-tape-chain.png') });
+    await page.screenshot({ path: join(SHOTS, 'lecture-unit-chain.png') });
   }
+});
+
+test('點單位內的一句：同單位的原文句子與四家合註一起標亮', async ({ page }) => {
+  const info = await page.evaluate(() => {
+    const groups = new Map<string, number[]>();
+    for (const el of document.querySelectorAll<HTMLElement>('#yuanwen-content .sn[data-j]')) {
+      const n = Number(el.dataset.n);
+      if (!document.querySelector(`#yuanwen-content .sent[data-s="${n}"]`)) continue;
+      const arr = groups.get(el.dataset.j!) ?? [];
+      if (!arr.includes(n)) arr.push(n);
+      groups.set(el.dataset.j!, arr);
+    }
+    for (const [key, ns] of groups) if (ns.length >= 2) return { key, ns };
+    return null;
+  });
+  if (!info) test.skip(true, '本段沒有含兩句以上的單位');
+  const { ns } = info!;
+  await page.locator(`#yuanwen-content .sn[data-n="${ns[0]}"]`).first().click();
+  // 原文：同單位的其他句子也標亮
+  await expect(
+    page.locator(`#yuanwen-content .sn[data-n="${ns[ns.length - 1]}"]`).first(),
+  ).toHaveClass(/is-lect-unit/);
+  // 合註：標亮範圍涵蓋單位最後一句的標記
+  await page.getByRole('tab', { name: /四家合註/ }).click();
+  const covered = await page.evaluate(
+    (last) => {
+      const h = CSS.highlights.get('hz-sel');
+      const anchor = document.querySelector(`.hz-anchor[data-s="${last}"]`);
+      if (!h || !anchor) return null;
+      return [...h].some((r) => (r as Range).intersectsNode(anchor));
+    },
+    ns[ns.length - 1],
+  );
+  expect(covered).toBe(true);
 });
 
 test('沒有對到講記的句子：提示，不改變播放位置', async ({ page }) => {

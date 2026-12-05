@@ -258,7 +258,7 @@ export interface LectureTrack {
   ord: number;
   title: string | null;
   audioUrl: string | null;
-  /** [起秒, 終秒|null, 有無文字(1/0), 結尾未說完(1/0)]；匯入資料沒有時間點時為空陣列 */
+  /** [起秒, 終秒|null, 有無文字(1/0), 引文：0 無、1 引文加其他文字、2 純引文]；匯入資料沒有時間點時為空陣列 */
   blocks: [number, number | null, number, number?][];
 }
 

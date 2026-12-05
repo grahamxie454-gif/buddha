@@ -1,6 +1,7 @@
 import type pg from 'pg';
 import { withTx, type TxClient } from '../db/tx.js';
 import { writeAudit } from './audit.js';
+import { unitStartBlock } from '../importer/alignLecture.js';
 
 /**
  * 講記對應的人工修正與回報（ADR 0047）。
@@ -224,7 +225,15 @@ export async function loadOverrides(
   );
   return rows
     .filter((r) => Array.isArray(r.blocks) && (r.blocks as unknown[])[r.block] !== undefined)
-    .map((r) => ({ n: r.n, ord: r.ord, block: r.block }));
+    .map((r) => {
+      // 與自動對應一致：改成所屬「單位」的起點區塊，同一單位的句子才會一起標亮（ADR 0049）
+      const bs = (r.blocks as [number, number | null, number, number?][]).map((b) => ({
+        hasText: b[2] === 1,
+        hasQuote: (b[3] ?? 0) > 0,
+        pureQuote: b[3] === 2,
+      }));
+      return { n: r.n, ord: r.ord, block: unitStartBlock(bs, r.block) };
+    });
 }
 
 /** 在原文 HTML 套用人工修正：改寫（或補上）該句 .sn 的 data-j，data-ja 設為 2（人工修正）。 */

@@ -1100,8 +1100,15 @@ html.js .js-fallback {
   border-radius: 0.3rem;
 }
 /* 原文：點選後的講記對應（與合註的 is-selected 相同底色） */
-.sn.is-lect-sel {
+.sn.is-lect-sel,
+.sn.is-lect-unit {
   background: var(--sync-bg);
+}
+/* 同一單位（一次讀誦到下一次讀誦前）的原文一起標亮；點到的那一句加底線 */
+.sn.is-lect-sel {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
 }
 .sn[role='button'] {
   cursor: pointer;

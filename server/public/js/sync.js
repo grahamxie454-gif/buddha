@@ -49,15 +49,27 @@ export function initSync(tabs, syncLayer) {
     lastTarget = null;
   }
 
-  /** 標亮右欄：從標記 n 到下一個標記之前（最後一句到該層內容結尾）。回傳標記元素或 null。 */
+  /** 這一句所屬的「單位」（同一次讀誦到下一次讀誦前）涵蓋的句子範圍；沒有講記單位時只有它自己。 */
+  function unitRange(n) {
+    const el = left.querySelector(`.sn[data-n="${n}"][data-j]`);
+    if (!el) return [n, n];
+    const ns = [...left.querySelectorAll('.sn[data-j]')]
+      .filter((e) => e.dataset.j === el.dataset.j)
+      .map((e) => Number(e.dataset.n));
+    return [Math.min(n, ...ns), Math.max(n, ...ns)];
+  }
+
+  /** 標亮右欄：整個單位——從單位第一個標記，到單位最後一句之後的下一個標記之前。回傳起點標記或 null。 */
   function paintRight(n) {
     clearRight();
     const panel = tabs.panel(syncLayer);
-    const anchor = panel?.querySelector(`.hz-anchor[data-s="${n}"]`);
-    if (!panel || !anchor) return null;
-    const container = anchor.closest('.content') ?? panel;
+    const own = panel?.querySelector(`.hz-anchor[data-s="${n}"]`);
+    if (!panel || !own) return null;
+    const container = own.closest('.content') ?? panel;
     const all = [...container.querySelectorAll('.hz-anchor')];
-    const next = all[all.indexOf(anchor) + 1];
+    const [lo, hi] = unitRange(n);
+    const anchor = all.find((a) => Number(a.dataset.s) >= lo && Number(a.dataset.s) <= hi) ?? own;
+    const next = all.find((a) => Number(a.dataset.s) > hi);
     if (hasHighlightApi()) {
       const r = document.createRange();
       r.setStartAfter(anchor);

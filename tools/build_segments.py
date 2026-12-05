@@ -377,8 +377,9 @@ def build_section(key, sec, nodes, report):
     # 講記
     lect = {s["id"]: {} for s in segs}
     jiangji_tapes = {}
+    jiangji_vn = {}
 
-    def add(lkey, work, vn, v, ids, inferred=False):
+    def add(lkey, work, vn, v, ids, inferred=False, continuation=False):
         media = (v.get("media") or [{}])[0]
         item = {"title": v.get("title"), "range": front_text(v.get("front")),
                 "audio": media.get("src"), "duration": media.get("duration"),
@@ -386,6 +387,8 @@ def build_section(key, sec, nodes, report):
                 "source": source(work, vn, v, load(work, "work"))}
         if inferred:
             item["range"] = ("（未標段落，依前一講次歸入本段）" + (item["range"] or "")).strip()
+        if continuation:
+            item["range"] = ("（接續上一面：開頭是前一講最後一段講解的後半）" + (item["range"] or "")).strip()
         for sid in ids:
             lect[sid].setdefault(lkey, []).append(item)
 
@@ -427,6 +430,7 @@ def build_section(key, sec, nodes, report):
                 last = ids
                 if work == "B000027":
                     jiangji_tapes[v.get("title")] = ids
+                    jiangji_vn[vn] = ids
             elif outside:
                 last = None
                 unm += 1
@@ -435,6 +439,8 @@ def build_section(key, sec, nodes, report):
             else:
                 unm += 1
         report["unmapped"][f"{key}:{work}"] = unm
+        if work == "B000027":
+            add_continuations(work, lkey, vols, jiangji_vn, add, lect)
 
     # 校訂本篇章：把福智版頁碼寫回科判節點（目錄顯示用）
     if fz is not None:
@@ -491,6 +497,38 @@ def main():
     with open(os.path.join(ROOT, "data", "lamrim", "build_report.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
     print(f"{total} 段；缺起句 {len(report['missing'])}；未對齊講次 {report['unmapped']}")
+
+
+def head_has_text(html):
+    """這一講在第一段引文（blockquote）之前有沒有講解文字：有的話，那是上一講最後一個單位的延續。"""
+    i = html.find("<blockquote")
+    head = html if i < 0 else html[:i]
+    head = re.sub(r"<[^>]+>", "", head)
+    return re.search(r"[\u4e00-\u9fff]", head) is not None
+
+
+def add_continuations(work, lkey, vols, jiangji_vn, add, lect):
+    """日常老和尚講記以「讀誦一段原文到下一次讀誦前」為單位（ADR 0049）：
+    單位可能跨到下一面錄音帶。段落最後一講的下一講若開頭有講解（在第一段引文之前），
+    就把它也歸入本段，讓播放與標亮能完整接續。"""
+    vset = set(vols)
+    per_seg = {}
+    for vn, ids in jiangji_vn.items():
+        for sid in ids:
+            per_seg.setdefault(sid, set()).add(vn)
+    for sid, vns in per_seg.items():
+        for vn in sorted(vns):
+            nxt = vn + 1
+            if nxt in vns or nxt not in vset:
+                continue
+            v = load(work, str(nxt))
+            html = clean_lecture(v["body"])
+            if not head_has_text(html):
+                continue
+            add(lkey, work, nxt, v, [sid], continuation=True)
+        items = lect[sid].get(lkey)
+        if items:
+            items.sort(key=lambda it: it["title"] or "")
 
 
 def clean_lecture(body):
