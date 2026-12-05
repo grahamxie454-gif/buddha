@@ -143,6 +143,20 @@ const ROWS: Row[] = [
     member: 403,
     leaderOther: 404,
   },
+  {
+    method: 'POST',
+    pattern: '/admin/classes/:id/invites',
+    visitor: 302,
+    member: 403,
+    leaderOther: 404,
+  },
+  {
+    method: 'POST',
+    pattern: '/admin/classes/:id/invites/:inviteId/revoke',
+    visitor: 302,
+    member: 403,
+    leaderOther: 404,
+  },
   // 講記回報（ADR 0047）：班長看自己班的、站主看全部；:id 在矩陣裡填不成真的 id，所以處理一律 404（越權另有專門測試）
   {
     method: 'GET',
@@ -169,7 +183,8 @@ const fill = (pattern: string, classId: number) =>
   pattern
     .replace('/classes/:id', `/classes/${classId}`)
     .replace('/users/:id', `/users/${t.ids.memberA}`)
-    .replace(':userId', String(t.ids.memberB));
+    .replace(':userId', String(t.ids.memberB))
+    .replace(':inviteId', '999999');
 
 /** 會被拒絕的請求不得改變任何資料：與管理有關的表全部快照。 */
 async function snapshot(): Promise<string> {

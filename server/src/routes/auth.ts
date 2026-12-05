@@ -10,13 +10,21 @@ import { newToken, safeEqual, sessionCookieName, txCookieName } from '../auth/to
 import { sessionCookieOptions } from '../auth/viewer.js';
 import { findUserByEmail, touchLogin } from '../db/queries/users.js';
 import { writeAudit } from '../services/audit.js';
-import { resolveLogin, type DenyReason } from '../services/login.js';
+import {
+  isInviteToken,
+  joinWithInvite,
+  peekInvite,
+  registerWithInvite,
+  type JoinResult,
+} from '../services/invites.js';
+import { resolveLogin, type DenyReason, type LoginDecision } from '../services/login.js';
 import {
   deniedPage,
   loginFailedPage,
   loginUnavailablePage,
   unverifiedEmailPage,
 } from '../views/auth.js';
+import { invitePage, inviteInvalidPage, joinedPage } from '../views/join.js';
 import type { RouteDeps } from './deps.js';
 
 export interface AuthRouteOptions extends RouteDeps {
@@ -40,6 +48,8 @@ interface Tx {
   x: string;
   /** 建立時間（毫秒） */
   t: number;
+  /** 邀請連結權杖（從 /join/ 來的登入才有） */
+  j?: string;
 }
 
 const testLoginBody = z.object({ email: z.string().min(3).max(254) });
@@ -88,6 +98,7 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
         typeof tx.v !== 'string' ||
         typeof tx.x !== 'string' ||
         typeof tx.t !== 'number' ||
+        (tx.j !== undefined && !isInviteToken(tx.j)) ||
         Date.now() - tx.t > TX_TTL_MS
       ) {
         return null;
@@ -121,10 +132,21 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
   const denyLabel = (email: string | null, sub: string) => (email ? email : `sub:${sub}`);
 
   // ---- GET /auth/login ----
-  app.get<{ Querystring: { next?: string } }>('/auth/login', async (req, reply) => {
+  app.get<{ Querystring: { next?: string; join?: string } }>('/auth/login', async (req, reply) => {
     noStore(reply);
     const next = safeNext(req.query.next);
-    if (await deps.getViewer(req)) return reply.redirect(next, 302);
+    const joinRaw = req.query.join;
+    let join: string | undefined;
+    if (joinRaw !== undefined) {
+      const inv = isInviteToken(joinRaw) ? await peekInvite(pool, joinRaw) : null;
+      if (!inv || inv.state !== 'ok') {
+        return page(reply.header('referrer-policy', 'no-referrer'), 410, inviteInvalidPage(null));
+      }
+      join = joinRaw;
+    }
+    if (await deps.getViewer(req)) {
+      return reply.redirect(join ? `/join/${join}` : next, 302);
+    }
     if (!oidc) {
       req.log.warn('收到登入請求，但尚未設定 GOOGLE_CLIENT_ID／GOOGLE_CLIENT_SECRET');
       return page(reply, 503, loginUnavailablePage());
@@ -136,6 +158,7 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
       v: pkce.verifier,
       x: next,
       t: Date.now(),
+      ...(join ? { j: join } : {}),
     };
     let url: URL;
     try {
@@ -195,7 +218,24 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
       );
     }
 
-    const decision = await resolveLogin(pool, identity);
+    let decision: LoginDecision = await resolveLogin(pool, identity);
+    let joined: JoinResult | null = null;
+    // 名單裡沒有這個 Google 帳號，但帶著有效的邀請連結：建立帳號並加入班級（ADR 0051）
+    if (!decision.ok && decision.reason === 'not_listed' && tx.j && identity.email) {
+      try {
+        const reg = await registerWithInvite(pool, { ...identity, email: identity.email }, tx.j);
+        if (!reg.ok) {
+          await auditDenied('invite_invalid', denyLabel(identity.email, identity.sub));
+          return page(reply.header('referrer-policy', 'no-referrer'), 410, inviteInvalidPage(null));
+        }
+        decision = { ok: true, user: reg.user, firstLogin: true };
+        joined = reg.join;
+      } catch (err) {
+        // 同一個 email 剛被另一個請求建立：改走一般登入
+        if ((err as { code?: string }).code !== '23505') throw err;
+        decision = await resolveLogin(pool, identity);
+      }
+    }
     if (!decision.ok) {
       await auditDenied(decision.reason, denyLabel(identity.email, identity.sub));
       req.log.info({ reason: decision.reason }, '登入被拒絕');
@@ -207,6 +247,9 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
     }
 
     const { user, firstLogin } = decision;
+    if (tx.j && !joined) {
+      joined = await joinWithInvite(pool, { id: user.id, label: user.email }, tx.j);
+    }
     await startSession(req, reply, user.id);
     await writeAudit(pool, {
       actorId: user.id,
@@ -214,12 +257,19 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
       action: 'auth.login',
       targetType: 'user',
       targetId: user.id,
-      detail: { via: 'google', firstLogin },
+      detail: { via: 'google', firstLogin, ...(tx.j ? { invite: joined?.ok === true } : {}) },
     });
+    if (tx.j) {
+      // 成功：歡迎頁；連結已失效（例如剛好被作廢）：已登入，顯示失效說明
+      return reply.redirect(joined?.ok ? `/join/ok?c=${joined.classId}` : `/join/${tx.j}`, 302);
+    }
     return reply.redirect(safeNext(tx.x), 302);
   });
 
-  async function auditDenied(reason: DenyReason | 'test_not_listed', label: string) {
+  async function auditDenied(
+    reason: DenyReason | 'test_not_listed' | 'invite_invalid',
+    label: string,
+  ) {
     await writeAudit(pool, {
       actorId: null,
       actorLabel: label,
@@ -228,6 +278,51 @@ export const authRoutes: FastifyPluginAsync<AuthRouteOptions> = async (app, deps
       detail: { reason },
     });
   }
+
+  // ---- 邀請連結（ADR 0051）：說明頁、已登入者加入、加入後的歡迎頁 ----
+  const joinPage = (reply: FastifyReply, status: number, body: string) =>
+    noStore(reply)
+      .header('referrer-policy', 'no-referrer')
+      .header('x-robots-tag', 'noindex')
+      .code(status)
+      .type('text/html; charset=utf-8')
+      .send(body);
+
+  app.get<{ Params: { token: string } }>('/join/:token', async (req, reply) => {
+    const viewer = await deps.getViewer(req);
+    const inv = isInviteToken(req.params.token) ? await peekInvite(pool, req.params.token) : null;
+    if (!inv || inv.state !== 'ok') return joinPage(reply, 410, inviteInvalidPage(viewer));
+    const mine = viewer?.classes?.find((c) => c.id === inv.classId);
+    const alreadyIn = mine !== undefined && (mine.role === 'leader' || mine.role === inv.role);
+    return joinPage(reply, 200, invitePage(inv, viewer, alreadyIn));
+  });
+
+  app.post<{ Params: { token: string } }>(
+    '/join/:token',
+    { preHandler: guards.requireLogin },
+    async (req, reply) => {
+      const viewer = (await deps.getViewer(req))!;
+      const r = await joinWithInvite(
+        pool,
+        { id: viewer.id, label: viewer.email ?? viewer.displayName },
+        req.params.token,
+      );
+      if (!r.ok) return joinPage(reply, 410, inviteInvalidPage(viewer));
+      return reply.redirect(`/join/ok?c=${r.classId}`, 303);
+    },
+  );
+
+  app.get<{ Querystring: { c?: string } }>(
+    '/join/ok',
+    { preHandler: guards.requireLogin },
+    async (req, reply) => {
+      const viewer = (await deps.getViewer(req))!;
+      const id = /^[1-9]\d{0,14}$/.test(req.query.c ?? '') ? Number(req.query.c) : null;
+      const mine = id === null ? undefined : viewer.classes?.find((c) => c.id === id);
+      if (!mine) return reply.redirect('/', 302);
+      return joinPage(reply, 200, joinedPage(viewer, mine.name, mine.role));
+    },
+  );
 
   // ---- POST /auth/logout（需登入與 CSRF；GET 不存在）----
   app.post('/auth/logout', { preHandler: guards.requireLogin }, async (req, reply) => {

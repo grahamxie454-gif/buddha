@@ -8,6 +8,7 @@ import type {
 } from '../../db/queries/admin.js';
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
+import type { InviteRow } from '../../services/invites.js';
 import type { ReportRow } from '../../services/lectureFix.js';
 import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';
@@ -239,7 +240,68 @@ export interface ClassPageData {
   }>;
   /** 站主才有 */
   books: BookChoice[] | null;
+  /** 目前有效的邀請連結（成員連結；站主另可見班長連結） */
+  invites: InviteRow[];
+  baseUrl: string;
   flash?: Flash | null | undefined;
+}
+
+function invitesSection(d: ClassPageData): Raw {
+  const { viewer, cls } = d;
+  if (cls.archived) return html``;
+  const base = `/admin/classes/${cls.id}/invites`;
+  const one = (role: 'member' | 'leader'): Raw => {
+    const inv = d.invites.find((i) => i.role === role);
+    const label = role === 'leader' ? '班長邀請連結' : '成員邀請連結';
+    const hint =
+      role === 'leader'
+        ? '只能用一次，用過就失效；對方用 Google 登入後自動成為本班班長。'
+        : '7 天內有效、不限人數；同學用 Google 登入後自動加入本班。';
+    const id = `inv-${role}`;
+    return html`<div class="invite-box">
+      <h3>${label}</h3>
+      <p class="hint">${hint}</p>
+      ${
+        inv
+          ? html`<p>
+                <label for="${id}" class="visually-hidden">${label}</label>
+                <input
+                  id="${id}"
+                  class="mono invite-url"
+                  readonly
+                  value="${d.baseUrl}/join/${inv.token}"
+                  size="60"
+                />
+              </p>
+              <p class="muted">
+                到期：${fmtTime(inv.expiresAt)}${role === 'member' ? html`・已有 ${inv.useCount} 人使用` : ''}
+              </p>
+              <form method="post" action="${base}/${inv.id}/revoke" class="inline-form">
+                ${csrfField(viewer)}
+                <button class="btn btn-small" type="submit">
+                  作廢<span class="visually-hidden">：${label}</span>
+                </button>
+              </form>`
+          : html`<p class="muted">目前沒有有效的連結。</p>`
+      }
+      <form method="post" action="${base}" class="inline-form">
+        ${csrfField(viewer)}
+        <input type="hidden" name="role" value="${role}" />
+        <button class="btn btn-gold btn-small" type="submit">
+          ${inv ? '重新產生（舊連結作廢）' : '產生連結'}<span class="visually-hidden"
+            >：${label}</span
+          >
+        </button>
+      </form>
+    </div>`;
+  };
+  return html`<section aria-labelledby="h-invites">
+    <h2 id="h-invites">邀請連結</h2>
+    <p class="hint">
+      把連結傳給同學（LINE、Email 皆可），對方點開、用 Google 登入就會註冊並加入本班。
+    </p>
+    ${one('member')}${viewer.isOwner ? one('leader') : ''}
+  </section>`;
 }
 
 function membersSection(d: ClassPageData): Raw {
@@ -539,7 +601,7 @@ export function classPage(d: ClassPageData): string {
           </section>`
         : ''
     }
-    ${membersSection(d)} ${weeklySection(d)} ${booksSection(d)}`;
+    ${invitesSection(d)} ${membersSection(d)} ${weeklySection(d)} ${booksSection(d)}`;
   return adminPage({
     viewer,
     title: cls.name,
@@ -563,6 +625,10 @@ const ACTION_LABEL: Record<string, string> = {
   'class.unarchive': '取消封存',
   'class.books': '設定研讀的經典與層',
   'member.add': '加入成員',
+  'invite.create': '產生邀請連結',
+  'invite.revoke': '作廢邀請連結',
+  'invite.use': '用邀請連結加入',
+  'user.register': '用邀請連結註冊',
   'member.remove': '移出成員',
   'member.role': '變更班長／成員',
   'weekly.set': '設定本週研討段（整段）',

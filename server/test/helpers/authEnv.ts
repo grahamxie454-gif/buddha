@@ -135,11 +135,12 @@ export class Browser {
   async loginWithGoogle(
     google: FakeGoogle,
     identity: FakeIdentity,
-    opts: { next?: string; tamper?: TokenTamper } = {},
+    opts: { next?: string; join?: string; tamper?: TokenTamper } = {},
   ): Promise<LightMyRequestResponse> {
-    const start = await this.get(
-      `/auth/login${opts.next !== undefined ? `?next=${encodeURIComponent(opts.next)}` : ''}`,
-    );
+    const q = new URLSearchParams();
+    if (opts.next !== undefined) q.set('next', opts.next);
+    if (opts.join !== undefined) q.set('join', opts.join);
+    const start = await this.get(`/auth/login${q.size > 0 ? `?${q.toString()}` : ''}`);
     if (start.statusCode !== 302) throw new Error(`/auth/login 回 ${start.statusCode}`);
     const { path } = google.authorize(start.headers.location as string, identity, opts.tamper);
     return this.get(path);

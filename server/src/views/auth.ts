@@ -7,6 +7,7 @@ export function deniedPage(): string {
     title: '無法登入',
     body: html`<h1>無法登入</h1>
       <p>您的帳號不在名單內，請聯絡班長。</p>
+      <p class="hint">如果班長給了邀請連結，請直接開那個連結來註冊。</p>
       <p><a href="/auth/login">改用其他 Google 帳號登入</a>&emsp;<a href="/">回到首頁</a></p>`,
   });
 }

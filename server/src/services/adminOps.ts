@@ -8,6 +8,7 @@ import {
   type SentenceRow,
 } from '../db/queries/weekly.js';
 import { writeAudit } from './audit.js';
+import { INVITE_TTL_DAYS, newInviteToken } from './invites.js';
 import { emailSchema } from './users.js';
 import { parseTypedLine, pointLabel, rangeLabel, type WeeklyRange } from './weekly.js';
 
@@ -380,6 +381,84 @@ export async function setMemberRole(
       detail: { before: { userId, role: m.role }, after: { userId, role } },
     });
     return done(role === 'leader' ? `已指定「${m.name}」為班長。` : `已將「${m.name}」改為成員。`);
+  });
+}
+
+// ---------- 邀請連結（ADR 0051）----------
+
+/** 產生新的邀請連結；同一班同一角色只留一條有效連結（舊的同時作廢）。班長連結只有站主能產生。 */
+export async function createInvite(
+  pool: Pool,
+  actor: Actor,
+  classId: number,
+  role: unknown,
+): Promise<OpResult> {
+  if (role !== 'member' && role !== 'leader') {
+    return { ok: false, status: 400, message: '邀請連結的角色只能是成員或班長。' };
+  }
+  if (role === 'leader' && !actor.isOwner) {
+    return { ok: false, status: 403, message: '只有站主可以產生班長邀請連結。' };
+  }
+  return run(pool, async (db) => {
+    const cls = await lockClass(db, classId);
+    if (cls.archived) throw new OpError(400, '這個班級已封存，不能再產生邀請連結。');
+    const replaced = await db.query(
+      `UPDATE class_invites SET revoked_at = now()
+        WHERE class_id = $1 AND role = $2 AND revoked_at IS NULL AND expires_at > now()
+          AND (role = 'member' OR used_at IS NULL)`,
+      [classId, role],
+    );
+    const { rows } = await db.query<{ id: string; expires_at: Date }>(
+      `INSERT INTO class_invites (class_id, role, token, created_by, expires_at)
+       VALUES ($1, $2, $3, $4, now() + make_interval(days => $5::int)) RETURNING id, expires_at`,
+      [classId, role, newInviteToken(), actor.id, INVITE_TTL_DAYS],
+    );
+    await writeAudit(db, {
+      actorId: actor.id,
+      actorLabel: actor.label,
+      action: 'invite.create',
+      targetType: 'class',
+      targetId: classId,
+      classId,
+      detail: { inviteId: rows[0]!.id, role, replaced: replaced.rowCount ?? 0 },
+    });
+    return done(
+      role === 'leader'
+        ? `已產生「${cls.name}」的班長邀請連結（單次使用，${INVITE_TTL_DAYS} 天內有效）。`
+        : `已產生「${cls.name}」的成員邀請連結（${INVITE_TTL_DAYS} 天內有效）。`,
+    );
+  });
+}
+
+export async function revokeInvite(
+  pool: Pool,
+  actor: Actor,
+  classId: number,
+  inviteId: number,
+): Promise<OpResult> {
+  return run(pool, async (db) => {
+    await lockClass(db, classId);
+    const { rows } = await db.query<{ role: 'member' | 'leader'; revoked_at: Date | null }>(
+      `SELECT role, revoked_at FROM class_invites WHERE id = $1 AND class_id = $2 FOR UPDATE`,
+      [inviteId, classId],
+    );
+    const inv = rows[0];
+    if (!inv) throw new OpError(404, '找不到這條邀請連結。');
+    if (inv.role === 'leader' && !actor.isOwner) {
+      throw new OpError(403, '只有站主可以作廢班長邀請連結。');
+    }
+    if (inv.revoked_at) return noop('這條邀請連結已經作廢。');
+    await db.query(`UPDATE class_invites SET revoked_at = now() WHERE id = $1`, [inviteId]);
+    await writeAudit(db, {
+      actorId: actor.id,
+      actorLabel: actor.label,
+      action: 'invite.revoke',
+      targetType: 'class',
+      targetId: classId,
+      classId,
+      detail: { inviteId, role: inv.role },
+    });
+    return done(inv.role === 'leader' ? '已作廢班長邀請連結。' : '已作廢成員邀請連結。');
   });
 }
 

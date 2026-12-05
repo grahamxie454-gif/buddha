@@ -13,13 +13,16 @@ import {
   type ClassRow,
 } from '../db/queries/admin.js';
 import type { Viewer } from '../services/access.js';
+import { listActiveInvites } from '../services/invites.js';
 import {
   addMember,
   addUserByAdmin,
   clearWeekly,
   createClass,
+  createInvite,
   removeMember,
   renameClass,
+  revokeInvite,
   renameUser,
   setClassArchived,
   setClassBooks,
@@ -162,10 +165,11 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
     const v = await me(req);
     // 重新讀取（可能剛被改名／封存）
     const cls = (await getClass(deps.pool, classOf.get(req)!.id)) ?? classOf.get(req)!;
-    const [members, scriptures, books] = await Promise.all([
+    const [members, scriptures, books, invites] = await Promise.all([
       listMembers(deps.pool, cls.id),
       listClassScriptureWeekly(deps.pool, cls.id),
       v.isOwner ? listBookChoices(deps.pool, cls.id) : Promise.resolve(null),
+      listActiveInvites(deps.pool, cls.id),
     ]);
     const withGroups = await Promise.all(
       scriptures.map(async (s) => {
@@ -177,7 +181,16 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
         return { ...s, groups };
       }),
     );
-    return classPage({ viewer: v, cls, members, scriptures: withGroups, books, flash });
+    return classPage({
+      viewer: v,
+      cls,
+      members,
+      scriptures: withGroups,
+      books,
+      invites: v.isOwner ? invites : invites.filter((i) => i.role === 'member'),
+      baseUrl: deps.baseUrl,
+      flash,
+    });
   };
 
   // ---- 首頁 ----
@@ -311,6 +324,20 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       uid,
       bodyOf(req).role,
     );
+    if (!r.ok && r.status === 404) return notFound(req, reply);
+    return finish(req, reply, r, here(req), (f) => renderClass(req, f));
+  });
+
+  // 邀請連結（成員連結：班長與站主；班長連結只有站主，由服務層檢查）
+  app.post(
+    '/admin/classes/:id/invites',
+    classLeader,
+    classAction((req, a, id) => createInvite(deps.pool, a, id, bodyOf(req).role)),
+  );
+  app.post('/admin/classes/:id/invites/:inviteId/revoke', classLeader, async (req, reply) => {
+    const iid = parseId((req.params as { inviteId: string }).inviteId);
+    if (iid === null) return notFound(req, reply);
+    const r = await revokeInvite(deps.pool, actorOf(await me(req)), classId(req), iid);
     if (!r.ok && r.status === 404) return notFound(req, reply);
     return finish(req, reply, r, here(req), (f) => renderClass(req, f));
   });

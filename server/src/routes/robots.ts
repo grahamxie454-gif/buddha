@@ -6,6 +6,7 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 Disallow: /auth
+Disallow: /join
 Disallow: /me
 Disallow: /*/layer/
 `;

@@ -462,11 +462,11 @@ describe('安全與標頭', () => {
     }
   });
 
-  it('robots.txt：允許書本頁，禁止 /admin /api /auth /me', async () => {
+  it('robots.txt：允許書本頁，禁止 /admin /api /auth /join /me', async () => {
     const res = await get('/robots.txt');
     expect(res.statusCode).toBe(200);
     expect(res.headers['content-type']).toMatch(/text\/plain/);
-    for (const p of ['/admin', '/api', '/auth', '/me'])
+    for (const p of ['/admin', '/api', '/auth', '/join', '/me'])
       expect(res.body).toContain(`Disallow: ${p}`);
     expect(res.body).not.toMatch(/Disallow:\s*\/\s*$/m);
   });
