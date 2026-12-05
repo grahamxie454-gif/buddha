@@ -179,6 +179,74 @@ test('上一段／下一段、快進快退、重播本段', async ({ page }) => 
   ).toBe(min0);
 });
 
+test('A 面結尾語句沒說完：播到面尾自動換 B 面接著播，到 B 面第一段結尾才暫停；兩段一起標亮', async ({
+  page,
+}) => {
+  type Tr = { ord: number; title: string; audioUrl: string; blocks: number[][] };
+  const tracks: Tr[] = JSON.parse(
+    (await page.locator('#lect-bar').getAttribute('data-tracks')) ?? '[]',
+  );
+  const i = tracks.findIndex((t, k) => {
+    const last = t.blocks[t.blocks.length - 1];
+    return k < tracks.length - 1 && last?.[2] === 1 && last?.[3] === 1;
+  });
+  if (i < 0) test.skip(true, '本段沒有「面尾語句未說完」的講次');
+  const a = tracks[i]!;
+  const b = tracks[i + 1]!;
+  const firstText = b.blocks.findIndex((x) => x[2] === 1);
+  // 點選落在 A 面的任一句，再用「下一段」走到 A 面最後一塊
+  const sent = page.locator(`#yuanwen-content .sn[data-j^="${a.ord}."]`).first();
+  if ((await sent.count()) === 0) test.skip(true, '沒有句子對到這一講');
+  await sent.click();
+  for (let k = 0; k < a.blocks.length + 2; k++) {
+    if ((await page.locator('#lb-label').textContent())?.includes('播完會接續')) break;
+    await page.locator('#lb-next').click();
+  }
+  await expect(page.locator('#lb-label')).toContainText(`播完會接續 ${b.title}`);
+  // 兩塊一起標亮
+  await page.getByRole('tab', { name: /日常老和尚講記/ }).click();
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const h = CSS.highlights.get('lect-sel');
+        return h ? [...h].length : 0;
+      }),
+    )
+    .toBe(2);
+  await page.locator('#lb-play').click();
+  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  const aEnd = Number(await page.locator('#lb-seek').getAttribute('max'));
+  await page.evaluate((e) => {
+    (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
+  }, aEnd);
+  await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(1.5));
+  // 換到 B 面的音檔、仍在播放，並停在 B 面第一段的起點附近
+  await expect(page.locator('#lb-label')).toContainText(`講記 ${b.title}`);
+  await expect(page.locator('#lb-label')).toContainText(`接續 ${a.title}`);
+  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  expect(
+    await page.evaluate(() => (document.getElementById('lect-audio') as HTMLAudioElement).src),
+  ).toBe(b.audioUrl);
+  const bStart = b.blocks[firstText]![0]!;
+  expect(
+    await page.evaluate(
+      () => (document.getElementById('lect-audio') as HTMLAudioElement).currentTime,
+    ),
+  ).toBe(bStart);
+  // 播到 B 面第一段結尾就暫停
+  const bEnd = Number(await page.locator('#lb-seek').getAttribute('max'));
+  await page.evaluate((e) => {
+    (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
+  }, bEnd);
+  await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(1.5));
+  await expect(page.locator('#lb-play')).toHaveText('播放');
+  await expect(page.locator('#lb-live')).toContainText('本段講記播完');
+  if (SHOTS) {
+    mkdirSync(SHOTS, { recursive: true });
+    await page.screenshot({ path: join(SHOTS, 'lecture-tape-chain.png') });
+  }
+});
+
 test('沒有對到講記的句子：提示，不改變播放位置', async ({ page }) => {
   const none = page.locator('#yuanwen-content .sn[data-n]:not([data-j])').first();
   if ((await none.count()) === 0) test.skip(true, '本段每句都有對應');

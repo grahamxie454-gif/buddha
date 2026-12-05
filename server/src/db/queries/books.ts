@@ -258,8 +258,8 @@ export interface LectureTrack {
   ord: number;
   title: string | null;
   audioUrl: string | null;
-  /** [起秒, 終秒|null, 有無文字(1/0)]；匯入資料沒有時間點時為空陣列 */
-  blocks: [number, number | null, number][];
+  /** [起秒, 終秒|null, 有無文字(1/0), 結尾未說完(1/0)]；匯入資料沒有時間點時為空陣列 */
+  blocks: [number, number | null, number, number?][];
 }
 
 export async function loadLectureTracks(

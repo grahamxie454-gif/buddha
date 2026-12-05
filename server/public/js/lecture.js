@@ -63,6 +63,7 @@ export function initLecture(tabs) {
   // 目前位置：講次、區塊、是否為約略
   let cur = null; // { ord, block, approx, n }
   let pending = null; // 等 metadata 載入後要跳的秒數
+  let playAfterLoad = false; // 換到下一面的音檔後，載入完成就接著播
   let raf = 0;
   let lastTarget = null;
 
@@ -102,19 +103,63 @@ export function initLecture(tabs) {
       .filter((i) => i >= 0);
   }
 
+  /** 同一段裡，排在這一講後面（前面）的一講。A 面接 B 面、B 面接下一講 A 面。 */
+  function nextTrackOf(ord, dir = 1) {
+    const i = tracks.findIndex((t) => t.ord === ord);
+    return i >= 0 ? (tracks[i + dir] ?? null) : null;
+  }
+  /**
+   * 這個區塊是音檔最後一塊時，下一面接續的區塊（沒有就 null）。
+   * 'open'：只在這塊結尾語句沒說完時算接續（標亮用）；'play'：連續播放開啟時一律接續。
+   */
+  function chainOf(ord, block, mode) {
+    const bs = blocksOf(ord);
+    const b = bs[block];
+    if (!b || block !== bs.length - 1 || !b[2]) return null;
+    if (!b[3] && !(mode === 'play' && settings.cont)) return null;
+    const nt = nextTrackOf(ord);
+    if (!nt?.audioUrl) return null;
+    const f = textBlocks(nt.ord)[0];
+    return f === undefined ? null : { ord: nt.ord, block: f };
+  }
+  /** 這個區塊是下一面的第一塊，而上一面結尾語句沒說完時，上一面的最後一塊。 */
+  function headOf(ord, block) {
+    if (block !== textBlocks(ord)[0]) return null;
+    const pt = nextTrackOf(ord, -1);
+    if (!pt?.audioUrl) return null;
+    const last = blocksOf(pt.ord).length - 1;
+    const c = chainOf(pt.ord, last, 'open');
+    return c && c.ord === ord && c.block === block ? { ord: pt.ord, block: last } : null;
+  }
+  /** 全段範圍內的上一個／下一個有文字的區塊（可跨到另一面）。 */
+  function neighbor(ord, block, dir) {
+    const tb = textBlocks(ord);
+    const k = tb.indexOf(block) + dir;
+    if (tb[k] !== undefined) return { ord, block: tb[k] };
+    const t = nextTrackOf(ord, dir);
+    if (!t?.audioUrl) return null;
+    const tt = textBlocks(t.ord);
+    const b = dir > 0 ? tt[0] : tt[tt.length - 1];
+    return b === undefined ? null : { ord: t.ord, block: b };
+  }
+
   function render() {
     if (!cur) return;
     const t = byOrd.get(cur.ord);
     const r = blockRange(cur.ord, cur.block);
     const tb = textBlocks(cur.ord);
     const idx = tb.indexOf(cur.block);
+    const head = headOf(cur.ord, cur.block);
+    const tail = chainOf(cur.ord, cur.block, 'open');
     label.textContent =
       `講記 ${t?.title ?? ''}\u3000${fmt(r?.start ?? 0)} – ${r?.end !== null && r?.end !== undefined ? fmt(r.end) : '結尾'}` +
       (tb.length > 0
-        ? `\u3000（第 ${idx + 1}／${tb.length} 段${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}）`
+        ? `\u3000（第 ${idx + 1}／${tb.length} 段${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}` +
+          `${head ? `，接續 ${byOrd.get(head.ord)?.title ?? '上一面'} 結尾` : ''}` +
+          `${tail ? `，播完會接續 ${byOrd.get(tail.ord)?.title ?? '下一面'}` : ''}）`
         : '');
-    $('lb-prev').disabled = idx <= 0;
-    $('lb-next').disabled = idx < 0 || idx >= tb.length - 1;
+    $('lb-prev').disabled = idx < 0 || neighbor(cur.ord, cur.block, -1) === null;
+    $('lb-next').disabled = idx < 0 || neighbor(cur.ord, cur.block, 1) === null;
     updateProgress();
   }
 
@@ -174,27 +219,37 @@ export function initLecture(tabs) {
     for (const el of lastTarget ?? []) el.classList.remove('is-sync-target');
     lastTarget = null;
   }
-  function paintHl({ scroll }) {
-    clearHl();
-    if (!cur) return;
-    const item = itemEl(cur.ord);
+  /** 一個區塊在講記分頁裡的範圍與段落元素。 */
+  function rangeOf(ord, block) {
+    const item = itemEl(ord);
     const body = item?.querySelector('.content');
-    if (!item || !body) return;
+    if (!item || !body) return null;
     const marks = [...body.querySelectorAll('span.tc')];
-    const j = cur.block;
-    if (marks.length === 0) return;
+    if (marks.length === 0) return null;
     const range = document.createRange();
-    if (j === 0) range.setStart(body, 0);
-    else if (marks[j - 1]) range.setStartAfter(marks[j - 1]);
-    else return;
-    if (marks[j]) range.setEndBefore(marks[j]);
+    if (block === 0) range.setStart(body, 0);
+    else if (marks[block - 1]) range.setStartAfter(marks[block - 1]);
+    else return null;
+    if (marks[block]) range.setEndBefore(marks[block]);
     else range.setEnd(body, body.childNodes.length);
     item.open = true;
     const els = [...body.querySelectorAll('p, blockquote')].filter(
       (e) => range.intersectsNode(e) && e.textContent.trim() !== '',
     );
+    return { range, els };
+  }
+  function paintHl({ scroll }) {
+    clearHl();
+    if (!cur) return;
+    // 語句橫跨 A、B 兩面時，兩塊一起標亮
+    const parts = [headOf(cur.ord, cur.block), cur, chainOf(cur.ord, cur.block, 'open')]
+      .filter(Boolean)
+      .map((p) => rangeOf(p.ord, p.block))
+      .filter(Boolean);
+    if (parts.length === 0) return;
+    const els = parts.flatMap((p) => p.els);
     if (hasHighlightApi()) {
-      CSS.highlights.set(HL_NAME, new Highlight(range));
+      CSS.highlights.set(HL_NAME, new Highlight(...parts.map((p) => p.range)));
     } else {
       for (const e of els) e.classList.add('is-sync-target');
       lastTarget = els;
@@ -213,6 +268,7 @@ export function initLecture(tabs) {
   /** 定位到某講某區塊（不播放）。 */
   function setPos(ord, block, { approx = false, fixed = false, n = null, scroll = true, announce = true } = {}) {
     if (!loadTrack(ord)) return;
+    playAfterLoad = false;
     cur = { ord, block, approx, fixed, n };
     const r = blockRange(ord, block);
     audio.pause();
@@ -245,14 +301,55 @@ export function initLecture(tabs) {
         }
       }
     } else if (r && r.end !== null && t >= r.end - 0.03) {
+      if (advanceTape()) return;
       audio.pause();
       audio.currentTime = r.end;
       say('本段講記播完，已暫停');
+      endHint();
       updateProgress();
       return;
     }
     updateProgress();
     raf = requestAnimationFrame(tick);
+  }
+
+  /** 到了音檔結尾，語句還沒說完（或連續播放開啟）：換到下一面接著播。 */
+  function advanceTape() {
+    if (!cur || playAfterLoad) return false;
+    const nx = chainOf(cur.ord, cur.block, 'play');
+    if (!nx) return false;
+    goTo(nx, true, { n: cur.n });
+    say(`已接續播放下一面 ${byOrd.get(nx.ord)?.title ?? ''}`);
+    return true;
+  }
+
+  /** 移到某講某區塊；可跨到另一面（要等新音檔載入後再播）。 */
+  function goTo(t, wantPlay, extra = {}) {
+    const changed = byOrd.get(t.ord)?.audioUrl !== currentSrc;
+    if (!loadTrack(t.ord)) return;
+    cur = { ord: t.ord, block: t.block, approx: false, fixed: false, n: cur?.n ?? null, ...extra };
+    seekTo(blockRange(t.ord, t.block)?.start ?? 0);
+    render();
+    paintHl({ scroll: true });
+    if (wantPlay) {
+      if (changed) playAfterLoad = true;
+      else play();
+    }
+  }
+
+  /** 這是整段最後一面的結尾：提示可接著聽下一段。 */
+  function endHint() {
+    if (!cur) return;
+    const bs = blocksOf(cur.ord);
+    if (cur.block !== bs.length - 1 || nextTrackOf(cur.ord)) return;
+    const a = document.querySelector('a[rel="next"][href]');
+    label.textContent = '這一面已播完。';
+    if (a) {
+      const link = document.createElement('a');
+      link.href = a.getAttribute('href');
+      link.textContent = '接著聽下一段 ›';
+      label.append('接續的內容在下一段：', link);
+    }
   }
 
   function startLoop() {
@@ -264,12 +361,16 @@ export function initLecture(tabs) {
     // 片段已播完停在結尾：接著聽下一段
     const r = blockRange(cur.ord, cur.block);
     if (r && r.end !== null && audio.currentTime >= r.end - 0.05 && !settings.cont) {
-      const tb = textBlocks(cur.ord);
-      const next = tb[tb.indexOf(cur.block) + 1];
-      if (next !== undefined) {
-        cur = { ...cur, block: next, approx: false, fixed: false };
-        render();
-        paintHl({ scroll: true });
+      const nx = neighbor(cur.ord, cur.block, 1);
+      if (nx) {
+        if (nx.ord === cur.ord) {
+          cur = { ...cur, block: nx.block, approx: false, fixed: false };
+          render();
+          paintHl({ scroll: true });
+        } else {
+          goTo(nx, true);
+          return;
+        }
       }
     }
     for (const a of document.querySelectorAll('audio.lect-audio')) a.pause();
@@ -293,15 +394,25 @@ export function initLecture(tabs) {
     startLoop();
   });
   audio.addEventListener('pause', () => setPlayingUi(false));
-  audio.addEventListener('ended', () => setPlayingUi(false));
+  audio.addEventListener('ended', () => {
+    if (playAfterLoad) return;
+    if (advanceTape()) return;
+    setPlayingUi(false);
+    endHint();
+  });
   audio.addEventListener('loadedmetadata', () => {
     if (pending !== null) {
       audio.currentTime = pending;
       pending = null;
     }
     render();
+    if (playAfterLoad) {
+      playAfterLoad = false;
+      play();
+    }
   });
   audio.addEventListener('error', () => {
+    playAfterLoad = false;
     label.textContent = '講記音檔載入失敗，請稍後再試。';
     setPlayingUi(false);
   });
@@ -333,16 +444,9 @@ export function initLecture(tabs) {
   });
   function move(dir) {
     if (!cur) return;
-    const tb = textBlocks(cur.ord);
-    const next = tb[tb.indexOf(cur.block) + dir];
-    if (next === undefined) return;
-    const wasPlaying = !audio.paused;
-    cur = { ...cur, block: next, approx: false, fixed: false };
-    const r = blockRange(cur.ord, next);
-    seekTo(r?.start ?? 0);
-    render();
-    paintHl({ scroll: true });
-    if (wasPlaying) play();
+    const nx = neighbor(cur.ord, cur.block, dir);
+    if (!nx) return;
+    goTo(nx, !audio.paused);
   }
   $('lb-prev').addEventListener('click', () => move(-1));
   $('lb-next').addEventListener('click', () => move(1));

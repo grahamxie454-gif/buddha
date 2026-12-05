@@ -111,7 +111,7 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
     );
     const row = it.rows[0];
     const blocks = Array.isArray(row?.blocks)
-      ? (row.blocks as [number, number | null, number][])
+      ? (row.blocks as [number, number | null, number, number?][])
       : [];
     if (!row?.title || !blocks[block] || blocks[block]![2] !== 1) {
       throw new FixError(400, '這一講沒有這個段落，請重新整理頁面後再試。');

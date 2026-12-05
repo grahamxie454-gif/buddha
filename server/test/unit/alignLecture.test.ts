@@ -37,6 +37,19 @@ describe('parseLecture', () => {
     expect(p.blocks[3]!.end).toBeNull();
   });
 
+  it('區塊最後一個字不是句末標點時 openEnd 為真（A 面結尾語句沒說完）', () => {
+    const p = parseLecture(
+      tape(
+        `<p>${tc(5)}說到一半的話<em>還沒</em>${tc(60)}完整的一句話。</p>`,
+        `<p>「引號結尾」${tc(90)}</p>`,
+      ),
+      200,
+    );
+    expect(p.blocks.map((b) => b.openEnd)).toEqual([false, true, false, false]);
+    const q = parseLecture(`<p>${tc(5)}前面的話，接著說。</p>`, 100);
+    expect(q.blocks.map((b) => b.openEnd)).toEqual([false, false]);
+  });
+
   it('沒有標記時只有一個區塊', () => {
     const p = parseLecture('<p>只有文字。</p>', 100);
     expect(p.markers).toBe(0);

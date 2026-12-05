@@ -22,6 +22,8 @@ export interface LectureBlock {
   end: number | null;
   /** 區塊內是否有文字 */
   hasText: boolean;
+  /** 區塊最後一個字不是句末標點（語句在區塊結尾還沒說完，例如 A 面結尾接 B 面開頭） */
+  openEnd: boolean;
 }
 
 export interface LectureQuote {
@@ -37,6 +39,8 @@ export interface LectureParse {
 }
 
 const HAN = /\p{Script=Han}/u;
+/** 句末標點（含右引號、右括號）。 */
+const SENTENCE_END = /[。！？!?…」』）)”’]/;
 
 /** 只留漢字。 */
 export function hanOnly(s: string): string {
@@ -49,6 +53,7 @@ export function hanOnly(s: string): string {
 export function parseLecture(html: string, durationSec: number | null): LectureParse {
   const times: number[] = [];
   const blockText: boolean[] = [false];
+  const blockLast: string[] = [''];
   const quotes: LectureQuote[] = [];
   let quoteDepth = 0;
   let quoteBuf = '';
@@ -61,6 +66,7 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
           if (Number.isFinite(t) && t >= 0) {
             times.push(t);
             blockText.push(false);
+            blockLast.push('');
           }
           return;
         }
@@ -74,6 +80,8 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
       },
       ontext(text) {
         if (HAN.test(text)) blockText[blockText.length - 1] = true;
+        const trimmed = text.trim();
+        if (trimmed !== '') blockLast[blockLast.length - 1] = trimmed.slice(-1);
         if (quoteDepth > 0) quoteBuf += text;
       },
       onclosetag(name) {
@@ -93,6 +101,7 @@ export function parseLecture(html: string, durationSec: number | null): LectureP
     start: j === 0 ? 0 : times[j - 1]!,
     end: j < times.length ? times[j]! : durationSec,
     hasText,
+    openEnd: hasText && !SENTENCE_END.test(blockLast[j] ?? ''),
   }));
   return { blocks, quotes, markers: times.length };
 }
