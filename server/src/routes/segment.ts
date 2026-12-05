@@ -116,6 +116,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         ),
         paneFooter,
         defaultTab,
+        syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
         weekly,
       }),
     );

@@ -1,5 +1,7 @@
 // 右欄分頁（WAI-ARIA tabs）：左右鍵、Home、End 移動並啟用；切換不重新載入頁面。
 // 延後載入的層（面板有 data-src）在第一次顯示時取得 HTML 片段。
+import { parseHash, setHash } from './hashstate.js';
+
 const STORE_KEY = 'buddha:layer';
 
 function loadPanel(panel) {
@@ -15,6 +17,8 @@ function loadPanel(panel) {
     .then((text) => {
       panel.innerHTML = text;
       panel.dataset.loaded = '1';
+      // 逐句對應等功能在片段載入後接手
+      panel.dispatchEvent(new CustomEvent('layerloaded', { bubbles: true }));
     })
     .catch(() => {
       panel.textContent = '';
@@ -37,9 +41,13 @@ function loadPanel(panel) {
     });
 }
 
-export function initTabs(defaultLayer) {
+/**
+ * @param {string} defaultLayer 伺服器預設分頁
+ * @param {string} [syncLayer] 逐句對應的層（網址只有 s= 時開這一層）
+ */
+export function initTabs(defaultLayer, syncLayer) {
   const tablist = document.querySelector('[role="tablist"]');
-  if (!tablist) return;
+  if (!tablist) return null;
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
   const panels = new Map(
     [...document.querySelectorAll('[role="tabpanel"]')].map((p) => [p.dataset.layer, p]),
@@ -62,7 +70,7 @@ export function initTabs(defaultLayer) {
     const panel = panels.get(code);
     if (panel) loadPanel(panel);
     if (scroller) scroller.scrollTop = scrollPos.get(code) ?? 0;
-    if (hash) history.replaceState(null, '', `#layer=${code}`);
+    if (hash) setHash({ layer: code });
     if (store) {
       try {
         localStorage.setItem(STORE_KEY, code);
@@ -91,7 +99,8 @@ export function initTabs(defaultLayer) {
   });
 
   // 起始分頁：網址 #layer=… > 上次所選（該段有內容才採用）> 伺服器預設
-  const fromHash = /^#layer=([\w-]+)$/.exec(location.hash)?.[1];
+  const hs = parseHash();
+  const fromHash = hs.layer ?? (hs.s && syncLayer ? syncLayer : null);
   let stored = null;
   try {
     stored = localStorage.getItem(STORE_KEY);
@@ -108,7 +117,15 @@ export function initTabs(defaultLayer) {
   else if (current) loadPanel(panels.get(current));
 
   addEventListener('hashchange', () => {
-    const c = /^#layer=([\w-]+)$/.exec(location.hash)?.[1];
+    const c = parseHash().layer;
     if (c && usable(c) && c !== current) select(c, { hash: false });
   });
+
+  return {
+    select,
+    current: () => current,
+    usable,
+    panel: (code) => panels.get(code) ?? null,
+    label: (code) => tabs.find((t) => t.dataset.layer === code)?.firstChild?.textContent?.trim() ?? '',
+  };
 }

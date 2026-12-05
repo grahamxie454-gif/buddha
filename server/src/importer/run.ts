@@ -32,6 +32,7 @@ export async function importScripture(
       dryRun,
       tables: result.tables,
       coverage: layerCoverage(plan),
+      sync: plan.sync,
       warnings,
     };
     if (!dryRun) {
@@ -44,7 +45,7 @@ export async function importScripture(
         [
           '系統（匯入程式）',
           plan.scripture.code,
-          { tables: report.tables, coverage: report.coverage, warnings },
+          { tables: report.tables, coverage: report.coverage, sync: plan.sync, warnings },
         ],
       );
     }

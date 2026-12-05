@@ -2,6 +2,7 @@ import './layers.js';
 import { initDrawer } from './drawer.js';
 import { initNotes } from './notes.js';
 import { saveProgress } from './progress.js';
+import { initSync } from './sync.js';
 import { initTabs } from './tabs.js';
 import { initTree } from './tree.js';
 
@@ -9,9 +10,10 @@ document.documentElement.classList.add('js');
 
 const reader = document.querySelector('.reader');
 if (reader) {
-  const { scripture, segId, segTitle, defaultLayer } = reader.dataset;
+  const { scripture, segId, segTitle, defaultLayer, syncLayer } = reader.dataset;
   if (scripture && segId && segTitle) saveProgress(scripture, segId, segTitle);
-  initTabs(defaultLayer);
+  const tabs = initTabs(defaultLayer, syncLayer || undefined);
+  if (syncLayer) initSync(tabs, syncLayer);
 }
 initNotes();
 initDrawer();

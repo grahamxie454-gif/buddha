@@ -15,6 +15,8 @@ export interface ImportReport {
   dryRun: boolean;
   tables: Record<TableName, TableStats>;
   coverage: LayerCoverage[];
+  /** 逐句對應（原文→四家合註）統計 */
+  sync?: { segments: number; total: number; matched: number };
   warnings: string[];
 }
 
@@ -66,6 +68,13 @@ export function formatReport(r: ImportReport): string {
   lines.push('各層有內容的段數（供抽查）：');
   for (const c of r.coverage)
     lines.push(`  ${c.code}（${c.label}）：${c.segments} 段、${c.rows} 筆`);
+  if (r.sync && r.sync.total > 0) {
+    const pct = ((r.sync.matched / r.sync.total) * 100).toFixed(1);
+    lines.push('');
+    lines.push(
+      `逐句對應（原文→四家合註）：${r.sync.segments} 段、${r.sync.total} 句，對到 ${r.sync.matched} 句（${pct}%）`,
+    );
+  }
   if (r.warnings.length > 0) {
     lines.push('');
     lines.push(`警告（${r.warnings.length}）：`);

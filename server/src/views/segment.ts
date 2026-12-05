@@ -46,6 +46,8 @@ export interface SegmentPageData {
   paneFooter: Raw;
   /** 預設顯示的分頁（第一個有內容者） */
   defaultTab: string | null;
+  /** 逐句對應的層代號（四家合註；此人看不到該層或本段沒有對到的句子時為 null） */
+  syncLayer?: string | null;
 }
 
 export function layerTabId(code: string): string {
@@ -181,12 +183,16 @@ export function segmentPage(d: SegmentPageData): string {
   );
 
   const active = d.defaultTab ?? d.tabs[0]?.code ?? null;
+  // 逐句對應：只有原文真的有 .sent 句子、且合註分頁存在時才啟用
+  const syncLabel = d.tabs.find((t) => t.code === d.syncLayer)?.label;
+  const syncLayer = syncLabel && d.yuanwen.html.includes('class="sent"') ? d.syncLayer : null;
   const body = html`<div
       class="reader"
       data-scripture="${code}"
       data-seg-id="${seg.segId}"
       data-seg-title="${seg.title}"
       data-default-layer="${active ?? ''}"
+      ${syncLayer ? html`data-sync-layer="${syncLayer}"` : ''}
     >
       <div class="reader-head">
         ${crumbs(catalog, seg)}
@@ -214,9 +220,15 @@ export function segmentPage(d: SegmentPageData): string {
           </nav>
         </div>
       </div>
+      <p class="visually-hidden" id="sync-live" role="status" aria-live="polite"></p>
       <div class="reader-cols">
         <section class="pane pane-left" aria-labelledby="h-yuanwen">
           <h2 class="pane-title" id="h-yuanwen">${yuanwenLabel}</h2>
+          ${
+            syncLayer
+              ? html`<p class="sync-hint js-only">點選一句原文，右欄跳到「${syncLabel}」對應處</p>`
+              : ''
+          }
           <div class="pane-scroll" tabindex="0">
             <div class="content prose scripture-kai-block layer-yuanwen" id="yuanwen-content">
               ${raw(d.yuanwen.html)}

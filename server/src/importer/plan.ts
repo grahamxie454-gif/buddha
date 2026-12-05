@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { alignSentences } from './alignSentences.js';
 import { plainText, sanitizeHtml } from './sanitize.js';
 import type { KepanNodeData, ScriptureData } from './types.js';
 
@@ -72,6 +73,8 @@ export interface Plan {
   segments: PlannedSegment[];
   layers: PlannedLayer[];
   content: PlannedContent[];
+  /** 逐句對應（原文→四家合註）的統計：有合註的段、句子總數、對到的句數 */
+  sync: { segments: number; total: number; matched: number };
 }
 
 /** 鍵排序後的 JSON，讓雜湊不受鍵順序影響。 */
@@ -166,13 +169,31 @@ export function buildPlan(data: ScriptureData): Plan {
   }));
 
   const content: PlannedContent[] = [];
+  const sync = { segments: 0, total: 0, matched: 0 };
+  const yuanwenLayer = config.layers.find((l) => l.kind === 'yuanwen');
+  const hezhuLayer = config.layers.find((l) => l.kind === 'hezhu');
   for (const seg of segments) {
     const f = files.get(seg.segId)!;
+    // 逐句對應：原文每句包 .sent、合註加 .hz-anchor（只加標記，不改文字）
+    const yItem = yuanwenLayer ? f.content.get(yuanwenLayer.jsonKey)?.[0] : undefined;
+    const hItem = hezhuLayer ? f.content.get(hezhuLayer.jsonKey)?.[0] : undefined;
+    const aligned =
+      yItem && hItem ? alignSentences(sanitizeHtml(yItem.html), sanitizeHtml(hItem.html)) : null;
+    if (aligned) {
+      sync.segments++;
+      sync.total += aligned.total;
+      sync.matched += aligned.matched;
+    }
     for (const layer of config.layers) {
       const items = f.content.get(layer.jsonKey);
       if (!items) continue;
       items.forEach((it, ord) => {
-        const html = sanitizeHtml(it.html);
+        const html =
+          aligned && layer === yuanwenLayer && ord === 0
+            ? aligned.yuanwen
+            : aligned && layer === hezhuLayer && ord === 0
+              ? aligned.hezhu
+              : sanitizeHtml(it.html);
         const row = {
           segId: seg.segId,
           layerCode: layer.code,
@@ -203,5 +224,6 @@ export function buildPlan(data: ScriptureData): Plan {
     segments,
     layers,
     content,
+    sync,
   };
 }

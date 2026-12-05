@@ -34,6 +34,16 @@ describe('sanitizeHtml（架構 §9.3）', () => {
     expect(sanitizeHtml('<img src="javascript:x">')).not.toMatch(/javascript/i);
   });
 
+  it('保留逐句對應的標記（span 的 class 與 data-s），其他 data-* 與非 span 的 data-s 一律移除', () => {
+    const mark =
+      '<span class="sent" data-s="3">甲</span><span class="hz-anchor" data-s="3"></span>';
+    expect(sanitizeHtml(mark)).toBe(mark);
+    const out = sanitizeHtml(
+      '<p data-s="1" data-x="2"><span data-x="2" data-s="4" style="x:y">乙</span></p>',
+    );
+    expect(out).toBe('<p><span data-s="4">乙</span></p>');
+  });
+
   it('保留 class（如 scripture-kai、supannotation-ba）與頁碼標記', () => {
     const html =
       '<p class="no-indent"><span class="scripture-kai">敬禮</span><span class="supannotation-ba">註</span><span class="pg">〔P.3〕</span></p>';

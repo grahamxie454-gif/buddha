@@ -862,3 +862,56 @@ html.js .js-fallback {
 .my-note-excerpt {
   overflow-wrap: anywhere;
 }
+
+/* 逐句對應（ADR 0029、0043）：點原文一句，右欄四家合註標亮對應範圍 */
+:root {
+  --sync-bg: #f8ebc9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sync-bg: #383020;
+  }
+}
+.sync-hint {
+  margin: 0;
+  padding: 0.25rem 1rem;
+  font-size: 0.85rem;
+  color: var(--soft);
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+/* 只有 JS 啟用後的句子才有點選效果（.sync-on），沒對到的句子根本沒有 .sent */
+.sync-on .sent {
+  cursor: pointer;
+  border-radius: 0.2em;
+  text-decoration: underline dotted transparent;
+  text-underline-offset: 0.25em;
+}
+.sync-on .sent:hover {
+  text-decoration-color: var(--accent);
+}
+.sync-on .sent:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.sync-on .sent.is-selected {
+  background: var(--sync-bg);
+  text-decoration-color: var(--accent);
+}
+/* 右欄：CSS Custom Highlight API；不支援的瀏覽器改標示對應的區塊 */
+::highlight(hz-sel) {
+  background-color: var(--sync-bg);
+}
+.is-sync-target {
+  background: var(--sync-bg);
+  box-shadow: -0.35rem 0 0 var(--sync-bg);
+}
+.hz-anchor {
+  scroll-margin-top: 1rem;
+}
+@media (max-width: 900px) {
+  /* 窄螢幕：分頁列 sticky 置頂，捲到標記時留出它的高度 */
+  .hz-anchor {
+    scroll-margin-top: 4.5rem;
+  }
+}

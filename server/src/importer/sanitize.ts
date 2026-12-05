@@ -13,6 +13,8 @@ const OPTIONS: sanitize.IOptions = {
   ],
   allowedAttributes: {
     '*': ['class', 'title'],
+    // 逐句對應標記（alignSentences）：span.sent / span.hz-anchor 的句序號
+    span: ['data-s'],
     td: ['colspan', 'rowspan'],
     th: ['colspan', 'rowspan'],
     a: ['href'],
