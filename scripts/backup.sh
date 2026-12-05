@@ -228,7 +228,7 @@ run_backup() {
   _name="buddha-$(date '+%Y%m%d-%H%M')"
   ST_DUMP="$_name.dump"
   _dump="$BACKUP_DIR/$ST_DUMP"
-  _tmp="$BACKUP_DIR/.tmp-$ST_DUMP"
+  _tmp="$BACKUP_DIR/.tmp-$ST_DUMP.$$"   # 加上行程編號：就算兩個備份同一分鐘執行，暫存檔也不會互相覆蓋
   log INFO "開始備份資料庫 $PGDATABASE → $ST_DUMP"
 
   ST_STAGE=pg_dump
@@ -252,7 +252,7 @@ run_backup() {
     lock_write_info "$LOCK_DIR"
     mkdir -p "$PENDING_DIR"
     ST_AGE="$ST_DUMP.age"
-    _age_tmp="$PENDING_DIR/.tmp-$ST_AGE"
+    _age_tmp="$PENDING_DIR/.tmp-$ST_AGE.$$"
     _err=$(encrypt_file "$_dump" "$_age_tmp") || {
       rm -f "$_age_tmp"
       ST_AGE=""

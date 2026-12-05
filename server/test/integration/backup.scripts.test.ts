@@ -471,7 +471,11 @@ suite('backup.sh（驗收 2–5）', () => {
         ),
       );
       expect(codes.filter((x) => x === 0).length).toBeGreaterThanOrEqual(1);
-      for (const x of codes) expect([0, 7]).toContain(x);
+      const why = () =>
+        existsSync(join(c.dir, 'backup.log'))
+          ? readFileSync(join(c.dir, 'backup.log'), 'utf8')
+          : '（沒有日誌）';
+      for (const x of codes) expect([0, 7], why()).toContain(x);
       expect(status(c).status).toBe('ok');
       expect(existsSync(join(c.dir, '.lock'))).toBe(false);
     }
