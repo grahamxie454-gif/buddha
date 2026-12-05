@@ -1,12 +1,8 @@
 import type pg from 'pg';
 import { listPublicScriptures, type ScriptureCard } from '../db/queries/books.js';
-import {
-  listClassesOf,
-  listClassScriptures,
-  listWeeklyOfClass,
-  type PortalClass,
-  type PortalWeekly,
-} from '../db/queries/portal.js';
+import { listClassesOf, listClassScriptures, type PortalClass } from '../db/queries/portal.js';
+import { listWeeklyOfClass } from '../db/queries/weekly.js';
+import type { WeeklyRange } from './weekly.js';
 import type { Viewer } from './access.js';
 
 type Db = Pick<pg.Pool, 'query'>;
@@ -17,7 +13,7 @@ export interface PortalData {
   /** 登入者的班級；訪客為空 */
   classes: PortalClass[];
   currentClass: PortalClass | null;
-  weekly: PortalWeekly[];
+  weekly: WeeklyRange[];
   classScriptures: ScriptureCard[];
 }
 

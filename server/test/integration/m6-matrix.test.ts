@@ -131,6 +131,13 @@ const ROWS: Row[] = [
   },
   {
     method: 'POST',
+    pattern: '/admin/classes/:id/weekly/range',
+    visitor: 302,
+    member: 403,
+    leaderOther: 404,
+  },
+  {
+    method: 'POST',
     pattern: '/admin/classes/:id/weekly/clear',
     visitor: 302,
     member: 403,
@@ -174,6 +181,7 @@ const FORMS: Record<string, Record<string, string | string[]>> = {
   '/admin/classes/:p/members/:p/role': { role: 'leader' },
   '/admin/classes/:p/books': { scripture: 'mini' },
   '/admin/classes/:p/weekly': { scripture: 'mini', segment: '1.1' },
+  '/admin/classes/:p/weekly/range': { scripture: 'mini', start: '1-1' },
 };
 
 async function call(who: Session | Session['b'], row: Row, classId: number) {

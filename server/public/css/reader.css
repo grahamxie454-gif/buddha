@@ -915,3 +915,104 @@ html.js .js-fallback {
     scroll-margin-top: 4.5rem;
   }
 }
+
+/* ---------- 書本頁行與本週研討範圍（ADR 0045） ---------- */
+:root {
+  --wk-bg: #fbf1d3;
+  --wk-line: #7c5e17;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --wk-bg: #2b2718;
+    --wk-line: #d9b66e;
+  }
+}
+.pl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1rem;
+  padding: 0.3rem 1rem;
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+.pl-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 1.75rem;
+  cursor: pointer;
+}
+.pl-live {
+  flex: 1 1 14rem;
+  margin: 0;
+  color: var(--soft);
+}
+.pl-leader {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.pl-leader .btn[aria-disabled='true'] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.week-note {
+  margin: 0;
+  padding: 0.3rem 1rem;
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--wk-bg);
+}
+/* 每句的頁行標籤：用 ::before 與 attr() 產生，不是文字，選取複製不會帶走 */
+.pl-on .sn[data-p]::before {
+  content: 'P' attr(data-p) '-L' attr(data-l);
+  display: inline-block;
+  margin-inline-end: 0.3em;
+  padding: 0 0.3em;
+  font: 0.68rem/1.5 var(--sans, system-ui, sans-serif);
+  color: var(--soft);
+  border: 1px solid var(--rule);
+  border-radius: 0.5em;
+  vertical-align: 0.2em;
+  -webkit-user-select: none;
+  user-select: none;
+  white-space: nowrap;
+}
+.pl-on .sn[data-p][data-a='1']::before {
+  content: '約 P' attr(data-p) '-L' attr(data-l);
+  border-style: dashed;
+}
+/* 止觀：只依段起訖頁內插，可能差數行 */
+.pl-on .sn[data-p][data-a='2']::before {
+  content: '約（可能差數行） P' attr(data-p) '-L' attr(data-l);
+  border-style: dotted;
+}
+/* 本週研討範圍：底色加實線底線（不只靠顏色）；起點另有「本週起」標籤 */
+.sn[data-wk] {
+  background: var(--wk-bg);
+  border-bottom: 2px solid var(--wk-line);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.wk-tag {
+  display: inline-block;
+  margin-inline-end: 0.3em;
+  padding: 0 0.4em;
+  font: 0.72rem/1.5 var(--sans, system-ui, sans-serif);
+  color: var(--accent);
+  background: var(--paper);
+  border: 1px solid var(--wk-line);
+  border-radius: 0.6em;
+  vertical-align: 0.15em;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.sn.pl-cur {
+  text-decoration: underline dotted var(--accent);
+  text-underline-offset: 0.25em;
+}
+.weekly-where {
+  color: var(--soft);
+}

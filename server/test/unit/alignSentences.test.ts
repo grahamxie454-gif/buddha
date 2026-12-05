@@ -148,3 +148,20 @@ describe('alignSentences（原文逐句對到四家合註）', () => {
     expect(plainText(r.yuanwen)).toBe(plainText(y));
   });
 });
+
+describe('頁行標記的 data-a（精確 0／估算 1／只靠內插 2）', () => {
+  it('依 SentLoc 的 approx 與 byRange 寫出，且不改任何文字', () => {
+    const y = '<p>甲乙丙丁戊己。庚辛壬癸子丑。寅卯辰巳午未。</p>';
+    const r = alignSentences(y, null, [
+      { page: 5, line: 4, approx: false, byRange: false },
+      { page: 5, line: 6, approx: true, byRange: false },
+      { page: 6, line: 1, approx: true, byRange: true },
+    ]);
+    expect(
+      [...r.yuanwen.matchAll(/data-n="(\d)" data-p="(\d)" data-l="(\d)" data-a="(\d)"/g)].map((m) =>
+        m.slice(1).join(''),
+      ),
+    ).toEqual(['1540', '2561', '3612']);
+    expect(plainText(r.yuanwen)).toBe(plainText(y));
+  });
+});

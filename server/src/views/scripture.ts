@@ -1,6 +1,13 @@
 import type { Viewer } from '../services/access.js';
 import type { ScriptureCatalog, SectionInfo } from '../services/catalog.js';
 import { kepanTree } from './components/kepanTree.js';
+import {
+  rangeLabel,
+  rangeWhere,
+  startHref,
+  weeklyBadges,
+  type WeeklyRange,
+} from '../services/weekly.js';
 import { html, type Raw } from './html.js';
 import { renderPage } from './layout.js';
 
@@ -22,8 +29,8 @@ export interface ScripturePageData {
   viewer: Viewer | null;
   /** 此人看得到、且為講記類的層代號 */
   lectureLayers: ReadonlySet<string>;
-  /** 本週研討標記（M6）：科判編號 → 文字；null＝沒有 */
-  weekly?: { segId: string; title: string } | null;
+  /** 本週研討範圍（ADR 0045）；null＝沒有 */
+  weekly?: WeeklyRange | null;
   /** 登入者在伺服器上的繼續閱讀位置（M5）；null＝沒有，交給瀏覽器本機的紀錄 */
   resume?: { segId: string; title: string } | null;
 }
@@ -32,7 +39,7 @@ export interface ScripturePageData {
 export function scripturePage(d: ScripturePageData): string {
   const { catalog } = d;
   const code = catalog.scripture.code;
-  const badges = d.weekly ? new Map([[d.weekly.segId, '本週研討']]) : undefined;
+  const badges = weeklyBadges(d.weekly ?? null);
   const tree = kepanTree({ catalog, mode: 'home', lectureLayers: d.lectureLayers, badges }, 3);
   const body = html`<div class="scripture-home" data-scripture="${code}">
     <h1>${catalog.scripture.title}</h1>
@@ -40,7 +47,8 @@ export function scripturePage(d: ScripturePageData): string {
     ${
       d.weekly
         ? html`<p class="weekly-banner">
-            本週研討：<a href="/${code}/${d.weekly.segId}/">${d.weekly.title}</a>
+            本週研討：<a href="${startHref(d.weekly)}">${rangeLabel(d.weekly)}</a>
+            ${rangeWhere(d.weekly) ? html`<span class="weekly-where">（${rangeWhere(d.weekly)}）</span>` : ''}
           </p>`
         : ''
     }

@@ -1,5 +1,10 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { alignSentences, splitSentences, stripSync } from '../../src/importer/alignSentences.js';
+import {
+  alignSentences,
+  splitSentences,
+  stripSync,
+  type SentLoc,
+} from '../../src/importer/alignSentences.js';
 import { buildPlan } from '../../src/importer/plan.js';
 import { readScripture } from '../../src/importer/reader.js';
 import { plainText, sanitizeHtml } from '../../src/importer/sanitize.js';
@@ -14,6 +19,22 @@ import { REAL_DATA_DIR } from '../helpers/importer.js';
 /** 逐句對應（ADR 0029、0043）：真實資料 data/lamrim 的對齊涵蓋率，與段落頁的輸出。 */
 
 const MIN_COVERAGE = 0.9;
+
+/** 從已標記的原文讀回每句的頁行（data-n/p/l/a），供冪等檢查。 */
+function locsOf(y: string): (SentLoc | null)[] {
+  const out: SentLoc[] = [];
+  for (const m of y.matchAll(
+    /<span class="sn" data-n="(\d+)" data-p="(\d+)" data-l="(\d+)" data-a="([012])">/g,
+  )) {
+    out[Number(m[1]) - 1] = {
+      page: Number(m[2]),
+      line: Number(m[3]),
+      approx: m[4] !== '0',
+      byRange: m[4] === '2',
+    };
+  }
+  return Array.from({ length: out.length }, (_, i) => out[i] ?? null);
+}
 
 describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
   it('369 段：有合註的段落整體 ≥ 90% 的句子對到，且不改任何文字', async () => {
@@ -45,7 +66,8 @@ describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
       );
       expect([...sentNs].sort()).toEqual([...anchorNs].sort());
       expect(new Set(anchorNs).size).toBe(anchorNs.length);
-      const again = alignSentences(y, h);
+      // 頁行標記（sn）屬輸入的一部分：以同樣的頁行重算，結果必須完全相同
+      const again = alignSentences(y, h, locsOf(y));
       expect(again.yuanwen).toBe(y);
       expect(again.hezhu).toBe(h);
       // 去掉標記就是原本淨化後的 HTML（文字與其他標記完全不變）

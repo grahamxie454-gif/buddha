@@ -1,9 +1,10 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { layerSizes, loadContent, type ContentRow, type LayerRow } from '../db/queries/books.js';
 import { listNotesOfSegment } from '../db/queries/notes.js';
-import { getWeeklyOfClass } from '../db/queries/portal.js';
+import { getWeeklyOfClass } from '../db/queries/weekly.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
 import { currentClassOf } from '../services/portal.js';
+import { bandOf, markWeeklyBand } from '../services/weekly.js';
 import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { html, type Raw } from '../views/html.js';
 import { layerPanelBody } from '../views/components/layerPanel.js';
@@ -66,8 +67,13 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
       arr.push(c);
       byLayer.set(c.layerId, arr);
     }
-    const yuanwen = byLayer.get(layers.yuanwen.id)?.[0];
-    if (!yuanwen) throw new Error(`段 ${seg.segId} 缺少原文內容`);
+    const rawYuanwen = byLayer.get(layers.yuanwen.id)?.[0];
+    if (!rawYuanwen) throw new Error(`段 ${seg.segId} 缺少原文內容`);
+    // 本週研討範圍涵蓋本段時，在原文的句子標記上加標示（只加屬性與標籤，不改文字）
+    const band = bandOf(weekly, seg.segId);
+    const yuanwen = band
+      ? { ...rawYuanwen, html: markWeeklyBand(rawYuanwen.html, band) }
+      : rawYuanwen;
 
     const tabs: PaneTab[] = layers.others.map((l) => {
       const s = sizes.get(l.id);
@@ -109,6 +115,8 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         baseUrl: deps.baseUrl,
         yuanwenLayer: layers.yuanwen,
         yuanwen,
+        // meta description 一律取自未標示的原文（不含「本週起」標籤）
+        descriptionHtml: rawYuanwen.html,
         tabs,
         // 科判樹的「有講記」只看此人看得到的講記類層
         lectureLayers: new Set(
@@ -118,6 +126,8 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         defaultTab,
         syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
         weekly,
+        // 班長（與站主，需有目前班級）可在原文上直接設定本週起點與終點
+        weeklyClassId: cls && (cls.role === 'leader' || viewer?.isOwner === true) ? cls.id : null,
       }),
     );
   });

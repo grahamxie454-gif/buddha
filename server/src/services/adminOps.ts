@@ -1,8 +1,15 @@
 import type pg from 'pg';
 import { findUserByEmail, defaultDisplayName } from '../db/queries/users.js';
 import { withTx, type TxClient } from '../db/tx.js';
+import {
+  findSentence,
+  getWeeklyOfClass,
+  resolveLine,
+  type SentenceRow,
+} from '../db/queries/weekly.js';
 import { writeAudit } from './audit.js';
 import { emailSchema } from './users.js';
+import { parseTypedLine, pointLabel, rangeLabel, type WeeklyRange } from './weekly.js';
 
 /**
  * 後台寫入操作（M6）。每個操作在單一交易內完成變更與 audit_log（含前後值），
@@ -19,7 +26,7 @@ export interface Actor {
 }
 
 export type OpResult =
-  | { ok: true; message: string; kind: 'ok' | 'info' }
+  | { ok: true; message: string; kind: 'ok' | 'info'; range?: WeeklyRange | null }
   | { ok: false; status: 400 | 403 | 404 | 409; message: string };
 
 export class OpError extends Error {
@@ -229,6 +236,13 @@ async function lockClass(db: TxClient, classId: number) {
   );
   if (!rows[0]) throw new OpError(404, '找不到這個班級。');
   return { name: rows[0].name, archived: rows[0].archived_at !== null };
+}
+
+/** 設定本週研討範圍用：封存的班級一律不可設定（站主也一樣，要先取消封存）。 */
+async function lockActiveClass(db: TxClient, classId: number) {
+  const cls = await lockClass(db, classId);
+  if (cls.archived) throw new OpError(400, `班級「${cls.name}」已封存，不能設定本週研討範圍。`);
+  return cls;
 }
 
 export async function setClassArchived(
@@ -492,17 +506,18 @@ export async function setWeekly(
       [scId, segId],
     );
     if (!seg.rows[0]) throw new OpError(400, '找不到這一段，請重新選擇。');
-    const prev = await db.query<{ seg_id: string }>(
-      `SELECT g.seg_id FROM weekly_study w JOIN segments g ON g.id = w.segment_id
-        WHERE w.class_id = $1 AND w.scripture_id = $2 FOR UPDATE OF w`,
+    await db.query(
+      `SELECT 1 FROM weekly_study WHERE class_id = $1 AND scripture_id = $2 FOR UPDATE`,
       [classId, scId],
     );
+    const prev = await weeklyState(db, classId, scId);
+    // 整段設定（舊式）：範圍欄位一併清空，視為「這一整段」
     await db.query(
       `INSERT INTO weekly_study (class_id, scripture_id, segment_id, set_by)
        VALUES ($1, $2, $3, $4)
        ON CONFLICT (class_id, scripture_id) DO UPDATE
-         SET segment_id = EXCLUDED.segment_id, set_by = EXCLUDED.set_by,
-             set_on = current_date, updated_at = now()`,
+         SET segment_id = EXCLUDED.segment_id, start_n = NULL, end_segment_id = NULL, end_n = NULL,
+             set_by = EXCLUDED.set_by, set_on = current_date, updated_at = now()`,
       [classId, scId, Number(seg.rows[0].id), actor.id],
     );
     await writeAudit(db, {
@@ -513,7 +528,7 @@ export async function setWeekly(
       targetId: `${code}/${segId}`,
       classId,
       detail: {
-        before: prev.rows[0] ? { scripture: code, segment: prev.rows[0].seg_id } : null,
+        before: prev,
         after: { scripture: code, segment: segId },
       },
     });
@@ -533,6 +548,8 @@ export async function clearWeekly(
     return { ok: false, status: 400, message: '請指定要清除哪一部經典的本週研討段。' };
   return run(pool, async (db) => {
     await lockClass(db, classId);
+    const sc = await db.query<{ id: string }>(`SELECT id FROM scriptures WHERE code = $1`, [code]);
+    const before = sc.rows[0] ? await weeklyState(db, classId, Number(sc.rows[0].id)) : null;
     const del = await db.query<{ code: string; seg_id: string }>(
       `DELETE FROM weekly_study w USING scriptures s, segments g
         WHERE w.class_id = $1 AND s.id = w.scripture_id AND g.id = w.segment_id
@@ -549,9 +566,272 @@ export async function clearWeekly(
         targetType: 'weekly',
         targetId: `${r.code}/${r.seg_id}`,
         classId,
-        detail: { before: { scripture: r.code, segment: r.seg_id }, after: null },
+        detail: { before: before ?? { scripture: r.code, segment: r.seg_id }, after: null },
       });
     }
     return done('已清除本週研討段。');
+  });
+}
+
+// ---------- 本週研討範圍（ADR 0045）----------
+
+/** 稽核用的目前設定快照；沒有設定為 null。舊式（只有段）只有 segment。 */
+async function weeklyState(db: TxClient, classId: number, scriptureId: number) {
+  const r = await getWeeklyOfClass(db, classId, scriptureId);
+  if (!r) return null;
+  const pt = (p: WeeklyRange['start']) =>
+    p.n === null
+      ? { segment: p.segId }
+      : {
+          segment: p.segId,
+          n: p.n,
+          page: p.page,
+          line: p.line,
+          approx: p.approx,
+          byRange: p.byRange,
+        };
+  return {
+    scripture: r.scriptureCode,
+    segment: r.start.segId,
+    start: pt(r.start),
+    end: r.end ? pt(r.end) : null,
+    text: rangeLabel(r),
+  };
+}
+
+type Key = [number, number];
+const cmp = (a: Key, b: Key) => a[0] - b[0] || a[1] - b[1];
+
+async function scriptureInScope(db: TxClient, classId: number, code: string) {
+  const sc = await db.query<{ id: string; title: string }>(
+    `SELECT id, title FROM scriptures WHERE code = $1`,
+    [code],
+  );
+  if (!sc.rows[0]) throw new OpError(400, '找不到這部經典。');
+  const scId = Number(sc.rows[0].id);
+  const inScope = await db.query(
+    `SELECT 1 FROM class_scriptures WHERE class_id = $1 AND scripture_id = $2`,
+    [classId, scId],
+  );
+  if (!inScope.rowCount) {
+    throw new OpError(400, `「${sc.rows[0].title}」不在本班研讀的經典內，請洽站主設定。`);
+  }
+  return scId;
+}
+
+/**
+ * 設定起點與（或）終點（單一交易、稽核同交易）。
+ * - 起點晚於目前的終點：清除舊終點並在訊息中說明（不默默保留矛盾的範圍）。
+ * - 終點在起點之前：400。尚未有起點就設終點：400。
+ * - 舊式只指定一段的設定視為起點在該段第一句。
+ */
+async function applyPoints(
+  db: TxClient,
+  actor: Actor,
+  classId: number,
+  code: string,
+  scId: number,
+  points: { start?: SentenceRow; end?: SentenceRow },
+  extra: Record<string, unknown> = {},
+): Promise<{ range: WeeklyRange; notes: string[] }> {
+  const cur = await db.query<{
+    segment_id: string;
+    s_seq: number;
+    start_n: number | null;
+    end_segment_id: string | null;
+    e_seq: number | null;
+    end_n: number | null;
+  }>(
+    `SELECT w.segment_id, gs.seq AS s_seq, w.start_n, w.end_segment_id, ge.seq AS e_seq, w.end_n
+       FROM weekly_study w JOIN segments gs ON gs.id = w.segment_id
+       LEFT JOIN segments ge ON ge.id = w.end_segment_id
+      WHERE w.class_id = $1 AND w.scripture_id = $2 FOR UPDATE OF w`,
+    [classId, scId],
+  );
+  const row = cur.rows[0];
+  const before = await weeklyState(db, classId, scId);
+  const notes: string[] = [];
+
+  // 目前的起點／終點（含舊式：起點＝該段開頭，n＝0 只用於比較）
+  let startSeg: number | null = row ? Number(row.segment_id) : null;
+  let startKey: Key | null = row ? [row.s_seq, row.start_n ?? 0] : null;
+  let startN: number | null = row?.start_n ?? null;
+  let startLabel =
+    before && before.start && 'page' in before.start && before.start.page
+      ? `P${before.start.page}-L${before.start.line}`
+      : '本段開頭';
+  let endSeg: number | null = row?.end_segment_id ? Number(row.end_segment_id) : null;
+  let endKey: Key | null =
+    row && row.e_seq !== null && row.end_n !== null ? [row.e_seq, row.end_n] : null;
+  let endN: number | null = row?.end_n ?? null;
+
+  if (points.start) {
+    startSeg = points.start.segmentId;
+    startKey = [points.start.seq, points.start.n];
+    startN = points.start.n;
+    startLabel = pointLabel(points.start);
+  }
+  if (startSeg === null || startKey === null) throw new OpError(400, '請先設定本週起點。');
+  if (points.end) {
+    endSeg = points.end.segmentId;
+    endKey = [points.end.seq, points.end.n];
+    endN = points.end.n;
+    if (cmp(endKey, startKey) < 0) {
+      throw new OpError(
+        400,
+        `終點（${pointLabel(points.end)}）不可在起點（${startLabel}）之前，請重新選擇。`,
+      );
+    }
+  } else if (points.start && endKey && cmp(endKey, startKey) < 0) {
+    endSeg = null;
+    endKey = null;
+    endN = null;
+    notes.push('原本的終點在新的起點之前，已清除，請再設定終點。');
+  }
+  if (endKey && startN === null) {
+    // 舊式整段改成範圍：起點明確寫成該段第一句
+    const first = await db.query<{ n: number }>(
+      `SELECT min(n) AS n FROM segment_sentences WHERE segment_id = $1`,
+      [startSeg],
+    );
+    const firstN = first.rows[0]?.n ?? null;
+    if (firstN === null) throw new OpError(400, '起點所在的段沒有可用的句子，請重新設定起點。');
+    startN = firstN;
+    notes.push('原本只指定整段，起點已改為該段第一句。');
+  }
+
+  await db.query(
+    `INSERT INTO weekly_study (class_id, scripture_id, segment_id, start_n, end_segment_id, end_n, set_by)
+     VALUES ($1, $2, $3, $4, $5, $6, $7)
+     ON CONFLICT (class_id, scripture_id) DO UPDATE
+       SET segment_id = EXCLUDED.segment_id, start_n = EXCLUDED.start_n,
+           end_segment_id = EXCLUDED.end_segment_id, end_n = EXCLUDED.end_n,
+           set_by = EXCLUDED.set_by, set_on = current_date, updated_at = now()`,
+    [classId, scId, startSeg, startN, endSeg, endN, actor.id],
+  );
+  const range = (await getWeeklyOfClass(db, classId, scId))!;
+  const after = await weeklyState(db, classId, scId);
+  await writeAudit(db, {
+    actorId: actor.id,
+    actorLabel: actor.label,
+    action:
+      points.start && points.end ? 'weekly.range' : points.start ? 'weekly.start' : 'weekly.end',
+    targetType: 'weekly',
+    targetId: `${code}/${range.start.segId}${range.start.n !== null ? `#${range.start.n}` : ''}`,
+    classId,
+    detail: { before, after, ...extra },
+  });
+  return { range, notes };
+}
+
+const toInt = (v: unknown): number | null => {
+  const n = typeof v === 'string' && /^\d{1,6}$/.test(v.trim()) ? Number(v) : v;
+  return typeof n === 'number' && Number.isInteger(n) && n >= 1 && n <= 999_999 ? n : null;
+};
+
+/** 在段落頁點一句後，設為本週的起點或終點（頁行由資料庫決定，不信任客戶端）。 */
+export async function setWeeklyBoundary(
+  pool: Pool,
+  actor: Actor,
+  classId: number,
+  input: { scripture: unknown; segment: unknown; n: unknown; which: unknown },
+): Promise<OpResult> {
+  const code = clean(input.scripture);
+  const segId = clean(input.segment);
+  const n = toInt(input.n);
+  const which = input.which;
+  if (!code || !segId || n === null || (which !== 'start' && which !== 'end')) {
+    return { ok: false, status: 400, message: '請指定經典、段、句序號，以及要設為起點或終點。' };
+  }
+  return run(pool, async (db) => {
+    await lockActiveClass(db, classId);
+    const scId = await scriptureInScope(db, classId, code);
+    const sent = await findSentence(db, scId, segId, n);
+    if (!sent) throw new OpError(400, '找不到這一句，請重新整理頁面後再試。');
+    const { range, notes } = await applyPoints(
+      db,
+      actor,
+      classId,
+      code,
+      scId,
+      which === 'start' ? { start: sent } : { end: sent },
+    );
+    const text = `本週研討：${rangeLabel(range)}`;
+    return {
+      ok: true as const,
+      kind: 'ok' as const,
+      message: [text, ...notes].join('　'),
+      range,
+    };
+  });
+}
+
+/** 後台輸入「頁-行」設定起點與（或）終點：伺服器解析成句並回報解析結果。 */
+export async function setWeeklyTyped(
+  pool: Pool,
+  actor: Actor,
+  classId: number,
+  input: { scripture: unknown; start: unknown; end: unknown },
+): Promise<OpResult> {
+  const code = clean(input.scripture);
+  const rawStart = clean(input.start);
+  const rawEnd = clean(input.end);
+  if (!code) return { ok: false, status: 400, message: '請選擇經典。' };
+  if (!rawStart && !rawEnd) {
+    return { ok: false, status: 400, message: '請輸入起點或終點（頁-行，例如 5-4）。' };
+  }
+  // 錯誤訊息裡回顯輸入時只留前 12 個字（訊息有長度上限，也避免回顯一大串任意文字）
+  const echo = (raw: string) => {
+    const chars = [...raw];
+    return chars.length > 12 ? `${chars.slice(0, 12).join('')}…` : raw;
+  };
+  const bad = (raw: string, name: string): OpResult => ({
+    ok: false,
+    status: 400,
+    message: `${name}「${echo(raw)}」不是正確的頁-行；請輸入像 5-4 的格式（第 5 頁第 4 行，行為 1 至 13）。`,
+  });
+  const ps = rawStart ? parseTypedLine(rawStart) : null;
+  const pe = rawEnd ? parseTypedLine(rawEnd) : null;
+  if (rawStart && !ps) return bad(rawStart, '起點');
+  if (rawEnd && !pe) return bad(rawEnd, '終點');
+  return run(pool, async (db) => {
+    await lockActiveClass(db, classId);
+    const scId = await scriptureInScope(db, classId, code);
+    const find = async (p: { page: number; line: number }, which: 'start' | 'end') => {
+      const r = await resolveLine(db, scId, p.page, p.line, which);
+      if ('found' in r) return r.found;
+      if (r.missing === 'before-first') {
+        throw new OpError(
+          400,
+          `P${p.page}-L${p.line} 在第 ${p.page} 頁第一句（P${r.first.page}-L${r.first.line}）之前，找不到可當${which === 'start' ? '起' : '終'}點的句子；請改輸入第一句或之後的行。`,
+        );
+      }
+      throw new OpError(
+        400,
+        `找不到第 ${p.page} 頁的原文，請確認頁碼（本經典有原文的頁才能設定）。`,
+      );
+    };
+    const start = ps ? await find(ps, 'start') : undefined;
+    const end = pe ? await find(pe, 'end') : undefined;
+    const { range, notes } = await applyPoints(
+      db,
+      actor,
+      classId,
+      code,
+      scId,
+      {
+        ...(start ? { start } : {}),
+        ...(end ? { end } : {}),
+      },
+      { typed: { start: rawStart || null, end: rawEnd || null } },
+    );
+    // 訊息會放進 cookie（上限 240 字）：重要的說明（舊終點已清除、起點已改）放在前面，
+    // 回報輸入用正規化的 P頁-L行、句首只留約 15 字，這樣就算被截斷也只會截到句首
+    const shown = (name: string, typed: { page: number; line: number }, s: SentenceRow) =>
+      `${name}輸入 P${typed.page}-L${typed.line} → 解析為 ${pointLabel(s)}「${[...s.excerpt].slice(0, 15).join('')}…」`;
+    const parts = [`已設定本週研討：${rangeLabel(range)}`, ...notes];
+    if (start && ps) parts.push(shown('起點', ps, start));
+    if (end && pe) parts.push(shown('終點', pe, end));
+    return { ok: true as const, kind: 'ok' as const, message: parts.join('。'), range };
   });
 }

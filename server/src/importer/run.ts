@@ -2,7 +2,7 @@ import type pg from 'pg';
 import { buildPlan } from './plan.js';
 import { readScripture } from './reader.js';
 import { layerCoverage, type ImportReport } from './report.js';
-import { ImportBlockedError, upsertPlan } from './upsert.js';
+import { ImportBlockedError, ImportWeeklyRangeError, upsertPlan } from './upsert.js';
 import { validate } from './validate.js';
 
 export type ImportOutcome =
@@ -33,6 +33,7 @@ export async function importScripture(
       tables: result.tables,
       coverage: layerCoverage(plan),
       sync: plan.sync,
+      pageLines: plan.pageLines,
       warnings,
     };
     if (!dryRun) {
@@ -45,7 +46,13 @@ export async function importScripture(
         [
           '系統（匯入程式）',
           plan.scripture.code,
-          { tables: report.tables, coverage: report.coverage, sync: plan.sync, warnings },
+          {
+            tables: report.tables,
+            coverage: report.coverage,
+            sync: plan.sync,
+            pageLines: plan.pageLines,
+            warnings,
+          },
         ],
       );
     }
@@ -53,7 +60,7 @@ export async function importScripture(
     return { ok: true, report };
   } catch (err) {
     await client.query('ROLLBACK').catch(() => {});
-    if (err instanceof ImportBlockedError) {
+    if (err instanceof ImportBlockedError || err instanceof ImportWeeklyRangeError) {
       return { ok: false, errors: [err.message], warnings };
     }
     throw err;

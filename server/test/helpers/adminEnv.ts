@@ -1,3 +1,4 @@
+import type { AppDeps } from '../../src/app.js';
 import { startAuthEnv, type AuthEnv, type Browser } from './authEnv.js';
 
 /** 後台測試環境：真實登入（測試登入）＋迷你經典，預先建立站主、班長、成員與兩個班。 */
@@ -52,11 +53,19 @@ export const EMAILS = {
 } as const;
 
 export async function startAdminEnv(
-  opts: { logStream?: { write: (msg: string) => void } } = {},
+  opts: {
+    logStream?: { write: (msg: string) => void };
+    deps?: Partial<AppDeps>;
+  } = {},
 ): Promise<AdminEnv> {
   const env = await startAuthEnv({
     withBooks: true,
-    ...(opts.logStream ? { env: { LOG_LEVEL: 'info' }, deps: { logStream: opts.logStream } } : {}),
+    ...(opts.logStream || opts.deps
+      ? {
+          ...(opts.logStream ? { env: { LOG_LEVEL: 'info' } } : {}),
+          deps: { ...(opts.logStream ? { logStream: opts.logStream } : {}), ...opts.deps },
+        }
+      : {}),
   });
   const q = async (sql: string, params: unknown[] = []) =>
     (await env.db.pool.query(sql, params)).rows as Row[];

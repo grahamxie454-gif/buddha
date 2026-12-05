@@ -1,4 +1,5 @@
 import type { Plan } from './plan.js';
+import type { PageLineStats } from './pageLines.js';
 import { TABLES, type TableName, type TableStats } from './upsert.js';
 
 export interface LayerCoverage {
@@ -17,6 +18,8 @@ export interface ImportReport {
   coverage: LayerCoverage[];
   /** 逐句對應（原文→四家合註）統計 */
   sync?: { segments: number; total: number; matched: number };
+  /** 原文每句頁行（ADR 0045）統計 */
+  pageLines?: PageLineStats;
   warnings: string[];
 }
 
@@ -47,6 +50,7 @@ const NAMES: Record<TableName, string> = {
   segments: '段',
   layers: '層',
   segment_layer_content: '內容',
+  segment_sentences: '句子頁行',
 };
 
 /** 試跑與正式匯入使用相同格式；只有標題行不同。 */
@@ -73,6 +77,14 @@ export function formatReport(r: ImportReport): string {
     lines.push('');
     lines.push(
       `逐句對應（原文→四家合註）：${r.sync.segments} 段、${r.sync.total} 句，對到 ${r.sync.matched} 句（${pct}%）`,
+    );
+  }
+  if (r.pageLines && r.pageLines.sentences > 0) {
+    const p = r.pageLines;
+    lines.push('');
+    lines.push(
+      `頁行：${p.sentences} 句，有頁行 ${p.located} 句（頁碼取自文中標記 ${p.byMarker}、取自段起訖頁內插 ${p.byRange}），` +
+        `其中依講記定點精確 ${p.exact} 句；講記定點 ${p.anchorsLocated}／${p.anchorsTotal} 則找到對應位置`,
     );
   }
   if (r.warnings.length > 0) {

@@ -8,6 +8,7 @@ export const TABLES = [
   'segments',
   'layers',
   'segment_layer_content',
+  'segment_sentences',
 ] as const;
 export type TableName = (typeof TABLES)[number];
 
@@ -32,6 +33,19 @@ export class ImportBlockedError extends Error {
         .join('\n')}`,
     );
     this.name = 'ImportBlockedError';
+  }
+}
+
+/** 重新匯入後，本週研討的範圍端點（句）不見了或先後顛倒：不可默默改動班長設定的範圍。 */
+export class ImportWeeklyRangeError extends Error {
+  constructor(public readonly problems: { className: string; segId: string; why: string }[]) {
+    super(
+      `重新匯入會讓下列班級的本週研討範圍變得不對，匯入已取消（資料庫沒有任何改動）。` +
+        `請先到後台清除該班的本週研討範圍，匯入完成後再重新設定：\n${problems
+          .map((p) => `  - 班級「${p.className}」：${p.why}（段 ${p.segId}）`)
+          .join('\n')}`,
+    );
+    this.name = 'ImportWeeklyRangeError';
   }
 }
 
@@ -217,7 +231,11 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
       [ids],
     );
     const weekly = await c.query<{ segment_id: string; n: string }>(
-      'SELECT segment_id, count(*) AS n FROM weekly_study WHERE segment_id = ANY($1) GROUP BY segment_id',
+      `SELECT segment_id, count(*) AS n FROM (
+         SELECT segment_id FROM weekly_study WHERE segment_id = ANY($1)
+         UNION ALL
+         SELECT end_segment_id FROM weekly_study WHERE end_segment_id = ANY($1)
+       ) w GROUP BY segment_id`,
       [ids],
     );
     const nMap = new Map(notes.rows.map((r) => [r.segment_id, Number(r.n)]));
@@ -429,6 +447,166 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
       );
       tables.segment_layer_content.updated++;
     } else tables.segment_layer_content.unchanged++;
+  }
+
+  // ---- segment_sentences（原文每句的頁行；整段覆蓋）----
+  {
+    const stat = tables.segment_sentences;
+    // 鎖住 weekly_study（允許讀、擋寫）：從讀取班長設定的端點、覆蓋句子到檢查完畢之間，班長不能改範圍
+    await c.query('LOCK TABLE weekly_study IN SHARE ROW EXCLUSIVE MODE');
+    // 覆蓋之前先記下每個端點「現在」指的是哪一句（句首），之後比對新資料同一個句序號是不是還是同一句
+    const endpointExcerpts = async () =>
+      (
+        await c.query<{
+          id: string;
+          name: string;
+          seg_id: string;
+          start_x: string | null;
+          end_x: string | null;
+        }>(
+          `SELECT w.class_id || '/' || w.scripture_id AS id, c.name, g.seg_id,
+                  ss.excerpt AS start_x, se.excerpt AS end_x
+             FROM weekly_study w
+             JOIN classes c ON c.id = w.class_id
+             JOIN segments g ON g.id = w.segment_id
+             LEFT JOIN segment_sentences ss ON ss.segment_id = w.segment_id AND ss.n = w.start_n
+             LEFT JOIN segment_sentences se
+               ON se.segment_id = w.end_segment_id AND se.n = w.end_n
+            WHERE w.scripture_id = $1 AND w.start_n IS NOT NULL`,
+          [scriptureId],
+        )
+      ).rows;
+    const oldEndpoints = new Map((await endpointExcerpts()).map((r) => [r.id, r]));
+    const ex = (
+      await c.query<{
+        segment_id: string;
+        n: number;
+        page: number;
+        line: number;
+        approx: boolean;
+        by_range: boolean;
+        excerpt: string;
+      }>(
+        `SELECT ss.segment_id, ss.n, ss.page, ss.line, ss.approx, ss.by_range, ss.excerpt
+           FROM segment_sentences ss JOIN segments g ON g.id = ss.segment_id
+          WHERE g.scripture_id = $1`,
+        [scriptureId],
+      )
+    ).rows;
+    const exByKey = new Map(ex.map((r) => [`${r.segment_id}\0${r.n}`, r]));
+    const want = new Map<string, (typeof plan.sentences)[number] & { segment: number }>();
+    for (const x of plan.sentences) {
+      const seg = segmentId.get(x.segId)!;
+      want.set(`${seg}\0${x.n}`, { ...x, segment: seg });
+    }
+    const up: {
+      segment: number;
+      n: number;
+      page: number;
+      line: number;
+      approx: boolean;
+      byRange: boolean;
+      excerpt: string;
+    }[] = [];
+    for (const [key, x] of want) {
+      const e = exByKey.get(key);
+      if (!e) {
+        stat.added++;
+        up.push(x);
+      } else if (
+        e.page !== x.page ||
+        e.line !== x.line ||
+        e.approx !== x.approx ||
+        e.by_range !== x.byRange ||
+        e.excerpt !== x.excerpt
+      ) {
+        stat.updated++;
+        up.push(x);
+      } else stat.unchanged++;
+    }
+    const gone = ex.filter((r) => !want.has(`${r.segment_id}\0${r.n}`));
+    if (gone.length > 0) {
+      await c.query(
+        `DELETE FROM segment_sentences ss USING unnest($1::bigint[], $2::int[]) AS d(seg, n)
+          WHERE ss.segment_id = d.seg AND ss.n = d.n`,
+        [gone.map((r) => Number(r.segment_id)), gone.map((r) => r.n)],
+      );
+      stat.deleted += gone.length;
+    }
+    const CHUNK = 2000;
+    for (let i = 0; i < up.length; i += CHUNK) {
+      const part = up.slice(i, i + CHUNK);
+      await c.query(
+        `INSERT INTO segment_sentences (segment_id, n, page, line, approx, by_range, excerpt)
+         SELECT * FROM unnest($1::bigint[], $2::int[], $3::int[], $4::int[], $5::boolean[], $6::boolean[], $7::text[])
+         ON CONFLICT (segment_id, n) DO UPDATE
+           SET page = EXCLUDED.page, line = EXCLUDED.line, approx = EXCLUDED.approx,
+               by_range = EXCLUDED.by_range, excerpt = EXCLUDED.excerpt`,
+        [
+          part.map((x) => x.segment),
+          part.map((x) => x.n),
+          part.map((x) => x.page),
+          part.map((x) => x.line),
+          part.map((x) => x.approx),
+          part.map((x) => x.byRange),
+          part.map((x) => x.excerpt),
+        ],
+      );
+    }
+
+    // 班長設定的本週研討範圍：端點必須仍然存在，且起點不在終點之後
+    const bad = await c.query<{ name: string; seg_id: string; why: string }>(
+      `SELECT c.name, g.seg_id,
+              CASE
+                WHEN NOT EXISTS (SELECT 1 FROM segment_sentences s
+                                  WHERE s.segment_id = w.segment_id AND s.n = w.start_n)
+                  THEN '起點的句子已不存在'
+                WHEN w.end_segment_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM segment_sentences s
+                                  WHERE s.segment_id = w.end_segment_id AND s.n = w.end_n)
+                  THEN '終點的句子已不存在'
+                ELSE '起點已在終點之後'
+              END AS why
+         FROM weekly_study w
+         JOIN classes c ON c.id = w.class_id
+         JOIN segments g ON g.id = w.segment_id
+         LEFT JOIN segments ge ON ge.id = w.end_segment_id
+        WHERE w.scripture_id = $1 AND w.start_n IS NOT NULL
+          AND (
+            NOT EXISTS (SELECT 1 FROM segment_sentences s
+                         WHERE s.segment_id = w.segment_id AND s.n = w.start_n)
+            OR (w.end_segment_id IS NOT NULL AND (
+                 NOT EXISTS (SELECT 1 FROM segment_sentences s
+                              WHERE s.segment_id = w.end_segment_id AND s.n = w.end_n)
+                 OR (ge.seq, w.end_n) < (g.seq, w.start_n)))
+          )`,
+      [scriptureId],
+    );
+    if (bad.rows.length > 0) {
+      throw new ImportWeeklyRangeError(
+        bad.rows.map((r) => ({ className: r.name, segId: r.seg_id, why: r.why })),
+      );
+    }
+
+    // 句序號還在，但可能已經指向另一句（新資料在前面多了或少了句子）：比對覆蓋前後的句首
+    const shifted: { className: string; segId: string; why: string }[] = [];
+    const shortX = (x: string) => `「${[...x].slice(0, 20).join('')}」`;
+    for (const now of await endpointExcerpts()) {
+      const was = oldEndpoints.get(now.id);
+      if (!was) continue;
+      for (const [label, a, b] of [
+        ['起點', was.start_x, now.start_x],
+        ['終點', was.end_x, now.end_x],
+      ] as const) {
+        if (a !== null && b !== null && a !== b) {
+          shifted.push({
+            className: now.name,
+            segId: now.seg_id,
+            why: `${label}的句序號現在對到另一句：原為${shortX(a)}，新資料為${shortX(b)}`,
+          });
+        }
+      }
+    }
+    if (shifted.length > 0) throw new ImportWeeklyRangeError(shifted);
   }
 
   // ---- 刪除來源已不存在的節點、層、篇章 ----

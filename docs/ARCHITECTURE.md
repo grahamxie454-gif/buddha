@@ -221,14 +221,30 @@ CREATE TABLE class_layers (                    -- 班級在各經典顯示的層
   PRIMARY KEY (class_id, layer_id)
 );
 
-CREATE TABLE weekly_study (                    -- 本週研討段（ADR 0038）；每班每經典一列
+CREATE TABLE weekly_study (                    -- 本週研討（ADR 0038、0045）；每班每經典一列
   class_id     bigint NOT NULL REFERENCES classes ON DELETE CASCADE,
   scripture_id bigint NOT NULL REFERENCES scriptures ON DELETE CASCADE,
-  segment_id   bigint NOT NULL REFERENCES segments ON DELETE RESTRICT,
+  segment_id   bigint NOT NULL REFERENCES segments ON DELETE RESTRICT,  -- 起點所在的段
   set_by       bigint NOT NULL REFERENCES users,
   set_on       date NOT NULL DEFAULT current_date,
   updated_at   timestamptz NOT NULL DEFAULT now(),
+  -- 0002_page_lines：範圍。start_n 為空＝舊式只指定整段；end_* 為空＝尚未設定終點
+  start_n         int,                         -- 起點句序號（segment_sentences.n）
+  end_segment_id  bigint REFERENCES segments ON DELETE RESTRICT,
+  end_n           int,
+  -- 起點、終點的段必須屬於 scripture_id 那部經典：複合外鍵 (scripture_id, segment_id)／(scripture_id, end_segment_id)
+  -- → segments (scripture_id, id)（segments 另有 UNIQUE (scripture_id, id)）。終點在起點之後由應用層檢查（依 segments.seq）。
   PRIMARY KEY (class_id, scripture_id)         -- 歷史靠 audit_log
+);
+CREATE TABLE segment_sentences (               -- 原文每句的書本頁行（ADR 0045，0002_page_lines）
+  segment_id bigint NOT NULL REFERENCES segments ON DELETE CASCADE,
+  n          int    NOT NULL,                  -- 句序號，同原文 HTML 的 data-n
+  page       int    NOT NULL,
+  line       int    NOT NULL CHECK (line BETWEEN 1 AND 13),
+  approx     boolean NOT NULL DEFAULT true,    -- 估算值（false＝講記定點）
+  by_range   boolean NOT NULL DEFAULT false,   -- 頁碼只靠段起訖頁內插（止觀）：「約（可能差數行）」；必為估算
+  excerpt    text   NOT NULL,                  -- 句首約 40 字
+  PRIMARY KEY (segment_id, n)
 );
 
 -- ===== 筆記與閱讀進度 =====
@@ -426,6 +442,7 @@ CREATE TABLE replies (
 | DELETE `/api/notes/{id}` | 刪除自己的筆記 | ✕ | 本人 | 本人 | 本人 |
 | GET `/me/notes` | 我的全部筆記列表（依經典與段分組，連回段落頁） | ✕ | ○ | ○ | ○ |
 | PUT `/api/progress` | 記錄繼續閱讀位置 `{scripture, segment}` | ✕ | ○ | ○ | ○ |
+| PUT `/api/weekly` | 段落頁把一句設為本週起點／終點 `{scripture, segment, n, which:'start'\|'end', class?}`；頁行由資料庫依句序號決定。成員 403、他班班長與不存在的班 404；限流依登入者 | 401 | 403 | 自己班 | ○ |
 
 他人的筆記 id 一律回 404（不洩漏存在）。站主與班長**不能**讀取他人私人筆記（ADR 0032）。階段二加：GET `/api/notes/shared`、可見度切換、隱藏／取消隱藏 `POST /admin/notes/{id}/hide`。
 
@@ -448,8 +465,9 @@ CREATE TABLE replies (
 | POST `/admin/classes/{id}/members/{userId}/remove` | 移出成員；班長只能移出「成員」，不能移出班長 | ✕ | 403 | 自己班（僅 member） | ○ |
 | POST `/admin/classes/{id}/members/{userId}/role` | 指定／取消班長 | ✕ | 403 | 403 | ○ |
 | POST `/admin/classes/{id}/books` | 設定該班研讀的經典與層（寫 `class_scriptures`、`class_layers`） | ✕ | 403 | 403 | ○ |
-| POST `/admin/classes/{id}/weekly` | 設定本週研討段 `{scripture, segment}`（該經典須在該班經典內） | ✕ | 403 | 自己班 | ○ |
-| POST `/admin/classes/{id}/weekly/clear` | 清除本週研討段 | ✕ | 403 | 自己班 | ○ |
+| POST `/admin/classes/{id}/weekly` | 設定本週研討段（舊式整段）`{scripture, segment}`（該經典須在該班經典內） | ✕ | 403 | 自己班 | ○ |
+| POST `/admin/classes/{id}/weekly/range` | 輸入頁-行設定本週研討範圍 `{scripture, start?, end?}`（如 `5-4`；伺服器解析成句並回報解析結果，ADR 0045） | ✕ | 403 | 自己班 | ○ |
+| POST `/admin/classes/{id}/weekly/clear` | 清除本週研討範圍 | ✕ | 403 | 自己班 | ○ |
 | GET `/admin/audit` | 操作紀錄（可依班級、操作者篩選） | ✕ | 403 | 403 | ○ |
 
 註：

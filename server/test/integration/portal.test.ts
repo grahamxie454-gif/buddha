@@ -71,7 +71,7 @@ describe('入口頁：登入者檢視（M3.1 右欄）', () => {
     const classes = (await env.db.pool.query(`SELECT id, name FROM classes`)).rows;
     const fri = classes.find((c) => c.name === '週五班');
     const res = await page(`cls=${fri.id}`);
-    expect(res.body).toContain('班長尚未設定本週研討段');
+    expect(res.body).toContain('班長尚未設定本週研討範圍');
     expect(res.body).toMatch(/<option value="\d+" selected>\s*週五班/);
     // 小華只屬於週三班；指向週五班的 cls 被忽略，回到自己的班
     viewer = asUser(1);

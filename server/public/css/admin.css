@@ -173,3 +173,16 @@
 .crumb {
   margin: 0;
 }
+
+/* 本週研討範圍（ADR 0045） */
+.weekly-points {
+  margin: 0.2rem 0 0.8rem;
+  padding-inline-start: 1.2rem;
+}
+.weekly-legacy {
+  margin: 0.6rem 0;
+}
+.weekly-legacy summary {
+  cursor: pointer;
+  color: var(--soft);
+}

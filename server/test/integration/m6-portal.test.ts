@@ -63,11 +63,11 @@ describe('本週研討的顯示（M6-10）', () => {
   it('經典首頁頂部有本週研討橫幅，科判樹該節點有標示；其他節點沒有', async () => {
     const a = (await memberA.get('/mini/')).body;
     expect(a).toContain('class="weekly-banner"');
-    expect(a).toMatch(/本週研討：<a href="\/mini\/1\.1\/">第一之一<\/a>/);
+    expect(a).toMatch(/本週研討：<a href="\/mini\/1\.1\/">〈第一之一〉整段<\/a>/);
     expect(a.split(weeklyBadge)).toHaveLength(2); // 剛好一個標示
     expect(a).toMatch(/href="\/mini\/1\.1\/"[\s\S]{0,300}kp-tag kp-tag-week/);
     const b = (await memberB.get('/mini/')).body;
-    expect(b).toMatch(/本週研討：<a href="\/mini\/Z1\/">乙一<\/a>/);
+    expect(b).toMatch(/本週研討：<a href="\/mini\/Z1\/">〈乙一〉整段<\/a>/);
     expect(b).not.toMatch(
       /href="\/mini\/1\.1\/"[^<]*<[^>]*>[^<]*<[^>]*>[^<]*<[^>]*>[^<]*<[^>]*>[^<]*kp-tag-week/,
     );
@@ -91,7 +91,7 @@ describe('本週研討的顯示（M6-10）', () => {
   it('清除後標記消失；封存班級後該班成員看不到', async () => {
     await owner.post(`/admin/classes/${t.classes.b}/weekly/clear`, { scripture: 'mini' });
     expect((await memberB.get('/mini/')).body).not.toContain('weekly-banner');
-    expect((await memberB.get('/')).body).toContain('班長尚未設定本週研討段');
+    expect((await memberB.get('/')).body).toContain('班長尚未設定本週研討範圍');
     await owner.post(`/admin/classes/${t.classes.b}/weekly`, { scripture: 'mini', segment: 'Z1' });
   });
 

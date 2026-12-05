@@ -1,7 +1,7 @@
 import type { ScriptureCard } from '../db/queries/books.js';
 import type { Viewer } from '../services/access.js';
 import type { PortalData } from '../services/portal.js';
-import { pageLabel } from '../services/format.js';
+import { rangeLabel, rangeWhere, startHref } from '../services/weekly.js';
 import { html, type Raw } from './html.js';
 import { renderPage, SITE_NAME } from './layout.js';
 
@@ -72,17 +72,15 @@ function memberSections(p: PortalData, resume?: ResumeMap): Raw {
       <h2 id="h-week">本週研討</h2>
       ${
         p.weekly.length === 0
-          ? html`<p class="empty">班長尚未設定本週研討段</p>`
+          ? html`<p class="empty">班長尚未設定本週研討範圍</p>`
           : html`<ul class="card-list">
               ${p.weekly.map(
                 (w) =>
                   html`<li class="card">
                     <h3>
-                      <a href="/${w.scriptureCode}/${w.segId}/">${w.segTitle}</a>
+                      <a href="${startHref(w)}">${rangeLabel(w)}</a>
                     </h3>
-                    <p>
-                      ${w.scriptureTitle}${w.startPage !== null ? `・${pageLabel(w.startPage, null)}` : ''}
-                    </p>
+                    <p>${w.scriptureTitle}${rangeWhere(w) ? `・${rangeWhere(w)}` : ''}</p>
                   </li>`,
               )}
             </ul>`

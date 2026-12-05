@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
 import { alignSentences } from './alignSentences.js';
+import { pageLineInputs, pageLinesOf } from './pageLinePlan.js';
+import type { PageLineStats } from './pageLines.js';
 import { plainText, sanitizeHtml } from './sanitize.js';
 import type { KepanNodeData, ScriptureData } from './types.js';
 
@@ -60,6 +62,20 @@ export interface PlannedContent {
   contentHash: string;
 }
 
+/** 原文的一句與它的書本頁行（ADR 0045）；供本週研討範圍的驗證與顯示。 */
+export interface PlannedSentence {
+  segId: string;
+  /** 句序號（與原文 HTML 的 data-n 相同，1 起算） */
+  n: number;
+  page: number;
+  line: number;
+  approx: boolean;
+  /** 頁碼只由段起訖頁內插（止觀）：約略位置，可能差數行 */
+  byRange: boolean;
+  /** 句首約 40 字（後台顯示「解析到哪一句」） */
+  excerpt: string;
+}
+
 export interface Plan {
   scripture: {
     code: string;
@@ -75,6 +91,9 @@ export interface Plan {
   content: PlannedContent[];
   /** 逐句對應（原文→四家合註）的統計：有合註的段、句子總數、對到的句數 */
   sync: { segments: number; total: number; matched: number };
+  /** 原文每句的頁行 */
+  sentences: PlannedSentence[];
+  pageLines: PageLineStats;
 }
 
 /** 鍵排序後的 JSON，讓雜湊不受鍵順序影響。 */
@@ -170,6 +189,13 @@ export function buildPlan(data: ScriptureData): Plan {
 
   const content: PlannedContent[] = [];
   const sync = { segments: 0, total: 0, matched: 0 };
+  // 頁行（ADR 0045）：全經典的原文依閱讀順序串起來估算，再把頁行標進每一句
+  const pl = pageLineInputs(
+    data,
+    segments.map((s) => s.segId),
+  );
+  const located = pageLinesOf(pl);
+  const sentences: PlannedSentence[] = [];
   const yuanwenLayer = config.layers.find((l) => l.kind === 'yuanwen');
   const hezhuLayer = config.layers.find((l) => l.kind === 'hezhu');
   for (const seg of segments) {
@@ -177,12 +203,31 @@ export function buildPlan(data: ScriptureData): Plan {
     // 逐句對應：原文每句包 .sent、合註加 .hz-anchor（只加標記，不改文字）
     const yItem = yuanwenLayer ? f.content.get(yuanwenLayer.jsonKey)?.[0] : undefined;
     const hItem = hezhuLayer ? f.content.get(hezhuLayer.jsonKey)?.[0] : undefined;
+    const yClean = pl.yuanwenHtml.get(seg.segId);
+    const locs = located.bySeg.get(seg.segId);
     const aligned =
-      yItem && hItem ? alignSentences(sanitizeHtml(yItem.html), sanitizeHtml(hItem.html)) : null;
-    if (aligned) {
+      yItem && yClean !== undefined
+        ? alignSentences(yClean, hItem ? sanitizeHtml(hItem.html) : null, locs)
+        : null;
+    if (aligned && hItem) {
       sync.segments++;
       sync.total += aligned.total;
       sync.matched += aligned.matched;
+    }
+    if (locs) {
+      const texts = pl.texts.get(seg.segId) ?? [];
+      locs.forEach((l, i) => {
+        if (!l) return;
+        sentences.push({
+          segId: seg.segId,
+          n: i + 1,
+          page: l.page,
+          line: l.line,
+          approx: l.approx,
+          byRange: l.byRange,
+          excerpt: [...(texts[i] ?? '')].slice(0, 40).join(''),
+        });
+      });
     }
     for (const layer of config.layers) {
       const items = f.content.get(layer.jsonKey);
@@ -225,5 +270,7 @@ export function buildPlan(data: ScriptureData): Plan {
     layers,
     content,
     sync,
+    sentences,
+    pageLines: located.stats,
   };
 }

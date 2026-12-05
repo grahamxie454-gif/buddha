@@ -4,11 +4,11 @@ import type {
   BookChoice,
   ClassListItem,
   ClassRow,
-  ClassWeekly,
   MemberRow,
 } from '../../db/queries/admin.js';
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
+import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';
 import { adminPage, csrfField, fmtTime } from './layout.js';
 
@@ -233,7 +233,7 @@ export interface ClassPageData {
   scriptures: Array<{
     code: string;
     title: string;
-    weekly: ClassWeekly | null;
+    weekly: WeeklyRange | null;
     groups: SegmentGroup[];
   }>;
   /** 站主才有 */
@@ -334,13 +334,39 @@ function membersSection(d: ClassPageData): Raw {
   </section>`;
 }
 
+/** 目前的本週研討範圍（文字、起訖句首）；舊式整段顯示「〈段名〉整段」。 */
+function weeklyNow(w: WeeklyRange): Raw {
+  const pt = (label: string, p: WeeklyRange['start'] | null) =>
+    p && p.n !== null && p.page !== null && p.line !== null
+      ? html`<li>
+          ${label}：<strong
+            >${pointLabel({ page: p.page, line: p.line, approx: p.approx === true, byRange: p.byRange === true })}</strong
+          >
+          （${p.segId} ${p.segTitle}）<span class="muted">「${p.excerpt ?? ''}…」</span>
+        </li>`
+      : '';
+  return html`<p class="weekly-now">
+      目前：<strong>${rangeLabel(w)}</strong
+      ><span class="muted">（${w.setByName ?? '—'}・${w.setOn}）</span>
+    </p>
+    ${
+      w.start.n === null
+        ? html`<p class="hint">舊式設定（只指定整段）：整段都算本週研討，可在下方改成頁行範圍。</p>`
+        : html`<ul class="weekly-points">
+            ${pt('起點', w.start)}${pt('終點', w.end)}
+            ${w.end ? '' : html`<li>終點：<span class="muted">尚未設定</span></li>`}
+          </ul>`
+    }`;
+}
+
 function weeklySection(d: ClassPageData): Raw {
   const base = `/admin/classes/${d.cls.id}`;
   const { viewer } = d;
   return html`<section aria-labelledby="h-weekly">
-    <h2 id="h-weekly">本週研討段</h2>
+    <h2 id="h-weekly">本週研討範圍</h2>
     <p class="hint">
-      成員登入後，入口頁與經典首頁會標示這一段。每部經典各設定一段，再設定會覆蓋，可清除。
+      以書本的頁與行定義本週要讀的範圍（起點到終點，可跨段）。成員登入後，入口頁、經典首頁與段落頁都會標示。
+      頁行有「約」字的是依講記標示與頁碼估算，可能差幾行；標「約（可能差數行）」的（止觀）只依段落的起訖頁推算，誤差更大。也可以在段落頁直接點一句，按「設為本週起點／終點」。
     </p>
     ${
       d.scriptures.length === 0
@@ -351,47 +377,76 @@ function weeklySection(d: ClassPageData): Raw {
             (s, i) =>
               html`<div class="weekly-block">
                 <h3>${s.title}</h3>
-                <p>
-                  目前：${
-                    s.weekly
-                      ? html`<strong>${s.weekly.segId} ${s.weekly.segTitle}</strong
-                          ><span class="muted"
-                            >（${s.weekly.setByName ?? '—'}・${s.weekly.setOn}）</span
-                          >`
-                      : html`<span class="muted">尚未設定</span>`
-                  }
-                </p>
-                <form method="post" action="${base}/weekly" class="admin-form">
+                ${s.weekly ? weeklyNow(s.weekly) : html`<p>目前：<span class="muted">尚未設定</span></p>`}
+                <form method="post" action="${base}/weekly/range" class="admin-form">
                   ${csrfField(viewer)}
                   <input type="hidden" name="scripture" value="${s.code}" />
                   <p>
-                    <label for="seg-${i}">選擇段</label>
-                    <select id="seg-${i}" name="segment" required>
-                      <option value="">請選擇…</option>
-                      ${s.groups.map(
-                        (g) =>
-                          html`<optgroup label="${g.sectionTitle}">
-                            ${g.segments.map(
-                              (x) =>
-                                html`<option
-                                  value="${x.segId}"
-                                  ${s.weekly?.segId === x.segId ? html`selected` : ''}
-                                >
-                                  ${x.segId} ${x.title}
-                                </option>`,
-                            )}
-                          </optgroup>`,
-                      )}
-                    </select>
+                    <label for="wk-start-${i}">起點（頁-行，例如 5-4）</label>
+                    <input
+                      id="wk-start-${i}"
+                      name="start"
+                      type="text"
+                      inputmode="text"
+                      autocomplete="off"
+                      maxlength="12"
+                      placeholder="5-4"
+                      aria-describedby="wk-help-${i}"
+                    />
                   </p>
-                  <button class="btn btn-gold" type="submit">設定為本週研討段</button>
+                  <p>
+                    <label for="wk-end-${i}">終點（頁-行，例如 6-2）</label>
+                    <input
+                      id="wk-end-${i}"
+                      name="end"
+                      type="text"
+                      inputmode="text"
+                      autocomplete="off"
+                      maxlength="12"
+                      placeholder="6-2"
+                      aria-describedby="wk-help-${i}"
+                    />
+                  </p>
+                  <p class="hint" id="wk-help-${i}">
+                    行為 1 至
+                    13。送出後會顯示系統找到的那一句（頁行與句首），請確認。只填一格就只改那一端。
+                  </p>
+                  <button class="btn btn-gold" type="submit">設定本週研討範圍</button>
                 </form>
+                <details class="weekly-legacy">
+                  <summary>改用整段設定</summary>
+                  <form method="post" action="${base}/weekly" class="admin-form">
+                    ${csrfField(viewer)}
+                    <input type="hidden" name="scripture" value="${s.code}" />
+                    <p>
+                      <label for="seg-${i}">選擇段</label>
+                      <select id="seg-${i}" name="segment" required>
+                        <option value="">請選擇…</option>
+                        ${s.groups.map(
+                          (g) =>
+                            html`<optgroup label="${g.sectionTitle}">
+                              ${g.segments.map(
+                                (x) =>
+                                  html`<option
+                                    value="${x.segId}"
+                                    ${s.weekly?.start.segId === x.segId ? html`selected` : ''}
+                                  >
+                                    ${x.segId} ${x.title}
+                                  </option>`,
+                              )}
+                            </optgroup>`,
+                        )}
+                      </select>
+                    </p>
+                    <button class="btn" type="submit">設定為本週研討段（整段）</button>
+                  </form>
+                </details>
                 ${
                   s.weekly
                     ? html`<form method="post" action="${base}/weekly/clear" class="admin-form">
                         ${csrfField(viewer)}
                         <input type="hidden" name="scripture" value="${s.code}" />
-                        <button class="btn" type="submit">清除本週研討段</button>
+                        <button class="btn" type="submit">清除本週研討範圍</button>
                       </form>`
                     : ''
                 }
@@ -405,7 +460,7 @@ function booksSection(d: ClassPageData): Raw {
   if (!d.books) return html``;
   const base = `/admin/classes/${d.cls.id}`;
   return html`<section aria-labelledby="h-books">
-    <h2 id="h-books">研討的經典與層（僅站主）</h2>
+    <h2 id="h-books">研讀的經典與層（僅站主）</h2>
     <p class="hint">
       勾選本班研讀的經典，以及段落頁右欄要顯示的層；原文固定顯示在左欄。某經典沒有勾選任何層時，採公開預設。
     </p>
@@ -509,8 +564,11 @@ const ACTION_LABEL: Record<string, string> = {
   'member.add': '加入成員',
   'member.remove': '移出成員',
   'member.role': '變更班長／成員',
-  'weekly.set': '設定本週研討段',
-  'weekly.clear': '清除本週研討段',
+  'weekly.set': '設定本週研討段（整段）',
+  'weekly.start': '設定本週起點',
+  'weekly.end': '設定本週終點',
+  'weekly.range': '設定本週研討範圍',
+  'weekly.clear': '清除本週研討範圍',
   'owner.set': '指定站主',
   'auth.login': '登入',
   'auth.logout': '登出',

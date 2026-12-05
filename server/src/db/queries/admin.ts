@@ -1,4 +1,6 @@
 import type pg from 'pg';
+import type { WeeklyRange } from '../../services/weekly.js';
+import { listWeeklyOfClass } from './weekly.js';
 
 type Db = Pick<pg.Pool, 'query'>;
 
@@ -172,53 +174,20 @@ export async function listBookChoices(db: Db, classId: number): Promise<BookChoi
   }));
 }
 
-export interface ClassWeekly {
-  scriptureCode: string;
-  scriptureTitle: string;
-  segId: string;
-  segTitle: string;
-  setByName: string | null;
-  setOn: string;
-}
-
-/** 班級研讀的經典（代號與名稱）與各自目前的本週研討段。 */
+/** 班級研讀的經典（代號與名稱）與各自目前的本週研討範圍。 */
 export async function listClassScriptureWeekly(
   db: Db,
   classId: number,
-): Promise<Array<{ code: string; title: string; weekly: ClassWeekly | null }>> {
-  const { rows } = await db.query<{
-    code: string;
-    title: string;
-    seg_id: string | null;
-    seg_title: string | null;
-    set_by_name: string | null;
-    set_on: string | null;
-  }>(
-    `SELECT s.code, s.title, g.seg_id, g.title AS seg_title, u.display_name AS set_by_name,
-            to_char(w.set_on, 'YYYY-MM-DD') AS set_on
-       FROM class_scriptures cs
-       JOIN scriptures s ON s.id = cs.scripture_id
-       LEFT JOIN weekly_study w ON w.class_id = cs.class_id AND w.scripture_id = cs.scripture_id
-       LEFT JOIN segments g ON g.id = w.segment_id
-       LEFT JOIN users u ON u.id = w.set_by
+): Promise<Array<{ code: string; title: string; weekly: WeeklyRange | null }>> {
+  const { rows } = await db.query<{ code: string; title: string }>(
+    `SELECT s.code, s.title
+       FROM class_scriptures cs JOIN scriptures s ON s.id = cs.scripture_id
       WHERE cs.class_id = $1
       ORDER BY s.sort_order, s.id`,
     [classId],
   );
-  return rows.map((r) => ({
-    code: r.code,
-    title: r.title,
-    weekly: r.seg_id
-      ? {
-          scriptureCode: r.code,
-          scriptureTitle: r.title,
-          segId: r.seg_id,
-          segTitle: r.seg_title ?? '',
-          setByName: r.set_by_name,
-          setOn: r.set_on ?? '',
-        }
-      : null,
-  }));
+  const weekly = new Map((await listWeeklyOfClass(db, classId)).map((w) => [w.scriptureCode, w]));
+  return rows.map((r) => ({ code: r.code, title: r.title, weekly: weekly.get(r.code) ?? null }));
 }
 
 export interface AuditRow {

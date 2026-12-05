@@ -1,6 +1,6 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { listProgressOf } from '../db/queries/notes.js';
-import { getWeeklyOfClass } from '../db/queries/portal.js';
+import { getWeeklyOfClass } from '../db/queries/weekly.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
 import { currentClassOf } from '../services/portal.js';
 import { notFoundPage } from '../views/errors.js';

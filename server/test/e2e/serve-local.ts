@@ -51,6 +51,20 @@ await pool.query(
 await pool.query(
   `INSERT INTO users (email, display_name) VALUES ('member@example.com','同學小華')`,
 );
+// 頁行與本週研討範圍的端到端測試（pageline.spec.ts）用：一個班（研讀廣論）、一位班長、一位成員
+await pool.query(
+  `INSERT INTO users (email, display_name) VALUES ('pl-leader@example.com','頁行班長'),('pl-member@example.com','頁行同學')`,
+);
+await pool.query(`INSERT INTO classes (name) VALUES ('頁行班')`);
+await pool.query(
+  `INSERT INTO class_members (class_id, user_id, role)
+   SELECT c.id, u.id, CASE WHEN u.email = 'pl-leader@example.com' THEN 'leader' ELSE 'member' END
+     FROM classes c, users u WHERE c.name = '頁行班' AND u.email LIKE 'pl-%@example.com'`,
+);
+await pool.query(
+  `INSERT INTO class_scriptures (class_id, scripture_id)
+   SELECT c.id, s.id FROM classes c, scriptures s WHERE c.name = '頁行班' AND s.code = 'lamrim'`,
+);
 const app = await buildApp({ config, pool });
 await app.listen({ host: '127.0.0.1', port });
 console.log(`e2e 站台已啟動：http://127.0.0.1:${port}`);

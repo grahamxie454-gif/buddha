@@ -26,6 +26,7 @@ import {
   setMemberRole,
   setUserStatus,
   setWeekly,
+  setWeeklyTyped,
   type Actor,
   type OpResult,
 } from '../services/adminOps.js';
@@ -307,6 +308,18 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       setWeekly(deps.pool, a, id, {
         scripture: bodyOf(req).scripture,
         segment: bodyOf(req).segment,
+      }),
+    ),
+  );
+  // 輸入頁-行設定範圍（伺服器解析成句，並在訊息中回報解析結果）
+  app.post(
+    '/admin/classes/:id/weekly/range',
+    classLeader,
+    classAction((req, a, id) =>
+      setWeeklyTyped(deps.pool, a, id, {
+        scripture: bodyOf(req).scripture,
+        start: bodyOf(req).start,
+        end: bodyOf(req).end,
       }),
     ),
   );

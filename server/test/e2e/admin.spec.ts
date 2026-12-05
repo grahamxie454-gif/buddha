@@ -93,11 +93,13 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
   // 班長看不到站主專屬的設定
   await expect(leader.locator('form[action$="/books"]')).toHaveCount(0);
 
+  // 舊式整段設定（頁行範圍另見 pageline.spec.ts）
+  await leader.getByText('改用整段設定').click();
   const select = leader.locator('select[name="segment"]');
   await select.selectOption('Z1');
-  await leader.getByRole('button', { name: '設定為本週研討段' }).click();
+  await leader.getByRole('button', { name: '設定為本週研討段（整段）' }).click();
   await expect(leader.locator('.flash-ok')).toContainText('本週研討段');
-  await expect(leader.getByText('目前：')).toContainText('Z1');
+  await expect(leader.locator('.weekly-now')).toContainText('整段');
 
   await leader.getByLabel('以 email 加入成員').fill('nobody@example.com');
   await leader.getByRole('button', { name: '加入', exact: true }).click();

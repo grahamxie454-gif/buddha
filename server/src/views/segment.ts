@@ -7,6 +7,7 @@ import {
   type SegmentInfo,
 } from '../services/catalog.js';
 import { descriptionFromHtml, pageLabel, segmentTitle } from '../services/format.js';
+import { rangeLabel, weeklyBadges, type WeeklyRange } from '../services/weekly.js';
 import { tocDrawer } from './components/drawer.js';
 import { kepanTree } from './components/kepanTree.js';
 import { emptyPanelBody, layerPanelBody } from './components/layerPanel.js';
@@ -30,14 +31,18 @@ export interface PaneTab {
 }
 
 export interface SegmentPageData {
-  /** 目前班級的本週研討段（抽屜科判樹標示）；沒有則 null */
-  weekly?: { segId: string; title: string } | null;
+  /** 目前班級的本週研討範圍（ADR 0045）；沒有則 null */
+  weekly?: WeeklyRange | null;
+  /** 可設定本週起訖的班級（班長或站主且有目前班級）；null＝不顯示設定按鈕 */
+  weeklyClassId?: number | null;
   catalog: ScriptureCatalog;
   seg: SegmentInfo;
   viewer: Viewer | null;
   baseUrl: string;
   yuanwenLayer: LayerRow;
   yuanwen: ContentRow;
+  /** 摘要（meta description）用的原文 HTML：須是未加「本週起」等標示的原文；省略時用 yuanwen.html */
+  descriptionHtml?: string;
   /** 右欄各層（已依可見規則過濾與排序） */
   tabs: PaneTab[];
   /** 此人看得到、且為講記類的層代號（科判樹「有講記」標記用） */
@@ -147,6 +152,49 @@ function tabPanel(t: PaneTab, active: boolean): Raw {
   </div>`;
 }
 
+/** 原文上方的工具列：顯示頁行開關、點句後的頁行說明；班長另有設為起點／終點。 */
+function pageLineBar(d: SegmentPageData): Raw {
+  const code = d.catalog.scripture.code;
+  return html`<div class="pl-bar js-only" id="pl-bar">
+    <label class="pl-toggle"><input type="checkbox" id="pl-toggle" /> 顯示頁行</label>
+    <p class="pl-live" id="pl-live" role="status" aria-live="polite">
+      點選一句原文，可看到它的書本頁行。
+    </p>
+    ${
+      d.weeklyClassId
+        ? html`<div
+            class="pl-leader"
+            id="pl-leader"
+            data-scripture="${code}"
+            data-seg="${d.seg.segId}"
+            data-class="${d.weeklyClassId}"
+          >
+            <button
+              type="button"
+              class="btn btn-small"
+              id="wk-set-start"
+              data-which="start"
+              aria-disabled="true"
+              aria-describedby="pl-live"
+            >
+              設為本週起點
+            </button>
+            <button
+              type="button"
+              class="btn btn-small"
+              id="wk-set-end"
+              data-which="end"
+              aria-disabled="true"
+              aria-describedby="pl-live"
+            >
+              設為本週終點
+            </button>
+          </div>`
+        : ''
+    }
+  </div>`;
+}
+
 /** 段落頁（M3）。右欄分頁與筆記分頁的擴充點：tabs、paneFooter。 */
 export function segmentPage(d: SegmentPageData): string {
   const { catalog, seg, baseUrl } = d;
@@ -159,7 +207,7 @@ export function segmentPage(d: SegmentPageData): string {
     startPage: seg.startPage,
     scriptureTitle: catalog.scripture.title,
   });
-  const description = descriptionFromHtml(d.yuanwen.html);
+  const description = descriptionFromHtml(d.descriptionHtml ?? d.yuanwen.html);
   const pages = pageLabel(seg.startPage, seg.endPage);
   const yuanwenLabel = seg.section.layerLabels[d.yuanwenLayer.code] ?? d.yuanwenLayer.label;
 
@@ -177,7 +225,7 @@ export function segmentPage(d: SegmentPageData): string {
       mode: 'drawer',
       current: seg.node,
       lectureLayers: d.lectureLayers,
-      badges: d.weekly ? new Map([[d.weekly.segId, '本週研討']]) : undefined,
+      badges: weeklyBadges(d.weekly ?? null),
     },
     3,
   );
@@ -186,6 +234,9 @@ export function segmentPage(d: SegmentPageData): string {
   // 逐句對應：只有原文真的有 .sent 句子、且合註分頁存在時才啟用
   const syncLabel = d.tabs.find((t) => t.code === d.syncLayer)?.label;
   const syncLayer = syncLabel && d.yuanwen.html.includes('class="sent"') ? d.syncLayer : null;
+  // 原文的每句都帶頁行（data-p／data-l／data-a）：提供「顯示頁行」與起訖設定
+  const hasLines = /<span class="sn"[^>]*data-p="/.test(d.yuanwen.html);
+  const inRange = d.weekly ? d.weekly.covered.includes(seg.segId) : false;
   const body = html`<div
       class="reader"
       data-scripture="${code}"
@@ -227,6 +278,18 @@ export function segmentPage(d: SegmentPageData): string {
           ${
             syncLayer
               ? html`<p class="sync-hint js-only">點選一句原文，右欄跳到「${syncLabel}」對應處</p>`
+              : ''
+          }
+          ${hasLines ? pageLineBar(d) : ''}
+          ${
+            d.weekly && inRange
+              ? html`<p class="week-note" id="week-note">
+                  本週研討範圍：<strong>${rangeLabel(d.weekly)}</strong>。本段屬於範圍內的原文以底線標出${
+                    d.weekly.start.segId === seg.segId && d.weekly.start.n !== null
+                      ? '，起點標有「本週起」'
+                      : ''
+                  }。
+                </p>`
               : ''
           }
           <div class="pane-scroll" tabindex="0">

@@ -13,6 +13,10 @@ import { Parser } from 'htmlparser2';
  * 其中的「。」也可切（避免整段長引文變成一句）；段落（區塊元素）邊界一定換句，引號層級不因換段重置。
  * 科判標記（scripture-outline）與頁碼（pg）不算句子文字。
  *
+ * 頁行（ADR 0045）：另可傳入每句的頁行（locs），所有句子（不只對到合註者）各包一層
+ * `<span class="sn" data-n="N" data-p="頁" data-l="行" data-a="1 或 0">`（只有句子的第一段帶 data-p/l/a）；
+ * 能跳到合註的句子，`sent` 包在 `sn` 裡面，所以 `.sent[data-s]` 的意義不變。
+ *
  * 對齊：兩邊都只留漢字，合註排除夾註與科判文字，做「錨點＋最長共同子序列」的字元對齊
  * （容許用字不同、漏字、多字），再把每句第一個對到的字轉成合註裡的文字位置。
  */
@@ -45,6 +49,10 @@ interface Unit {
   block: number;
   /** 在科判標籤、頁碼內（不算原文） */
   outline: boolean;
+  /** 在頁碼標記（pg）內 */
+  pg: boolean;
+  /** 在標題（h1–h6）內 */
+  head: boolean;
   /** 在合註夾註內 */
   annot: boolean;
   /** 在科判標籤內時，最外層標籤的開啟事件序號 */
@@ -101,8 +109,10 @@ function scan(src: string): Scan {
   const units: Unit[] = [];
   const evs: Ev[] = [];
   // 開啟中的元素：事件序號與是否為科判／夾註
-  const stack: { name: string; ev: number; outline: boolean; annot: boolean }[] = [];
+  const stack: { name: string; ev: number; outline: boolean; annot: boolean; pg: boolean }[] = [];
   let outlineDepth = 0;
+  let pgDepth = 0;
+  let headDepth = 0;
   let outlineEv = -1;
   let annotDepth = 0;
   let block = 0;
@@ -112,6 +122,7 @@ function scan(src: string): Scan {
         const classes = attrs['class'] ?? '';
         const outline = /\b(scripture-outline|pg)\b/.test(classes);
         const annot = /\bsupannotation-/.test(classes);
+        const isPg = /\bpg\b/.test(classes);
         if (BLOCK_TAGS.has(name)) block++;
         evs.push({
           kind: 'open',
@@ -122,7 +133,9 @@ function scan(src: string): Scan {
           classes,
         });
         if (VOID_TAGS.has(name)) return;
-        stack.push({ name, ev: evs.length - 1, outline, annot });
+        stack.push({ name, ev: evs.length - 1, outline, annot, pg: isPg });
+        if (/^h[1-6]$/.test(name)) headDepth++;
+        if (isPg) pgDepth++;
         if (outline && outlineDepth++ === 0) outlineEv = evs.length - 1;
         if (annot) annotDepth++;
       },
@@ -131,6 +144,8 @@ function scan(src: string): Scan {
         const top = stack.pop();
         if (!top) return;
         if (top.outline) outlineDepth--;
+        if (top.pg) pgDepth--;
+        if (/^h[1-6]$/.test(name)) headDepth--;
         if (top.annot) annotDepth--;
         if (BLOCK_TAGS.has(name)) block++;
         evs.push({
@@ -164,6 +179,8 @@ function scan(src: string): Scan {
             ev,
             block,
             outline: outlineDepth > 0,
+            pg: pgDepth > 0,
+            head: headDepth > 0,
             annot: annotDepth > 0,
             oev: outlineDepth > 0 ? outlineEv : -1,
           });
@@ -180,11 +197,17 @@ function scan(src: string): Scan {
 
 // ───────────────────────── 移除既有標記（冪等） ─────────────────────────
 
-const OWN = /\b(sent|hz-anchor)\b/;
+const OWN = /\b(sent|sn|hz-anchor)\b/;
 
 /** 移除先前加上的 .sent 包裝與 .hz-anchor 標記，還原成原來的 HTML。 */
 export function stripSync(html: string): string {
-  if (!html.includes('class="sent"') && !html.includes('class="hz-anchor"')) return html;
+  if (
+    !html.includes('class="sent"') &&
+    !html.includes('class="sn"') &&
+    !html.includes('class="hz-anchor"')
+  ) {
+    return html;
+  }
   const s = scan(html);
   const cuts: [number, number][] = [];
   for (const [i, e] of s.evs.entries()) {
@@ -262,6 +285,75 @@ export function splitSentences(html: string): SentenceInfo[] {
   return cut(sc.units)
     .filter((s) => hanOf(sc.units, s).length > 0)
     .map((s, i) => ({ n: i + 1, text: textOf(sc.units, s).trim() }));
+}
+
+/** 排版估算用的單位（pageLines.ts）：一個字、頁碼標記，或段落歸屬。 */
+export interface LUnit {
+  ch: string;
+  /** 所在區塊序號（同一段落相同；換段落遞增） */
+  para: number;
+  han: boolean;
+  /** 在科判標籤內（原書排在行文中，要占格） */
+  outline: boolean;
+  /** 在標題（h1–h6）內 */
+  head: boolean;
+  /** 頁碼標記（〔P.7〕）：此單位本身不是字，只表示從這裡起是第 N 頁 */
+  marker: number | null;
+}
+
+export interface SentenceLayout {
+  units: LUnit[];
+  /** 每一句（n＝索引＋1）第一個漢字在 units 中的位置 */
+  sentStarts: number[];
+  /** 每一句的文字（去頭尾空白） */
+  texts: string[];
+}
+
+/** 把原文 HTML 攤成排版估算用的單位序列與切句結果（句序號與 alignSentences 的 n 相同）。 */
+export function layoutSentences(html: string): SentenceLayout {
+  const sc = scan(stripSync(html));
+  const units: LUnit[] = [];
+  const at = new Int32Array(sc.units.length).fill(-1); // scan 單位 → units 索引
+  for (let i = 0; i < sc.units.length; i++) {
+    const u = sc.units[i]!;
+    if (u.pg) {
+      // 頁碼標記整個併成一個單位（在第一個字的位置）
+      if (i > 0 && sc.units[i - 1]!.pg && sc.units[i - 1]!.ev === u.ev) continue;
+      let text = '';
+      for (let j = i; j < sc.units.length && sc.units[j]!.pg && sc.units[j]!.ev === u.ev; j++) {
+        text += sc.units[j]!.ch;
+      }
+      const m = /P\.?\s*(\d+)/.exec(text);
+      at[i] = units.length;
+      units.push({
+        ch: '',
+        para: u.block,
+        han: false,
+        outline: false,
+        head: false,
+        marker: m ? Number(m[1]) : null,
+      });
+      continue;
+    }
+    at[i] = units.length;
+    units.push({
+      ch: u.ch,
+      para: u.block,
+      han: isHan(u.ch),
+      outline: u.outline,
+      head: u.head,
+      marker: null,
+    });
+  }
+  const sentStarts: number[] = [];
+  const texts: string[] = [];
+  for (const s of cut(sc.units)) {
+    const first = s.u.find((i) => isHan(sc.units[i]!.ch));
+    if (first === undefined) continue;
+    sentStarts.push(at[first]!);
+    texts.push(textOf(sc.units, s).trim());
+  }
+  return { units, sentStarts, texts };
 }
 
 // ───────────────────────── 字元對齊 ─────────────────────────
@@ -390,9 +482,23 @@ interface Edit {
 const MIN_RATIO = 0.5;
 const SHORT_LEN = 6;
 
-export function alignSentences(yuanwenHtml: string, hezhuHtml: string): AlignResult {
+/** 一句的頁行（pageLines.ts 算出）。 */
+export interface SentLoc {
+  page: number;
+  line: number;
+  /** 估算值（1）／講記頁行定點（0） */
+  approx: boolean;
+  /** 頁碼只取自段起訖頁的內插（止觀；沒有文中頁碼標記）：只是約略位置，可能差數行（data-a＝2） */
+  byRange: boolean;
+}
+
+export function alignSentences(
+  yuanwenHtml: string,
+  hezhuHtml: string | null,
+  locs?: ReadonlyArray<SentLoc | null | undefined>,
+): AlignResult {
   const yHtml = stripSync(yuanwenHtml);
-  const hHtml = stripSync(hezhuHtml);
+  const hHtml = hezhuHtml === null ? '' : stripSync(hezhuHtml);
   const ys = scan(yHtml);
   const hs = scan(hHtml);
 
@@ -448,23 +554,16 @@ export function alignSentences(yuanwenHtml: string, hezhuHtml: string): AlignRes
       (len < SHORT_LEN ? hits === len : hits / len >= MIN_RATIO) &&
       // 對到的範圍不能比句子長太多（避免跨過很遠的雜訊）
       lastH - firstH <= len * 4 + 60;
-    if (!ok) {
-      result.unmatched.push({ n, text: textOf(ys.units, s).trim() });
-      continue;
-    }
     // 句首若有幾個字用字不同，往回補到句首的位置
     const lead = q - a;
     let hStart = firstH - (lead <= 4 ? lead : 0);
-    if (hStart <= prevLast) hStart = firstH;
-    if (hStart <= prevStart) {
-      result.unmatched.push({ n, text: textOf(ys.units, s).trim() });
-      continue;
-    }
-    prevStart = hStart;
-    prevLast = lastH;
-    result.matched++;
+    if (ok && hStart <= prevLast) hStart = firstH;
+    const synced = ok && hStart > prevStart;
+    if (!synced) result.unmatched.push({ n, text: textOf(ys.units, s).trim() });
+    const loc = locs?.[idx] ?? null;
+    if (!synced && !loc) continue;
 
-    // 原文：每個連續文字區段各包一個 span
+    // 原文：每個連續文字區段各包一個 span（有頁行者外層 .sn，能跳合註者內層 .sent）
     const mine = s.u.map((i) => ys.units[i]!);
     // 去掉頭尾空白
     while (mine.length > 0 && /^\s$/.test(mine[0]!.ch)) mine.shift();
@@ -472,11 +571,28 @@ export function alignSentences(yuanwenHtml: string, hezhuHtml: string): AlignRes
     let runStart = 0;
     for (let k = 1; k <= mine.length; k++) {
       if (k === mine.length || mine[k]!.ev !== mine[runStart]!.ev) {
-        yEdits.push({ pos: mine[runStart]!.at, text: `<span class="sent" data-s="${n}">` });
-        yEdits.push({ pos: mine[k - 1]!.end, text: '</span>' });
+        const first = runStart === 0;
+        if (loc) {
+          const pl = first
+            ? ` data-p="${loc.page}" data-l="${loc.line}" data-a="${loc.byRange ? 2 : loc.approx ? 1 : 0}"`
+            : '';
+          yEdits.push({
+            pos: mine[runStart]!.at,
+            text: `<span class="sn" data-n="${n}"${pl}>`,
+          });
+        }
+        if (synced) {
+          yEdits.push({ pos: mine[runStart]!.at, text: `<span class="sent" data-s="${n}">` });
+          yEdits.push({ pos: mine[k - 1]!.end, text: '</span>' });
+        }
+        if (loc) yEdits.push({ pos: mine[k - 1]!.end, text: '</span>' });
         runStart = k;
       }
     }
+    if (!synced) continue;
+    prevStart = hStart;
+    prevLast = lastH;
+    result.matched++;
 
     // 合註：標記放在引文開始處；緊貼在前面的科判標籤屬於這一句，標記移到標籤之前
     const hu = hs.units[hUnit[hStart]!]!;
@@ -499,10 +615,8 @@ export function alignSentences(yuanwenHtml: string, hezhuHtml: string): AlignRes
     hEdits.push({ pos, text: `<span class="hz-anchor" data-s="${n}"></span>` });
   }
 
-  if (result.matched > 0) {
-    result.yuanwen = applyEdits(yHtml, yEdits);
-    result.hezhu = applyEdits(hHtml, hEdits);
-  }
+  if (yEdits.length > 0) result.yuanwen = applyEdits(yHtml, yEdits);
+  if (hEdits.length > 0) result.hezhu = applyEdits(hHtml, hEdits);
   return result;
 }
 
