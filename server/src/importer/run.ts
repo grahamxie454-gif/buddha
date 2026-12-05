@@ -33,6 +33,7 @@ export async function importScripture(
       tables: result.tables,
       coverage: layerCoverage(plan),
       sync: plan.sync,
+      lecture: plan.lecture,
       pageLines: plan.pageLines,
       warnings,
     };
@@ -50,6 +51,7 @@ export async function importScripture(
             tables: report.tables,
             coverage: report.coverage,
             sync: plan.sync,
+            lecture: plan.lecture,
             pageLines: plan.pageLines,
             warnings,
           },

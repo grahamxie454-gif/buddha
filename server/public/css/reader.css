@@ -1016,3 +1016,122 @@ html.js .js-fallback {
 .weekly-where {
   color: var(--soft);
 }
+
+/* ---------- 講記音檔播放列（ADR 0046） ---------- */
+.lect-bar {
+  flex: none;
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.45rem 1rem 0.55rem;
+  background: var(--kon);
+  color: var(--gin);
+  border-top: 2px solid var(--kin);
+  font-size: 0.9rem;
+}
+.lb-label {
+  margin: 0 0 0.35rem;
+  color: var(--kin-hi);
+  font-family: var(--serif);
+}
+.lb-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+.lb-ctl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.lect-bar .btn {
+  min-height: 2.5rem;
+  background: transparent;
+  color: var(--gin);
+  border-color: var(--mist);
+}
+.lect-bar .btn:hover:not(:disabled) {
+  border-color: var(--kin);
+  color: var(--kin-hi);
+}
+.lect-bar .btn:disabled {
+  opacity: 0.45;
+}
+.lect-bar .lb-play {
+  min-width: 4.5rem;
+  background: var(--kin);
+  border-color: var(--kin);
+  color: var(--kon);
+  font-weight: 600;
+}
+.lect-bar .lb-play:hover:not(:disabled) {
+  background: var(--kin-hi);
+  color: var(--kon);
+}
+.lect-bar :focus-visible {
+  outline: 2px solid var(--kin-hi);
+  outline-offset: 2px;
+}
+.lb-prog {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 14rem;
+  min-width: 12rem;
+  font-variant-numeric: tabular-nums;
+}
+.lb-prog input[type='range'] {
+  flex: 1;
+  min-width: 6rem;
+  accent-color: var(--kin);
+}
+.lb-opts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+}
+.lb-opts select {
+  min-height: 2.25rem;
+  background: var(--ink);
+  color: var(--gin);
+  border: 1px solid var(--mist);
+  border-radius: 0.3rem;
+}
+/* 原文：點選後的講記對應（與合註的 is-selected 相同底色） */
+.sn.is-lect-sel {
+  background: var(--sync-bg);
+}
+.sn[role='button'] {
+  cursor: pointer;
+}
+.sn[role='button']:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+::highlight(lect-sel) {
+  background-color: var(--sync-bg);
+}
+.tc {
+  scroll-margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .lect-bar {
+    padding: 0.35rem 0.75rem 0.45rem;
+  }
+  .lb-label {
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+  }
+  .lect-bar .btn {
+    min-height: 2.4rem;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.85rem;
+  }
+  .lb-opts {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

@@ -26,7 +26,7 @@ function media(url: string | null): Raw {
 }
 
 function lectureItem(item: ContentRow): Raw {
-  return html`<details class="lect">
+  return html`<details class="lect" data-ord="${item.ord}">
     <summary class="lect-summary">
       <span class="lect-title">${item.title ?? `第 ${item.ord + 1} 則`}</span>
     </summary>

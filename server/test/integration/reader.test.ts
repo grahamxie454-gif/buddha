@@ -349,7 +349,7 @@ describe('M3-15 大段的首次繪製與延後載入', () => {
     expect(res.statusCode).toBe(200);
     expect(res.headers['content-type']).toMatch(/text\/html/);
     expect(res.body).not.toContain('<html');
-    expect(res.body.match(/<details class="lect">/g)).toHaveLength(n);
+    expect(res.body.match(/<details class="lect" data-ord="\d+">/g)).toHaveLength(n);
     expect(res.body).not.toMatch(/<details class="lect"[^>]*\sopen/);
     expect(res.body).toMatch(
       /<audio[^>]*preload="none"[^>]*src="https:\/\/cdn\.amec\.amrtf\.org\//,
@@ -434,7 +434,7 @@ describe('M3-13 出處與聲明', () => {
     for (const p of panels) expect(p).toContain('https://amec.amrtf.org/copyright');
     // 止觀的原文與法尊原譯來源著作不同，各自顯示（M2-5）
     const fz = await get('/lamrim/Z1/layer/zhenru/?fragment=1');
-    const items = fz.body.match(/<details class="lect">/g)!.length;
+    const items = fz.body.match(/<details class="lect" data-ord="\d+">/g)!.length;
     expect(fz.body.match(/class="source-line"/g)).toHaveLength(items);
     expect(fz.body.match(/版本 /g)!.length).toBeGreaterThanOrEqual(items);
   });

@@ -96,14 +96,16 @@ export function initSync(tabs, syncLayer) {
     markLeft(n);
     // 切到合註分頁（窄螢幕也一樣：點完就顯示合註）
     // （網址還原時尊重網址指定的分頁，不強制切換）
-    if (switchTab && tabs.current() !== syncLayer) tabs.select(syncLayer, { hash: true });
+    // （正在看講記分頁時不搶走：講記由 lecture.js 標亮，合註在背景一併標好）
+    const stay = tabs.current() === document.getElementById('lect-bar')?.dataset.layer;
+    if (switchTab && !stay && tabs.current() !== syncLayer) tabs.select(syncLayer, { hash: true });
     const panel = tabs.panel(syncLayer);
     if (fromHash) scrollTo(bySent.get(n)[0], { center: true, behavior: 'auto' });
     // 延後載入的層還沒載入：先不畫，載入完成後由 layerloaded 接手
     if (panel && panel.dataset.src && panel.dataset.loaded !== '1') clearRight();
     else applyRight({ behavior: fromHash ? 'auto' : smooth() });
-    setHash(fromHash ? { s: n } : { layer: syncLayer, s: n });
-    if (!fromHash) say(`已對應到${tabs.label(syncLayer) || '四家合註'}`);
+    setHash(fromHash || stay ? { s: n } : { layer: syncLayer, s: n });
+    if (!fromHash && !stay) say(`已對應到${tabs.label(syncLayer) || '四家合註'}`);
   }
 
   function clear({ announce = true } = {}) {
@@ -160,5 +162,7 @@ export function initSync(tabs, syncLayer) {
   // 起始：網址帶 s= 時還原選取
   const initial = parseHash().s;
   if (initial !== null && bySent.has(initial)) select(initial, { fromHash: true });
-  else if (initial !== null) setHash({ s: null });
+  else if (initial !== null && !left.querySelector(`.sn[data-n="${initial}"][data-j]`)) {
+    setHash({ s: null }); // 講記（lecture.js）可能接手這一句，其餘才清掉
+  }
 }

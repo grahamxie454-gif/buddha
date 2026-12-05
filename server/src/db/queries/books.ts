@@ -252,3 +252,37 @@ export async function loadContent(
     source: (r.source ?? {}) as Record<string, unknown>,
   }));
 }
+
+/** 講記一講的播放資訊（不含內文）：音檔與時間區塊，供底部播放列使用（ADR 0046）。 */
+export interface LectureTrack {
+  ord: number;
+  title: string | null;
+  audioUrl: string | null;
+  /** [起秒, 終秒|null, 有無文字(1/0)]；匯入資料沒有時間點時為空陣列 */
+  blocks: [number, number | null, number][];
+}
+
+export async function loadLectureTracks(
+  db: Db,
+  segmentId: number,
+  layerId: number,
+): Promise<LectureTrack[]> {
+  const { rows } = await db.query<{
+    ord: number;
+    title: string | null;
+    audio_url: string | null;
+    blocks: unknown;
+  }>(
+    `SELECT ord, title, audio_url, meta->'blocks' AS blocks
+       FROM segment_layer_content
+      WHERE segment_id = $1 AND layer_id = $2
+      ORDER BY ord`,
+    [segmentId, layerId],
+  );
+  return rows.map((r) => ({
+    ord: r.ord,
+    title: r.title,
+    audioUrl: r.audio_url,
+    blocks: Array.isArray(r.blocks) ? (r.blocks as LectureTrack['blocks']) : [],
+  }));
+}

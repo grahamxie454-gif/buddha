@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
+import { alignLecture, parseLecture, tagLectureRefs, type LectureRef } from './alignLecture.js';
 import { alignSentences } from './alignSentences.js';
 import { pageLineInputs, pageLinesOf } from './pageLinePlan.js';
 import type { PageLineStats } from './pageLines.js';
 import { plainText, sanitizeHtml } from './sanitize.js';
-import type { KepanNodeData, ScriptureData } from './types.js';
+import type { ContentItemData, KepanNodeData, ScriptureData } from './types.js';
 
 /** 把來源資料攤平成「資料庫應有的樣子」。純函式，不碰資料庫。 */
 
@@ -91,6 +92,8 @@ export interface Plan {
   content: PlannedContent[];
   /** 逐句對應（原文→四家合註）的統計：有合註的段、句子總數、對到的句數 */
   sync: { segments: number; total: number; matched: number };
+  /** 逐句對應（原文→日常老和尚講記時間點，ADR 0046）：有講記的段、句數、對到的句數、其中引文直接對到的句數 */
+  lecture: { segments: number; total: number; matched: number; exact: number };
   /** 原文每句的頁行 */
   sentences: PlannedSentence[];
   pageLines: PageLineStats;
@@ -120,6 +123,19 @@ export function contentHash(c: {
   return createHash('sha256')
     .update(stableStringify([c.html, c.audioUrl, c.rangeText, c.title, c.source, c.meta]))
     .digest('hex');
+}
+
+/** 講記一講的時間區塊 [起秒, 終秒|null, 有無文字(1/0)]，供播放列使用（ADR 0046）。沒有時間點標記者不加。 */
+function withBlocks(it: ContentItemData): Record<string, unknown> {
+  const parsed = parseLecture(
+    it.html,
+    typeof it.meta.duration === 'number' ? it.meta.duration : null,
+  );
+  if (parsed.markers === 0) return it.meta;
+  return {
+    ...it.meta,
+    blocks: parsed.blocks.map((b) => [b.start, b.end, b.hasText ? 1 : 0]),
+  };
 }
 
 export function buildPlan(data: ScriptureData): Plan {
@@ -189,6 +205,8 @@ export function buildPlan(data: ScriptureData): Plan {
 
   const content: PlannedContent[] = [];
   const sync = { segments: 0, total: 0, matched: 0 };
+  const lecture = { segments: 0, total: 0, matched: 0, exact: 0 };
+  const lectureLayer = config.layers.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
   // 頁行（ADR 0045）：全經典的原文依閱讀順序串起來估算，再把頁行標進每一句
   const pl = pageLineInputs(
     data,
@@ -214,6 +232,27 @@ export function buildPlan(data: ScriptureData): Plan {
       sync.total += aligned.total;
       sync.matched += aligned.matched;
     }
+    // 原文→講記音檔時間點（ADR 0046）：講記引文比對到原文句子，在原文加 data-j
+    let yuanwenHtml = aligned?.yuanwen;
+    const lecItems = lectureLayer ? (f.content.get(lectureLayer.jsonKey) ?? []) : [];
+    if (aligned && yuanwenHtml !== undefined && lecItems.length > 0) {
+      const refs: (LectureRef | null)[] = alignLecture(
+        pl.texts.get(seg.segId) ?? [],
+        lecItems.map((it, ord) => ({
+          ord,
+          html: it.html,
+          durationSec: typeof it.meta.duration === 'number' ? it.meta.duration : null,
+        })),
+      );
+      yuanwenHtml = tagLectureRefs(yuanwenHtml, refs);
+      lecture.segments++;
+      lecture.total += refs.length;
+      for (const r of refs) {
+        if (!r) continue;
+        lecture.matched++;
+        if (!r.approx) lecture.exact++;
+      }
+    }
     if (locs) {
       const texts = pl.texts.get(seg.segId) ?? [];
       locs.forEach((l, i) => {
@@ -235,7 +274,7 @@ export function buildPlan(data: ScriptureData): Plan {
       items.forEach((it, ord) => {
         const html =
           aligned && layer === yuanwenLayer && ord === 0
-            ? aligned.yuanwen
+            ? (yuanwenHtml ?? aligned.yuanwen)
             : aligned && layer === hezhuLayer && ord === 0
               ? aligned.hezhu
               : sanitizeHtml(it.html);
@@ -249,7 +288,7 @@ export function buildPlan(data: ScriptureData): Plan {
           html,
           plainText: plainText(html),
           source: it.source,
-          meta: it.meta,
+          meta: layer === lectureLayer ? withBlocks(it) : it.meta,
         };
         content.push({ ...row, contentHash: contentHash(row) });
       });
@@ -270,6 +309,7 @@ export function buildPlan(data: ScriptureData): Plan {
     layers,
     content,
     sync,
+    lecture,
     sentences,
     pageLines: located.stats,
   };

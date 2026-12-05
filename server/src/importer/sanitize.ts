@@ -13,8 +13,9 @@ const OPTIONS: sanitize.IOptions = {
   ],
   allowedAttributes: {
     '*': ['class', 'title'],
+    // data-t：講記音檔時間點標記 span.tc（秒，ADR 0046）
     // 逐句對應與頁行標記（alignSentences）：span.sent / span.hz-anchor 的句序號、span.sn 的句序號與頁行
-    span: ['data-s', 'data-n', 'data-p', 'data-l', 'data-a'],
+    span: ['data-s', 'data-n', 'data-p', 'data-l', 'data-a', 'data-t'],
     td: ['colspan', 'rowspan'],
     th: ['colspan', 'rowspan'],
     a: ['href'],

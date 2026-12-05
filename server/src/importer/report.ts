@@ -18,6 +18,7 @@ export interface ImportReport {
   coverage: LayerCoverage[];
   /** 逐句對應（原文→四家合註）統計 */
   sync?: { segments: number; total: number; matched: number };
+  lecture?: { segments: number; total: number; matched: number; exact: number };
   /** 原文每句頁行（ADR 0045）統計 */
   pageLines?: PageLineStats;
   warnings: string[];
@@ -77,6 +78,14 @@ export function formatReport(r: ImportReport): string {
     lines.push('');
     lines.push(
       `逐句對應（原文→四家合註）：${r.sync.segments} 段、${r.sync.total} 句，對到 ${r.sync.matched} 句（${pct}%）`,
+    );
+  }
+  if (r.lecture && r.lecture.total > 0) {
+    const l = r.lecture;
+    const pct = ((l.matched / l.total) * 100).toFixed(1);
+    lines.push('');
+    lines.push(
+      `逐句對應（原文→講記時間點）：${l.segments} 段、${l.total} 句，對到 ${l.matched} 句（${pct}%），其中引文直接對到 ${l.exact} 句`,
     );
   }
   if (r.pageLines && r.pageLines.sentences > 0) {

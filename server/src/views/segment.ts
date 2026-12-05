@@ -1,4 +1,4 @@
-import type { ContentRow, LayerRow } from '../db/queries/books.js';
+import type { ContentRow, LayerRow, LectureTrack } from '../db/queries/books.js';
 import type { Viewer } from '../services/access.js';
 import {
   ancestorsOf,
@@ -6,7 +6,7 @@ import {
   type ScriptureCatalog,
   type SegmentInfo,
 } from '../services/catalog.js';
-import { descriptionFromHtml, pageLabel, segmentTitle } from '../services/format.js';
+import { classifyMedia, descriptionFromHtml, pageLabel, segmentTitle } from '../services/format.js';
 import { rangeLabel, weeklyBadges, type WeeklyRange } from '../services/weekly.js';
 import { tocDrawer } from './components/drawer.js';
 import { kepanTree } from './components/kepanTree.js';
@@ -53,6 +53,8 @@ export interface SegmentPageData {
   defaultTab: string | null;
   /** 逐句對應的層代號（四家合註；此人看不到該層或本段沒有對到的句子時為 null） */
   syncLayer?: string | null;
+  /** 原文逐句對應到講記音檔（日常老和尚講記）：層代號與各講的音檔、時間區塊；沒有對到的句子時省略 */
+  lecture?: { layer: string; tracks: LectureTrack[] } | null;
 }
 
 export function layerTabId(code: string): string {
@@ -195,6 +197,73 @@ function pageLineBar(d: SegmentPageData): Raw {
   </div>`;
 }
 
+/** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
+function lectureBar(lec: { layer: string; tracks: LectureTrack[] }): Raw {
+  const tracks = JSON.stringify(
+    lec.tracks.map((t) => ({
+      ord: t.ord,
+      title: t.title,
+      audioUrl: classifyMedia(t.audioUrl)?.kind === 'audio' ? t.audioUrl : null,
+      blocks: t.blocks,
+    })),
+  );
+  return html`<div
+    class="lect-bar js-only"
+    id="lect-bar"
+    role="region"
+    aria-label="講記音檔播放列"
+    data-layer="${lec.layer}"
+    data-tracks="${tracks}"
+  >
+    <audio id="lect-audio" preload="none"></audio>
+    <p class="lb-label" id="lb-label">點選一句原文，講記音檔會定位到對應處，按「播放」開始。</p>
+    <div class="lb-row">
+      <div class="lb-ctl" role="group" aria-label="播放控制">
+        <button type="button" class="btn btn-small" id="lb-prev" disabled>上一段</button>
+        <button type="button" class="btn btn-small" id="lb-back" aria-label="快退 10 秒">
+          −10 秒
+        </button>
+        <button type="button" class="btn btn-small lb-play" id="lb-play" aria-pressed="false">
+          播放
+        </button>
+        <button type="button" class="btn btn-small" id="lb-fwd" aria-label="快進 10 秒">
+          +10 秒
+        </button>
+        <button type="button" class="btn btn-small" id="lb-next" disabled>下一段</button>
+        <button type="button" class="btn btn-small" id="lb-replay">重播本段</button>
+      </div>
+      <div class="lb-prog">
+        <span id="lb-cur" aria-hidden="true">0:00</span>
+        <input
+          type="range"
+          id="lb-seek"
+          min="0"
+          max="1"
+          step="0.1"
+          value="0"
+          aria-label="本段進度"
+        />
+        <span id="lb-end" aria-hidden="true">0:00</span>
+      </div>
+      <div class="lb-opts">
+        <label
+          >倍速
+          <select id="lb-rate">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select></label
+        >
+        <label><input type="checkbox" id="lb-cont" /> 連續播放</label>
+        <button type="button" class="btn btn-small" id="lb-see">看講記文字</button>
+      </div>
+    </div>
+    <p class="visually-hidden" id="lb-live" role="status" aria-live="polite"></p>
+  </div>`;
+}
+
 /** 段落頁（M3）。右欄分頁與筆記分頁的擴充點：tabs、paneFooter。 */
 export function segmentPage(d: SegmentPageData): string {
   const { catalog, seg, baseUrl } = d;
@@ -319,7 +388,7 @@ export function segmentPage(d: SegmentPageData): string {
         </section>
       </div>
     </div>
-    ${tocDrawer(tree)}`;
+    ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture) : ''} ${tocDrawer(tree)}`;
 
   return renderPage({
     title,

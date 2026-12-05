@@ -1,5 +1,11 @@
 import type { FastifyPluginAsync } from 'fastify';
-import { layerSizes, loadContent, type ContentRow, type LayerRow } from '../db/queries/books.js';
+import {
+  layerSizes,
+  loadContent,
+  loadLectureTracks,
+  type ContentRow,
+  type LayerRow,
+} from '../db/queries/books.js';
 import { listNotesOfSegment } from '../db/queries/notes.js';
 import { getWeeklyOfClass } from '../db/queries/weekly.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
@@ -102,6 +108,14 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         panel: notesPanel({ scripture: catalog.scripture.code, segId: seg.segId, notes }),
       });
     }
+    // 原文有句子對到日常老和尚講記時，頁面底部加音檔播放列（ADR 0046）
+    const lecLayer = layers.others.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
+    const lecTracks =
+      lecLayer && rawYuanwen.html.includes('data-j="')
+        ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter(
+            (t) => t.audioUrl && t.blocks.length > 0,
+          )
+        : [];
     const loginHref = `/auth/login?next=${encodeURIComponent(`/${catalog.scripture.code}/${seg.segId}/`)}`;
     const paneFooter = viewer
       ? html``
@@ -126,6 +140,8 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         defaultTab,
         syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
         weekly,
+        lecture:
+          lecLayer && lecTracks.length > 0 ? { layer: lecLayer.code, tracks: lecTracks } : null,
         // 班長（與站主，需有目前班級）可在原文上直接設定本週起點與終點
         weeklyClassId: cls && (cls.role === 'leader' || viewer?.isOwner === true) ? cls.id : null,
       }),

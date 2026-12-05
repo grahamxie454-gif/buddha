@@ -53,6 +53,8 @@ class Flat(HTMLParser):
             if tag not in VOID:
                 self.stack.append((tag, True, False))
             return
+        if "seek-to" in cls and (a.get("data-time") or "").isdigit():
+            self.ev.append(("tc", int(a["data-time"]), self.n))   # 講記音檔時間點（秒）
         drop = bool(cls & DROP_CLASSES)
         annot = bool(ANNOT.search(a.get("class") or "")) or any(s[2] for s in self.stack)
         if tag in VOID:
@@ -122,6 +124,9 @@ def slice_html(p, a, b):
         elif kind == "page":
             if a <= e[2] < b and started:
                 out.append(f'<span class="pg">〔P.{e[1]}〕</span>')
+        elif kind == "tc":
+            if a <= e[2] < b and started:
+                out.append(f"\x00{e[1]}\x00")   # 暫以記號代替，避免空標籤清除把它刪掉
         elif kind == "text":
             s, off = e[1], e[2]
             end = off + len(s)
@@ -136,6 +141,7 @@ def slice_html(p, a, b):
     out.extend(f"</{t}>" for _, t, _ in reversed(stack)) if started else None
     h = "".join(out)
     h = re.sub(r"<(\w+)(?: [^>]*)?>\s*</\1>", "", h)  # 去除空標籤
+    h = re.sub(r"\x00(\d+)\x00", r'<span class="tc" data-t="\1"></span>', h)
     return h.strip()
 
 
@@ -375,7 +381,8 @@ def build_section(key, sec, nodes, report):
     def add(lkey, work, vn, v, ids, inferred=False):
         media = (v.get("media") or [{}])[0]
         item = {"title": v.get("title"), "range": front_text(v.get("front")),
-                "audio": media.get("src"), "html": clean_lecture(v["body"]),
+                "audio": media.get("src"), "duration": media.get("duration"),
+                "html": clean_lecture(v["body"]),
                 "source": source(work, vn, v, load(work, "work"))}
         if inferred:
             item["range"] = ("（未標段落，依前一講次歸入本段）" + (item["range"] or "")).strip()
