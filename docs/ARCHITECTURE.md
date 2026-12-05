@@ -104,7 +104,7 @@ CREATE TABLE scriptures (                      -- 經典（ADR 0034）
   imported_at timestamptz
 );
 
-CREATE TABLE sections (                        -- 篇章（道前基礎、止觀）
+CREATE TABLE sections (                        -- 篇章（道前基礎、三士道、止觀）
   id           bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   scripture_id bigint NOT NULL REFERENCES scriptures ON DELETE CASCADE,
   key          text NOT NULL,                  -- daoqian / zhiguan（對應 kepan.json sections[].key）
@@ -462,7 +462,7 @@ CREATE TABLE replies (
 
 - 段落頁一次輸出所有「該使用者可見的層」的內容，右欄分頁以 JS 切換（`#layer=hezhu` 記在網址 hash，並以 localStorage 記住上次所選層）。單層在該段超過 48 KB（如廣海明月段 0 有 264 則）時不內嵌，改於第一次開啟分頁時由 `GET /{code}/{segId}/layer/{layer}/?fragment=1` 取得 HTML 片段（M3 實作，見 `docs/specs/m3-ui.md` §3）。講記層內每講以 `<details>` 或標題分隔，附該講出處與音檔連結。
 - 內容 HTML 內的 class 由 `public/css/site.css` 定義樣式：`scripture-kai`（楷體，ADR 0031）、`scripture-fangsong`、`scripture-outline`、`supannotation-ba/yu/miao`（合註三家顏色）、`pg`（頁碼標記）、`title1–3`、`indent`、`no-indent`、`table`、`super_`、`sub_` 等（取自現有 segments 資料）。
-- 科判樹與抽屜共用同一元件（ADR 0016）；整棵樹（約 180 節點）於 app 啟動時載入記憶體快取；匯入後需重啟 app（見 §9.4）。
+- 科判樹與抽屜共用同一元件（ADR 0016）；整棵樹（約 570 節點）於 app 啟動時載入記憶體快取；匯入後需重啟 app（見 §9.4）。
 - 每段頁 `<title>`、`og:*`、`<link rel=canonical>` 由伺服器輸出（ADR 0019、0024）。
 
 ## 8. 設定（環境變數，`.env.example`）
@@ -553,10 +553,10 @@ BACKUP_GID=1000
 6. 結束時寫 `scriptures.imported_at`；非 dry-run 時寫一筆 `audit_log`（`import.run`，actor＝系統）。
 
 ### 9.3 HTML 淨化（`importer/sanitize.ts`）
-白名單：`p span div h1–h6 blockquote br hr ul ol li table thead tbody tr th td figure figcaption sup sub strong em b i u a img`；屬性僅 `class`、`colspan`、`rowspan`、`href`（僅 http/https/站內）、`src`（同左）、`title`；移除 `script/style/iframe/object`、所有 `on*` 屬性、`javascript:` 連結。**測試要求**：對全部 108 個段檔，淨化前後的「純文字內容」逐字相同（確保不改文字，ADR 0010）。
+白名單：`p span div h1–h6 blockquote br hr ul ol li table thead tbody tr th td figure figcaption sup sub strong em b i u a img`；屬性僅 `class`、`colspan`、`rowspan`、`href`（僅 http/https/站內）、`src`（同左）、`title`；移除 `script/style/iframe/object`、所有 `on*` 屬性、`javascript:` 連結。**測試要求**：對全部 369 個段檔，淨化前後的「純文字內容」逐字相同（確保不改文字，ADR 0010）。
 
 ### 9.4 匯入與快取
-科判樹與層設定在 app 啟動時載入記憶體（約 180 節點）。匯入完成後須重啟 `app`（`docker compose restart app`）以重新載入；階段二後台匯入時改為進程內重新整理。
+科判樹與層設定在 app 啟動時載入記憶體（約 570 節點）。匯入完成後須重啟 `app`（`docker compose restart app`）以重新載入；階段二後台匯入時改為進程內重新整理。
 
 ## 10. 測試策略（架構面）
 - 單元：淨化、路徑與麵包屑、上一段／下一段、權限判斷函式。
@@ -575,7 +575,7 @@ BACKUP_GID=1000
 6. 筆記為純文字，每段可有多則，上限 20,000 字；階段一只有「我的筆記」，另有簡單的 `/me/notes` 列表頁。
 7. 「繼續閱讀」：登入者存伺服器 `reading_progress`（跨裝置）；訪客用瀏覽器 localStorage。
 8. `weekly_study` 每班每經典一列（覆蓋式），歷史只留在 `audit_log`；「本週」不做自動換週，由班長手動更換。
-9. 上一段／下一段可跨篇章（道前基礎最後一段接止觀第一段）；`outOfScope` 節點不在導覽中。
+9. 上一段／下一段可跨篇章（例如上士道最後一段接止觀第一段）；`outOfScope` 節點不在導覽中。
 10. 段落頁一次載入所有可見層（頁面較大但無需 API）；11MB 的段資料中單段多在數十 KB 級，若實測過大再改分層載入。
 11. 分享預覽僅文字（`og:title`、`og:description`＝原文開頭約 100 字），不產生圖片。
 12. `robots.txt` 允許索引書本頁，禁止 `/admin`、`/api`、`/auth`、`/me`。

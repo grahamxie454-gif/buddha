@@ -14,7 +14,7 @@ export interface ReaderEnv {
   close: () => Promise<void>;
 }
 
-/** 起一個匯入了真實廣論資料（108 段）的測試站台。 */
+/** 起一個匯入了真實廣論資料（369 段）的測試站台。 */
 export async function startReaderEnv(extra: Partial<AppDeps> = {}): Promise<ReaderEnv> {
   const db = await createTestDatabase();
   const out = await importScripture(db.pool, { dataDir: REAL_DATA_DIR, code: 'lamrim' });

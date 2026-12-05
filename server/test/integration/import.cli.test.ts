@@ -109,6 +109,6 @@ describe('以獨立程序執行（node 程序的結束代碼）', () => {
   it('npm script 與真實資料的試跑', () => {
     const r = spawn(['--scripture', 'lamrim', '--dry-run'], REAL_DATA_DIR);
     expect(r.status).toBe(0);
-    expect(r.stdout).toContain('段（segments）：新增 108、更新 0');
+    expect(r.stdout).toContain('段（segments）：新增 369、更新 0');
   });
 });

@@ -819,6 +819,3739 @@
    ]
   },
   {
+   "key": "xiashi",
+   "title": "下士道",
+   "textBase": {
+    "work": "B000026",
+    "volumes": [
+     3,
+     4,
+     5
+    ],
+    "version": "1.0.1",
+    "note": "startOffset 為所列卷次 body 純文字串接後的字元位置"
+   },
+   "tree": [
+    {
+     "id": "X1",
+     "title": "正修下士意樂",
+     "level": 1,
+     "startPage": 74,
+     "startOffset": 3816,
+     "startPhrase": "第二正取心要分三",
+     "children": [
+      {
+       "id": "X1.1",
+       "title": "發生希求後世之心",
+       "level": 2,
+       "startPage": 74,
+       "startOffset": 3816,
+       "startPhrase": "第二正取心要分三",
+       "children": [
+        {
+         "id": "X1.1.1",
+         "title": "思惟此世不能久住憶念必死",
+         "level": 3,
+         "startPage": 74,
+         "startOffset": 3816,
+         "startPhrase": "第二正取心要分三",
+         "children": [
+          {
+           "id": "X1.1.1.1",
+           "title": "未修念死所有過患",
+           "level": 4,
+           "startPage": 74,
+           "startOffset": 3816,
+           "startPhrase": "第二正取心要分三",
+           "segment": true
+          },
+          {
+           "id": "X1.1.1.2",
+           "title": "修習勝利",
+           "level": 4,
+           "startPage": 75,
+           "startOffset": 4557,
+           "startPhrase": "第二修習之勝利者",
+           "segment": true
+          },
+          {
+           "id": "X1.1.1.3",
+           "title": "當發何等念死之心",
+           "level": 4,
+           "startPage": 76,
+           "startOffset": 5115,
+           "startPhrase": "第三當發何等念死心者",
+           "segment": true
+          },
+          {
+           "id": "X1.1.1.4",
+           "title": "修念死理",
+           "level": 4,
+           "startPage": 77,
+           "startOffset": 5507,
+           "startPhrase": "第四如何修念死者",
+           "children": [
+            {
+             "id": "X1.1.1.4.1",
+             "title": "思決定死",
+             "level": 5,
+             "startPage": 77,
+             "startOffset": 5507,
+             "startPhrase": "第四如何修念死者",
+             "children": [
+              {
+               "id": "X1.1.1.4.1.1",
+               "title": "思惟死主決定當來，此復無緣能令卻退",
+               "level": 6,
+               "startPage": 77,
+               "startOffset": 5507,
+               "startPhrase": "第四如何修念死者",
+               "segment": true
+              },
+              {
+               "id": "X1.1.1.4.1.2",
+               "title": "思惟壽無可添，無間有減",
+               "level": 6,
+               "startPage": 78,
+               "startOffset": 6043,
+               "startPhrase": "思惟壽無可添",
+               "segment": true
+              },
+              {
+               "id": "X1.1.1.4.1.3",
+               "title": "思於生時亦無閒暇修行妙法而死",
+               "level": 6,
+               "startPage": 80,
+               "startOffset": 6881,
+               "startPhrase": "思於生時亦無閒暇",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "X1.1.1.4.2",
+             "title": "思惟死無定期",
+             "level": 5,
+             "startPage": 81,
+             "startOffset": 7365,
+             "startPhrase": "第二思惟死無定期者",
+             "children": [
+              {
+               "id": "X1.1.1.4.2.1",
+               "title": "思贍部洲壽無定",
+               "level": 6,
+               "startPage": 81,
+               "startOffset": 7365,
+               "startPhrase": "第二思惟死無定期者",
+               "segment": true
+              },
+              {
+               "id": "X1.1.1.4.2.2",
+               "title": "思惟死緣極多，活緣少",
+               "level": 6,
+               "startPage": 82,
+               "startOffset": 8010,
+               "startPhrase": "思惟死緣極多活緣少者",
+               "segment": true
+              },
+              {
+               "id": "X1.1.1.4.2.3",
+               "title": "思惟其身極微弱故，死無定期",
+               "level": 6,
+               "startPage": 83,
+               "startOffset": 8551,
+               "startPhrase": "思惟其身極微弱故",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "X1.1.1.4.3",
+             "title": "思惟死時除法而外餘皆無益",
+             "level": 5,
+             "startPage": 84,
+             "startOffset": 8822,
+             "startPhrase": "第三思惟死時除法而外",
+             "note": "原文僅簡列細目，併入本段：身、受用、親友",
+             "segment": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "X1.1.2",
+         "title": "思惟後世當生何趣二趣苦樂",
+         "level": 3,
+         "startPage": 85,
+         "startOffset": 9556,
+         "startPhrase": "第二思惟後世當生何趣",
+         "children": [
+          {
+           "id": "X1.1.2.1",
+           "title": "思惟地獄所有眾苦",
+           "level": 4,
+           "startPage": 85,
+           "startOffset": 9556,
+           "startPhrase": "第二思惟後世當生何趣",
+           "children": [
+            {
+             "id": "X1.1.2.1.1",
+             "title": "大有情地獄",
+             "level": 5,
+             "startPage": 85,
+             "startOffset": 9556,
+             "startPhrase": "第二思惟後世當生何趣",
+             "note": "原文僅簡列細目，併入本段：思惟等活地獄苦、思惟黑繩地獄苦、思惟眾合地獄苦、思惟號叫地獄苦、思惟大號叫地獄苦、思惟燒熱地獄苦、思惟極熱地獄苦、思惟無間地獄苦",
+             "segment": true
+            },
+            {
+             "id": "X1.1.2.1.2",
+             "title": "近邊地獄",
+             "level": 5,
+             "startPage": 89,
+             "startOffset": 11306,
+             "startPhrase": "近邊者謂彼八種",
+             "segment": true
+            },
+            {
+             "id": "X1.1.2.1.3",
+             "title": "寒冷地獄",
+             "level": 5,
+             "startPage": 90,
+             "startOffset": 11997,
+             "startPhrase": "八寒地獄者",
+             "note": "原文僅簡列細目，併入本段：皰、皰裂之中所有差別、𠿒哳詀、郝郝凡、虎虎凡、裂如青蓮、裂如紅蓮所有差別、裂如大紅蓮所有差別",
+             "segment": true
+            },
+            {
+             "id": "X1.1.2.1.4",
+             "title": "獨一地獄",
+             "level": 5,
+             "startPage": 91,
+             "startOffset": 12579,
+             "startPhrase": "獨一地獄者",
+             "segment": true
+            }
+           ]
+          },
+          {
+           "id": "X1.1.2.2",
+           "title": "旁生所有眾苦",
+           "level": 4,
+           "startPage": 92,
+           "startOffset": 13113,
+           "startPhrase": "思惟旁生苦者",
+           "segment": true
+          },
+          {
+           "id": "X1.1.2.3",
+           "title": "餓鬼所有眾苦",
+           "level": 4,
+           "startPage": 94,
+           "startOffset": 13589,
+           "startPhrase": "思惟餓鬼苦者",
+           "children": [
+            {
+             "id": "X1.1.2.3.1",
+             "title": "於飲食有外障",
+             "level": 5,
+             "startPage": 94,
+             "startOffset": 13589,
+             "startPhrase": "思惟餓鬼苦者",
+             "segment": true
+            },
+            {
+             "id": "X1.1.2.3.2",
+             "title": "於飲食有內障",
+             "level": 5,
+             "startPage": 94,
+             "startOffset": 13708,
+             "startPhrase": "於諸飲食有內障者",
+             "segment": true
+            },
+            {
+             "id": "X1.1.2.3.3",
+             "title": "於諸飲食自有障",
+             "level": 5,
+             "startPage": 94,
+             "startOffset": 13759,
+             "startPhrase": "於諸飲食自有障者",
+             "segment": true
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "X1.2",
+       "title": "依止後世安樂方便",
+       "level": 2,
+       "startPage": 98,
+       "startOffset": 15698,
+       "startPhrase": "第二習近後世安樂方便分二",
+       "children": [
+        {
+         "id": "X1.2.1",
+         "title": "趣入聖教最勝之門淨修皈依",
+         "level": 3,
+         "startPage": 98,
+         "startOffset": 15698,
+         "startPhrase": "第二習近後世安樂方便分二",
+         "children": [
+          {
+           "id": "X1.2.1.1",
+           "title": "由依何事為皈依因",
+           "level": 4,
+           "startPage": 98,
+           "startOffset": 15698,
+           "startPhrase": "第二習近後世安樂方便分二",
+           "segment": true
+          },
+          {
+           "id": "X1.2.1.2",
+           "title": "由依彼故所皈之境",
+           "level": 4,
+           "startPage": 99,
+           "startOffset": 16049,
+           "startPhrase": "第二由依彼故所皈之境分二",
+           "children": [
+            {
+             "id": "X1.2.1.2.1",
+             "title": "正明其境",
+             "level": 5,
+             "startPage": 99,
+             "startOffset": 16049,
+             "startPhrase": "第二由依彼故所皈之境分二",
+             "segment": true
+            },
+            {
+             "id": "X1.2.1.2.2",
+             "title": "應皈依此之因相",
+             "level": 5,
+             "startPage": 99,
+             "startOffset": 16196,
+             "startPhrase": "應皈之因相分四",
+             "segment": true
+            }
+           ]
+          },
+          {
+           "id": "X1.2.1.3",
+           "title": "由何道理而正皈依",
+           "level": 4,
+           "startPage": 100,
+           "startOffset": 16716,
+           "startPhrase": "第三由何道理而皈依者",
+           "children": [
+            {
+             "id": "X1.2.1.3.1",
+             "title": "知功德",
+             "level": 5,
+             "startPage": 100,
+             "startOffset": 16716,
+             "startPhrase": "第三由何道理而皈依者",
+             "children": [
+              {
+               "id": "X1.2.1.3.1.1",
+               "title": "佛功德",
+               "level": 6,
+               "startPage": 100,
+               "startOffset": 16716,
+               "startPhrase": "第三由何道理而皈依者",
+               "children": [
+                {
+                 "id": "X1.2.1.3.1.1.1",
+                 "title": "身功德",
+                 "level": 7,
+                 "startPage": 100,
+                 "startOffset": 16716,
+                 "startPhrase": "第三由何道理而皈依者",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.3.1.1.2",
+                 "title": "語功德",
+                 "level": 7,
+                 "startPage": 100,
+                 "startOffset": 17005,
+                 "startPhrase": "語功德者",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.3.1.1.3",
+                 "title": "意功德",
+                 "level": 7,
+                 "startPage": 101,
+                 "startOffset": 17335,
+                 "startPhrase": "意功德分二",
+                 "children": [
+                  {
+                   "id": "X1.2.1.3.1.1.3.1",
+                   "title": "智功德",
+                   "level": 8,
+                   "startPage": 101,
+                   "startOffset": 17335,
+                   "startPhrase": "意功德分二",
+                   "segment": true
+                  },
+                  {
+                   "id": "X1.2.1.3.1.1.3.2",
+                   "title": "悲功德",
+                   "level": 8,
+                   "startPage": 101,
+                   "startOffset": 17496,
+                   "startPhrase": "悲功德者",
+                   "segment": true
+                  }
+                 ]
+                },
+                {
+                 "id": "X1.2.1.3.1.1.4",
+                 "title": "業功德",
+                 "level": 7,
+                 "startPage": 102,
+                 "startOffset": 17717,
+                 "startPhrase": "業功德者",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "X1.2.1.3.1.2",
+               "title": "法功德",
+               "level": 6,
+               "startPage": 104,
+               "startOffset": 18597,
+               "startPhrase": "法功德者謂由敬佛",
+               "segment": true
+              },
+              {
+               "id": "X1.2.1.3.1.3",
+               "title": "僧功德",
+               "level": 6,
+               "startPage": 104,
+               "startOffset": 18716,
+               "startPhrase": "僧功德中",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "X1.2.1.3.2",
+             "title": "知差別",
+             "level": 5,
+             "startPage": 104,
+             "startOffset": 18860,
+             "startPhrase": "由知差別而皈依者",
+             "note": "原文僅簡列細目，併入本段：相差別、業差別、信解差別、修行差別、隨念差別、生福差別",
+             "segment": true
+            },
+            {
+             "id": "X1.2.1.3.3",
+             "title": "自誓受",
+             "level": 5,
+             "startPage": 105,
+             "startOffset": 19129,
+             "startPhrase": "由自誓受而皈依者",
+             "segment": true
+            },
+            {
+             "id": "X1.2.1.3.4",
+             "title": "不言有餘而正皈依",
+             "level": 5,
+             "startPage": 105,
+             "startOffset": 19183,
+             "startPhrase": "由不言餘而皈依者",
+             "segment": true
+            }
+           ]
+          },
+          {
+           "id": "X1.2.1.4",
+           "title": "既皈依已所學次第",
+           "level": 4,
+           "startPage": 106,
+           "startOffset": 19556,
+           "startPhrase": "第四既皈依已所學次第分二",
+           "children": [
+            {
+             "id": "X1.2.1.4.1",
+             "title": "《攝分》中出",
+             "level": 5,
+             "startPage": 106,
+             "startOffset": 19556,
+             "startPhrase": "第四既皈依已所學次第分二",
+             "children": [
+              {
+               "id": "X1.2.1.4.1.1",
+               "title": "初四聚",
+               "level": 6,
+               "startPage": 106,
+               "startOffset": 19556,
+               "startPhrase": "第四既皈依已所學次第分二",
+               "note": "原文僅簡列細目，併入本段：親近善士、聽聞正法、如理作意、法隨法行",
+               "segment": true
+              },
+              {
+               "id": "X1.2.1.4.1.2",
+               "title": "第二四聚",
+               "level": 6,
+               "startPage": 106,
+               "startOffset": 19799,
+               "startPhrase": "第二四聚中諸根不掉者",
+               "note": "原文僅簡列細目，併入本段：諸根不掉、受學學處、悲愍有情、應時時間於三寶所勤修供養",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "X1.2.1.4.2",
+             "title": "教授中出",
+             "level": 5,
+             "startPage": 107,
+             "startOffset": 19916,
+             "startPhrase": "第二教授中出分二",
+             "children": [
+              {
+               "id": "X1.2.1.4.2.1",
+               "title": "別學",
+               "level": 6,
+               "startPage": 107,
+               "startOffset": 19916,
+               "startPhrase": "第二教授中出分二",
+               "children": [
+                {
+                 "id": "X1.2.1.4.2.1.1",
+                 "title": "遮止應學",
+                 "level": 7,
+                 "startPage": 107,
+                 "startOffset": 19916,
+                 "startPhrase": "第二教授中出分二",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.4.2.1.2",
+                 "title": "修行應學",
+                 "level": 7,
+                 "startPage": 107,
+                 "startOffset": 20199,
+                 "startPhrase": "三種修行應學者",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "X1.2.1.4.2.2",
+               "title": "共學",
+               "level": 6,
+               "startPage": 109,
+               "startOffset": 21041,
+               "startPhrase": "共學分六",
+               "children": [
+                {
+                 "id": "X1.2.1.4.2.2.1",
+                 "title": "隨念三寶功德差別，數數皈依",
+                 "level": 7,
+                 "startPage": 109,
+                 "startOffset": 21041,
+                 "startPhrase": "共學分六",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.4.2.2.2",
+                 "title": "隨念大恩恆勤供養，嚼噉之先亦當供養",
+                 "level": 7,
+                 "startPage": 109,
+                 "startOffset": 21092,
+                 "startPhrase": "第二隨念大恩恆勤供養",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.4.2.2.3",
+                 "title": "隨念悲故，亦應安立餘諸眾生於是道理",
+                 "level": 7,
+                 "startPage": 113,
+                 "startOffset": 23064,
+                 "startPhrase": "第三隨念悲故",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.4.2.2.4",
+                 "title": "隨作何事有何所須，皆當供養啟白三寶，棄捨世間諸餘方便",
+                 "level": 7,
+                 "startPage": 113,
+                 "startOffset": 23103,
+                 "startPhrase": "第四隨作何事",
+                 "segment": true
+                },
+                {
+                 "id": "X1.2.1.4.2.2.5",
+                 "title": "由知勝利，晝三夜三勤修皈依",
+                 "level": 7,
+                 "startPage": 113,
+                 "startOffset": 23196,
+                 "startPhrase": "第五由知勝利",
+                 "children": [
+                  {
+                   "id": "X1.2.1.4.2.2.5.1",
+                   "title": "《攝分》所出勝利",
+                   "level": 8,
+                   "startPage": 113,
+                   "startOffset": 23196,
+                   "startPhrase": "第五由知勝利",
+                   "children": [
+                    {
+                     "id": "X1.2.1.4.2.2.5.1.1",
+                     "title": "初四聚",
+                     "level": 9,
+                     "startPage": 113,
+                     "startOffset": 23196,
+                     "startPhrase": "第五由知勝利",
+                     "note": "原文僅簡列細目，併入本段：獲廣大福、獲大歡喜、獲三摩地、獲大清淨",
+                     "segment": true
+                    },
+                    {
+                     "id": "X1.2.1.4.2.2.5.1.2",
+                     "title": "第二四聚",
+                     "level": 9,
+                     "startPage": 114,
+                     "startOffset": 23429,
+                     "startPhrase": "第二四聚中一具大守護者",
+                     "note": "原文僅簡列細目，併入本段：具大守護、於一切種邪勝解障，皆得輕微或永滅盡、得墮入正行正至善士數中、為其大師、同梵行者，及於聖教淨信諸天愛念歡喜",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "X1.2.1.4.2.2.5.2",
+                   "title": "教授所出勝利",
+                   "level": 8,
+                   "startPage": 114,
+                   "startOffset": 23612,
+                   "startPhrase": "教授所出勝利分八",
+                   "note": "原文僅簡列細目，併入本段：得入內道佛弟子、成一切律儀所依處、先集業障輕微、滅盡、積廣大福、不墮惡趣、人與非人不能為難、隨一切想悉當成辦、速能成佛",
+                   "segment": true
+                  }
+                 ]
+                },
+                {
+                 "id": "X1.2.1.4.2.2.6",
+                 "title": "下至戲笑乃至命緣，應當守護、不捨三寶",
+                 "level": 7,
+                 "startPage": 115,
+                 "startOffset": 24217,
+                 "startPhrase": "第六下至戲笑乃至命緣",
+                 "segment": true
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "X1.2.2",
+         "title": "一切善樂所有根本發深忍信",
+         "level": 3,
+         "startPage": 117,
+         "startOffset": 25014,
+         "startPhrase": "第二引發一切善樂根本深忍信",
+         "children": [
+          {
+           "id": "X1.2.2.1",
+           "title": "思總業果",
+           "level": 4,
+           "startPage": 117,
+           "startOffset": 25014,
+           "startPhrase": "第二引發一切善樂根本深忍信",
+           "children": [
+            {
+             "id": "X1.2.2.1.1",
+             "title": "正明思總之理",
+             "level": 5,
+             "startPage": 117,
+             "startOffset": 25014,
+             "startPhrase": "第二引發一切善樂根本深忍信",
+             "children": [
+              {
+               "id": "X1.2.2.1.1.1",
+               "title": "業決定理",
+               "level": 6,
+               "startPage": 117,
+               "startOffset": 25014,
+               "startPhrase": "第二引發一切善樂根本深忍信",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.1.1.2",
+               "title": "業增長廣大",
+               "level": 6,
+               "startPage": 118,
+               "startOffset": 25333,
+               "startPhrase": "業增長廣大者",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.1.1.3",
+               "title": "所未造業不會遇",
+               "level": 6,
+               "startPage": 120,
+               "startOffset": 26350,
+               "startPhrase": "所未造業不會遇者",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.1.1.4",
+               "title": "已造之業不失壞",
+               "level": 6,
+               "startPage": 120,
+               "startOffset": 26417,
+               "startPhrase": "已造之業不失壞者",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "X1.2.2.1.2",
+             "title": "分別思惟",
+             "level": 5,
+             "startPage": 120,
+             "startOffset": 26537,
+             "startPhrase": "第二分別思惟分二",
+             "children": [
+              {
+               "id": "X1.2.2.1.2.1",
+               "title": "顯十業道而為上首",
+               "level": 6,
+               "startPage": 120,
+               "startOffset": 26537,
+               "startPhrase": "第二分別思惟分二",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.1.2.2",
+               "title": "顯示業果",
+               "level": 6,
+               "startPage": 122,
+               "startOffset": 27266,
+               "startPhrase": "決擇業果分三",
+               "children": [
+                {
+                 "id": "X1.2.2.1.2.2.1",
+                 "title": "顯示黑業果",
+                 "level": 7,
+                 "startPage": 122,
+                 "startOffset": 27266,
+                 "startPhrase": "決擇業果分三",
+                 "children": [
+                  {
+                   "id": "X1.2.2.1.2.2.1.1",
+                   "title": "正顯示黑業道",
+                   "level": 8,
+                   "startPage": 122,
+                   "startOffset": 27266,
+                   "startPhrase": "決擇業果分三",
+                   "segment": true
+                  },
+                  {
+                   "id": "X1.2.2.1.2.2.1.2",
+                   "title": "輕重差別",
+                   "level": 8,
+                   "startPage": 129,
+                   "startOffset": 30730,
+                   "startPhrase": "第二顯示輕重分二",
+                   "children": [
+                    {
+                     "id": "X1.2.2.1.2.2.1.2.1",
+                     "title": "十業道輕重",
+                     "level": 9,
+                     "startPage": 129,
+                     "startOffset": 30730,
+                     "startPhrase": "第二顯示輕重分二",
+                     "segment": true
+                    },
+                    {
+                     "id": "X1.2.2.1.2.2.1.2.2",
+                     "title": "兼略顯示具力業門",
+                     "level": 9,
+                     "startPage": 131,
+                     "startOffset": 31957,
+                     "startPhrase": "第二兼略開示具力業門分四",
+                     "children": [
+                      {
+                       "id": "X1.2.2.1.2.2.1.2.2.1",
+                       "title": "由福田門力大",
+                       "level": 10,
+                       "startPage": 131,
+                       "startOffset": 31957,
+                       "startPhrase": "第二兼略開示具力業門分四",
+                       "segment": true
+                      },
+                      {
+                       "id": "X1.2.2.1.2.2.1.2.2.2",
+                       "title": "由所依門力大",
+                       "level": 10,
+                       "startPage": 133,
+                       "startOffset": 32710,
+                       "startPhrase": "由所依門故力大者",
+                       "segment": true
+                      },
+                      {
+                       "id": "X1.2.2.1.2.2.1.2.2.3",
+                       "title": "由事物門力大",
+                       "level": 10,
+                       "startPage": 134,
+                       "startOffset": 33317,
+                       "startPhrase": "由事物門故力大者",
+                       "segment": true
+                      },
+                      {
+                       "id": "X1.2.2.1.2.2.1.2.2.4",
+                       "title": "由意樂門力大",
+                       "level": 10,
+                       "startPage": 134,
+                       "startOffset": 33368,
+                       "startPhrase": "由意樂門故力大者",
+                       "segment": true
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "id": "X1.2.2.1.2.2.1.3",
+                   "title": "此等之果",
+                   "level": 8,
+                   "startPage": 135,
+                   "startOffset": 33648,
+                   "startPhrase": "第三其果分三",
+                   "children": [
+                    {
+                     "id": "X1.2.2.1.2.2.1.3.1",
+                     "title": "異熟果",
+                     "level": 9,
+                     "startPage": 135,
+                     "startOffset": 33648,
+                     "startPhrase": "第三其果分三",
+                     "segment": true
+                    },
+                    {
+                     "id": "X1.2.2.1.2.2.1.3.2",
+                     "title": "等流果",
+                     "level": 9,
+                     "startPage": 135,
+                     "startOffset": 33738,
+                     "startPhrase": "等流果者謂出惡趣",
+                     "segment": true
+                    },
+                    {
+                     "id": "X1.2.2.1.2.2.1.3.3",
+                     "title": "增上果",
+                     "level": 9,
+                     "startPage": 135,
+                     "startOffset": 33978,
+                     "startPhrase": "諸主上果或增上果者",
+                     "segment": true
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "id": "X1.2.2.1.2.2.2",
+                 "title": "白業果",
+                 "level": 7,
+                 "startPage": 136,
+                 "startOffset": 34438,
+                 "startPhrase": "思惟白業果分二",
+                 "children": [
+                  {
+                   "id": "X1.2.2.1.2.2.2.1",
+                   "title": "白業",
+                   "level": 8,
+                   "startPage": 136,
+                   "startOffset": 34438,
+                   "startPhrase": "思惟白業果分二",
+                   "segment": true
+                  },
+                  {
+                   "id": "X1.2.2.1.2.2.2.2",
+                   "title": "果",
+                   "level": 8,
+                   "startPage": 137,
+                   "startOffset": 34609,
+                   "startPhrase": "果中有三異熟者",
+                   "note": "原文僅簡列細目，併入本段：異熟果、等流果、增上果",
+                   "segment": true
+                  }
+                 ]
+                },
+                {
+                 "id": "X1.2.2.1.2.2.3",
+                 "title": "顯示業餘差別",
+                 "level": 7,
+                 "startPage": 137,
+                 "startOffset": 34837,
+                 "startPhrase": "第三顯示業餘差別中",
+                 "children": [
+                  {
+                   "id": "X1.2.2.1.2.2.3.1",
+                   "title": "引滿差別",
+                   "level": 8,
+                   "startPage": 137,
+                   "startOffset": 34837,
+                   "startPhrase": "第三顯示業餘差別中",
+                   "segment": true
+                  },
+                  {
+                   "id": "X1.2.2.1.2.2.3.2",
+                   "title": "定不定受四業",
+                   "level": 8,
+                   "startPage": 138,
+                   "startOffset": 35253,
+                   "startPhrase": "定不定受業者",
+                   "segment": true
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "X1.2.2.2",
+           "title": "思別業果",
+           "level": 4,
+           "startPage": 139,
+           "startOffset": 35979,
+           "startPhrase": "第二思惟別者",
+           "children": [
+            {
+             "id": "X1.2.2.2.1",
+             "title": "異熟功德",
+             "level": 5,
+             "startPage": 139,
+             "startOffset": 35979,
+             "startPhrase": "第二思惟別者",
+             "note": "原文僅簡列細目，併入本段：壽量圓滿、形色圓滿、族姓圓滿、自在圓滿、言辭威信、大勢名稱、丈夫性、大力具足",
+             "segment": true
+            },
+            {
+             "id": "X1.2.2.2.2",
+             "title": "異熟果報",
+             "level": 5,
+             "startPage": 140,
+             "startOffset": 36385,
+             "startPhrase": "異熟果報分八",
+             "segment": true
+            },
+            {
+             "id": "X1.2.2.2.3",
+             "title": "異熟因緣",
+             "level": 5,
+             "startPage": 141,
+             "startOffset": 36621,
+             "startPhrase": "異熟因分八",
+             "segment": true
+            }
+           ]
+          },
+          {
+           "id": "X1.2.2.3",
+           "title": "思已正行進止之理",
+           "level": 4,
+           "startPage": 142,
+           "startOffset": 37172,
+           "startPhrase": "第三思已進止道理中分二",
+           "children": [
+            {
+             "id": "X1.2.2.3.1",
+             "title": "總示",
+             "level": 5,
+             "startPage": 142,
+             "startOffset": 37172,
+             "startPhrase": "第三思已進止道理中分二",
+             "segment": true
+            },
+            {
+             "id": "X1.2.2.3.2",
+             "title": "特以四力淨修道理",
+             "level": 5,
+             "startPage": 144,
+             "startOffset": 38528,
+             "startPhrase": "第二特以四力淨修道理者",
+             "children": [
+              {
+               "id": "X1.2.2.3.2.1",
+               "title": "破壞力",
+               "level": 6,
+               "startPage": 144,
+               "startOffset": 38528,
+               "startPhrase": "第二特以四力淨修道理者",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.3.2.2",
+               "title": "遍行對治力",
+               "level": 6,
+               "startPage": 145,
+               "startOffset": 38775,
+               "startPhrase": "第二力中分六",
+               "note": "原文僅簡列細目，併入本段：讀誦甚深經典、修習空性、依陀羅尼咒、塑造佛像、依供養、依名號",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.3.2.3",
+               "title": "遮止罪惡力",
+               "level": 6,
+               "startPage": 145,
+               "startOffset": 39144,
+               "startPhrase": "第三力者",
+               "segment": true
+              },
+              {
+               "id": "X1.2.2.3.2.4",
+               "title": "依止力",
+               "level": 6,
+               "startPage": 146,
+               "startOffset": 39274,
+               "startPhrase": "第四力者",
+               "segment": true
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "X2",
+     "title": "發此之量",
+     "level": 1,
+     "startPage": 150,
+     "startOffset": 41197,
+     "startPhrase": "第二生此意樂之量者",
+     "segment": true
+    },
+    {
+     "id": "X3",
+     "title": "除遣此中邪執",
+     "level": 1,
+     "startPage": 150,
+     "startOffset": 41272,
+     "startPhrase": "第三除遣於此邪分別者",
+     "segment": true
+    }
+   ]
+  },
+  {
+   "key": "zhongshi",
+   "title": "中士道",
+   "textBase": {
+    "work": "B000026",
+    "volumes": [
+     6,
+     7
+    ],
+    "version": "1.0.1",
+    "note": "startOffset 為所列卷次 body 純文字串接後的字元位置"
+   },
+   "tree": [
+    {
+     "id": "M1",
+     "title": "正修意樂",
+     "level": 1,
+     "startPage": 152,
+     "startOffset": 0,
+     "startPhrase": null,
+     "children": [
+      {
+       "id": "M1.1",
+       "title": "明求解脫之心",
+       "level": 2,
+       "startPage": 152,
+       "startOffset": 0,
+       "startPhrase": null,
+       "segment": true
+      },
+      {
+       "id": "M1.2",
+       "title": "發此之方便",
+       "level": 2,
+       "startPage": 153,
+       "startOffset": 790,
+       "startPhrase": "第二發此之方便者",
+       "children": [
+        {
+         "id": "M1.2.1",
+         "title": "由於苦集門中思惟",
+         "level": 3,
+         "startPage": 153,
+         "startOffset": 790,
+         "startPhrase": "第二發此之方便者",
+         "children": [
+          {
+           "id": "M1.2.1.1",
+           "title": "思惟苦諦輪迴過患",
+           "level": 4,
+           "startPage": 153,
+           "startOffset": 790,
+           "startPhrase": "第二發此之方便者",
+           "children": [
+            {
+             "id": "M1.2.1.1.1",
+             "title": "顯示四諦先說苦諦之意趣",
+             "level": 5,
+             "startPage": 153,
+             "startOffset": 790,
+             "startPhrase": "第二發此之方便者",
+             "segment": true
+            },
+            {
+             "id": "M1.2.1.1.2",
+             "title": "正修苦諦",
+             "level": 5,
+             "startPage": 155,
+             "startOffset": 1681,
+             "startPhrase": "第二正修苦分二",
+             "children": [
+              {
+               "id": "M1.2.1.1.2.1",
+               "title": "思惟輪迴總苦",
+               "level": 6,
+               "startPage": 155,
+               "startOffset": 1681,
+               "startPhrase": "第二正修苦分二",
+               "children": [
+                {
+                 "id": "M1.2.1.1.2.1.1",
+                 "title": "思惟八苦",
+                 "level": 7,
+                 "startPage": 155,
+                 "startOffset": 1681,
+                 "startPhrase": "第二正修苦分二",
+                 "children": [
+                  {
+                   "id": "M1.2.1.1.2.1.1.1",
+                   "title": "生苦",
+                   "level": 8,
+                   "startPage": 155,
+                   "startOffset": 1681,
+                   "startPhrase": "第二正修苦分二",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.2",
+                   "title": "老苦",
+                   "level": 8,
+                   "startPage": 159,
+                   "startOffset": 3570,
+                   "startPhrase": "思惟老苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.3",
+                   "title": "病苦",
+                   "level": 8,
+                   "startPage": 160,
+                   "startOffset": 3891,
+                   "startPhrase": "思惟病苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.4",
+                   "title": "死苦",
+                   "level": 8,
+                   "startPage": 160,
+                   "startOffset": 4186,
+                   "startPhrase": "思惟死苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.5",
+                   "title": "怨憎會苦",
+                   "level": 8,
+                   "startPage": 161,
+                   "startOffset": 4380,
+                   "startPhrase": "思惟怨憎會苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.6",
+                   "title": "愛別離苦",
+                   "level": 8,
+                   "startPage": 161,
+                   "startOffset": 4440,
+                   "startPhrase": "思惟愛別離苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.7",
+                   "title": "所欲求不得苦",
+                   "level": 8,
+                   "startPage": 161,
+                   "startOffset": 4505,
+                   "startPhrase": "思惟所欲求不得苦分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.1.8",
+                   "title": "略說五取蘊苦",
+                   "level": 8,
+                   "startPage": 161,
+                   "startOffset": 4562,
+                   "startPhrase": "思惟宣說五種取蘊",
+                   "segment": true
+                  }
+                 ]
+                },
+                {
+                 "id": "M1.2.1.1.2.1.2",
+                 "title": "思惟六苦",
+                 "level": 7,
+                 "startPage": 162,
+                 "startOffset": 4982,
+                 "startPhrase": "第二思惟六苦者",
+                 "children": [
+                  {
+                   "id": "M1.2.1.1.2.1.2.1",
+                   "title": "思惟無定過患",
+                   "level": 8,
+                   "startPage": 162,
+                   "startOffset": 4982,
+                   "startPhrase": "第二思惟六苦者",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.2.2",
+                   "title": "思惟無飽足過患",
+                   "level": 8,
+                   "startPage": 162,
+                   "startOffset": 5260,
+                   "startPhrase": "無飽足過患者",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.2.3",
+                   "title": "思惟數數捨身過患",
+                   "level": 8,
+                   "startPage": 164,
+                   "startOffset": 5945,
+                   "startPhrase": "數數捨身過患者",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.2.4",
+                   "title": "思惟數數結生過患",
+                   "level": 8,
+                   "startPage": 164,
+                   "startOffset": 5994,
+                   "startPhrase": "數數結生過患者",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.2.5",
+                   "title": "思惟數數高下過患",
+                   "level": 8,
+                   "startPage": 164,
+                   "startOffset": 6239,
+                   "startPhrase": "數數高下過患者",
+                   "segment": true
+                  },
+                  {
+                   "id": "M1.2.1.1.2.1.2.6",
+                   "title": "思惟無伴過患",
+                   "level": 8,
+                   "startPage": 165,
+                   "startOffset": 6648,
+                   "startPhrase": "無伴過患者",
+                   "segment": true
+                  }
+                 ]
+                },
+                {
+                 "id": "M1.2.1.1.2.1.3",
+                 "title": "思惟三苦",
+                 "level": 7,
+                 "startPage": 166,
+                 "startOffset": 6944,
+                 "startPhrase": "第三修三苦者",
+                 "note": "原文僅簡列細目，併入本段：苦苦、壞苦、周遍行苦",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "M1.2.1.1.2.2",
+               "title": "思惟別苦",
+               "level": 6,
+               "startPage": 167,
+               "startOffset": 7816,
+               "startPhrase": "第二思惟別苦有六",
+               "children": [
+                {
+                 "id": "M1.2.1.1.2.2.1",
+                 "title": "思惟地獄、餓鬼、旁生苦",
+                 "level": 7,
+                 "startPage": 167,
+                 "startOffset": 7816,
+                 "startPhrase": "第二思惟別苦有六",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.1.2.2.2",
+                 "title": "思惟人苦",
+                 "level": 7,
+                 "startPage": 167,
+                 "startOffset": 7834,
+                 "startPhrase": "人苦者謂飢渴寒熱",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.1.2.2.3",
+                 "title": "思惟非天苦",
+                 "level": 7,
+                 "startPage": 168,
+                 "startOffset": 7980,
+                 "startPhrase": "非天苦者",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.1.2.2.4",
+                 "title": "思惟天苦",
+                 "level": 7,
+                 "startPage": 168,
+                 "startOffset": 8101,
+                 "startPhrase": "思惟天苦分二",
+                 "children": [
+                  {
+                   "id": "M1.2.1.1.2.2.4.1",
+                   "title": "思惟欲天苦",
+                   "level": 8,
+                   "startPage": 168,
+                   "startOffset": 8101,
+                   "startPhrase": "思惟天苦分二",
+                   "children": [
+                    {
+                     "id": "M1.2.1.1.2.2.4.1.1",
+                     "title": "死墮苦",
+                     "level": 9,
+                     "startPage": 168,
+                     "startOffset": 8101,
+                     "startPhrase": "思惟天苦分二",
+                     "children": [
+                      {
+                       "id": "M1.2.1.1.2.2.4.1.1.1",
+                       "title": "死歿苦",
+                       "level": 10,
+                       "startPage": 168,
+                       "startOffset": 8101,
+                       "startPhrase": "思惟天苦分二",
+                       "segment": true
+                      },
+                      {
+                       "id": "M1.2.1.1.2.2.4.1.1.2",
+                       "title": "墮下處苦",
+                       "level": 10,
+                       "startPage": 168,
+                       "startOffset": 8282,
+                       "startPhrase": "墮下處苦者",
+                       "segment": true
+                      }
+                     ]
+                    },
+                    {
+                     "id": "M1.2.1.1.2.2.4.1.2",
+                     "title": "悚慄苦",
+                     "level": 9,
+                     "startPage": 168,
+                     "startOffset": 8325,
+                     "startPhrase": "悚慄苦者",
+                     "segment": true
+                    },
+                    {
+                     "id": "M1.2.1.1.2.2.4.1.3",
+                     "title": "斫裂殺害驅擯苦",
+                     "level": 9,
+                     "startPage": 169,
+                     "startOffset": 8369,
+                     "startPhrase": "斫裂殺害苦者",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "M1.2.1.1.2.2.4.2",
+                   "title": "思惟上界諸天苦",
+                   "level": 8,
+                   "startPage": 169,
+                   "startOffset": 8550,
+                   "startPhrase": "色及無色上界諸天",
+                   "segment": true
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "M1.2.1.2",
+           "title": "思惟集諦流轉次第",
+           "level": 4,
+           "startPage": 169,
+           "startOffset": 8740,
+           "startPhrase": "第二由集諦門思惟流轉生死次第分三",
+           "children": [
+            {
+             "id": "M1.2.1.2.1",
+             "title": "煩惱發生之理",
+             "level": 5,
+             "startPage": 169,
+             "startOffset": 8740,
+             "startPhrase": "第二由集諦門思惟流轉生死次第分三",
+             "children": [
+              {
+               "id": "M1.2.1.2.1.1",
+               "title": "正明煩惱",
+               "level": 6,
+               "startPage": 169,
+               "startOffset": 8740,
+               "startPhrase": "第二由集諦門思惟流轉生死次第分三",
+               "children": [
+                {
+                 "id": "M1.2.1.2.1.1.1",
+                 "title": "煩惱總相",
+                 "level": 7,
+                 "startPage": 169,
+                 "startOffset": 8740,
+                 "startPhrase": "第二由集諦門思惟流轉生死次第分三",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.2.1.1.2",
+                 "title": "各別相",
+                 "level": 7,
+                 "startPage": 170,
+                 "startOffset": 9051,
+                 "startPhrase": "各別相中有十煩惱",
+                 "note": "原文僅簡列細目，併入本段：貪、瞋、慢、無明、疑、壞聚見、邊執見、見取、戒禁取、邪見",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "M1.2.1.2.1.2",
+               "title": "如何生起之次第",
+               "level": 6,
+               "startPage": 171,
+               "startOffset": 9500,
+               "startPhrase": "第二如何生起次第者",
+               "segment": true
+              },
+              {
+               "id": "M1.2.1.2.1.3",
+               "title": "煩惱之因",
+               "level": 6,
+               "startPage": 172,
+               "startOffset": 9739,
+               "startPhrase": "第三能生煩惱之因分六",
+               "note": "原文僅簡列細目，併入本段：所依、所緣、猥雜、言教、串習、作意",
+               "segment": true
+              },
+              {
+               "id": "M1.2.1.2.1.4",
+               "title": "煩惱過患",
+               "level": 6,
+               "startPage": 172,
+               "startOffset": 9839,
+               "startPhrase": "第四過患者",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "M1.2.1.2.2",
+             "title": "彼集業之理",
+             "level": 5,
+             "startPage": 173,
+             "startOffset": 10330,
+             "startPhrase": "第二彼集業之理分二",
+             "children": [
+              {
+               "id": "M1.2.1.2.2.1",
+               "title": "正明所集之業",
+               "level": 6,
+               "startPage": 173,
+               "startOffset": 10330,
+               "startPhrase": "第二彼集業之理分二",
+               "children": [
+                {
+                 "id": "M1.2.1.2.2.1.1",
+                 "title": "思業",
+                 "level": 7,
+                 "startPage": 173,
+                 "startOffset": 10330,
+                 "startPhrase": "第二彼集業之理分二",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.2.2.1.2",
+                 "title": "思已業",
+                 "level": 7,
+                 "startPage": 173,
+                 "startOffset": 10426,
+                 "startPhrase": "第二者謂彼思發起身語之業",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "M1.2.1.2.2.2",
+               "title": "如何集業之理",
+               "level": 6,
+               "startPage": 174,
+               "startOffset": 10731,
+               "startPhrase": "第二集業之理者",
+               "children": [
+                {
+                 "id": "M1.2.1.2.2.2.1",
+                 "title": "為樂受義故增長",
+                 "level": 7,
+                 "startPage": 174,
+                 "startOffset": 10731,
+                 "startPhrase": "第二集業之理者",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.2.2.2.2",
+                 "title": "為捨受義故增長",
+                 "level": 7,
+                 "startPage": 175,
+                 "startOffset": 11509,
+                 "startPhrase": "若於諸欲捨離貪著復由樂受",
+                 "segment": true
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "M1.2.1.2.3",
+             "title": "死沒及結生之理",
+             "level": 5,
+             "startPage": 175,
+             "startOffset": 11598,
+             "startPhrase": "第三死歿及結生之理分五",
+             "children": [
+              {
+               "id": "M1.2.1.2.3.1",
+               "title": "死緣",
+               "level": 6,
+               "startPage": 175,
+               "startOffset": 11598,
+               "startPhrase": "第三死歿及結生之理分五",
+               "segment": true
+              },
+              {
+               "id": "M1.2.1.2.3.2",
+               "title": "死心",
+               "level": 6,
+               "startPage": 176,
+               "startOffset": 11762,
+               "startPhrase": "死心分三",
+               "children": [
+                {
+                 "id": "M1.2.1.2.3.2.1",
+                 "title": "具善心死",
+                 "level": 7,
+                 "startPage": 176,
+                 "startOffset": 11762,
+                 "startPhrase": "死心分三",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.2.3.2.2",
+                 "title": "具不善心死",
+                 "level": 7,
+                 "startPage": 176,
+                 "startOffset": 11940,
+                 "startPhrase": "不善心死者",
+                 "segment": true
+                },
+                {
+                 "id": "M1.2.1.2.3.2.3",
+                 "title": "具無記心死",
+                 "level": 7,
+                 "startPage": 177,
+                 "startOffset": 12233,
+                 "startPhrase": "無記心死者",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "M1.2.1.2.3.3",
+               "title": "從何攝煖",
+               "level": 6,
+               "startPage": 177,
+               "startOffset": 12373,
+               "startPhrase": "從何攝煖者",
+               "segment": true
+              },
+              {
+               "id": "M1.2.1.2.3.4",
+               "title": "死後成辦中有之理",
+               "level": 6,
+               "startPage": 177,
+               "startOffset": 12492,
+               "startPhrase": "死後成辦中有之理者",
+               "segment": true
+              },
+              {
+               "id": "M1.2.1.2.3.5",
+               "title": "次於生有受生道理",
+               "level": 6,
+               "startPage": 179,
+               "startOffset": 13272,
+               "startPhrase": "次於生有結生之理者",
+               "segment": true
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "M1.2.2",
+         "title": "由十二緣起門中思惟",
+         "level": 3,
+         "startPage": 181,
+         "startOffset": 14088,
+         "startPhrase": "第二由十二緣起門中思惟分四",
+         "children": [
+          {
+           "id": "M1.2.2.1",
+           "title": "支分差別",
+           "level": 4,
+           "startPage": 181,
+           "startOffset": 14088,
+           "startPhrase": "第二由十二緣起門中思惟分四",
+           "segment": true
+          },
+          {
+           "id": "M1.2.2.2",
+           "title": "支分略攝",
+           "level": 4,
+           "startPage": 183,
+           "startOffset": 15075,
+           "startPhrase": "第二支分略攝者",
+           "segment": true
+          },
+          {
+           "id": "M1.2.2.3",
+           "title": "幾世圓滿",
+           "level": 4,
+           "startPage": 185,
+           "startOffset": 15926,
+           "startPhrase": "第三幾世圓滿者",
+           "segment": true
+          },
+          {
+           "id": "M1.2.2.4",
+           "title": "此等攝義",
+           "level": 4,
+           "startPage": 186,
+           "startOffset": 16544,
+           "startPhrase": "第四此等攝義者",
+           "segment": true
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M2",
+     "title": "彼生起之量",
+     "level": 1,
+     "startPage": 187,
+     "startOffset": 17011,
+     "startPhrase": "第二生此意樂之量者",
+     "segment": true
+    },
+    {
+     "id": "M3",
+     "title": "除遣於此顛倒分別",
+     "level": 1,
+     "startPage": 188,
+     "startOffset": 17337,
+     "startPhrase": "第三除遣此中邪分別者",
+     "segment": true
+    },
+    {
+     "id": "M4",
+     "title": "抉擇能趣解脫道性",
+     "level": 1,
+     "startPage": 190,
+     "startOffset": 18375,
+     "startPhrase": "第四決擇能趣解脫道性者",
+     "children": [
+      {
+       "id": "M4.1",
+       "title": "以何等身滅除輪迴",
+       "level": 2,
+       "startPage": 190,
+       "startOffset": 18375,
+       "startPhrase": "第四決擇能趣解脫道性者",
+       "segment": true
+      },
+      {
+       "id": "M4.2",
+       "title": "修何等道而為滅除",
+       "level": 2,
+       "startPage": 193,
+       "startOffset": 20171,
+       "startPhrase": "第二修何等道而為滅除者",
+       "children": [
+        {
+         "id": "M4.2.1",
+         "title": "三學數量決定",
+         "level": 3,
+         "startPage": 193,
+         "startOffset": 20171,
+         "startPhrase": "第二修何等道而為滅除者",
+         "segment": true
+        },
+        {
+         "id": "M4.2.2",
+         "title": "次第決定",
+         "level": 3,
+         "startPage": 194,
+         "startOffset": 20484,
+         "startPhrase": "次第決定者本地分中",
+         "segment": true
+        },
+        {
+         "id": "M4.2.3",
+         "title": "三學自性",
+         "level": 3,
+         "startPage": 194,
+         "startOffset": 20583,
+         "startPhrase": "三學自性者",
+         "segment": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "shangshi",
+   "title": "上士道",
+   "textBase": {
+    "work": "B000026",
+    "volumes": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "version": "1.0.1",
+    "note": "startOffset 為所列卷次 body 純文字串接後的字元位置"
+   },
+   "tree": [
+    {
+     "id": "S1",
+     "title": "顯示入大乘門唯是發心",
+     "level": 1,
+     "startPage": 203,
+     "startOffset": 0,
+     "startPhrase": null,
+     "segment": true
+    },
+    {
+     "id": "S2",
+     "title": "如何發生此心道理",
+     "level": 1,
+     "startPage": 208,
+     "startOffset": 2578,
+     "startPhrase": "第二如何發生此心道理分四",
+     "children": [
+      {
+       "id": "S2.1",
+       "title": "由依何因如何生起",
+       "level": 2,
+       "startPage": 208,
+       "startOffset": 2578,
+       "startPhrase": "第二如何發生此心道理分四",
+       "children": [
+        {
+         "id": "S2.1.1",
+         "title": "從四緣發心道理",
+         "level": 3,
+         "startPage": 208,
+         "startOffset": 2578,
+         "startPhrase": "第二如何發生此心道理分四",
+         "segment": true
+        },
+        {
+         "id": "S2.1.2",
+         "title": "從四因發心道理",
+         "level": 3,
+         "startPage": 210,
+         "startOffset": 3467,
+         "startPhrase": "二從四因發心者",
+         "segment": true
+        },
+        {
+         "id": "S2.1.3",
+         "title": "從四力發心道理",
+         "level": 3,
+         "startPage": 210,
+         "startOffset": 3509,
+         "startPhrase": "三從四力發心者",
+         "segment": true
+        }
+       ]
+      },
+      {
+       "id": "S2.2",
+       "title": "修菩提心次第",
+       "level": 2,
+       "startPage": 210,
+       "startOffset": 3776,
+       "startPhrase": "第二修菩提心次第者",
+       "children": [
+        {
+         "id": "S2.2.1",
+         "title": "依覺窩教典從七因果教授之門而修",
+         "level": 3,
+         "startPage": 210,
+         "startOffset": 3776,
+         "startPhrase": "第二修菩提心次第者",
+         "children": [
+          {
+           "id": "S2.2.1.1",
+           "title": "於其次第令發定解",
+           "level": 4,
+           "startPage": 210,
+           "startOffset": 3776,
+           "startPhrase": "第二修菩提心次第者",
+           "children": [
+            {
+             "id": "S2.2.1.1.1",
+             "title": "開示大乘道之根本即是大悲",
+             "level": 5,
+             "startPage": 210,
+             "startOffset": 3776,
+             "startPhrase": "第二修菩提心次第者",
+             "children": [
+              {
+               "id": "S2.2.1.1.1.1",
+               "title": "初重要",
+               "level": 6,
+               "startPage": 210,
+               "startOffset": 3776,
+               "startPhrase": "第二修菩提心次第者",
+               "segment": true
+              },
+              {
+               "id": "S2.2.1.1.1.2",
+               "title": "中重要",
+               "level": 6,
+               "startPage": 211,
+               "startOffset": 4180,
+               "startPhrase": "中重要者",
+               "segment": true
+              },
+              {
+               "id": "S2.2.1.1.1.3",
+               "title": "後重要",
+               "level": 6,
+               "startPage": 212,
+               "startOffset": 4412,
+               "startPhrase": "後重要者",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "S2.2.1.1.2",
+             "title": "諸餘因果是此因果道理",
+             "level": 5,
+             "startPage": 213,
+             "startOffset": 4938,
+             "startPhrase": "第二諸餘因果是此因果之理",
+             "children": [
+              {
+               "id": "S2.2.1.1.2.1",
+               "title": "從知母乃至於慈為因之理",
+               "level": 6,
+               "startPage": 213,
+               "startOffset": 4938,
+               "startPhrase": "第二諸餘因果是此因果之理",
+               "segment": true
+              },
+              {
+               "id": "S2.2.1.1.2.2",
+               "title": "增上意樂及以發心為果之理",
+               "level": 6,
+               "startPage": 214,
+               "startOffset": 5341,
+               "startPhrase": "增上意樂及以發心為果之理者",
+               "segment": true
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "S2.2.1.2",
+           "title": "如次正修",
+           "level": 4,
+           "startPage": 215,
+           "startOffset": 5854,
+           "startPhrase": "第二如次正修分三",
+           "children": [
+            {
+             "id": "S2.2.1.2.1",
+             "title": "修習希求利他之心",
+             "level": 5,
+             "startPage": 215,
+             "startOffset": 5854,
+             "startPhrase": "第二如次正修分三",
+             "children": [
+              {
+               "id": "S2.2.1.2.1.1",
+               "title": "引發生起此心所依",
+               "level": 6,
+               "startPage": 215,
+               "startOffset": 5854,
+               "startPhrase": "第二如次正修分三",
+               "children": [
+                {
+                 "id": "S2.2.1.2.1.1.1",
+                 "title": "於諸有情令心平等",
+                 "level": 7,
+                 "startPage": 215,
+                 "startOffset": 5854,
+                 "startPhrase": "第二如次正修分三",
+                 "segment": true
+                },
+                {
+                 "id": "S2.2.1.2.1.1.2",
+                 "title": "修此一切成悅意相",
+                 "level": 7,
+                 "startPage": 216,
+                 "startOffset": 6458,
+                 "startPhrase": "引發一切成悅意相者",
+                 "children": [
+                  {
+                   "id": "S2.2.1.2.1.1.2.1",
+                   "title": "修母",
+                   "level": 8,
+                   "startPage": 216,
+                   "startOffset": 6458,
+                   "startPhrase": "引發一切成悅意相者",
+                   "segment": true
+                  },
+                  {
+                   "id": "S2.2.1.2.1.1.2.2",
+                   "title": "修念恩",
+                   "level": 8,
+                   "startPage": 217,
+                   "startOffset": 6795,
+                   "startPhrase": "二修念恩者",
+                   "segment": true
+                  },
+                  {
+                   "id": "S2.2.1.2.1.1.2.3",
+                   "title": "修報恩",
+                   "level": 8,
+                   "startPage": 218,
+                   "startOffset": 7199,
+                   "startPhrase": "三修報恩者",
+                   "segment": true
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "id": "S2.2.1.2.1.2",
+               "title": "正發此心",
+               "level": 6,
+               "startPage": 219,
+               "startOffset": 7935,
+               "startPhrase": "第二正發此心分三",
+               "children": [
+                {
+                 "id": "S2.2.1.2.1.2.1",
+                 "title": "修慈",
+                 "level": 7,
+                 "startPage": 219,
+                 "startOffset": 7935,
+                 "startPhrase": "第二正發此心分三",
+                 "segment": true
+                },
+                {
+                 "id": "S2.2.1.2.1.2.2",
+                 "title": "修悲",
+                 "level": 7,
+                 "startPage": 220,
+                 "startOffset": 8466,
+                 "startPhrase": "二修悲中悲所緣者",
+                 "segment": true
+                },
+                {
+                 "id": "S2.2.1.2.1.2.3",
+                 "title": "修增上意樂",
+                 "level": 7,
+                 "startPage": 223,
+                 "startOffset": 9626,
+                 "startPhrase": "第三修增上意樂者",
+                 "segment": true
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "id": "S2.2.1.2.2",
+             "title": "修習希求菩提之心",
+             "level": 5,
+             "startPage": 223,
+             "startOffset": 9953,
+             "startPhrase": "第二修習希求菩提之心者",
+             "segment": true
+            },
+            {
+             "id": "S2.2.1.2.3",
+             "title": "明所修果即為發心",
+             "level": 5,
+             "startPage": 224,
+             "startOffset": 10106,
+             "startPhrase": "第三顯所修果即為發心者",
+             "segment": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "S2.2.2",
+         "title": "依聖寂天教典從自他換之門而修",
+         "level": 3,
+         "startPage": 225,
+         "startOffset": 10379,
+         "startPhrase": "第二依寂天教典而修分三",
+         "children": [
+          {
+           "id": "S2.2.2.1",
+           "title": "思惟自他相換勝利及不換過患",
+           "level": 4,
+           "startPage": 225,
+           "startOffset": 10379,
+           "startPhrase": "第二依寂天教典而修分三",
+           "segment": true
+          },
+          {
+           "id": "S2.2.2.2",
+           "title": "若能修習自他相換意樂定能發生",
+           "level": 4,
+           "startPage": 225,
+           "startOffset": 10589,
+           "startPhrase": "若修自他換易意樂",
+           "segment": true
+          },
+          {
+           "id": "S2.2.2.3",
+           "title": "修習自他相換法之次第",
+           "level": 4,
+           "startPage": 226,
+           "startOffset": 10840,
+           "startPhrase": "彼修自他換易之理次第云何",
+           "segment": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S2.3",
+       "title": "發起之量",
+       "level": 2,
+       "startPage": 230,
+       "startOffset": 13165,
+       "startPhrase": "第三此心發起之量",
+       "segment": true
+      },
+      {
+       "id": "S2.4",
+       "title": "儀軌受法",
+       "level": 2,
+       "startPage": 231,
+       "startOffset": 13250,
+       "startPhrase": "第四儀軌正受者",
+       "children": [
+        {
+         "id": "S2.4.1",
+         "title": "未得令得",
+         "level": 3,
+         "startPage": 231,
+         "startOffset": 13250,
+         "startPhrase": "第四儀軌正受者",
+         "children": [
+          {
+           "id": "S2.4.1.1",
+           "title": "所受之境",
+           "level": 4,
+           "startPage": 231,
+           "startOffset": 13250,
+           "startPhrase": "第四儀軌正受者",
+           "segment": true
+          },
+          {
+           "id": "S2.4.1.2",
+           "title": "能受之依",
+           "level": 4,
+           "startPage": 231,
+           "startOffset": 13495,
+           "startPhrase": "能受之依者",
+           "segment": true
+          },
+          {
+           "id": "S2.4.1.3",
+           "title": "如何受之軌則",
+           "level": 4,
+           "startPage": 231,
+           "startOffset": 13607,
+           "startPhrase": "如何受之儀軌分三",
+           "children": [
+            {
+             "id": "S2.4.1.3.1",
+             "title": "加行儀軌",
+             "level": 5,
+             "startPage": 231,
+             "startOffset": 13607,
+             "startPhrase": "如何受之儀軌分三",
+             "children": [
+              {
+               "id": "S2.4.1.3.1.1",
+               "title": "受勝皈依",
+               "level": 6,
+               "startPage": 231,
+               "startOffset": 13607,
+               "startPhrase": "如何受之儀軌分三",
+               "note": "原文僅簡列細目，併入本段：莊嚴處所安布塔像陳設供物、勸請皈依、說皈依學處",
+               "segment": true
+              },
+              {
+               "id": "S2.4.1.3.1.2",
+               "title": "積集資糧",
+               "level": 6,
+               "startPage": 233,
+               "startOffset": 14594,
+               "startPhrase": "積集資糧者",
+               "segment": true
+              },
+              {
+               "id": "S2.4.1.3.1.3",
+               "title": "淨修意樂",
+               "level": 6,
+               "startPage": 234,
+               "startOffset": 14680,
+               "startPhrase": "修淨心者",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "S2.4.1.3.2",
+             "title": "正行儀軌",
+             "level": 5,
+             "startPage": 234,
+             "startOffset": 14721,
+             "startPhrase": "正行儀軌者",
+             "segment": true
+            },
+            {
+             "id": "S2.4.1.3.3",
+             "title": "完結儀軌",
+             "level": 5,
+             "startPage": 235,
+             "startOffset": 15419,
+             "startPhrase": "完結儀軌者",
+             "segment": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "S2.4.2",
+         "title": "已得守護不壞",
+         "level": 3,
+         "startPage": 235,
+         "startOffset": 15443,
+         "startPhrase": "第二得已守護不令失壞者",
+         "children": [
+          {
+           "id": "S2.4.2.1",
+           "title": "修學現法不退發心之因",
+           "level": 4,
+           "startPage": 235,
+           "startOffset": 15443,
+           "startPhrase": "第二得已守護不令失壞者",
+           "children": [
+            {
+             "id": "S2.4.2.1.1",
+             "title": "為於發心增歡喜故應當修學憶念勝利",
+             "level": 5,
+             "startPage": 235,
+             "startOffset": 15443,
+             "startPhrase": "第二得已守護不令失壞者",
+             "segment": true
+            },
+            {
+             "id": "S2.4.2.1.2",
+             "title": "正令增長所發心故應當修學六次發心",
+             "level": 5,
+             "startPage": 238,
+             "startOffset": 16493,
+             "startPhrase": "正令增長所發心故修學六次發心",
+             "children": [
+              {
+               "id": "S2.4.2.1.2.1",
+               "title": "不捨所發願心",
+               "level": 6,
+               "startPage": 238,
+               "startOffset": 16493,
+               "startPhrase": "正令增長所發心故修學六次發心",
+               "segment": true
+              },
+              {
+               "id": "S2.4.2.1.2.2",
+               "title": "學令增長",
+               "level": 6,
+               "startPage": 238,
+               "startOffset": 16911,
+               "startPhrase": "第二者如是不捨尚非滿足",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "S2.4.2.1.3",
+             "title": "為利有情而發其心應學其心不捨有情",
+             "level": 5,
+             "startPage": 239,
+             "startOffset": 17025,
+             "startPhrase": "學心不捨有情者",
+             "segment": true
+            },
+            {
+             "id": "S2.4.2.1.4",
+             "title": "修學積集福智資糧",
+             "level": 5,
+             "startPage": 239,
+             "startOffset": 17156,
+             "startPhrase": "修學積集二種資糧者",
+             "segment": true
+            }
+           ]
+          },
+          {
+           "id": "S2.4.2.2",
+           "title": "修學餘生不離發心之因",
+           "level": 4,
+           "startPage": 239,
+           "startOffset": 17220,
+           "startPhrase": "第二修學餘生不離發心之因",
+           "children": [
+            {
+             "id": "S2.4.2.2.1",
+             "title": "斷除能失四種黑法",
+             "level": 5,
+             "startPage": 239,
+             "startOffset": 17220,
+             "startPhrase": "第二修學餘生不離發心之因",
+             "segment": true
+            },
+            {
+             "id": "S2.4.2.2.2",
+             "title": "學受不失四種白法",
+             "level": 5,
+             "startPage": 240,
+             "startOffset": 17514,
+             "startPhrase": "四白法中",
+             "segment": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "S2.4.3",
+         "title": "設壞還出之方便",
+         "level": 3,
+         "startPage": 243,
+         "startOffset": 18935,
+         "startPhrase": "第三犯已還出道理者",
+         "segment": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "title": "既發心已學行道理",
+     "level": 1,
+     "startPage": 245,
+     "startOffset": 20135,
+     "startPhrase": "第三既發心已於諸勝行修學道理分三",
+     "children": [
+      {
+       "id": "S3.1",
+       "title": "發心已後須學學處之因相",
+       "level": 2,
+       "startPage": 245,
+       "startOffset": 20135,
+       "startPhrase": "第三既發心已於諸勝行修學道理分三",
+       "segment": true
+      },
+      {
+       "id": "S3.2",
+       "title": "顯示學習智慧方便一分不能成佛",
+       "level": 2,
+       "startPage": 247,
+       "startOffset": 20581,
+       "startPhrase": "第二者如是欲求成佛猶非滿足",
+       "segment": true
+      },
+      {
+       "id": "S3.3",
+       "title": "正釋學習學處之次第",
+       "level": 2,
+       "startPage": 257,
+       "startOffset": 25390,
+       "startPhrase": "第三解釋學習學處次第分二",
+       "children": [
+        {
+         "id": "S3.3.1",
+         "title": "於總大乘學習道理",
+         "level": 3,
+         "startPage": 257,
+         "startOffset": 25390,
+         "startPhrase": "第三解釋學習學處次第分二",
+         "children": [
+          {
+           "id": "S3.3.1.1",
+           "title": "淨修欲學菩薩學處",
+           "level": 4,
+           "startPage": 257,
+           "startOffset": 25390,
+           "startPhrase": "第三解釋學習學處次第分二",
+           "segment": true
+          },
+          {
+           "id": "S3.3.1.2",
+           "title": "修已受取佛子律儀",
+           "level": 4,
+           "startPage": 257,
+           "startOffset": 25677,
+           "startPhrase": "第二者初當如何正受道理",
+           "segment": true
+          },
+          {
+           "id": "S3.3.1.3",
+           "title": "受已如何學習道理",
+           "level": 4,
+           "startPage": 257,
+           "startOffset": 25739,
+           "startPhrase": "第三分三一何所學處",
+           "children": [
+            {
+             "id": "S3.3.1.3.1",
+             "title": "何所學處",
+             "level": 5,
+             "startPage": 257,
+             "startOffset": 25739,
+             "startPhrase": "第三分三一何所學處",
+             "segment": true
+            },
+            {
+             "id": "S3.3.1.3.2",
+             "title": "其中能攝諸學道理",
+             "level": 5,
+             "startPage": 258,
+             "startOffset": 25916,
+             "startPhrase": "第二分二一正義數量決定",
+             "children": [
+              {
+               "id": "S3.3.1.3.2.1",
+               "title": "正義數量決定",
+               "level": 6,
+               "startPage": 258,
+               "startOffset": 25916,
+               "startPhrase": "第二分二一正義數量決定",
+               "children": [
+                {
+                 "id": "S3.3.1.3.2.1.1",
+                 "title": "觀待增上生數決定",
+                 "level": 7,
+                 "startPage": 258,
+                 "startOffset": 25916,
+                 "startPhrase": "第二分二一正義數量決定",
+                 "segment": true
+                },
+                {
+                 "id": "S3.3.1.3.2.1.2",
+                 "title": "觀待引發二利數決定",
+                 "level": 7,
+                 "startPage": 259,
+                 "startOffset": 26354,
+                 "startPhrase": "以如是身學菩薩行",
+                 "segment": true
+                },
+                {
+                 "id": "S3.3.1.3.2.1.3",
+                 "title": "觀待引發圓滿一切利他數決定",
+                 "level": 7,
+                 "startPage": 259,
+                 "startOffset": 26691,
+                 "startPhrase": "觀待引發圓滿一切利他數決定者",
+                 "segment": true
+                },
+                {
+                 "id": "S3.3.1.3.2.1.4",
+                 "title": "觀待能攝一切大乘數決定",
+                 "level": 7,
+                 "startPage": 260,
+                 "startOffset": 26845,
+                 "startPhrase": "觀待能攝一切大乘數決定者",
+                 "segment": true
+                },
+                {
+                 "id": "S3.3.1.3.2.1.5",
+                 "title": "依一切種道或方便數決定",
+                 "level": 7,
+                 "startPage": 260,
+                 "startOffset": 27023,
+                 "startPhrase": "依一切種道或方便數決定者",
+                 "segment": true
+                },
+                {
+                 "id": "S3.3.1.3.2.1.6",
+                 "title": "觀待三學數決定",
+                 "level": 7,
+                 "startPage": 261,
+                 "startOffset": 27352,
+                 "startPhrase": "觀待三學數決定者",
+                 "segment": true
+                }
+               ]
+              },
+              {
+               "id": "S3.3.1.3.2.2",
+               "title": "兼說次第決定",
+               "level": 6,
+               "startPage": 262,
+               "startOffset": 27978,
+               "startPhrase": "第二兼說次第決定分三",
+               "note": "原文僅簡列細目，併入本段：生起次第、勝劣次第、粗細次第",
+               "segment": true
+              }
+             ]
+            },
+            {
+             "id": "S3.3.1.3.3",
+             "title": "於此如何學習次第",
+             "level": 5,
+             "startPage": 262,
+             "startOffset": 28171,
+             "startPhrase": "第三學此次第分二",
+             "children": [
+              {
+               "id": "S3.3.1.3.3.1",
+               "title": "於總行學習道理",
+               "level": 6,
+               "startPage": 262,
+               "startOffset": 28171,
+               "startPhrase": "第三學此次第分二",
+               "children": [
+                {
+                 "id": "S3.3.1.3.3.1.1",
+                 "title": "學習六度熟自佛法",
+                 "level": 7,
+                 "startPage": 262,
+                 "startOffset": 28171,
+                 "startPhrase": "第三學此次第分二",
+                 "children": [
+                  {
+                   "id": "S3.3.1.3.3.1.1.1",
+                   "title": "學習布施道理",
+                   "level": 8,
+                   "startPage": 262,
+                   "startOffset": 28171,
+                   "startPhrase": "第三學此次第分二",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.1.1",
+                     "title": "布施度性",
+                     "level": 9,
+                     "startPage": 262,
+                     "startOffset": 28171,
+                     "startPhrase": "第三學此次第分二",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.1.2",
+                     "title": "轉趣發起布施方便",
+                     "level": 9,
+                     "startPage": 263,
+                     "startOffset": 28575,
+                     "startPhrase": "第二者唯盡破除身財慳吝",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.1.3",
+                     "title": "布施差別",
+                     "level": 9,
+                     "startPage": 267,
+                     "startOffset": 30360,
+                     "startPhrase": "第三布施差別有三",
+                     "children": [
+                      {
+                       "id": "S3.3.1.3.3.1.1.1.3.1",
+                       "title": "總一切依當如何行",
+                       "level": 10,
+                       "startPage": 267,
+                       "startOffset": 30360,
+                       "startPhrase": "第三布施差別有三",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.1.3.1.1",
+                         "title": "具六殊勝而行",
+                         "level": 11,
+                         "startPage": 267,
+                         "startOffset": 30360,
+                         "startPhrase": "第三布施差別有三",
+                         "note": "原文僅簡列細目，併入本段：依殊勝、物殊勝、所為殊勝、善巧方便殊勝、迴向殊勝、清淨殊勝",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.1.3.1.2",
+                         "title": "具六波羅蜜多而行",
+                         "level": 11,
+                         "startPage": 267,
+                         "startOffset": 30558,
+                         "startPhrase": "具足六種波羅蜜多者如行法施",
+                         "segment": true
+                        }
+                       ]
+                      },
+                      {
+                       "id": "S3.3.1.3.3.1.1.1.3.2",
+                       "title": "觀待別依所有差別",
+                       "level": 10,
+                       "startPage": 267,
+                       "startOffset": 30678,
+                       "startPhrase": "第二者總之經說在家",
+                       "segment": true
+                      },
+                      {
+                       "id": "S3.3.1.3.3.1.1.1.3.3",
+                       "title": "布施自性所有差別",
+                       "level": 10,
+                       "startPage": 268,
+                       "startOffset": 30901,
+                       "startPhrase": "施性差別有三",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.1.3.3.1",
+                         "title": "法施",
+                         "level": 11,
+                         "startPage": 268,
+                         "startOffset": 30901,
+                         "startPhrase": "施性差別有三",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.1.3.3.2",
+                         "title": "無畏施",
+                         "level": 11,
+                         "startPage": 268,
+                         "startOffset": 30944,
+                         "startPhrase": "無畏施者",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.1.3.3.3",
+                         "title": "財施",
+                         "level": 11,
+                         "startPage": 268,
+                         "startOffset": 30981,
+                         "startPhrase": "財施分二",
+                         "children": [
+                          {
+                           "id": "S3.3.1.3.3.1.1.1.3.3.3.1",
+                           "title": "實捨財施",
+                           "level": 12,
+                           "startPage": 268,
+                           "startOffset": 30981,
+                           "startPhrase": "財施分二",
+                           "children": [
+                            {
+                             "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1",
+                             "title": "捨財道理",
+                             "level": 13,
+                             "startPage": 268,
+                             "startOffset": 30981,
+                             "startPhrase": "財施分二",
+                             "children": [
+                              {
+                               "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.1",
+                               "title": "惠施何田",
+                               "level": 14,
+                               "startPage": 268,
+                               "startOffset": 30981,
+                               "startPhrase": "財施分二",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.2",
+                               "title": "何心惠施",
+                               "level": 14,
+                               "startPage": 268,
+                               "startOffset": 31138,
+                               "startPhrase": "意樂分二初當具足",
+                               "children": [
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.2.1",
+                                 "title": "當具足何等意樂",
+                                 "level": 15,
+                                 "startPage": 268,
+                                 "startOffset": 31138,
+                                 "startPhrase": "意樂分二初當具足",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.2.2",
+                                 "title": "當斷除何等意樂",
+                                 "level": 15,
+                                 "startPage": 269,
+                                 "startOffset": 31561,
+                                 "startPhrase": "次當斷除何等意樂中",
+                                 "note": "原文僅簡列細目，併入本段：無惡見取意樂、當無高舉意樂、當無依止意樂、當無怯弱意樂、當無背棄意樂、當無望報意樂、當無希望異熟意樂",
+                                 "segment": true
+                                }
+                               ]
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.3",
+                               "title": "如何行施",
+                               "level": 14,
+                               "startPage": 270,
+                               "startOffset": 32111,
+                               "startPhrase": "如何行施分二",
+                               "children": [
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.3.1",
+                                 "title": "不以何等加行而捨",
+                                 "level": 15,
+                                 "startPage": 270,
+                                 "startOffset": 32111,
+                                 "startPhrase": "如何行施分二",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.3.2",
+                                 "title": "當以何等加行而施",
+                                 "level": 15,
+                                 "startPage": 271,
+                                 "startOffset": 32422,
+                                 "startPhrase": "當以何等加行而捨者",
+                                 "segment": true
+                                }
+                               ]
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4",
+                               "title": "施何等物",
+                               "level": 14,
+                               "startPage": 273,
+                               "startOffset": 32969,
+                               "startPhrase": "第四施何等物分二",
+                               "children": [
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.1",
+                                 "title": "略示應捨不應捨物",
+                                 "level": 15,
+                                 "startPage": 273,
+                                 "startOffset": 32969,
+                                 "startPhrase": "第四施何等物分二",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2",
+                                 "title": "廣示",
+                                 "level": 15,
+                                 "startPage": 273,
+                                 "startOffset": 33083,
+                                 "startPhrase": "第二分二一廣釋內物",
+                                 "children": [
+                                  {
+                                   "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.1",
+                                   "title": "廣釋內物可捨不捨",
+                                   "level": 16,
+                                   "startPage": 273,
+                                   "startOffset": 33083,
+                                   "startPhrase": "第二分二一廣釋內物",
+                                   "children": [
+                                    {
+                                     "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.1.1",
+                                     "title": "就時門不應捨",
+                                     "level": 17,
+                                     "startPage": 273,
+                                     "startOffset": 33083,
+                                     "startPhrase": "第二分二一廣釋內物",
+                                     "segment": true
+                                    },
+                                    {
+                                     "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.1.2",
+                                     "title": "就所為門不應捨",
+                                     "level": 17,
+                                     "startPage": 274,
+                                     "startOffset": 33352,
+                                     "startPhrase": "就所為門不應捨者",
+                                     "segment": true
+                                    },
+                                    {
+                                     "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.1.3",
+                                     "title": "就求者門不應捨",
+                                     "level": 17,
+                                     "startPage": 274,
+                                     "startOffset": 33476,
+                                     "startPhrase": "就求者門不應捨者",
+                                     "segment": true
+                                    }
+                                   ]
+                                  },
+                                  {
+                                   "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2",
+                                   "title": "廣釋外物可捨不捨",
+                                   "level": 16,
+                                   "startPage": 274,
+                                   "startOffset": 33619,
+                                   "startPhrase": "第二廣釋外物捨不捨理分二",
+                                   "children": [
+                                    {
+                                     "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1",
+                                     "title": "不捨外物道理",
+                                     "level": 17,
+                                     "startPage": 274,
+                                     "startOffset": 33619,
+                                     "startPhrase": "第二廣釋外物捨不捨理分二",
+                                     "children": [
+                                      {
+                                       "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1.1",
+                                       "title": "就時門不應捨",
+                                       "level": 18,
+                                       "startPage": 274,
+                                       "startOffset": 33619,
+                                       "startPhrase": "第二廣釋外物捨不捨理分二",
+                                       "segment": true
+                                      },
+                                      {
+                                       "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1.2",
+                                       "title": "就境門不應捨",
+                                       "level": 18,
+                                       "startPage": 274,
+                                       "startOffset": 33679,
+                                       "startPhrase": "二就施境門",
+                                       "segment": true
+                                      },
+                                      {
+                                       "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1.3",
+                                       "title": "就依身門不應捨",
+                                       "level": 18,
+                                       "startPage": 275,
+                                       "startOffset": 34223,
+                                       "startPhrase": "三就自身門",
+                                       "segment": true
+                                      },
+                                      {
+                                       "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1.4",
+                                       "title": "就施物門不應捨",
+                                       "level": 18,
+                                       "startPage": 276,
+                                       "startOffset": 34699,
+                                       "startPhrase": "四就施物門",
+                                       "segment": true
+                                      },
+                                      {
+                                       "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.1.5",
+                                       "title": "就所為門不應捨",
+                                       "level": 18,
+                                       "startPage": 277,
+                                       "startOffset": 34931,
+                                       "startPhrase": "五就所為門",
+                                       "segment": true
+                                      }
+                                     ]
+                                    },
+                                    {
+                                     "id": "S3.3.1.3.3.1.1.1.3.3.3.1.1.4.2.2.2",
+                                     "title": "惠施外物道理",
+                                     "level": 17,
+                                     "startPage": 277,
+                                     "startOffset": 35094,
+                                     "startPhrase": "第二應施外物之道理者",
+                                     "segment": true
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             ]
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.1.3.3.3.1.2",
+                             "title": "若不能捨當如何行",
+                             "level": 13,
+                             "startPage": 278,
+                             "startOffset": 35516,
+                             "startPhrase": "第二不能捨時當如何行者",
+                             "segment": true
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.1.3.3.3.1.3",
+                             "title": "習近對治布施障礙",
+                             "level": 13,
+                             "startPage": 279,
+                             "startOffset": 35829,
+                             "startPhrase": "第三習近對治布施障",
+                             "note": "原文僅簡列細目，併入本段：未串習、匱乏、耽著、未見大果",
+                             "segment": true
+                            }
+                           ]
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.1.3.3.3.2",
+                           "title": "唯意樂施",
+                           "level": 12,
+                           "startPage": 280,
+                           "startOffset": 36311,
+                           "startPhrase": "第二唯意樂布施者",
+                           "segment": true
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.1.4",
+                     "title": "此等略義",
+                     "level": 9,
+                     "startPage": 280,
+                     "startOffset": 36519,
+                     "startPhrase": "第四此等略義者",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.1.2",
+                   "title": "學習持戒道理",
+                   "level": 8,
+                   "startPage": 281,
+                   "startOffset": 36797,
+                   "startPhrase": "第二尸羅波羅蜜多分五",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.2.1",
+                     "title": "尸羅自性",
+                     "level": 9,
+                     "startPage": 281,
+                     "startOffset": 36797,
+                     "startPhrase": "第二尸羅波羅蜜多分五",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.2.2",
+                     "title": "趣入修習尸羅方便",
+                     "level": 9,
+                     "startPage": 282,
+                     "startOffset": 37178,
+                     "startPhrase": "第二趣入修習尸羅方便者",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.2.3",
+                     "title": "尸羅差別",
+                     "level": 9,
+                     "startPage": 284,
+                     "startOffset": 38177,
+                     "startPhrase": "第三戒差別分三",
+                     "note": "原文僅簡列細目，併入本段：律儀戒、攝善法戒、饒益有情戒",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.2.4",
+                     "title": "修尸羅時應如何行",
+                     "level": 9,
+                     "startPage": 285,
+                     "startOffset": 38798,
+                     "startPhrase": "第四如何修此等者",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.2.5",
+                     "title": "此等攝義",
+                     "level": 9,
+                     "startPage": 285,
+                     "startOffset": 38861,
+                     "startPhrase": "第五此等攝義者",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.1.3",
+                   "title": "學習忍辱道理",
+                   "level": 8,
+                   "startPage": 285,
+                   "startOffset": 39061,
+                   "startPhrase": "忍波羅蜜多分五",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.3.1",
+                     "title": "忍之自性",
+                     "level": 9,
+                     "startPage": 285,
+                     "startOffset": 39061,
+                     "startPhrase": "忍波羅蜜多分五",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.3.2",
+                     "title": "趣入修忍之方便",
+                     "level": 9,
+                     "startPage": 286,
+                     "startOffset": 39295,
+                     "startPhrase": "第二趣入修忍之方便者",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.3.3",
+                     "title": "忍之差別",
+                     "level": 9,
+                     "startPage": 290,
+                     "startOffset": 41369,
+                     "startPhrase": "第三忍差別分三",
+                     "children": [
+                      {
+                       "id": "S3.3.1.3.3.1.1.3.3.1",
+                       "title": "耐怨害忍",
+                       "level": 10,
+                       "startPage": 290,
+                       "startOffset": 41369,
+                       "startPhrase": "第三忍差別分三",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.1.1",
+                         "title": "破除不忍怨所作害",
+                         "level": 11,
+                         "startPage": 290,
+                         "startOffset": 41369,
+                         "startPhrase": "第三忍差別分三",
+                         "children": [
+                          {
+                           "id": "S3.3.1.3.3.1.1.3.3.1.1.1",
+                           "title": "破除不忍障樂作苦",
+                           "level": 12,
+                           "startPage": 290,
+                           "startOffset": 41369,
+                           "startPhrase": "第三忍差別分三",
+                           "children": [
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1",
+                             "title": "顯示理不應瞋",
+                             "level": 13,
+                             "startPage": 290,
+                             "startOffset": 41369,
+                             "startPhrase": "第三忍差別分三",
+                             "children": [
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.1",
+                               "title": "觀察境",
+                               "level": 14,
+                               "startPage": 290,
+                               "startOffset": 41369,
+                               "startPhrase": "第三忍差別分三",
+                               "children": [
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.1.1",
+                                 "title": "觀察有無自在不應瞋",
+                                 "level": 15,
+                                 "startPage": 290,
+                                 "startOffset": 41369,
+                                 "startPhrase": "第三忍差別分三",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.1.2",
+                                 "title": "觀是客現及是自性皆不應瞋",
+                                 "level": 15,
+                                 "startPage": 292,
+                                 "startOffset": 42234,
+                                 "startPhrase": "第二觀是客現及是自性",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.1.3",
+                                 "title": "觀其直間由何作損皆不應瞋",
+                                 "level": 15,
+                                 "startPage": 292,
+                                 "startOffset": 42377,
+                                 "startPhrase": "第三觀其直間",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.1.4",
+                                 "title": "觀能發動作害之因不應瞋",
+                                 "level": 15,
+                                 "startPage": 293,
+                                 "startOffset": 42584,
+                                 "startPhrase": "第四觀能發動作害之因",
+                                 "segment": true
+                                }
+                               ]
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.2",
+                               "title": "觀察有境",
+                               "level": 14,
+                               "startPage": 293,
+                               "startOffset": 42830,
+                               "startPhrase": "觀察有境不應瞋者",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.3",
+                               "title": "觀察所依瞋非應理",
+                               "level": 14,
+                               "startPage": 294,
+                               "startOffset": 43093,
+                               "startPhrase": "觀察所依不應瞋者",
+                               "children": [
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.3.1",
+                                 "title": "觀能害因及有過無過",
+                                 "level": 15,
+                                 "startPage": 294,
+                                 "startOffset": 43093,
+                                 "startPhrase": "觀察所依不應瞋者",
+                                 "segment": true
+                                },
+                                {
+                                 "id": "S3.3.1.3.3.1.1.3.3.1.1.1.1.3.2",
+                                 "title": "觀自所受",
+                                 "level": 15,
+                                 "startPage": 294,
+                                 "startOffset": 43195,
+                                 "startPhrase": "二觀自所受者",
+                                 "segment": true
+                                }
+                               ]
+                              }
+                             ]
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.1.1.1.2",
+                             "title": "顯示理應悲愍",
+                             "level": 13,
+                             "startPage": 294,
+                             "startOffset": 43392,
+                             "startPhrase": "第二理應悲愍者",
+                             "segment": true
+                            }
+                           ]
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.3.3.1.1.2",
+                           "title": "破除不忍障利等三作毀等三",
+                           "level": 12,
+                           "startPage": 295,
+                           "startOffset": 43481,
+                           "startPhrase": "破除不忍障利等三作毀等三分二",
+                           "children": [
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.1.1.2.1",
+                             "title": "破除不忍障譽等三",
+                             "level": 13,
+                             "startPage": 295,
+                             "startOffset": 43481,
+                             "startPhrase": "破除不忍障利等三作毀等三分二",
+                             "children": [
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.2.1.1",
+                               "title": "思惟譽等無功德之理",
+                               "level": 14,
+                               "startPage": 295,
+                               "startOffset": 43481,
+                               "startPhrase": "破除不忍障利等三作毀等三分二",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.2.1.2",
+                               "title": "思惟有過失之理",
+                               "level": 14,
+                               "startPage": 295,
+                               "startOffset": 43696,
+                               "startPhrase": "第二讚譽等者",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.1.1.2.1.3",
+                               "title": "故於破此應當歡喜",
+                               "level": 14,
+                               "startPage": 295,
+                               "startOffset": 43769,
+                               "startPhrase": "第三如是令我退失",
+                               "segment": true
+                              }
+                             ]
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.1.1.2.2",
+                             "title": "破除不忍作毀等三",
+                             "level": 13,
+                             "startPage": 295,
+                             "startOffset": 43898,
+                             "startPhrase": "第二破除不忍作毀等三者",
+                             "segment": true
+                            }
+                           ]
+                          }
+                         ]
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.1.2",
+                         "title": "破除不喜怨家富盛喜其衰敗",
+                         "level": 11,
+                         "startPage": 297,
+                         "startOffset": 44603,
+                         "startPhrase": "第二破除不喜怨敵富樂",
+                         "segment": true
+                        }
+                       ]
+                      },
+                      {
+                       "id": "S3.3.1.3.3.1.1.3.3.2",
+                       "title": "安受苦忍",
+                       "level": 10,
+                       "startPage": 299,
+                       "startOffset": 45744,
+                       "startPhrase": "第二引發安受苦忍分三",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.2.1",
+                         "title": "必須安受苦之因相",
+                         "level": 11,
+                         "startPage": 299,
+                         "startOffset": 45744,
+                         "startPhrase": "第二引發安受苦忍分三",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.2.2",
+                         "title": "引發此之方便",
+                         "level": 11,
+                         "startPage": 299,
+                         "startOffset": 46031,
+                         "startPhrase": "第二引發方便分二",
+                         "children": [
+                          {
+                           "id": "S3.3.1.3.3.1.1.3.3.2.2.1",
+                           "title": "有苦生時破除專一執為不喜",
+                           "level": 12,
+                           "startPage": 299,
+                           "startOffset": 46031,
+                           "startPhrase": "第二引發方便分二",
+                           "segment": true
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.3.3.2.2.2",
+                           "title": "顯示其苦理應忍受",
+                           "level": 12,
+                           "startPage": 300,
+                           "startOffset": 46193,
+                           "startPhrase": "第二顯示其苦理應忍受分三",
+                           "children": [
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.2.2.2.1",
+                             "title": "思惟苦之功德",
+                             "level": 13,
+                             "startPage": 300,
+                             "startOffset": 46193,
+                             "startPhrase": "第二顯示其苦理應忍受分三",
+                             "segment": true
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.2.2.2.2",
+                             "title": "思惟能忍眾苦難行之功德",
+                             "level": 13,
+                             "startPage": 300,
+                             "startOffset": 46455,
+                             "startPhrase": "第二思惟能忍眾苦難行之德分二",
+                             "children": [
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.2.2.2.2.1",
+                               "title": "思解脫等諸大義勝利",
+                               "level": 14,
+                               "startPage": 300,
+                               "startOffset": 46455,
+                               "startPhrase": "第二思惟能忍眾苦難行之德分二",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.3.3.2.2.2.2.2",
+                               "title": "思能遮止無量大苦所有勝利",
+                               "level": 14,
+                               "startPage": 301,
+                               "startOffset": 46793,
+                               "startPhrase": "思能遮止無量大苦所有勝利者",
+                               "segment": true
+                              }
+                             ]
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.3.3.2.2.2.3",
+                             "title": "從微漸修無難之理",
+                             "level": 13,
+                             "startPage": 301,
+                             "startOffset": 46920,
+                             "startPhrase": "從微漸修無所難者",
+                             "segment": true
+                            }
+                           ]
+                          }
+                         ]
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.2.3",
+                         "title": "處門廣釋",
+                         "level": 11,
+                         "startPage": 302,
+                         "startOffset": 47265,
+                         "startPhrase": "處門廣釋者",
+                         "note": "原文僅簡列細目，併入本段：依處所、依世法、依威儀、依攝法、依乞活、依勤劬、依利有情、依現所作",
+                         "segment": true
+                        }
+                       ]
+                      },
+                      {
+                       "id": "S3.3.1.3.3.1.1.3.3.3",
+                       "title": "思擇法忍",
+                       "level": 10,
+                       "startPage": 303,
+                       "startOffset": 47826,
+                       "startPhrase": "第三引發思勝解忍",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.3.1",
+                         "title": "勝解之境",
+                         "level": 11,
+                         "startPage": 303,
+                         "startOffset": 47826,
+                         "startPhrase": "第三引發思勝解忍",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.3.3.3.2",
+                         "title": "勝解之理",
+                         "level": 11,
+                         "startPage": 304,
+                         "startOffset": 48016,
+                         "startPhrase": "勝解之理者",
+                         "segment": true
+                        }
+                       ]
+                      }
+                     ]
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.3.4",
+                     "title": "修忍時如何行",
+                     "level": 9,
+                     "startPage": 304,
+                     "startOffset": 48072,
+                     "startPhrase": "修此等時如何行者",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.3.5",
+                     "title": "此等攝義",
+                     "level": 9,
+                     "startPage": 304,
+                     "startOffset": 48126,
+                     "startPhrase": "第五此等攝義者",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.1.4",
+                   "title": "學習精進道理",
+                   "level": 8,
+                   "startPage": 304,
+                   "startOffset": 48323,
+                   "startPhrase": "學習精進波羅蜜多分五",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.4.1",
+                     "title": "精進自性",
+                     "level": 9,
+                     "startPage": 304,
+                     "startOffset": 48323,
+                     "startPhrase": "學習精進波羅蜜多分五",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.4.2",
+                     "title": "趣入行持精進方便",
+                     "level": 9,
+                     "startPage": 305,
+                     "startOffset": 48428,
+                     "startPhrase": "第二趣入修習精進方便者",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.4.3",
+                     "title": "精進差別",
+                     "level": 9,
+                     "startPage": 306,
+                     "startOffset": 48924,
+                     "startPhrase": "精進差別分二",
+                     "children": [
+                      {
+                       "id": "S3.3.1.3.3.1.1.4.3.1",
+                       "title": "正明差別",
+                       "level": 10,
+                       "startPage": 306,
+                       "startOffset": 48924,
+                       "startPhrase": "精進差別分二",
+                       "note": "原文僅簡列細目，併入本段：擐甲精進、攝善法精進、饒益有情精進",
+                       "segment": true
+                      },
+                      {
+                       "id": "S3.3.1.3.3.1.1.4.3.2",
+                       "title": "發生精進之方便",
+                       "level": 10,
+                       "startPage": 307,
+                       "startOffset": 49626,
+                       "startPhrase": "第二發生精進之方便者",
+                       "children": [
+                        {
+                         "id": "S3.3.1.3.3.1.1.4.3.2.1",
+                         "title": "捨離障礙精進違緣",
+                         "level": 11,
+                         "startPage": 307,
+                         "startOffset": 49626,
+                         "startPhrase": "第二發生精進之方便者",
+                         "children": [
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.1.1",
+                           "title": "明所治品",
+                           "level": 12,
+                           "startPage": 307,
+                           "startOffset": 49626,
+                           "startPhrase": "第二發生精進之方便者",
+                           "segment": true
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.1.2",
+                           "title": "修斷彼方便",
+                           "level": 12,
+                           "startPage": 308,
+                           "startOffset": 49965,
+                           "startPhrase": "修斷彼方便分三",
+                           "children": [
+                            {
+                             "id": "S3.3.1.3.3.1.1.4.3.2.1.2.1",
+                             "title": "破除推延懈怠",
+                             "level": 13,
+                             "startPage": 308,
+                             "startOffset": 49965,
+                             "startPhrase": "修斷彼方便分三",
+                             "segment": true
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.4.3.2.1.2.2",
+                             "title": "破除貪著惡劣事業",
+                             "level": 13,
+                             "startPage": 308,
+                             "startOffset": 50051,
+                             "startPhrase": "二破除貪著惡劣事業者",
+                             "segment": true
+                            },
+                            {
+                             "id": "S3.3.1.3.3.1.1.4.3.2.1.2.3",
+                             "title": "破除退屈或自輕",
+                             "level": 13,
+                             "startPage": 308,
+                             "startOffset": 50149,
+                             "startPhrase": "三破除退屈或自輕者",
+                             "children": [
+                              {
+                               "id": "S3.3.1.3.3.1.1.4.3.2.1.2.3.1",
+                               "title": "於所應得破除退屈",
+                               "level": 14,
+                               "startPage": 308,
+                               "startOffset": 50149,
+                               "startPhrase": "三破除退屈或自輕者",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.4.3.2.1.2.3.2",
+                               "title": "於能得方便破除退屈",
+                               "level": 14,
+                               "startPage": 310,
+                               "startOffset": 50998,
+                               "startPhrase": "於能得方便破除怯退者",
+                               "segment": true
+                              },
+                              {
+                               "id": "S3.3.1.3.3.1.1.4.3.2.1.2.3.3",
+                               "title": "於所安住修道處所破除怯弱",
+                               "level": 14,
+                               "startPage": 311,
+                               "startOffset": 51396,
+                               "startPhrase": "於所安住修道處所破除怯弱者",
+                               "segment": true
+                              }
+                             ]
+                            }
+                           ]
+                          }
+                         ]
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.4.3.2.2",
+                         "title": "修積順緣護助資糧",
+                         "level": 11,
+                         "startPage": 313,
+                         "startOffset": 52414,
+                         "startPhrase": "第二積集順緣護助資糧分四",
+                         "children": [
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.2.1",
+                           "title": "發勝解力",
+                           "level": 12,
+                           "startPage": 313,
+                           "startOffset": 52414,
+                           "startPhrase": "第二積集順緣護助資糧分四",
+                           "segment": true
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.2.2",
+                           "title": "發堅固力",
+                           "level": 12,
+                           "startPage": 314,
+                           "startOffset": 52822,
+                           "startPhrase": "堅固力者",
+                           "segment": true
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.2.3",
+                           "title": "發歡喜力",
+                           "level": 12,
+                           "startPage": 316,
+                           "startOffset": 53860,
+                           "startPhrase": "發歡喜力者",
+                           "segment": true
+                          },
+                          {
+                           "id": "S3.3.1.3.3.1.1.4.3.2.2.4",
+                           "title": "暫止息力",
+                           "level": 12,
+                           "startPage": 317,
+                           "startOffset": 54284,
+                           "startPhrase": "暫止息力者",
+                           "segment": true
+                          }
+                         ]
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.4.3.2.3",
+                         "title": "依止二緣發勤精進",
+                         "level": 11,
+                         "startPage": 318,
+                         "startOffset": 54699,
+                         "startPhrase": "第三發勤精進斷所斷時",
+                         "segment": true
+                        },
+                        {
+                         "id": "S3.3.1.3.3.1.1.4.3.2.4",
+                         "title": "由此身心堪能之理",
+                         "level": 11,
+                         "startPage": 320,
+                         "startOffset": 55816,
+                         "startPhrase": "第四身心由此堪能之理",
+                         "segment": true
+                        }
+                       ]
+                      }
+                     ]
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.4.4",
+                     "title": "正修時應如何修",
+                     "level": 9,
+                     "startPage": 321,
+                     "startOffset": 56088,
+                     "startPhrase": "第四正修此時應如何行",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.4.5",
+                     "title": "此等攝義",
+                     "level": 9,
+                     "startPage": 321,
+                     "startOffset": 56140,
+                     "startPhrase": "第五此等攝義",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.1.5",
+                   "title": "學習靜慮道理",
+                   "level": 8,
+                   "startPage": 321,
+                   "startOffset": 56402,
+                   "startPhrase": "學習靜慮波羅蜜多分五",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.5.1",
+                     "title": "靜慮自性",
+                     "level": 9,
+                     "startPage": 321,
+                     "startOffset": 56402,
+                     "startPhrase": "學習靜慮波羅蜜多分五",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.5.2",
+                     "title": "趣入修彼方便",
+                     "level": 9,
+                     "startPage": 322,
+                     "startOffset": 56555,
+                     "startPhrase": "第二修彼方便",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.5.3",
+                     "title": "靜慮差別",
+                     "level": 9,
+                     "startPage": 322,
+                     "startOffset": 56590,
+                     "startPhrase": "第三靜慮差別",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.5.4",
+                     "title": "正修時如何行",
+                     "level": 9,
+                     "startPage": 322,
+                     "startOffset": 56706,
+                     "startPhrase": "第四正修彼時應如何行",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.5.5",
+                     "title": "此等攝義",
+                     "level": 9,
+                     "startPage": 322,
+                     "startOffset": 56759,
+                     "startPhrase": "第五此等攝義",
+                     "segment": true
+                    }
+                   ]
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.1.6",
+                   "title": "學習般若道理",
+                   "level": 8,
+                   "startPage": 323,
+                   "startOffset": 56945,
+                   "startPhrase": "學習般若波羅蜜多分五",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.1.6.1",
+                     "title": "慧之自性",
+                     "level": 9,
+                     "startPage": 323,
+                     "startOffset": 56945,
+                     "startPhrase": "學習般若波羅蜜多分五",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.6.2",
+                     "title": "趣入生慧方便",
+                     "level": 9,
+                     "startPage": 323,
+                     "startOffset": 57109,
+                     "startPhrase": "第二生慧方便",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.6.3",
+                     "title": "慧之差別",
+                     "level": 9,
+                     "startPage": 329,
+                     "startOffset": 60251,
+                     "startPhrase": "第三慧之差別分三",
+                     "note": "原文僅簡列細目，併入本段：通達勝義慧、通達世俗慧、通達饒益有情慧",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.6.4",
+                     "title": "正修時如何行",
+                     "level": 9,
+                     "startPage": 330,
+                     "startOffset": 60454,
+                     "startPhrase": "第四正修慧時應如何行",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.1.6.5",
+                     "title": "此等攝義",
+                     "level": 9,
+                     "startPage": 330,
+                     "startOffset": 60507,
+                     "startPhrase": "第五此等攝義",
+                     "segment": true
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "id": "S3.3.1.3.3.1.2",
+                 "title": "學習四攝熟他有情",
+                 "level": 7,
+                 "startPage": 331,
+                 "startOffset": 60956,
+                 "startPhrase": "第二四攝成熟他相續分五",
+                 "children": [
+                  {
+                   "id": "S3.3.1.3.3.1.2.1",
+                   "title": "四攝自性",
+                   "level": 8,
+                   "startPage": 331,
+                   "startOffset": 60956,
+                   "startPhrase": "第二四攝成熟他相續分五",
+                   "segment": true
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.2.2",
+                   "title": "立四之理由",
+                   "level": 8,
+                   "startPage": 331,
+                   "startOffset": 61100,
+                   "startPhrase": "第二立四之理由",
+                   "segment": true
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.2.3",
+                   "title": "四攝之作業",
+                   "level": 8,
+                   "startPage": 332,
+                   "startOffset": 61334,
+                   "startPhrase": "第三四攝之作業",
+                   "segment": true
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.2.4",
+                   "title": "攝受眷屬須依四攝",
+                   "level": 8,
+                   "startPage": 332,
+                   "startOffset": 61457,
+                   "startPhrase": "第四攝受眷屬須依四攝",
+                   "segment": true
+                  },
+                  {
+                   "id": "S3.3.1.3.3.1.2.5",
+                   "title": "稍廣解說",
+                   "level": 8,
+                   "startPage": 332,
+                   "startOffset": 61523,
+                   "startPhrase": "第五略為解說",
+                   "children": [
+                    {
+                     "id": "S3.3.1.3.3.1.2.5.1",
+                     "title": "隨世儀軌語",
+                     "level": 9,
+                     "startPage": 332,
+                     "startOffset": 61523,
+                     "startPhrase": "第五略為解說",
+                     "segment": true
+                    },
+                    {
+                     "id": "S3.3.1.3.3.1.2.5.2",
+                     "title": "隨正法教語",
+                     "level": 9,
+                     "startPage": 332,
+                     "startOffset": 61576,
+                     "startPhrase": "二隨正法教語",
+                     "segment": true
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "zhiguan",
    "title": "止觀（奢摩他・毗缽舍那上）",
    "textBase": {

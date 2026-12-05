@@ -75,9 +75,9 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
     body = (await get('/lamrim/')).body;
   });
 
-  it('200、<title>、兩個篇章卡片', async () => {
+  it('200、<title>、五個篇章卡片', async () => {
     expect(body).toContain('<title>菩提道次第廣論｜福智研討班</title>');
-    expect(body.match(/class="section-card"/g)).toHaveLength(2);
+    expect(body.match(/class="section-card"/g)).toHaveLength(5);
     expect(body).toContain('展開科判');
     expect(body).toContain(FOOTER);
   });
@@ -138,7 +138,7 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
 });
 
 describe('M3-3／M3-4／M3-5 全部段落頁', () => {
-  it('108 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
+  it('369 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
     expect(segs.length).toBeGreaterThanOrEqual(100);
     const yuan = new Map(
       (
@@ -186,7 +186,7 @@ describe('M3-3／M3-4／M3-5 全部段落頁', () => {
     }
   });
 
-  it('上一段／下一段：首尾停用、互為反向、止觀第一段接道前最後一段、不指向 outOfScope', async () => {
+  it('上一段／下一段：首尾停用、互為反向、止觀第一段接上士道最後一段、不指向 outOfScope', async () => {
     const oos = new Set(
       (
         await db.pool.query<{ node_id: string }>(
@@ -210,7 +210,7 @@ describe('M3-3／M3-4／M3-5 全部段落頁', () => {
     expect(first).toContain('已是第一段');
     expect(pages.get(segs.at(-1)!.seg_id)!).toContain('已是最後段');
     const z1 = segs.findIndex((s) => s.seg_id === 'Z1');
-    expect(segs[z1 - 1]!.section_key).toBe('daoqian');
+    expect(segs[z1 - 1]!.section_key).toBe('shangshi');
     expect(hrefOf(pages.get('Z1')!, 'prev')).toBe(`/lamrim/${segs[z1 - 1]!.seg_id}/`);
   });
 

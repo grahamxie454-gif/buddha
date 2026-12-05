@@ -17,7 +17,7 @@
       "shape": "single",
       "order": 1,
       "publicDefault": true,
-      "sourceTitle": "菩提道次第廣論（道前基礎取自 B000026；止觀取自校訂本 B000083、B000364）",
+      "sourceTitle": "菩提道次第廣論（道前基礎與三士道取自 B000026；止觀取自校訂本 B000083、B000364）",
       "workIds": [
         "B000026",
         "B000083",
@@ -106,6 +106,42 @@
         },
         {
           "code": "ghmy"
+        }
+      ]
+    },
+    {
+      "key": "xiashi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "hezhu"
+        },
+        {
+          "code": "jiangji"
+        }
+      ]
+    },
+    {
+      "key": "zhongshi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "jiangji"
+        }
+      ]
+    },
+    {
+      "key": "shangshi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "jiangji"
         }
       ]
     },

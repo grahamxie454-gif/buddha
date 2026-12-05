@@ -3,7 +3,7 @@
 個人自修與研討用的佛法網站（GitHub Pages）。
 
 - `/heartsutra/`：心經二百六十字
-- `/lamrim/`：廣論逐段對讀（道前基礎；止觀：奢摩他、毗缽舍那上）
+- `/lamrim/`：廣論逐段對讀（道前基礎、下士道、中士道、上士道；止觀：奢摩他、毗缽舍那上）
 
 ## 廣論逐段對讀
 
@@ -17,6 +17,7 @@
 
 ```
 python tools/fetch_amec.py      # 需能連到 amec.amrtf.org
+python tools/kepan_sanshi.py   # 下士、中士、上士道科判寫入 kepan.json
 python tools/build_segments.py
 ```
 
@@ -52,7 +53,7 @@ npm run migrate     # 套用 migrations/
 
 ## 匯入廣論資料（第 2 里程碑）
 
-把 `data/lamrim/`（科判、108 個段檔、`scripture.json` 的層與聲明設定）寫入資料庫。匯入程式冪等：重複執行不會改變既有資料列的 `id`，只更新內容有變的列；驗證有任何錯誤就一筆都不寫，並列出全部錯誤。
+把 `data/lamrim/`（科判、369 個段檔、`scripture.json` 的層與聲明設定）寫入資料庫。匯入程式冪等：重複執行不會改變既有資料列的 `id`，只更新內容有變的列；驗證有任何錯誤就一筆都不寫，並列出全部錯誤。
 
 ```
 # 先啟動服務（app 啟動時會自動套用遷移）

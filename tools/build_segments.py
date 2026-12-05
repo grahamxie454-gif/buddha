@@ -202,6 +202,25 @@ SECTIONS = {
         "hezhu": ("B000029", [2, 3, 4, 5, 6]),
         "lectures": [("B000027", "jiangji"), ("B000035", "ghmy")],
     },
+    # 三士道（ADR 0044）：講記只用手抄稿（廣海明月目前只出到皈敬頌至道前基礎的 P.15）；
+    # 合註月光藏只出到下士道。near_page：整段引文對不到時（標點、異體字或頁行寫法不一），
+    # 改以起句或末句在所標頁碼附近比對。
+    "xiashi": {
+        "base": [("B000026", [3, 4, 5])], "end": None,
+        "fazun": None,
+        "hezhu": ("B000029", [7, 8, 9, 10, 11, 12]),
+        "lectures": [("B000027", "jiangji")], "near_page": True,
+    },
+    "zhongshi": {
+        "base": [("B000026", [6, 7])], "end": None,
+        "fazun": None, "hezhu": None,
+        "lectures": [("B000027", "jiangji")], "near_page": True,
+    },
+    "shangshi": {
+        "base": [("B000026", [8, 9, 10, 11, 12, 13])], "end": None,
+        "fazun": None, "hezhu": None,
+        "lectures": [("B000027", "jiangji")], "near_page": True,
+    },
     "zhiguan": {
         "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": None,
         "fazun": ("B000026", list(range(14, 20))),
@@ -283,6 +302,18 @@ def find_quote(text, q0, q1, start=0):
     return None
 
 
+def find_near(text, q0, q1, lo):
+    """只用起句（或末句）的前後八個字，限所標頁碼附近。"""
+    q0 = re.sub(r"^[~～\s]*P\d+-?L+\d*\s*", "", q0)
+    for part in (squeeze(q0)[0][:8], squeeze(q1)[0][-8:]):
+        if len(part) < 4:
+            continue
+        i = find_phrase(text, part, max(0, lo - 400))
+        if 0 <= i < lo + 2500:
+            return i, i
+    return None
+
+
 def build_section(key, sec, nodes, report):
     cfg = SECTIONS[key]
     base_vols = vols_of(cfg["base"])
@@ -322,18 +353,20 @@ def build_section(key, sec, nodes, report):
         fz_al = Aligner(base.full, fz.full)       # 校訂本 → 法尊
         fz_back = Aligner(fz.full, base.full)     # 法尊 → 校訂本
     # 合註
-    hz_vols = vols_of([cfg["hezhu"]])
-    hz = flatten([v["body"] for _, _, v in hz_vols])
-    hz_al = Aligner(base.full, hz.root, hz.root_map)
+    hz_vols = hz = None
     hz_cut = {}
-    for s in segs:
-        x = hz_al.map(seg_range[s["id"]][0])
-        if x is not None:
-            hz_cut[s["id"]] = x
-    hz_end = hz_al.map(end_all) if end_all < len(base.full) else None
-    hz_end = hz_end or len(hz.full)
-    # 合註只涵蓋部分範圍：對不到者（比對落在合註結尾）不顯示
-    hz_last_root = len(hz.root)
+    if cfg["hezhu"]:
+        hz_vols = vols_of([cfg["hezhu"]])
+        hz = flatten([v["body"] for _, _, v in hz_vols])
+        hz_al = Aligner(base.full, hz.root, hz.root_map)
+        for s in segs:
+            x = hz_al.map(seg_range[s["id"]][0])
+            if x is not None:
+                hz_cut[s["id"]] = x
+        hz_end = hz_al.map(end_all) if end_all < len(base.full) else None
+        hz_end = hz_end or len(hz.full)
+        # 合註只涵蓋部分範圍：對不到者（比對落在合註結尾）不顯示
+        hz_last_root = len(hz.root)
 
     # 講記
     lect = {s["id"]: {} for s in segs}
@@ -364,8 +397,13 @@ def build_section(key, sec, nodes, report):
                     text, guide = fz, fz
                 if text is None:
                     continue
+                pages = {e[1] for e in guide.ev if e[0] == "page"}
+                if pages and p0 not in pages:      # 講的是別篇章的頁碼：不比對，避免短引文誤配
+                    continue
                 lo = next((e[2] for e in guide.ev if e[0] == "page" and e[1] == p0), 0)
                 hit = find_quote(text.full, q0, q1, max(0, lo - 400)) or (find_quote(text.full, q0, q1, 0) if lo else None)
+                if not hit and pages and cfg.get("near_page"):
+                    hit = find_near(text.full, q0, q1, lo)
                 if not hit:
                     continue
                 i, j = hit
@@ -399,12 +437,18 @@ def build_section(key, sec, nodes, report):
                 if x is not None:
                     n["startPage"] = page_at(fz, x)
 
+    # 卷首標題在第一個頁碼標記之前：該段起頁取本篇章第一個頁碼
+    if cfg.get("near_page"):
+        first_page = next(e[1] for e in base.ev if e[0] == "page")
+    else:
+        first_page = None
+
     os.makedirs(OUT, exist_ok=True)
     base_src = src_info(base_vols, "、".join(str(v) for _, v, _ in base_vols))
     for s in segs:
         a, b = seg_range[s["id"]]
         d = {"id": s["id"], "section": key, "title": s["title"],
-             "startPage": page_at(base, a), "endPage": page_at(base, b - 1),
+             "startPage": page_at(base, a) or first_page, "endPage": page_at(base, b - 1),
              "yuanwen": {"html": slice_html(base, a, b), "source": base_src}}
         if fz is not None:
             fa, fb = fz_al.map(a), fz_al.map(b) if b < len(base.full) else len(fz.full)
