@@ -14,7 +14,8 @@ export interface CommentViewer {
 export interface CommentRow {
   id: number;
   segmentId: number;
-  n: number;
+  /** 原文句序號；null＝整段（不綁句） */
+  n: number | null;
   excerpt: string;
   parentId: number | null;
   userId: number;
@@ -36,7 +37,7 @@ export interface CommentRow {
 interface Raw {
   id: string;
   segment_id: string;
-  n: number;
+  n: number | null;
   excerpt: string;
   parent_id: string | null;
   user_id: string;
@@ -105,7 +106,7 @@ export async function listVisibleComments(
   segmentId: number,
 ): Promise<CommentRow[]> {
   const { rows } = await db.query<Raw>(
-    `${SELECT} WHERE c.segment_id = $4 AND ${VISIBLE} ORDER BY c.n, c.created_at, c.id`,
+    `${SELECT} WHERE c.segment_id = $4 AND ${VISIBLE} ORDER BY c.n NULLS FIRST, c.created_at, c.id`,
     [...args(v), segmentId],
   );
   return rows.map(map);
@@ -155,4 +156,58 @@ export async function countVisibleComments(
     [...args(v), segmentId],
   );
   return Number(rows[0]!.n);
+}
+
+/** 「我的留言」頁的一列：自己的留言（含回覆；已刪除的不列），依經典、閱讀順序、句序、時間。 */
+export interface OwnCommentRow {
+  id: number;
+  scriptureCode: string;
+  segmentId: number;
+  n: number | null;
+  excerpt: string;
+  body: string;
+  visibility: Visibility;
+  className: string | null;
+  isReply: boolean;
+  hidden: boolean;
+  createdAt: Date;
+}
+
+export async function listOwnComments(db: Db, userId: number): Promise<OwnCommentRow[]> {
+  const { rows } = await db.query<{
+    id: string;
+    code: string;
+    segment_id: string;
+    n: number | null;
+    excerpt: string;
+    body: string;
+    visibility: Visibility;
+    class_name: string | null;
+    parent_id: string | null;
+    hidden_at: Date | null;
+    created_at: Date;
+  }>(
+    `SELECT c.id, s.code, c.segment_id, c.n, c.excerpt, left(c.body, 1000) AS body, c.visibility,
+            cl.name AS class_name, c.parent_id, c.hidden_at, c.created_at
+       FROM comments c
+       JOIN scriptures s ON s.id = c.scripture_id
+       JOIN segments g ON g.id = c.segment_id
+       LEFT JOIN classes cl ON cl.id = c.class_id
+      WHERE c.user_id = $1 AND c.deleted_at IS NULL
+      ORDER BY s.sort_order, s.id, g.seq, c.n NULLS FIRST, c.created_at, c.id`,
+    [userId],
+  );
+  return rows.map((r) => ({
+    id: Number(r.id),
+    scriptureCode: r.code,
+    segmentId: Number(r.segment_id),
+    n: r.n,
+    excerpt: r.excerpt,
+    body: r.body,
+    visibility: r.visibility,
+    className: r.class_name,
+    isReply: r.parent_id !== null,
+    hidden: r.hidden_at !== null,
+    createdAt: r.created_at,
+  }));
 }

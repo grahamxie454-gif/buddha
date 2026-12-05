@@ -2,6 +2,7 @@ import rateLimit from '@fastify/rate-limit';
 import type { FastifyPluginAsync, FastifyReply, FastifyRequest } from 'fastify';
 import { createGuards } from '../auth/guards.js';
 import {
+  listOwnComments,
   listVisibleComments,
   type CommentRow,
   type CommentViewer,
@@ -18,6 +19,7 @@ import {
 } from '../services/commentOps.js';
 import { checkCommentBody, isVisibility } from '../services/comments.js';
 import { currentClassOf } from '../services/portal.js';
+import { myCommentsPage } from '../views/myComments.js';
 import type { RouteDeps } from './deps.js';
 
 export interface CommentsRouteOptions extends RouteDeps {
@@ -102,6 +104,21 @@ export const commentsRoutes: FastifyPluginAsync<CommentsRouteOptions> = async (a
 
   const NOT_FOUND = '找不到這則留言或這一段。';
 
+  // 我的留言（含私人；舊筆記搬過來的整段留言也在這裡）
+  app.get('/me/comments', read, async (req, reply) => {
+    const viewer = await me(req);
+    const rows = await listOwnComments(deps.pool, viewer.id);
+    const catalogs = new Map<string, ScriptureCatalog>();
+    for (const r of rows) {
+      if (catalogs.has(r.scriptureCode)) continue;
+      const c = await deps.catalog.get(r.scriptureCode);
+      // 已不能讀的經典不列出，留言仍保留在資料庫
+      if (c && canReadScripture(c.scripture, viewer)) catalogs.set(r.scriptureCode, c);
+    }
+    reply.header('cache-control', 'private, no-store');
+    return reply.type('text/html; charset=utf-8').send(myCommentsPage({ viewer, rows, catalogs }));
+  });
+
   app.get<{ Querystring: { scripture?: string; segment?: string } }>(
     '/api/comments',
     read,
@@ -120,8 +137,14 @@ export const commentsRoutes: FastifyPluginAsync<CommentsRouteOptions> = async (a
     if (!isRecord(b)) return fail(reply, 400, '請輸入留言內容。');
     const hit = await locate(req, b.scripture, b.segment);
     if (!hit) return fail(reply, 404, NOT_FOUND);
-    const n = typeof b.n === 'number' && Number.isInteger(b.n) && b.n >= 1 ? b.n : null;
-    if (n === null) return fail(reply, 400, '請先點選要留言的那一句原文。');
+    // n 為句序號；明確傳 null＝整段留言（不綁句）；沒傳或其他值一律當作沒選位置
+    const n =
+      b.n === null
+        ? null
+        : typeof b.n === 'number' && Number.isInteger(b.n) && b.n >= 1
+          ? b.n
+          : undefined;
+    if (n === undefined) return fail(reply, 400, '請先點選要留言的那一句原文，或選「整段」。');
     if (!isVisibility(b.visibility)) return fail(reply, 400, '請選擇誰看得到這則留言。');
     const body = checkCommentBody(b.body);
     if (!body.ok) return fail(reply, 400, body.error);

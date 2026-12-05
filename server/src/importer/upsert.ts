@@ -24,12 +24,12 @@ export interface UpsertResult {
   tables: Record<TableName, TableStats>;
 }
 
-/** 來源已移除、但仍被筆記或本週研討設定引用的段（不可默默刪除）。 */
+/** 來源已移除、但仍被留言或本週研討設定引用的段（不可默默刪除）。 */
 export class ImportBlockedError extends Error {
   constructor(public readonly blocked: { segId: string; notes: number; weekly: number }[]) {
     super(
-      `來源已移除下列段，但資料庫中仍有筆記或本週研討設定引用，不可刪除：\n${blocked
-        .map((b) => `  - 段 ${b.segId}（筆記 ${b.notes} 則、本週研討設定 ${b.weekly} 筆）`)
+      `來源已移除下列段，但資料庫中仍有留言或本週研討設定引用，不可刪除：\n${blocked
+        .map((b) => `  - 段 ${b.segId}（留言 ${b.notes} 則、本週研討設定 ${b.weekly} 筆）`)
         .join('\n')}`,
     );
     this.name = 'ImportBlockedError';
@@ -229,7 +229,7 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
   if (stale.length > 0) {
     const ids = stale.map((s) => Number(s.id));
     const notes = await c.query<{ segment_id: string; n: string }>(
-      'SELECT segment_id, count(*) AS n FROM notes WHERE segment_id = ANY($1) GROUP BY segment_id',
+      'SELECT segment_id, count(*) AS n FROM comments WHERE segment_id = ANY($1) GROUP BY segment_id',
       [ids],
     );
     const weekly = await c.query<{ segment_id: string; n: string }>(

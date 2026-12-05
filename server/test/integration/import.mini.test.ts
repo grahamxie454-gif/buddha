@@ -439,7 +439,7 @@ describe('被引用的段不可刪除（M2-10）', () => {
     rmSync(src.path('segments', '1.2.json'));
   }
 
-  it('有筆記引用：匯入失敗並列出該段，資料不變', async () => {
+  it('有留言引用：匯入失敗並列出該段，資料不變', async () => {
     const [u] = await q<{ id: string }>(
       `INSERT INTO users (email, display_name) VALUES ('a@example.com','甲') RETURNING id`,
     );
@@ -447,15 +447,16 @@ describe('被引用的段不可刪除（M2-10）', () => {
       `SELECT id, scripture_id FROM segments WHERE seg_id='1.2'`,
     );
     await q(
-      `INSERT INTO notes (user_id, scripture_id, segment_id, body) VALUES ($1,$2,$3,'筆記')`,
+      `INSERT INTO comments (user_id, scripture_id, segment_id, n, excerpt, visibility, body)
+       VALUES ($1,$2,$3,NULL,'','private','筆記')`,
       [u!.id, s!.scripture_id, s!.id],
     );
     await removeSegment12();
     const fp = await contentFingerprint(db.pool);
     const errors = fail(await importScripture(db.pool, { dataDir: src.dataDir, code: 'mini' }));
-    expect(errors.join('\n')).toMatch(/段 1\.2（筆記 1 則、本週研討設定 0 筆）/);
+    expect(errors.join('\n')).toMatch(/段 1\.2（留言 1 則、本週研討設定 0 筆）/);
     expect(await contentFingerprint(db.pool)).toBe(fp);
-    expect(await count(db.pool, 'notes')).toBe(1);
+    expect(await count(db.pool, 'comments')).toBe(1);
   });
 
   it('有本週研討設定引用：匯入失敗並列出該段', async () => {
@@ -472,7 +473,7 @@ describe('被引用的段不可刪除（M2-10）', () => {
     );
     await removeSegment12();
     const errors = fail(await importScripture(db.pool, { dataDir: src.dataDir, code: 'mini' }));
-    expect(errors.join('\n')).toMatch(/段 1\.2（筆記 0 則、本週研討設定 1 筆）/);
+    expect(errors.join('\n')).toMatch(/段 1\.2（留言 0 則、本週研討設定 1 筆）/);
     expect(await count(db.pool, 'segments')).toBe(3);
   });
 });

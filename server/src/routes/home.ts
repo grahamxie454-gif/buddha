@@ -1,5 +1,5 @@
 import type { FastifyPluginAsync } from 'fastify';
-import { listProgressOf } from '../db/queries/notes.js';
+import { listProgressOf } from '../db/queries/progress.js';
 import { loadPortal } from '../services/portal.js';
 import { homePage } from '../views/home.js';
 import { clsCookieOptions } from './cls.js';

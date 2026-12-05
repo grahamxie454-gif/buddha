@@ -310,12 +310,12 @@ describe('M3-8／M3-10 右欄分頁與層內容', () => {
     expect(body).toContain('妙音笑大師');
   });
 
-  it('訪客在右欄末尾只有「登入以寫筆記」，沒有「我的筆記」分頁，也沒有筆記資料', () => {
+  it('訪客在右欄末尾只有「登入以留言」，沒有「留言」「我的筆記」分頁，也沒有留言資料', () => {
     const body = pages.get('1.1')!;
     expect(body).toContain(`href="/auth/login?next=${encodeURIComponent('/lamrim/1.1/')}"`);
-    expect(body).toContain('登入以寫筆記');
+    expect(body).toContain('登入以留言');
     expect(body).not.toContain('我的筆記');
-    expect(body).not.toMatch(/data-layer="notes"/);
+    expect(body).not.toMatch(/data-layer="(notes|comments)"/);
   });
 });
 

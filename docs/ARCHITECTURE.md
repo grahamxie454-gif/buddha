@@ -434,6 +434,8 @@ CREATE TABLE replies (
 | GET `/api/me` | 目前使用者與角色、所屬班級（JSON）；訪客回 401 | ✕ | ○ | ○ | ○ |
 
 ### 6.3 筆記與進度（JSON API；階段一只有私人筆記）
+
+> 2026-12-05 更新（ADR 0054）：個人筆記已併入留言。下表的 `/api/notes*` 與 `/me/notes` 已移除（`/me/notes` 轉到 `/me/comments`），`notes` 資料表僅留作備份；筆記與整段留言的內容見 ADR 0053、0054。繼續閱讀（`/api/progress`）不變。
 | 方法 路徑 | 說明 | 訪 | 成 | 班 | 主 |
 |---|---|---|---|---|---|
 | GET `/api/notes?scripture={code}&segment={segId}` | 列出**自己**在該段的筆記 | ✕ | ○ | ○ | ○ |

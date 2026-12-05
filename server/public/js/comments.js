@@ -1,7 +1,8 @@
-// 原文逐句留言（ADR 0053）。點左欄原文一句，右欄「留言」分頁顯示那一句的留言與輸入框；
-// 沒選句子時列出全段的留言（依句序）。所有內容一律以 textContent 寫入，不當成 HTML。
+// 原文逐句留言（ADR 0053）與整段留言（ADR 0054，取代舊的個人筆記）。
+// 點左欄原文一句，右欄「留言」分頁顯示那一句的留言；沒選句子時列出全段的留言（整段在最前、其後依句序）；
+// 輸入框隨時可用，可選「這一句」或「整段」。所有內容一律以 textContent 寫入，不當成 HTML。
 import { parseHash } from './hashstate.js';
-import { request } from './notes.js';
+import { request } from './request.js';
 
 const taipei = (iso) =>
   new Date(Date.parse(iso) + 8 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
@@ -43,6 +44,7 @@ export function initComments() {
   let all = [];
   let focus = null; // 目前選的句序號
   let busy = false;
+  let userPickedTarget = false; // 使用者自己選過「寫在哪裡」就不再被點句子蓋掉
 
   // ---- 同班級選項 ----
   const classRadio = form.querySelector('input[value="class"]');
@@ -58,6 +60,13 @@ export function initComments() {
     if (r) r.checked = true;
   } catch {
     // 略過
+  }
+  const sentenceRadio = form.querySelector('input[name="cm-target"][value="sentence"]');
+  const wholeRadio = form.querySelector('input[name="cm-target"][value="whole"]');
+  for (const r of [sentenceRadio, wholeRadio]) {
+    r.addEventListener('change', () => {
+      userPickedTarget = true;
+    });
   }
   const chosenVis = () => radios.find((r) => r.checked)?.value ?? 'private';
 
@@ -78,6 +87,7 @@ export function initComments() {
     const counts = new Map();
     for (const c of all) if (!c.deleted) counts.set(c.n, (counts.get(c.n) ?? 0) + 1);
     for (const [n, k] of counts) {
+      if (n === null) continue; // 整段留言不標在句子上
       const frags = fragments(n);
       const last = frags[frags.length - 1];
       if (!last) continue;
@@ -159,7 +169,9 @@ export function initComments() {
   function render() {
     listEl.replaceChildren();
     focusBox.hidden = focus === null;
-    form.hidden = focus === null;
+    sentenceRadio.disabled = focus === null;
+    if (focus === null) wholeRadio.checked = true;
+    else if (!userPickedTarget) sentenceRadio.checked = true;
     const tops = all.filter((c) => c.parentId === null);
     if (focus !== null) {
       quoteEl.textContent = `第 ${focus} 句：「${sentenceText(focus)}…」`;
@@ -170,7 +182,8 @@ export function initComments() {
       return;
     }
     if (tops.length === 0) {
-      statusEl.textContent = '這一段還沒有留言。點選一句原文就可以開始留言。';
+      statusEl.textContent = '這一段還沒有留言。點選一句原文，或選「整段」，就可以開始留言。';
+      updateForm();
       return;
     }
     statusEl.textContent = '';
@@ -182,6 +195,12 @@ export function initComments() {
     for (const [n, group] of byN) {
       const sec = el('section', 'cm-group');
       const head = el('h3', 'cm-group-head');
+      if (n === null) {
+        head.textContent = '整段';
+        sec.append(head, threadList(group));
+        listEl.append(sec);
+        continue;
+      }
       const jump = button(`第 ${n} 句：「${sentenceText(n) || group[0].excerpt.slice(0, 40)}…」`, 'cm-jump', () =>
         gotoSentence(n),
       );
@@ -189,6 +208,7 @@ export function initComments() {
       sec.append(head, threadList(group));
       listEl.append(sec);
     }
+    updateForm();
   }
 
   async function load() {
@@ -217,6 +237,7 @@ export function initComments() {
   function setFocus(n) {
     if (focus === n) return;
     focus = n;
+    userPickedTarget = false;
     render();
   }
 
@@ -226,7 +247,7 @@ export function initComments() {
     const over = n > max;
     counter.textContent = over ? `已超過 ${n - max} 字，請刪減後再送出` : `還可輸入 ${max - n} 字`;
     counter.classList.toggle('is-over', over);
-    save.disabled = busy || over || input.value.trim() === '' || focus === null;
+    save.disabled = busy || over || input.value.trim() === '';
   }
   input.addEventListener('input', updateForm);
   input.addEventListener('keydown', (e) => {
@@ -237,16 +258,17 @@ export function initComments() {
   });
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (save.disabled || focus === null) return;
+    if (save.disabled) return;
     busy = true;
     errorBox.hidden = true;
     updateForm();
     try {
       const vis = chosenVis();
+      const whole = focus === null || wholeRadio.checked;
       await request('POST', '/api/comments', {
         scripture,
         segment,
-        n: focus,
+        n: whole ? null : focus,
         body: input.value,
         visibility: vis,
       });
@@ -256,6 +278,11 @@ export function initComments() {
         // 略過
       }
       input.value = '';
+      // 整段留言要在全段清單才看得到：從單句檢視回到全段
+      if (whole && focus !== null) {
+        focus = null;
+        userPickedTarget = false;
+      }
       await load();
     } catch (err) {
       errorBox.textContent = `送出失敗：${err.message}`;

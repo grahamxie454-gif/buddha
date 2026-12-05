@@ -12,14 +12,14 @@ export type Ok<T = object> = { ok: true } & T;
 
 const NOT_FOUND = '找不到這則留言。';
 
-/** 發表一則針對某句的留言。classId 只在 visibility='class' 時使用（發表者目前所在的班）。 */
+/** 發表一則留言：n 為句序號，null＝整段（不綁句）。classId 只在 visibility='class' 時使用（發表者目前所在的班）。 */
 export async function createComment(
   db: Pool,
   input: {
     userId: number;
     scriptureId: number;
     segmentId: number;
-    n: number;
+    n: number | null;
     body: string;
     visibility: Visibility;
     classId: number | null;
@@ -28,11 +28,15 @@ export async function createComment(
   if (input.visibility === 'class' && input.classId === null) {
     return { ok: false, status: 400, error: '你目前不屬於任何班級，不能選「同班級」。' };
   }
-  const s = await db.query<{ excerpt: string }>(
-    `SELECT excerpt FROM segment_sentences WHERE segment_id = $1 AND n = $2`,
-    [input.segmentId, input.n],
-  );
-  if (!s.rows[0]) return { ok: false, status: 400, error: '找不到這一句，請重新整理頁面再試。' };
+  let excerpt = '';
+  if (input.n !== null) {
+    const s = await db.query<{ excerpt: string }>(
+      `SELECT excerpt FROM segment_sentences WHERE segment_id = $1 AND n = $2`,
+      [input.segmentId, input.n],
+    );
+    if (!s.rows[0]) return { ok: false, status: 400, error: '找不到這一句，請重新整理頁面再試。' };
+    excerpt = s.rows[0].excerpt;
+  }
   const { rows } = await db.query<{ id: string }>(
     `INSERT INTO comments (scripture_id, segment_id, n, excerpt, user_id, visibility, class_id, body)
      VALUES ($1, $2, $3, $4, $5, $6, $7, $8) RETURNING id`,
@@ -40,7 +44,7 @@ export async function createComment(
       input.scriptureId,
       input.segmentId,
       input.n,
-      s.rows[0].excerpt,
+      excerpt,
       input.userId,
       input.visibility,
       input.visibility === 'class' ? input.classId : null,

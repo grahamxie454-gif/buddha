@@ -3,7 +3,6 @@ import { initComments } from './comments.js';
 import { initDrawer } from './drawer.js';
 import { initLecture } from './lecture.js';
 import { initNoMatch } from './nomatch.js';
-import { initNotes } from './notes.js';
 import { initPageLine } from './pageline.js';
 import { saveProgress } from './progress.js';
 import { initSync } from './sync.js';
@@ -22,7 +21,6 @@ if (reader) {
   initLecture(tabs);
   initNoMatch(syncLayer || undefined);
 }
-initNotes();
 initComments();
 initDrawer();
 initTree();

@@ -111,8 +111,8 @@ export function initTabs(defaultLayer, syncLayer) {
   const hasContent = (c) => !tabs.find((t) => t.dataset.layer === c)?.classList.contains('is-empty');
   let start = defaultLayer;
   if (fromHash && usable(fromHash)) start = fromHash;
-  // 「我的筆記」「留言」不當作預設分頁（否則點過一次後每段都先開筆記）
-  else if (stored && stored !== 'notes' && stored !== 'comments' && usable(stored) && hasContent(stored)) start = stored;
+  // 「留言」不當作預設分頁（否則點過一次後每段都先開留言）
+  else if (stored && stored !== 'comments' && usable(stored) && hasContent(stored)) start = stored;
   if (start && usable(start)) select(start, { hash: Boolean(fromHash), store: false });
   else if (current) loadPanel(panels.get(current));
 

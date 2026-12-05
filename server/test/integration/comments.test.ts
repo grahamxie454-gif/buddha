@@ -75,7 +75,7 @@ describe('權限與驗證', () => {
   it('輸入不合法：400，不寫入', async () => {
     const s = sess.memberA!;
     expect((await post(s, { body: '   ' })).statusCode).toBe(400);
-    expect((await post(s, { body: 'x'.repeat(5001) })).statusCode).toBe(400);
+    expect((await post(s, { body: 'x'.repeat(20001) })).statusCode).toBe(400);
     expect((await post(s, { n: 0 })).statusCode).toBe(400);
     expect((await post(s, { n: 99 })).statusCode).toBe(400);
     expect((await post(s, { visibility: 'everyone' })).statusCode).toBe(400);
@@ -300,7 +300,8 @@ describe('頁面與後台', () => {
     expect(member.body).toContain('id="comments-count"');
     const visitor = await h.env.browser().get(`/mini/${seg}/`);
     expect(visitor.body).not.toContain('comments-root');
-    expect(visitor.body).not.toContain('留言');
+    expect(visitor.body).not.toContain('data-layer="comments"');
+    expect(visitor.body).toContain('登入以留言');
   });
 
   it('後台留言管理：班長只看到本班成員的同班級與公開留言；站主看全部；私人永遠不出現', async () => {
@@ -334,5 +335,92 @@ describe('頁面與後台', () => {
     expect(
       (await sess.leaderB!.post(`/admin/comments/${id}/hide`, { reason: 'x' })).statusCode,
     ).toBe(404);
+  });
+});
+
+describe('整段留言與「我的留言」（ADR 0054，個人筆記併入）', () => {
+  it('n 明確傳 null＝整段：成功，不記句首，排在全段清單最前面；沒傳 n 或亂傳仍是 400', async () => {
+    const s = sess.memberA!;
+    await post(s, { n: 2, body: '第二句的留言' });
+    const r = await post(s, { n: null, body: '整段的心得' });
+    expect(r.statusCode).toBe(201);
+    const [row] = await h.q(`SELECT n, excerpt FROM comments WHERE body = '整段的心得'`);
+    expect(row).toMatchObject({ n: null, excerpt: '' });
+    const all = await list(s);
+    expect(all.map((c) => c.body)).toEqual(['整段的心得', '第二句的留言']);
+    expect(all[0]).toMatchObject({ n: null, excerpt: '' });
+    const noN = await api(s, 'POST', '/api/comments', {
+      scripture: 'mini',
+      segment: seg,
+      body: 'x',
+      visibility: 'public',
+    });
+    expect(noN.statusCode).toBe(400);
+    expect((await post(s, { n: 'abc' })).statusCode).toBe(400);
+  });
+
+  it('整段留言一樣有可見範圍、回覆（不綁句）、編輯、刪除與隱藏；私人整段只有自己看得到', async () => {
+    const a = sess.memberA!;
+    const pub = (await (await post(a, { n: null, body: '公開的整段' })).json()).id as number;
+    const priv = (
+      await (await post(a, { n: null, body: '私人的整段', visibility: 'private' })).json()
+    ).id as number;
+    expect((await list(sess.memberB!)).map((c) => c.body)).toEqual(['公開的整段']);
+    expect((await list(a)).map((c) => c.id)).toEqual([pub, priv].sort((x, y) => x - y));
+    // 回覆沿用整段（n 空）
+    const rep = await api(sess.memberB!, 'POST', `/api/comments/${pub}/replies`, { body: '回覆' });
+    expect(rep.statusCode).toBe(201);
+    expect((await h.q(`SELECT n FROM comments WHERE id = $1`, [rep.json().id]))[0]!.n).toBeNull();
+    expect((await api(a, 'POST', `/api/comments/${priv}/replies`, { body: 'x' })).statusCode).toBe(
+      400,
+    );
+    // 編輯、隱藏
+    expect((await api(a, 'PATCH', `/api/comments/${priv}`, { body: '改過' })).statusCode).toBe(200);
+    const hide = await sess.owner!.post(`/admin/comments/${pub}/hide`, { reason: '測試' });
+    expect([302, 303]).toContain(hide.statusCode);
+    expect((await list(sess.memberB!)).find((c) => c.id === pub)).toMatchObject({
+      hidden: true,
+      body: '',
+    });
+  });
+
+  it('字數上限 20,000：剛好可以，多一字不行；單句留言同樣', async () => {
+    const s = sess.memberA!;
+    expect(
+      (await post(s, { n: null, body: '字'.repeat(20000), visibility: 'private' })).statusCode,
+    ).toBe(201);
+    expect((await post(s, { n: null, body: '字'.repeat(20001) })).statusCode).toBe(400);
+    expect(
+      (await post(s, { n: 1, body: '字'.repeat(20000), visibility: 'private' })).statusCode,
+    ).toBe(201);
+  });
+
+  it('/me/comments：只列自己的（含私人），整段標「整段」，句留言連到該句；別人看不到；訪客 302', async () => {
+    const a = sess.memberA!;
+    await post(a, { n: null, body: '我的整段心得 標記整段甲', visibility: 'private' });
+    await post(a, { n: 2, body: '我對第二句的看法 標記句甲', visibility: 'class' });
+    await post(sess.memberB!, { n: null, body: '乙的留言 標記乙九', visibility: 'public' });
+    const res = await a.get('/me/comments');
+    expect(res.statusCode).toBe(200);
+    expect(res.body).toContain('標記整段甲');
+    expect(res.body).toContain('標記句甲');
+    expect(res.body).not.toContain('標記乙九');
+    expect(res.body).toContain('整段');
+    expect(res.body).toContain('第 2 句');
+    expect(res.body).toContain(`/mini/${seg}/#layer=comments&amp;s=2`);
+    expect(res.body).toContain('私人');
+    expect(res.headers['cache-control']).toContain('no-store');
+    const guest = await h.env.browser().get('/me/comments');
+    expect(guest.statusCode).toBe(302);
+    // 沒有留言的人看到空狀態
+    expect((await sess.loner!.get('/me/comments')).body).toContain('還沒有留言');
+  });
+
+  it('留言內容在「我的留言」頁以純文字輸出（跳脫）', async () => {
+    const a = sess.memberA!;
+    await post(a, { n: null, body: '<img src=x onerror=alert(1)>', visibility: 'private' });
+    const res = await a.get('/me/comments');
+    expect(res.body).not.toContain('<img src=x');
+    expect(res.body).toContain('&lt;img');
   });
 });

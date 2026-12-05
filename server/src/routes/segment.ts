@@ -9,7 +9,6 @@ import {
   type LayerRow,
 } from '../db/queries/books.js';
 import { countVisibleComments } from '../db/queries/comments.js';
-import { listNotesOfSegment } from '../db/queries/notes.js';
 import { getWeeklyOfClass } from '../db/queries/weekly.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
 import { currentClassOf } from '../services/portal.js';
@@ -18,7 +17,6 @@ import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { html, type Raw } from '../views/html.js';
 import { layerPanelBody } from '../views/components/layerPanel.js';
 import { commentsPanel } from '../views/components/commentsPanel.js';
-import { notesPanel } from '../views/components/notesPanel.js';
 import { commentViewerOf } from './comments.js';
 import { notFoundPage } from '../views/errors.js';
 import { renderPage } from '../views/layout.js';
@@ -114,7 +112,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         lazySrc: `/${catalog.scripture.code}/${seg.segId}/layer/${l.code}/`,
       };
     });
-    // 預設分頁只看對照層（筆記分頁排在最後，不搶預設）
+    // 預設分頁只看對照層（留言分頁排在最後，不搶預設）
     const defaultTab = tabs.find((t) => t.count > 0)?.code ?? null;
     if (viewer) {
       // 留言（ADR 0053）：只在登入者的 HTML 裡；清單由 comments.js 另外取得
@@ -134,20 +132,11 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
           className: cls?.name ?? null,
         }),
       });
-      // 筆記只在登入者的 HTML 裡，且只查本人的（M5）
-      const notes = await listNotesOfSegment(deps.pool, viewer.id, seg.id);
-      tabs.push({
-        code: 'notes',
-        label: '我的筆記',
-        count: notes.length,
-        notes: true,
-        panel: notesPanel({ scripture: catalog.scripture.code, segId: seg.segId, notes }),
-      });
     }
     const loginHref = `/auth/login?next=${encodeURIComponent(`/${catalog.scripture.code}/${seg.segId}/`)}`;
     const paneFooter = viewer
       ? html``
-      : html`<p class="pane-foot"><a href="${loginHref}">登入以寫筆記</a></p>`;
+      : html`<p class="pane-foot"><a href="${loginHref}">登入以留言</a></p>`;
 
     return reply.type('text/html; charset=utf-8').send(
       segmentPage({

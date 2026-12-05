@@ -169,11 +169,12 @@ describe('段落頁輸出（訪客與登入者）', () => {
     await checkPage(new Browser(app));
   });
 
-  it('登入者的段落頁也一樣，另有「我的筆記」分頁', async () => {
+  it('登入者的段落頁也一樣，另有「留言」分頁', async () => {
     const b = new Browser(app);
     await b.testLogin('sync@example.com');
     const html = await checkPage(b);
-    expect(html).toContain('我的筆記');
+    expect(html).toContain('data-layer="comments"');
+    expect(html).not.toContain('我的筆記');
   });
 
   it('延後載入的合註片段（大層）也帶有標記', async () => {

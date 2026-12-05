@@ -522,7 +522,7 @@ describe('頁首登入／登出元件', () => {
   it('訪客看到「登入」連結（帶 next），沒有登出；登入者看到名稱與登出，另有 csrf meta', async () => {
     const guest = await env.browser().get('/mini/Z1/');
     expect(guest.body).toContain('href="/auth/login?next=%2Fmini%2FZ1%2F"');
-    expect(guest.body).toContain('登入以寫筆記');
+    expect(guest.body).toContain('登入以留言');
     expect(guest.body).not.toContain('action="/auth/logout"');
     expect(guest.body).not.toContain('csrf-token');
 

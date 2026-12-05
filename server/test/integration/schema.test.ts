@@ -143,10 +143,19 @@ describe('0001_init 資料表結構（M1-4）', () => {
       ).rejects.toMatchObject({ code: '23514' });
     });
 
-    it('有筆記引用的段不可刪除（RESTRICT）', async () => {
-      await expect(q(`DELETE FROM segments WHERE id=$1`, [segmentId])).rejects.toMatchObject({
-        code: '23503',
-      });
+    it('舊筆記表的外鍵是 CASCADE（0008 起它只是備份，不再擋住刪段；留言才是 RESTRICT）', async () => {
+      const fks = await q(
+        `SELECT conrelid::regclass::text AS tbl, confrelid::regclass::text AS ref, confdeltype
+           FROM pg_constraint
+          WHERE conrelid IN ('notes'::regclass, 'comments'::regclass) AND contype = 'f'
+            AND confrelid IN ('segments'::regclass, 'scriptures'::regclass)`,
+      );
+      const get = (tbl: string, ref: string) =>
+        fks.rows.find((r) => r.tbl === tbl && r.ref === ref)?.confdeltype;
+      expect(get('notes', 'segments')).toBe('c');
+      expect(get('notes', 'scriptures')).toBe('c');
+      expect(get('comments', 'segments')).toBe('r');
+      expect(get('comments', 'scriptures')).toBe('r');
     });
   });
 

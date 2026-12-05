@@ -1,6 +1,6 @@
 /** 留言的純函式：內容驗證與可見範圍。不碰資料庫，方便單元測試（ADR 0053）。 */
 
-export const COMMENT_MAX_CHARS = 5_000;
+export const COMMENT_MAX_CHARS = 20_000;
 export const HIDE_REASON_MAX = 200;
 export type Visibility = 'private' | 'class' | 'public';
 

@@ -59,8 +59,12 @@ test('點一句原文 → 留言分頁顯示那一句與輸入框 → 送出後�
 }) => {
   await login(page, 'member@example.com');
   await openComments(page);
-  await expect(page.locator('.cm-form')).toBeHidden();
+  // 沒選句子：輸入框照樣可用，只能寫「整段」
+  await expect(page.locator('.cm-form')).toBeVisible();
+  await expect(page.getByLabel('這一句', { exact: true })).toBeDisabled();
+  await expect(page.getByLabel('整段', { exact: true })).toBeChecked();
   await sentence(page, 3).click();
+  await expect(page.getByLabel('這一句', { exact: true })).toBeChecked();
   await expect(page.locator('.cm-focus .cm-quote')).toContainText('第 3 句');
   await expect(page.locator('.cm-form')).toBeVisible();
   // 沒內容時不能送出
@@ -84,7 +88,7 @@ test('點一句原文 → 留言分頁顯示那一句與輸入框 → 送出後�
   await expect(page.locator('.cm-focus .cm-quote')).toContainText('第 3 句');
   // 沒選句子：列出全段留言，點標題跳到那一句
   await page.getByRole('button', { name: '顯示全段的留言' }).click();
-  await expect(page.locator('.cm-form')).toBeHidden();
+  await expect(page.getByLabel('這一句', { exact: true })).toBeDisabled();
   await expect(page.locator('.cm-group .cm-jump')).toContainText('第 3 句');
   await page.locator('.cm-group .cm-jump').click();
   await expect(page.locator('.cm-focus .cm-quote')).toContainText('第 3 句');
@@ -167,4 +171,42 @@ test('無障礙：留言分頁（含表單與留言）沒有 axe 違規', async 
   await expect(page.locator('.cm-item')).toHaveCount(1);
   const res = await new AxeBuilder({ page }).include('#panel-comments').analyze();
   expect(res.violations.map((v) => v.id)).toEqual([]);
+});
+
+test('整段留言（取代舊筆記）：不選句子就能寫，列在全段清單最前面；選了句子可改寫整段；「我的留言」頁與舊網址', async ({
+  page,
+}) => {
+  await login(page, 'member@example.com');
+  await openComments(page);
+  // 不選句子，直接寫私人的整段心得
+  await page.locator('#cm-input').fill('這一段整體的心得');
+  await page.getByLabel('私人（只有我）').check();
+  await page.locator('.cm-save').click();
+  await expect(page.locator('.cm-group-head', { hasText: '整段' })).toBeVisible();
+  await expect(page.locator('.cm-item .cm-body')).toHaveText('這一段整體的心得');
+  await expect(page.locator('#comments-count .n')).toHaveText('1');
+  // 整段留言不標在句子上
+  await expect(page.locator('#yuanwen-content .sn.has-cc')).toHaveCount(0);
+
+  // 選了句子，改選「整段」送出：送出後回到全段清單，整段在最前面
+  await sentence(page, 2).click();
+  await page.getByLabel('整段', { exact: true }).check();
+  await page.locator('#cm-input').fill('選了句子但寫整段');
+  await page.locator('.cm-save').click();
+  await expect(page.locator('.cm-group-head').first()).toHaveText('整段');
+  await expect(page.locator('.cm-group').first().locator('.cm-body')).toHaveText([
+    '這一段整體的心得',
+    '選了句子但寫整段',
+  ]);
+
+  // 「我的留言」頁與舊網址
+  await page.goto('/me/comments');
+  await expect(page.locator('h1')).toHaveText('我的留言');
+  await expect(page.getByText('這一段整體的心得')).toBeVisible();
+  await expect(page.locator('.my-note-where', { hasText: '整段' }).first()).toBeVisible();
+  await page.goto('/me/notes');
+  await expect(page).toHaveURL(/\/me\/comments$/);
+  await page.getByText('這一段整體的心得').click();
+  await expect(page).toHaveURL(/\/lamrim\/4\.1\.1\.1\/#layer=comments/);
+  await expect(page.locator('#panel-comments')).toBeVisible();
 });

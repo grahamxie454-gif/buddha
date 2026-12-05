@@ -31,7 +31,7 @@ function accountNav(viewer: Viewer | null, path: string): Raw {
     return html`<a class="btn btn-gold" href="${loginHref(path)}">登入</a>`;
   }
   return html`<span class="who">${viewer.displayName}</span>
-    <a href="/me/notes">我的筆記</a>
+    <a href="/me/comments">我的留言</a>
     ${viewer.isOwner || viewer.isLeader ? html`<a href="/admin">後台</a>` : ''}
     <form class="inline" method="post" action="/auth/logout">
       ${viewer.csrfToken ? html`<input type="hidden" name="_csrf" value="${viewer.csrfToken}" />` : ''}

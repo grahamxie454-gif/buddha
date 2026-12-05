@@ -14,7 +14,7 @@ import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { commentsRoutes } from './routes/comments.js';
 import { meRoutes } from './routes/me.js';
-import { notesRoutes } from './routes/notes.js';
+import { progressRoutes } from './routes/progress.js';
 import { lectureFixRoutes } from './routes/lectureFix.js';
 import { weeklyRoutes } from './routes/weekly.js';
 import { healthRoutes } from './routes/health.js';
@@ -50,7 +50,7 @@ export interface AppDeps {
   /** /auth/* 速率限制（預設每來源每分鐘 60 次）；測試調低 */
   authRateLimit?: { max: number; timeWindowMs: number };
   /** 筆記與進度寫入的速率限制（預設每來源每分鐘 120 次）；測試可調低 */
-  notesRateLimit?: { max: number; timeWindowMs: number };
+  progressRateLimit?: { max: number; timeWindowMs: number };
   commentsRateLimit?: { max: number; timeWindowMs: number };
   /** 設定本週研討範圍（PUT /api/weekly）的速率限制（預設每人每分鐘 60 次）；測試可調低 */
   weeklyRateLimit?: { max: number; timeWindowMs: number };
@@ -233,9 +233,9 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     rateLimit: deps.authRateLimit ?? { max: 60, timeWindowMs: 60_000 },
   });
   await app.register(meRoutes, routeDeps);
-  await app.register(notesRoutes, {
+  await app.register(progressRoutes, {
     ...routeDeps,
-    writeRateLimit: deps.notesRateLimit ?? { max: 120, timeWindowMs: 60_000 },
+    writeRateLimit: deps.progressRateLimit ?? { max: 120, timeWindowMs: 60_000 },
   });
   await app.register(commentsRoutes, {
     ...routeDeps,

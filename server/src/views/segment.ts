@@ -15,7 +15,7 @@ import { layerNotice, sourceLine } from './components/sourceBlock.js';
 import { html, raw, type Raw } from './html.js';
 import { renderPage } from './layout.js';
 
-/** 一個右欄分頁（M5「我的筆記」也用同一型別加入）。 */
+/** 一個右欄分頁。 */
 export interface PaneTab {
   code: string;
   label: string;
@@ -26,8 +26,6 @@ export interface PaneTab {
   lazySrc?: string;
   /** 講記類（分頁上顯示則數） */
   lecture?: boolean;
-  /** 「我的筆記」分頁（M5）：沒有筆記時也不淡色，則數隨新增／刪除由 notes.js 更新 */
-  notes?: boolean;
   /** 「留言」分頁（ADR 0053）：同上，則數由 comments.js 更新 */
   comments?: boolean;
 }
@@ -49,7 +47,7 @@ export interface SegmentPageData {
   tabs: PaneTab[];
   /** 此人看得到、且為講記類的層代號（科判樹「有講記」標記用） */
   lectureLayers: ReadonlySet<string>;
-  /** 右欄末尾：訪客為「登入以寫筆記」連結；M5 起登入者為筆記元件 */
+  /** 右欄末尾：訪客為「登入以留言」連結 */
   paneFooter: Raw;
   /** 預設顯示的分頁（第一個有內容者） */
   defaultTab: string | null;
@@ -121,7 +119,7 @@ function tabButton(t: PaneTab, active: boolean): Raw {
   return html`<button
     type="button"
     role="tab"
-    class="tab${t.count === 0 && !t.notes && !t.comments ? ' is-empty' : ''}"
+    class="tab${t.count === 0 && !t.comments ? ' is-empty' : ''}"
     id="${layerTabId(t.code)}"
     aria-controls="${layerPanelId(t.code)}"
     aria-selected="${active ? 'true' : 'false'}"
@@ -129,11 +127,8 @@ function tabButton(t: PaneTab, active: boolean): Raw {
     data-layer="${t.code}"
   >
     ${t.label}${
-      t.notes || t.comments
-        ? html`<span
-            class="tab-count"
-            id="${t.comments ? 'comments-count' : 'notes-count'}"
-            ${t.count > 0 ? '' : html`hidden`}
+      t.comments
+        ? html`<span class="tab-count" id="comments-count" ${t.count > 0 ? '' : html`hidden`}
             ><span class="visually-hidden">，共 </span><span class="n">${t.count}</span
             ><span class="visually-hidden">則</span></span
           >`
@@ -317,7 +312,7 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
   </div>`;
 }
 
-/** 段落頁（M3）。右欄分頁與筆記分頁的擴充點：tabs、paneFooter。 */
+/** 段落頁（M3）。右欄分頁的擴充點：tabs、paneFooter。 */
 export function segmentPage(d: SegmentPageData): string {
   const { catalog, seg, baseUrl } = d;
   const code = catalog.scripture.code;

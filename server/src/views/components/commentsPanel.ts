@@ -21,19 +21,27 @@ export function commentsPanel(d: {
     data-max="${COMMENT_MAX_CHARS}"
   >
     <p class="cm-hint">
-      針對原文的某一句留言。點選左邊的一句原文，就能看到、也能寫下那一句的留言。
+      點選左邊的一句原文，就能看到、也能寫下那一句的留言；也可以選「整段」，寫這一段整體的心得或筆記。
     </p>
     <div class="cm-focus" hidden>
       <p class="cm-quote"></p>
       <button type="button" class="btn btn-small cm-all">顯示全段的留言</button>
     </div>
-    <form class="cm-form" hidden>
-      <label class="note-label" for="cm-input">寫下這一句的留言</label>
+    <form class="cm-form">
+      <fieldset class="cm-target">
+        <legend>寫在哪裡</legend>
+        <label class="cm-target-sentence"
+          ><input type="radio" name="cm-target" value="sentence" disabled /> 這一句</label
+        >
+        <label><input type="radio" name="cm-target" value="whole" checked /> 整段</label>
+      </fieldset>
+      <label class="note-label" for="cm-input">寫下留言</label>
       <textarea
         id="cm-input"
         class="note-input cm-input"
         rows="4"
         maxlength="${COMMENT_MAX_CHARS * 2}"
+        placeholder="寫下心得、問題或提醒…"
         aria-describedby="cm-counter"
       ></textarea>
       <fieldset class="cm-vis">
