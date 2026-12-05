@@ -53,6 +53,8 @@ class Flat(HTMLParser):
             if tag not in VOID:
                 self.stack.append((tag, True, False))
             return
+        if "seek-to" in cls and (a.get("data-time") or "").isdigit():
+            self.ev.append(("tc", int(a["data-time"]), self.n))   # 講記音檔時間點（秒）
         drop = bool(cls & DROP_CLASSES)
         annot = bool(ANNOT.search(a.get("class") or "")) or any(s[2] for s in self.stack)
         if tag in VOID:
@@ -122,6 +124,9 @@ def slice_html(p, a, b):
         elif kind == "page":
             if a <= e[2] < b and started:
                 out.append(f'<span class="pg">〔P.{e[1]}〕</span>')
+        elif kind == "tc":
+            if a <= e[2] < b and started:
+                out.append(f"\x00{e[1]}\x00")   # 暫以記號代替，避免空標籤清除把它刪掉
         elif kind == "text":
             s, off = e[1], e[2]
             end = off + len(s)
@@ -136,6 +141,7 @@ def slice_html(p, a, b):
     out.extend(f"</{t}>" for _, t, _ in reversed(stack)) if started else None
     h = "".join(out)
     h = re.sub(r"<(\w+)(?: [^>]*)?>\s*</\1>", "", h)  # 去除空標籤
+    h = re.sub(r"\x00(\d+)\x00", r'<span class="tc" data-t="\1"></span>', h)
     return h.strip()
 
 
@@ -201,6 +207,25 @@ SECTIONS = {
         "fazun": None,
         "hezhu": ("B000029", [2, 3, 4, 5, 6]),
         "lectures": [("B000027", "jiangji"), ("B000035", "ghmy")],
+    },
+    # 三士道（ADR 0044）：講記只用手抄稿（廣海明月目前只出到皈敬頌至道前基礎的 P.15）；
+    # 合註月光藏只出到下士道。near_page：整段引文對不到時（標點、異體字或頁行寫法不一），
+    # 改以起句或末句在所標頁碼附近比對。
+    "xiashi": {
+        "base": [("B000026", [3, 4, 5])], "end": None,
+        "fazun": None,
+        "hezhu": ("B000029", [7, 8, 9, 10, 11, 12]),
+        "lectures": [("B000027", "jiangji")], "near_page": True,
+    },
+    "zhongshi": {
+        "base": [("B000026", [6, 7])], "end": None,
+        "fazun": None, "hezhu": None,
+        "lectures": [("B000027", "jiangji")], "near_page": True,
+    },
+    "shangshi": {
+        "base": [("B000026", [8, 9, 10, 11, 12, 13])], "end": None,
+        "fazun": None, "hezhu": None,
+        "lectures": [("B000027", "jiangji")], "near_page": True,
     },
     "zhiguan": {
         "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": None,
@@ -283,6 +308,18 @@ def find_quote(text, q0, q1, start=0):
     return None
 
 
+def find_near(text, q0, q1, lo):
+    """只用起句（或末句）的前後八個字，限所標頁碼附近。"""
+    q0 = re.sub(r"^[~～\s]*P\d+-?L+\d*\s*", "", q0)
+    for part in (squeeze(q0)[0][:8], squeeze(q1)[0][-8:]):
+        if len(part) < 4:
+            continue
+        i = find_phrase(text, part, max(0, lo - 400))
+        if 0 <= i < lo + 2500:
+            return i, i
+    return None
+
+
 def build_section(key, sec, nodes, report):
     cfg = SECTIONS[key]
     base_vols = vols_of(cfg["base"])
@@ -322,33 +359,40 @@ def build_section(key, sec, nodes, report):
         fz_al = Aligner(base.full, fz.full)       # 校訂本 → 法尊
         fz_back = Aligner(fz.full, base.full)     # 法尊 → 校訂本
     # 合註
-    hz_vols = vols_of([cfg["hezhu"]])
-    hz = flatten([v["body"] for _, _, v in hz_vols])
-    hz_al = Aligner(base.full, hz.root, hz.root_map)
+    hz_vols = hz = None
     hz_cut = {}
-    for s in segs:
-        x = hz_al.map(seg_range[s["id"]][0])
-        if x is not None:
-            hz_cut[s["id"]] = x
-    hz_end = hz_al.map(end_all) if end_all < len(base.full) else None
-    hz_end = hz_end or len(hz.full)
-    # 合註只涵蓋部分範圍：對不到者（比對落在合註結尾）不顯示
-    hz_last_root = len(hz.root)
+    if cfg["hezhu"]:
+        hz_vols = vols_of([cfg["hezhu"]])
+        hz = flatten([v["body"] for _, _, v in hz_vols])
+        hz_al = Aligner(base.full, hz.root, hz.root_map)
+        for s in segs:
+            x = hz_al.map(seg_range[s["id"]][0])
+            if x is not None:
+                hz_cut[s["id"]] = x
+        hz_end = hz_al.map(end_all) if end_all < len(base.full) else None
+        hz_end = hz_end or len(hz.full)
+        # 合註只涵蓋部分範圍：對不到者（比對落在合註結尾）不顯示
+        hz_last_root = len(hz.root)
 
     # 講記
     lect = {s["id"]: {} for s in segs}
     jiangji_tapes = {}
+    jiangji_vn = {}
 
-    def add(lkey, work, vn, v, ids, inferred=False):
+    def add(lkey, work, vn, v, ids, inferred=False, continuation=False):
         media = (v.get("media") or [{}])[0]
         item = {"title": v.get("title"), "range": front_text(v.get("front")),
-                "audio": media.get("src"), "html": clean_lecture(v["body"]),
+                "audio": media.get("src"), "duration": media.get("duration"),
+                "html": clean_lecture(v["body"]),
                 "source": source(work, vn, v, load(work, "work"))}
         if inferred:
             item["range"] = ("（未標段落，依前一講次歸入本段）" + (item["range"] or "")).strip()
+        if continuation:
+            item["range"] = ("（接續上一面：開頭是前一講最後一段講解的後半）" + (item["range"] or "")).strip()
         for sid in ids:
             lect[sid].setdefault(lkey, []).append(item)
 
+    base_sq = squeeze(base.full)
     for work, lkey in cfg["lectures"]:
         d = os.path.join(RAW, work)
         vols = sorted(int(f[:-5]) for f in os.listdir(d) if f[:-5].isdigit())
@@ -364,8 +408,13 @@ def build_section(key, sec, nodes, report):
                     text, guide = fz, fz
                 if text is None:
                     continue
+                pages = {e[1] for e in guide.ev if e[0] == "page"}
+                if pages and p0 not in pages:      # 講的是別篇章的頁碼：不比對，避免短引文誤配
+                    continue
                 lo = next((e[2] for e in guide.ev if e[0] == "page" and e[1] == p0), 0)
                 hit = find_quote(text.full, q0, q1, max(0, lo - 400)) or (find_quote(text.full, q0, q1, 0) if lo else None)
+                if not hit and pages and cfg.get("near_page"):
+                    hit = find_near(text.full, q0, q1, lo)
                 if not hit:
                     continue
                 i, j = hit
@@ -377,11 +426,19 @@ def build_section(key, sec, nodes, report):
                 if ids:
                     break
                 outside = True
+            if not ids and not outside and work == "B000027" and not NO_QUOTE_PLACE.search(front_text(v.get("front")) or ""):
+                # 沒有頁行範圍（或範圍對不到）：用引文位置歸段（ADR 0049）
+                placed = place_by_quotes(base_sq[0], base_sq[1], clean_lecture(v["body"]))
+                if placed:
+                    ids = seg_ids(*placed)
+                    if ids:
+                        report.setdefault("placed_by_quotes", []).append((key, v.get("title"), ids))
             if ids:
                 add(lkey, work, vn, v, ids)
                 last = ids
                 if work == "B000027":
                     jiangji_tapes[v.get("title")] = ids
+                    jiangji_vn[vn] = ids
             elif outside:
                 last = None
                 unm += 1
@@ -390,6 +447,8 @@ def build_section(key, sec, nodes, report):
             else:
                 unm += 1
         report["unmapped"][f"{key}:{work}"] = unm
+        if work == "B000027":
+            add_continuations(work, lkey, vols, jiangji_vn, add, lect)
 
     # 校訂本篇章：把福智版頁碼寫回科判節點（目錄顯示用）
     if fz is not None:
@@ -399,12 +458,18 @@ def build_section(key, sec, nodes, report):
                 if x is not None:
                     n["startPage"] = page_at(fz, x)
 
+    # 卷首標題在第一個頁碼標記之前：該段起頁取本篇章第一個頁碼
+    if cfg.get("near_page"):
+        first_page = next(e[1] for e in base.ev if e[0] == "page")
+    else:
+        first_page = None
+
     os.makedirs(OUT, exist_ok=True)
     base_src = src_info(base_vols, "、".join(str(v) for _, v, _ in base_vols))
     for s in segs:
         a, b = seg_range[s["id"]]
         d = {"id": s["id"], "section": key, "title": s["title"],
-             "startPage": page_at(base, a), "endPage": page_at(base, b - 1),
+             "startPage": page_at(base, a) or first_page, "endPage": page_at(base, b - 1),
              "yuanwen": {"html": slice_html(base, a, b), "source": base_src}}
         if fz is not None:
             fa, fb = fz_al.map(a), fz_al.map(b) if b < len(base.full) else len(fz.full)
@@ -440,6 +505,72 @@ def main():
     with open(os.path.join(ROOT, "data", "lamrim", "build_report.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
     print(f"{total} 段；缺起句 {len(report['missing'])}；未對齊講次 {report['unmapped']}")
+
+
+NO_QUOTE_PLACE = re.compile(r"略論|金剛乘|附[一二]|簡介")
+
+
+def quote_positions(bs, html):
+    """一講的引文（blockquote）在原文（已去標點的 bs）裡各自唯一出現的位置。"""
+    pos = []
+    for q in re.findall(r"<blockquote.*?</blockquote>", html, re.S):
+        text = re.sub(r"<[^>]+>", "", q)
+        for frag in re.split(r"…+|⋯+", text):
+            ns, _ = squeeze(frag)
+            if len(ns) < 5:
+                continue
+            i = bs.find(ns)
+            if i >= 0 and bs.find(ns, i + 1) < 0:
+                pos.append(i)
+            break
+    return pos
+
+
+def place_by_quotes(bs, bk, html):
+    """沒有「廣論段落」頁行範圍的講次：用它引用的原文位置決定歸在哪幾段。傳回 (起, 迄) 原文位置或 None。"""
+    pos = sorted(quote_positions(bs, html))
+    if len(pos) < 3:
+        return None
+    med = pos[len(pos) // 2]
+    pos = [x for x in pos if abs(x - med) < 20000]   # 去掉誤配到很遠處的
+    if len(pos) < 3:
+        return None
+    return bk[pos[0]], bk[pos[-1]]
+
+
+def head_has_text(html):
+    """這一講在第一段引文（blockquote）之前有沒有講解文字：有的話，那是上一講最後一個單位的延續。"""
+    i = html.find("<blockquote")
+    head = html if i < 0 else html[:i]
+    head = re.sub(r"<[^>]+>", "", head)
+    return re.search(r"[\u4e00-\u9fff]", head) is not None
+
+
+def add_continuations(work, lkey, vols, jiangji_vn, add, lect):
+    """日常老和尚講記以「讀誦一段原文到下一次讀誦前」為單位（ADR 0049）：
+    單位可能跨到下一面錄音帶。段落最後一講的下一講若開頭有講解（在第一段引文之前），
+    就把它也歸入本段，讓播放與標亮能完整接續。"""
+    vset = set(vols)
+    per_seg = {}
+    for vn, ids in jiangji_vn.items():
+        for sid in ids:
+            per_seg.setdefault(sid, set()).add(vn)
+    for sid, vns in per_seg.items():
+        for vn in sorted(vns):
+            nxt = vn + 1
+            # 下一講沒有任何引文（整講都是前一個單位的延續）時，再往後接
+            while nxt not in vns and nxt in vset:
+                v = load(work, str(nxt))
+                html = clean_lecture(v["body"])
+                if not head_has_text(html):
+                    break
+                add(lkey, work, nxt, v, [sid], continuation=True)
+                if "<blockquote" in html:
+                    break
+                nxt += 1
+        items = lect[sid].get(lkey)
+        if items:
+            items.sort(key=lambda it: it["title"] or "")
 
 
 def clean_lecture(body):

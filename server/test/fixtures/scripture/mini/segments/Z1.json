@@ -1,0 +1,29 @@
+{
+  "id": "Z1",
+  "section": "b",
+  "title": "乙一",
+  "startPage": 5,
+  "endPage": 6,
+  "yuanwen": {
+    "html": "<p>校訂本原文</p>",
+    "source": {
+      "title": "校訂本",
+      "work": "W9",
+      "volume": "1",
+      "version": "7",
+      "timestamp": "2024-01-01T00:00:00Z",
+      "url": "https://example.org/w9"
+    }
+  },
+  "hezhu": {
+    "html": "<p>乙段合註</p>",
+    "source": {
+      "title": "合註",
+      "work": "W2",
+      "volume": 2,
+      "version": "3",
+      "timestamp": "2023-01-02T00:00:00Z",
+      "url": "https://example.org/w2"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+# 第一階段：db + app + backup。
+# 使用方式：cp .env.example .env，填入必要值後 `docker compose up -d --build`（完整步驟見 docs/INSTALL.md）。
+# app 只綁本機 127.0.0.1:3000（由 Tailscale Funnel 轉入）；db 與 backup 不對主機開任何連接埠。
+# 所有服務 restart: unless-stopped：Docker 啟動（開機登入後）會自動帶回來；你手動 stop 的才會維持停止。
+
+# 日誌輪替：每個服務最多保留 3 個、每個 10 MB 的 json 日誌，避免日誌塞滿硬碟
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: '10m'
+    max-file: '3'
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    logging: *default-logging
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-buddha}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?請在 .env 設定 POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-buddha}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  app:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    logging: *default-logging
+    # 映像以非 root（node 使用者）執行；再去掉所有 Linux capabilities、禁止提權
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:3000:3000'
+    environment:
+      NODE_ENV: ${NODE_ENV:-production}
+      PORT: '3000'
+      HOST: 0.0.0.0
+      BASE_URL: ${BASE_URL:-}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      TRUST_PROXY: ${TRUST_PROXY:-1}
+      DATABASE_URL: ${DATABASE_URL:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      OWNER_EMAIL: ${OWNER_EMAIL:-}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      SESSION_TTL_DAYS: ${SESSION_TTL_DAYS:-30}
+      DATA_DIR: /data
+      # 刻意不設 TEST_LOGIN_ENABLED；測試用 docker-compose.test.yml 覆寫（架構 §5.5）
+    volumes:
+      - ./data:/data:ro
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # 每日備份（ADR 0026）：pg_dump → 本機 BACKUP_DIR → age 加密 → rclone 上傳 Google 雲端硬碟；各保留 30 天。
+  # 不需要作業系統的排程器：這個容器自己每天 BACKUP_HOUR 點執行（電腦當天沒開機，開機後補跑）。
+  #   立即備份一次： docker compose run --rm backup now
+  #   檢查設定：     docker compose run --rm backup check
+  #   還原：         docker compose run --rm backup restore …（見 docs/OPERATIONS.md）
+  # 只讀取公鑰 AGE_PUBLIC_KEY；age 私鑰永遠不在伺服器上。資料庫密碼只從 .env 注入，不寫進映像。
+  backup:
+    build:
+      context: .
+      dockerfile: backup/Dockerfile
+    init: true
+    restart: unless-stopped
+    # 收到停止訊號時，給進行中的備份最多 60 秒收尾再強制結束（強制結束留下的鎖會在 10 分鐘後被下次啟動清掉）
+    stop_grace_period: 60s
+    logging: *default-logging
+    # Linux 請在 .env 設 BACKUP_UID／BACKUP_GID 為你自己的使用者（id -u／id -g），備份資料夾才寫得進去；
+    # Windows／macOS 的 Docker Desktop 用預設值即可。
+    user: '${BACKUP_UID:-1000}:${BACKUP_GID:-1000}'
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    # postgres 基底映像宣告了資料 volume；backup 不存資料，用 tmpfs 蓋掉，避免產生沒用的匿名 volume
+    tmpfs:
+      - /var/lib/postgresql/data
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TZ: ${TZ:-Asia/Taipei}
+      PGHOST: db
+      PGPORT: '5432'
+      PGUSER: ${POSTGRES_USER:-buddha}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?請在 .env 設定 POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB:-buddha}
+      BACKUP_DIR: /backups
+      BACKUP_HOUR: ${BACKUP_HOUR:-3}
+      BACKUP_RETENTION_DAYS: ${BACKUP_RETENTION_DAYS:-30}
+      AGE_PUBLIC_KEY: ${AGE_PUBLIC_KEY:-}
+      RCLONE_REMOTE: ${RCLONE_REMOTE:-}
+      RCLONE_CONFIG: /config/rclone/rclone.conf
+    volumes:
+      # 主機上的備份資料夾（.env 的 BACKUP_DIR；建議放在另一顆硬碟）
+      - ${BACKUP_DIR:-./backups}:/backups
+      # rclone 設定（含 Google 授權權杖，等同密碼；不入版控）。rclone 會更新權杖，所以需可寫
+      - ${RCLONE_CONFIG_DIR:-./rclone}:/config/rclone
+    healthcheck:
+      test: ['CMD', '/scripts/backup-entrypoint.sh', 'health']
+      interval: 5m
+      timeout: 20s
+      retries: 1
+      start_period: 30s
+
+volumes:
+  pgdata:
