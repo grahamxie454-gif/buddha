@@ -311,6 +311,26 @@ test.describe('沒有對應的頁籤淡化變灰（ADR 0047）', () => {
     await expect(lect).not.toHaveClass(/is-nomatch/);
   });
 
+  test('這一句在合註和講記兩邊都沒有對應：兩個頁籤都變灰；Esc 取消後恢復', async ({ page }) => {
+    await page.goto('/lamrim/0/');
+    await page.locator('#lect-bar').waitFor();
+    // 第一句是書名標題，兩個逐句層都沒有對應
+    const title = page.locator('#yuanwen-content .sn[data-n="1"]').first();
+    expect(await title.getAttribute('data-j')).toBeNull();
+    expect(await page.locator('#yuanwen-content .sent[data-s="1"]').count()).toBe(0);
+    await title.click();
+    await expect(page.locator('#tab-jiangji')).toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-hezhu')).toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-ghmy')).not.toHaveClass(/is-nomatch/);
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
+    // 改點有對應的句子：不變灰
+    await page.locator('#yuanwen-content .sn[data-j]').first().click();
+    await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
+  });
+
   test('有對應的句子：兩個逐句層的頁籤都不變灰；沒有逐句對應的層從不變灰', async ({ page }) => {
     await exactSentence(page).nth(3).click();
     if (SHOTS) {
