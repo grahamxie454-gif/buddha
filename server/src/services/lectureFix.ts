@@ -326,18 +326,17 @@ export async function loadOverrides(
 export function applyLectureOverrides(html: string, overrides: ReadonlyArray<OverrideRow>): string {
   if (overrides.length === 0) return html;
   const byN = new Map(overrides.map((o) => [o.n, o]));
-  return html.replace(
-    /<span class="sn" data-n="(\d+)"(?: data-j="[^"]*" data-ja="\d")?/g,
-    (m, n: string) => {
-      const o = byN.get(Number(n));
-      if (!o) return m;
-      const ref =
-        o.toOrd !== undefined && o.toBlock !== undefined
-          ? `${o.ord}.${o.block}~${o.toOrd}.${o.toBlock}`
-          : `${o.ord}.${o.block}`;
-      return `<span class="sn" data-n="${n}" data-j="${ref}" data-ja="2"`;
-    },
-  );
+  // 整個開頭標籤一起處理：data-j／data-ja 不一定緊接在 data-n 後面（ADR 0055 之後前面還有 data-g／data-z）
+  return html.replace(/<span class="sn" data-n="(\d+)"([^>]*)>/g, (m, n: string, rest: string) => {
+    const o = byN.get(Number(n));
+    if (!o) return m;
+    const ref =
+      o.toOrd !== undefined && o.toBlock !== undefined
+        ? `${o.ord}.${o.block}~${o.toOrd}.${o.toBlock}`
+        : `${o.ord}.${o.block}`;
+    const others = rest.replace(/ data-ja?="[^"]*"/g, '');
+    return `<span class="sn" data-n="${n}" data-j="${ref}" data-ja="2"${others}>`;
+  });
 }
 
 // ---------- 回報 ----------

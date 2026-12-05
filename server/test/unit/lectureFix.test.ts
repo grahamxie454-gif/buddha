@@ -23,4 +23,20 @@ describe('applyLectureOverrides', () => {
   it('沒有修正時原樣回傳', () => {
     expect(applyLectureOverrides(y, [])).toBe(y);
   });
+
+  it('data-j 前面還有 data-g／data-z（ADR 0055）時，舊的 data-j 也要換掉，不會出現兩組', () => {
+    const h =
+      '<span class="sn" data-n="5" data-g="3.2" data-ga="0" data-j="0.1" data-ja="0" data-p="1">字</span>' +
+      '<span class="sn" data-n="6" data-z="1.1" data-za="1" data-p="1">字</span>';
+    const out = applyLectureOverrides(h, [
+      { n: 5, ord: 1, block: 4 },
+      { n: 6, ord: 2, block: 3 },
+    ]);
+    expect(out).toContain(
+      'data-n="5" data-j="1.4" data-ja="2" data-g="3.2" data-ga="0" data-p="1"',
+    );
+    expect(out).toContain('data-n="6" data-j="2.3" data-ja="2" data-z="1.1" data-za="1"');
+    expect(out.match(/data-j=/g)).toHaveLength(2);
+    expect(out.match(/data-ja=/g)).toHaveLength(2);
+  });
 });
