@@ -225,7 +225,7 @@
   margin: 0.3rem 0;
 }
 /* 底部播放列存在時，日常講記各則的原播放條重複，隱藏（無 JS 時仍顯示） */
-html.js body:has(#lect-bar) .lect-audio[data-wired] {
+html.js body:has(#lect-bar) [role='tabpanel'][data-layer='jiangji'] .lect-audio[data-wired] {
   display: none;
 }
 .lect-media {
@@ -1113,6 +1113,27 @@ html.js .js-fallback {
 .sn.is-lect-unit {
   background: var(--sync-bg);
 }
+/* 看廣海明月、止觀初探分頁時，原文只標那一層的單位（目前分頁的層代號在 <body data-view>，barswitch.js） */
+body[data-view='ghmy'] .sn.is-lect-unit,
+body[data-view='zhenru'] .sn.is-lect-unit {
+  background: none;
+}
+body[data-view='ghmy'] .sn.is-g-unit,
+body[data-view='ghmy'] .sn.is-g-sel,
+body[data-view='zhenru'] .sn.is-z-unit,
+body[data-view='zhenru'] .sn.is-z-sel {
+  background: var(--sync-bg);
+}
+body[data-view='ghmy'] .sn.is-g-sel,
+body[data-view='zhenru'] .sn.is-z-sel {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+.lect-bar[hidden],
+html.js .lect-bar.js-only[hidden] {
+  display: none !important;
+}
 /* 同一單位（一次讀誦到下一次讀誦前）的原文一起標亮；點到的那一句加底線 */
 .sn.is-lect-sel {
   text-decoration: underline;
@@ -1126,7 +1147,9 @@ html.js .js-fallback {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-::highlight(lect-sel) {
+::highlight(lect-sel),
+::highlight(lect-sel-g),
+::highlight(lect-sel-z) {
   background-color: var(--sync-bg);
 }
 .tc {

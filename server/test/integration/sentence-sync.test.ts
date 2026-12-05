@@ -24,7 +24,7 @@ const MIN_COVERAGE = 0.9;
 function locsOf(y: string): (SentLoc | null)[] {
   const out: SentLoc[] = [];
   for (const m of y.matchAll(
-    /<span class="sn" data-n="(\d+)"(?: data-j="[^"]*" data-ja="\d")? data-p="(\d+)" data-l="(\d+)" data-a="([012])">/g,
+    /<span class="sn" data-n="(\d+)"(?: data-[jgz]a?="[^"]*")* data-p="(\d+)" data-l="(\d+)" data-a="([012])">/g,
   )) {
     out[Number(m[1]) - 1] = {
       page: Number(m[2]),
@@ -67,9 +67,9 @@ describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
       expect([...sentNs].sort()).toEqual([...anchorNs].sort());
       expect(new Set(anchorNs).size).toBe(anchorNs.length);
       // 頁行標記（sn）屬輸入的一部分：以同樣的頁行重算，結果必須完全相同
-      // （data-j／data-ja 是之後才加的講記時間點，不在 alignSentences 的輸出裡）
+      // （data-j／g／z 與 -a 是之後才加的講記時間點，不在 alignSentences 的輸出裡）
       const again = alignSentences(y, h, locsOf(y));
-      expect(again.yuanwen).toBe(y.replace(/ data-j="[^"]*" data-ja="\d"/g, ''));
+      expect(again.yuanwen).toBe(y.replace(/ data-[jgz]a?="[^"]*"/g, ''));
       expect(again.hezhu).toBe(h);
       // 去掉標記就是原本淨化後的 HTML（文字與其他標記完全不變）
       const src = read.data!.segments.find((s) => s.fileId === segId)!;

@@ -98,6 +98,20 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
           )
         : [];
 
+    // 廣海明月（有音檔）與止觀初探：原文句子帶 data-g／data-z 才取各講的時間區塊（ADR 0055）
+    const quoteLayer = async (code: string, attr: 'g' | 'z', needAudio: boolean) => {
+      const l = layers.others.find((x) => x.kind === 'lecture' && x.code === code);
+      if (!l || !yuanwenOut.html.includes(` data-${attr}="`)) return null;
+      const tracks = (await loadLectureTracks(deps.pool, seg.id, l.id)).filter(
+        (t) => t.blocks.length > 0 && (!needAudio || t.audioUrl),
+      );
+      return tracks.length > 0 ? { layer: l.code, tracks } : null;
+    };
+    const quoteLayers = {
+      ghmy: await quoteLayer('ghmy', 'g', true),
+      zhenru: await quoteLayer('zhenru', 'z', false),
+    };
+
     const tabs: PaneTab[] = layers.others.map((l) => {
       const s = sizes.get(l.id);
       const count = s?.count ?? 0;
@@ -157,6 +171,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         defaultTab,
         syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
         weekly,
+        quoteLayers,
         lecture:
           lecLayer && lecTracks.length > 0
             ? {

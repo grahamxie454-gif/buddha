@@ -393,7 +393,9 @@ test.describe('沒有對應的頁籤淡化變灰（ADR 0047）', () => {
     await title.click();
     await expect(page.locator('#tab-jiangji')).toHaveClass(/is-nomatch/);
     await expect(page.locator('#tab-hezhu')).toHaveClass(/is-nomatch/);
-    await expect(page.locator('#tab-ghmy')).not.toHaveClass(/is-nomatch/);
+    // 廣海明月（ADR 0055）也是逐句對應層：書名標題沒有對應，同樣變灰；沒有逐句對應的法尊原譯不受影響
+    await expect(page.locator('#tab-ghmy')).toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-fazun')).not.toHaveClass(/is-nomatch/);
     await page.keyboard.press('Escape');
     await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
     await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);

@@ -72,3 +72,26 @@ describe('buildUnits（日常老和尚講記的單位）', () => {
     expect(buildUnits([{ ord: 0, title: '001A', blocks: [] }]).units).toHaveLength(0);
   });
 });
+
+describe('buildUnits perTrack（廣海明月、止觀初探：每講各自成單位）', () => {
+  const tracks = [
+    { ord: 0, title: '0259 甲', blocks: [B(0, 5, 1), B(5, 30, 1, 1), B(30, 60, 1)] },
+    { ord: 1, title: '0260 乙', blocks: [B(0, 8, 1), B(8, 40, 1, 1)] },
+  ];
+
+  it('預設會把下一講開頭的講解接到前一個單位後面；perTrack 不會跨講', () => {
+    const merged = buildUnits(tracks);
+    expect(merged.units.some((u) => u.parts.length > 1)).toBe(true);
+    const { units, byBlock } = buildUnits(tracks, { perTrack: true });
+    expect(units.every((u) => u.parts.length === 1)).toBe(true);
+    // 每一講：引文之前的開場自成一個單位，從引文區塊起到講末是下一個單位
+    expect(units.map((u) => [u.parts[0]!.ord, u.parts[0]!.from, u.parts[0]!.to])).toEqual([
+      [0, 0, 1],
+      [0, 1, 3],
+      [1, 0, 1],
+      [1, 1, 2],
+    ]);
+    expect(byBlock.get('0.2')).toBe(1);
+    expect(byBlock.get('1.0')).toBe(2);
+  });
+});

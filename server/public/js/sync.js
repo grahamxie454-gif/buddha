@@ -110,9 +110,11 @@ export function initSync(tabs, syncLayer) {
     // （網址還原時尊重網址指定的分頁，不強制切換）
     // （正在看講記分頁時不搶走：講記由 lecture.js 標亮，合註在背景一併標好）
     // （正在看「留言」分頁時也不離開：要在那裡針對這一句寫留言）
+    // （廣海明月、止觀初探也一樣：有逐句對應的講記類層各自標亮）
     const stay =
-      tabs.current() === document.getElementById('lect-bar')?.dataset.layer ||
-      tabs.current() === 'comments';
+      ['lect-bar', 'gm-lect-bar', 'zr-data'].some(
+        (id) => document.getElementById(id)?.dataset.layer === tabs.current(),
+      ) || tabs.current() === 'comments';
     if (switchTab && !stay && tabs.current() !== syncLayer) tabs.select(syncLayer, { hash: true });
     const panel = tabs.panel(syncLayer);
     if (fromHash) scrollTo(bySent.get(n)[0], { center: true, behavior: 'auto' });

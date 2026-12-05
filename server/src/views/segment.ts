@@ -62,6 +62,11 @@ export interface SegmentPageData {
     /** 一般登入者：可按「這句對錯了」回報 */
     canReport: boolean;
   } | null;
+  /** 原文逐句對應到廣海明月（有音檔：另有一條播放列）與止觀初探（只標亮）；ADR 0055 */
+  quoteLayers?: {
+    ghmy?: { layer: string; tracks: LectureTrack[] } | null;
+    zhenru?: { layer: string; tracks: LectureTrack[] } | null;
+  };
 }
 
 export function layerTabId(code: string): string {
@@ -205,7 +210,28 @@ function pageLineBar(d: SegmentPageData): Raw {
 }
 
 /** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
-function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
+interface BarOpts {
+  /** 元素 id 前綴：主播放列（日常講記）為空字串；廣海明月為 'gm-' */
+  prefix: string;
+  /** 原文句子上的屬性：j（日常講記）、g（廣海明月） */
+  attr: 'j' | 'g';
+  /** 顯示名稱 */
+  name: string;
+  /** 站主、班長的修正與一般登入者的回報（只有日常講記） */
+  canFix: boolean;
+  canReport: boolean;
+}
+const MAIN_BAR: Pick<BarOpts, 'prefix' | 'attr' | 'name'> = {
+  prefix: '',
+  attr: 'j',
+  name: '講記',
+};
+
+function lectureBar(
+  lec: { layer: string; tracks: LectureTrack[] },
+  o: BarOpts = { ...MAIN_BAR, canFix: false, canReport: false },
+): Raw {
+  const P = o.prefix;
   const tracks = JSON.stringify(
     lec.tracks.map((t) => ({
       ord: t.ord,
@@ -216,48 +242,53 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
   );
   return html`<div
     class="lect-bar js-only"
-    id="lect-bar"
+    id="${P}lect-bar"
     role="region"
-    aria-label="講記音檔播放列"
+    aria-label="${o.name}音檔播放列"
     data-layer="${lec.layer}"
+    data-prefix="${P}"
+    data-attr="${o.attr}"
+    data-name="${o.name}"
     data-tracks="${tracks}"
-    ${lec.canFix ? html`data-can-fix="1"` : ''}
-    ${lec.canReport ? html`data-can-report="1"` : ''}
+    ${o.canFix ? html`data-can-fix="1"` : ''}
+    ${o.canReport ? html`data-can-report="1"` : ''}
   >
-    <audio id="lect-audio" preload="none"></audio>
-    <p class="lb-label" id="lb-label">點選一句原文，講記音檔會定位到對應處，按「播放」開始。</p>
+    <audio id="${P}lect-audio" class="lb-audio" preload="none"></audio>
+    <p class="lb-label" id="${P}lb-label">
+      點選一句原文，${o.name}音檔會定位到對應處，按「播放」開始。
+    </p>
     <div class="lb-row">
       <div class="lb-ctl" role="group" aria-label="播放控制">
-        <button type="button" class="btn btn-small" id="lb-prev" disabled>上一段</button>
-        <button type="button" class="btn btn-small" id="lb-back" aria-label="快退 10 秒">
+        <button type="button" class="btn btn-small" id="${P}lb-prev" disabled>上一段</button>
+        <button type="button" class="btn btn-small" id="${P}lb-back" aria-label="快退 10 秒">
           −10 秒
         </button>
-        <button type="button" class="btn btn-small lb-play" id="lb-play" aria-pressed="false">
+        <button type="button" class="btn btn-small lb-play" id="${P}lb-play" aria-pressed="false">
           播放
         </button>
-        <button type="button" class="btn btn-small" id="lb-fwd" aria-label="快進 10 秒">
+        <button type="button" class="btn btn-small" id="${P}lb-fwd" aria-label="快進 10 秒">
           +10 秒
         </button>
-        <button type="button" class="btn btn-small" id="lb-next" disabled>下一段</button>
-        <button type="button" class="btn btn-small" id="lb-replay">重播本段</button>
+        <button type="button" class="btn btn-small" id="${P}lb-next" disabled>下一段</button>
+        <button type="button" class="btn btn-small" id="${P}lb-replay">重播本段</button>
       </div>
       <div class="lb-prog">
-        <span id="lb-cur" aria-hidden="true">0:00</span>
+        <span id="${P}lb-cur" aria-hidden="true">0:00</span>
         <input
           type="range"
-          id="lb-seek"
+          id="${P}lb-seek"
           min="0"
           max="1"
           step="0.1"
           value="0"
           aria-label="本段進度"
         />
-        <span id="lb-end" aria-hidden="true">0:00</span>
+        <span id="${P}lb-end" aria-hidden="true">0:00</span>
       </div>
       <div class="lb-opts">
         <label
           >倍速
-          <select id="lb-rate">
+          <select id="${P}lb-rate">
             <option value="0.75">0.75×</option>
             <option value="1" selected>1×</option>
             <option value="1.25">1.25×</option>
@@ -265,14 +296,14 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
             <option value="2">2×</option>
           </select></label
         >
-        <label><input type="checkbox" id="lb-cont" /> 連續播放</label>
-        <button type="button" class="btn btn-small" id="lb-see">看講記文字</button>
+        <label><input type="checkbox" id="${P}lb-cont" /> 連續播放</label>
+        <button type="button" class="btn btn-small" id="${P}lb-see">看${o.name}文字</button>
         ${
-          lec.canFix
+          o.canFix
             ? html`<button
                 type="button"
                 class="btn btn-small"
-                id="lb-fix-open"
+                id="${P}lb-fix-open"
                 aria-pressed="false"
               >
                 修正對應
@@ -280,8 +311,8 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
             : ''
         }
         ${
-          lec.canReport
-            ? html`<button type="button" class="btn btn-small" id="lb-report" disabled>
+          o.canReport
+            ? html`<button type="button" class="btn btn-small" id="${P}lb-report" disabled>
                 這句對錯了
               </button>`
             : ''
@@ -289,26 +320,26 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
       </div>
     </div>
     ${
-      lec.canFix
-        ? html`<div class="lb-fix" id="lb-fix" hidden>
-            <p class="lb-fix-msg" id="lb-fix-msg">
+      o.canFix
+        ? html`<div class="lb-fix" id="${P}lb-fix" hidden>
+            <p class="lb-fix-msg" id="${P}lb-fix-msg">
               修正模式：① 在原文點起句、再點迄句（只修一句就點一次）②
               到「講記」分頁點起段、再點迄段（只對一段就點一次，會帶出它所屬的整個單位）③
               按「儲存修正」。
             </p>
             <div class="lb-fix-btns">
-              <button type="button" class="btn btn-small lb-play" id="lb-fix-save" disabled>
+              <button type="button" class="btn btn-small lb-play" id="${P}lb-fix-save" disabled>
                 儲存修正
               </button>
-              <button type="button" class="btn btn-small" id="lb-fix-reset" disabled>
+              <button type="button" class="btn btn-small" id="${P}lb-fix-reset" disabled>
                 還原自動
               </button>
-              <button type="button" class="btn btn-small" id="lb-fix-exit">離開修正模式</button>
+              <button type="button" class="btn btn-small" id="${P}lb-fix-exit">離開修正模式</button>
             </div>
           </div>`
         : ''
     }
-    <p class="visually-hidden" id="lb-live" role="status" aria-live="polite"></p>
+    <p class="visually-hidden" id="${P}lb-live" role="status" aria-live="polite"></p>
   </div>`;
 }
 
@@ -354,6 +385,28 @@ export function segmentPage(d: SegmentPageData): string {
   // 原文的每句都帶頁行（data-p／data-l／data-a）：提供「顯示頁行」與起訖設定
   const hasLines = /<span class="sn"[^>]*data-p="/.test(d.yuanwen.html);
   const inRange = d.weekly ? d.weekly.covered.includes(seg.segId) : false;
+  // 廣海明月：有音檔才加第二條播放列（分頁在廣海明月時顯示它）；止觀初探只標亮，不接音檔（ADR 0055）
+  const gm = d.quoteLayers?.ghmy;
+  const gmBar =
+    gm && gm.tracks.length > 0
+      ? lectureBar(gm, {
+          prefix: 'gm-',
+          attr: 'g',
+          name: '廣海明月',
+          canFix: false,
+          canReport: false,
+        })
+      : '';
+  const zr = d.quoteLayers?.zhenru;
+  const zrData =
+    zr && zr.tracks.length > 0
+      ? html`<div
+          id="zr-data"
+          hidden
+          data-layer="${zr.layer}"
+          data-tracks="${JSON.stringify(zr.tracks.map((t) => ({ ord: t.ord, title: t.title, blocks: t.blocks })))}"
+        ></div>`
+      : '';
   const body = html`<div
       class="reader"
       data-scripture="${code}"
@@ -436,7 +489,8 @@ export function segmentPage(d: SegmentPageData): string {
         </section>
       </div>
     </div>
-    ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture) : ''} ${tocDrawer(tree)}`;
+    ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture, { ...MAIN_BAR, canFix: d.lecture.canFix, canReport: d.lecture.canReport }) : ''}
+    ${gmBar} ${zrData} ${tocDrawer(tree)}`;
 
   return renderPage({
     title,

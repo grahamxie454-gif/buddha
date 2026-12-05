@@ -10,4 +10,5 @@ export interface Unit {
 }
 export function buildUnits(
   tracks: { ord: number; title?: string | null; blocks: (number | null)[][] }[],
+  opts?: { perTrack?: boolean },
 ): { units: Unit[]; byBlock: Map<string, number> };

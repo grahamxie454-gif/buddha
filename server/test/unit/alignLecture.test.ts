@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import {
   alignLecture,
   hanOnly,
+  KAI_MIN_FRAGMENT,
+  parseKaiLecture,
   parseLecture,
   tagLectureRefs,
   unitStartBlock,
@@ -164,6 +166,80 @@ describe('tagLectureRefs', () => {
     expect(out).toContain('<span class="sn" data-n="1" data-j="1.4" data-ja="1" data-p="3"');
     expect(out).toContain('<span class="sn" data-n="2">乙');
     expect(out.replace(/ data-j="[^"]*" data-ja="\d"/g, '')).toBe(y);
+  });
+
+  it('廣海明月 data-g／data-ga、止觀初探 data-z／data-za；可疊加在已有的 data-j 上', () => {
+    const y = '<p><span class="sn" data-n="1" data-p="3">甲</span></p>';
+    const a = tagLectureRefs(y, [{ ord: 2, block: 1, approx: false }], 'j');
+    const b = tagLectureRefs(a, [{ ord: 5, block: 3, approx: true }], 'g');
+    const c = tagLectureRefs(b, [{ ord: 7, block: 0, approx: false }], 'z');
+    expect(c).toContain('data-j="2.1" data-ja="0"');
+    expect(c).toContain('data-g="5.3" data-ga="1"');
+    expect(c).toContain('data-z="7.0" data-za="0"');
+    expect(c.replace(/ data-[jgz]a?="[^"]*"/g, '').replace(/ data-[jgz]a="[^"]*"/g, '')).toBe(y);
+  });
+});
+
+const kai = (t: string) => `<span class="scripture-kai">${t}</span>`;
+
+describe('parseKaiLecture（廣海明月、止觀初探：楷體引原文）', () => {
+  const html = tape(
+    tc(0),
+    '<p>大家好，我們今天接著學。</p>',
+    tc(30),
+    `<p>請看原文：${kai('今勤瑜伽多寡聞，')}${kai('廣聞不善於修要。')}</p>`,
+    tc(60),
+    `<p class="x">${kai('先教後證互為因果之理要明白')}</p>`,
+    tc(90),
+    '<p>這是解說，沒有引文。</p>',
+  );
+
+  it('時間區塊同日常講記；有楷體引文的區塊算有引文，連續的楷體合成一段引文', () => {
+    const r = parseKaiLecture(html, 120);
+    expect(r.markers).toBe(4);
+    expect(r.blocks.map((b) => [b.start, b.end])).toEqual([
+      [0, 0],
+      [0, 30],
+      [30, 60],
+      [60, 90],
+      [90, 120],
+    ]);
+    expect(r.blocks.map((b) => b.hasQuote)).toEqual([false, false, true, true, false]);
+    // 區塊 2 有其他文字（「請看原文：」）→ 不是純引文；區塊 3 只有引文
+    expect(r.blocks.map((b) => b.pureQuote)).toEqual([false, false, false, true, false]);
+    expect(r.quotes.map((q) => [q.block, hanOnly(q.text)])).toEqual([
+      [2, '今勤瑜伽多寡聞廣聞不善於修要'],
+      [3, '先教後證互為因果之理要明白'],
+    ]);
+  });
+
+  it('夾註（supannotation）不算引文，也不打斷引文；太短的楷體不採用', () => {
+    const h = tape(
+      tc(0),
+      `<p>${kai('先教後證互為因果')}<span class="scripture-kai scripture-supannotation-ba">巴云甲乙丙</span>${kai('之理要明白')}</p>`,
+      tc(10),
+      `<p>${kai('短句')}</p>`,
+    );
+    const r = parseKaiLecture(h, null);
+    expect(r.quotes.map((q) => hanOnly(q.text))).toEqual(['先教後證互為因果之理要明白']);
+    expect(r.blocks.map((b) => b.hasQuote)).toEqual([false, true, false]);
+    expect(KAI_MIN_FRAGMENT).toBe(8);
+  });
+
+  it('用楷體引文把原文句子對到區塊：引到的句子精確、其後的句子約略、單位從引文區塊起算', () => {
+    const sents = [
+      '今勤瑜伽多寡聞廣聞不善於修要。',
+      '先教後證互為因果之理要明白。',
+      '這一句講記沒有引用到它。',
+    ];
+    const refs = alignLecture(sents, [{ ord: 0, html, durationSec: 120 }], {
+      parse: parseKaiLecture,
+      minFragment: KAI_MIN_FRAGMENT,
+    });
+    expect(refs[0]).toEqual({ ord: 0, block: 2, approx: false });
+    expect(refs[1]).toEqual({ ord: 0, block: 3, approx: false });
+    // 最後一句在最後一個引文之後：約略，沿用最後一次引文所在單位
+    expect(refs[2]).toMatchObject({ ord: 0, approx: true });
   });
 });
 

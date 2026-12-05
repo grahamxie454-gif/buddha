@@ -19,6 +19,8 @@ export interface ImportReport {
   /** 逐句對應（原文→四家合註）統計 */
   sync?: { segments: number; total: number; matched: number };
   lecture?: { segments: number; total: number; matched: number; exact: number };
+  /** 廣海明月（ghmy）、止觀初探（zhenru）：楷體引文逐句對應（ADR 0055） */
+  quoteLayers?: Record<string, { segments: number; total: number; matched: number; exact: number }>;
   /** 原文每句頁行（ADR 0045）統計 */
   pageLines?: PageLineStats;
   warnings: string[];
@@ -86,6 +88,15 @@ export function formatReport(r: ImportReport): string {
     lines.push('');
     lines.push(
       `逐句對應（原文→講記時間點）：${l.segments} 段、${l.total} 句，對到 ${l.matched} 句（${pct}%），其中引文直接對到 ${l.exact} 句`,
+    );
+  }
+  for (const [code, l] of Object.entries(r.quoteLayers ?? {})) {
+    if (l.total === 0) continue;
+    const pct = ((l.matched / l.total) * 100).toFixed(1);
+    const name = code === 'ghmy' ? '廣海明月' : code === 'zhenru' ? '止觀初探' : code;
+    lines.push('');
+    lines.push(
+      `逐句對應（原文→${name}）：${l.segments} 段、${l.total} 句，對到 ${l.matched} 句（${pct}%），其中楷體引文直接對到 ${l.exact} 句`,
     );
   }
   if (r.pageLines && r.pageLines.sentences > 0) {

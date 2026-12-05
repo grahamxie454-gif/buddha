@@ -34,6 +34,7 @@ export async function importScripture(
       coverage: layerCoverage(plan),
       sync: plan.sync,
       lecture: plan.lecture,
+      quoteLayers: plan.quoteLayers,
       pageLines: plan.pageLines,
       warnings,
     };
@@ -52,6 +53,7 @@ export async function importScripture(
             coverage: report.coverage,
             sync: plan.sync,
             lecture: plan.lecture,
+            quoteLayers: plan.quoteLayers,
             pageLines: plan.pageLines,
             warnings,
           },

@@ -14,10 +14,11 @@ function tapeSeq(title) {
 /**
  * @param {{ord:number,title?:string|null,blocks:(number|null)[][]}[]} tracks 依講次順序
  *   blocks 每項 [起秒, 終秒|null, 有無文字(1/0), 引文(0 無、1 引文加其他文字、2 純引文)]
+ * @param {{perTrack?: boolean}} [opts] perTrack：每一講各自成單位，不接到前一講（廣海明月、止觀初探：每講是獨立的一集）
  * @returns {{units:{parts:{ord:number,from:number,to:number,t0:number,t1:number|null}[]}[],
  *   byBlock:Map<string,number>}}
  */
-export function buildUnits(tracks) {
+export function buildUnits(tracks, opts = {}) {
   const units = [];
   const byBlock = new Map();
   let cur = null;
@@ -26,6 +27,10 @@ export function buildUnits(tracks) {
   for (const t of tracks) {
     const bs = t.blocks ?? [];
     if (bs.length === 0) continue;
+    if (opts.perTrack) {
+      cur = null;
+      prevPure = false;
+    }
     const seq = tapeSeq(t.title);
     // 兩講不是緊接著的兩面（中間缺了一面）：不跨過去接
     if (cur && seq !== null && prevSeq !== null && seq !== prevSeq + 1) {

@@ -1,13 +1,21 @@
 // 選一句原文後，逐句對應的層（四家合註、講記）若這一句沒有對應，該頁籤淡化變灰並標「無對應」。
-// 位置不動、仍可點開看全文；沒有逐句對應的層（廣海明月、真如老師、法尊原譯）不受影響。
+// 位置不動、仍可點開看全文；沒有逐句對應的層（法尊原譯）不受影響。
+// 廣海明月（data-g）、止觀初探（data-z）也一樣（ADR 0055）。
 // 被選的句子：帶 .is-selected（合註）或 .is-lect-sel（講記）；兩層都沒有對應的句子沒有這些標記，
 // 所以另外記下最後點的那一句（再點同一句、Esc、網址沒有 s= 時取消）。
 
 /** @param {string|undefined} syncLayer 合註層代號 */
 export function initNoMatch(syncLayer) {
   const left = document.getElementById('yuanwen-content');
-  const lectLayer = document.getElementById('lect-bar')?.dataset.layer;
-  if (!left || (!syncLayer && !lectLayer)) return;
+  // 逐句對應的講記類層：日常講記（data-j）、廣海明月（data-g）、止觀初探（data-z）
+  const lectLayers = [
+    ['lect-bar', 'j'],
+    ['gm-lect-bar', 'g'],
+    ['zr-data', 'z'],
+  ]
+    .map(([id, attr]) => [document.getElementById(id)?.dataset.layer, attr])
+    .filter(([layer]) => Boolean(layer));
+  if (!left || (!syncLayer && lectLayers.length === 0)) return;
 
   const tabOf = (code) => (code ? document.querySelector(`[role="tab"][data-layer="${code}"]`) : null);
 
@@ -34,8 +42,8 @@ export function initNoMatch(syncLayer) {
       else tab.removeAttribute('title');
     };
     if (syncLayer) mark(syncLayer, n !== null && left.querySelector(`.sent[data-s="${n}"]`) !== null);
-    if (lectLayer) {
-      mark(lectLayer, n !== null && Boolean(left.querySelector(`.sn[data-n="${n}"]`)?.dataset.j));
+    for (const [layer, attr] of lectLayers) {
+      mark(layer, n !== null && Boolean(left.querySelector(`.sn[data-n="${n}"]`)?.dataset[attr]));
     }
   }
 

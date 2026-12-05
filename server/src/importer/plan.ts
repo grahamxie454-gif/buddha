@@ -1,5 +1,14 @@
 import { createHash } from 'node:crypto';
-import { alignLecture, parseLecture, tagLectureRefs, type LectureRef } from './alignLecture.js';
+import {
+  alignLecture,
+  KAI_MIN_FRAGMENT,
+  parseKaiLecture,
+  parseLecture,
+  tagLectureRefs,
+  type LectureParse,
+  type LectureRef,
+  type RefAttr,
+} from './alignLecture.js';
 import { alignSentences } from './alignSentences.js';
 import { pageLineInputs, pageLinesOf } from './pageLinePlan.js';
 import type { PageLineStats } from './pageLines.js';
@@ -94,6 +103,8 @@ export interface Plan {
   sync: { segments: number; total: number; matched: number };
   /** 逐句對應（原文→日常老和尚講記時間點，ADR 0046）：有講記的段、句數、對到的句數、其中引文直接對到的句數 */
   lecture: { segments: number; total: number; matched: number; exact: number };
+  /** 廣海明月（g）、止觀初探（z）逐句對應（ADR 0055），依層代號 */
+  quoteLayers: Record<string, { segments: number; total: number; matched: number; exact: number }>;
   /** 原文每句的頁行 */
   sentences: PlannedSentence[];
   pageLines: PageLineStats;
@@ -126,11 +137,11 @@ export function contentHash(c: {
 }
 
 /** 講記一講的時間區塊 [起秒, 終秒|null, 有無文字(1/0), 引文：0 無、1 引文加其他文字、2 純引文]，供播放列使用（ADR 0046）。沒有時間點標記者不加。 */
-function withBlocks(it: ContentItemData): Record<string, unknown> {
-  const parsed = parseLecture(
-    it.html,
-    typeof it.meta.duration === 'number' ? it.meta.duration : null,
-  );
+function withBlocks(
+  it: ContentItemData,
+  parse: (html: string, durationSec: number | null) => LectureParse = parseLecture,
+): Record<string, unknown> {
+  const parsed = parse(it.html, typeof it.meta.duration === 'number' ? it.meta.duration : null);
   if (parsed.markers === 0) return it.meta;
   return {
     ...it.meta,
@@ -211,6 +222,12 @@ export function buildPlan(data: ScriptureData): Plan {
   const content: PlannedContent[] = [];
   const sync = { segments: 0, total: 0, matched: 0 };
   const lecture = { segments: 0, total: 0, matched: 0, exact: 0 };
+  // 廣海明月、止觀初探：講稿用楷體引原文，據此逐句對應（ADR 0055）
+  const quoteAttr: Record<string, RefAttr> = { ghmy: 'g', zhenru: 'z' };
+  const quoteLayerCfgs = config.layers.filter(
+    (l) => l.kind === 'lecture' && quoteAttr[l.code] !== undefined,
+  );
+  const quoteLayers: Plan['quoteLayers'] = {};
   const lectureLayer = config.layers.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
   // 頁行（ADR 0045）：全經典的原文依閱讀順序串起來估算，再把頁行標進每一句
   const pl = pageLineInputs(
@@ -258,6 +275,30 @@ export function buildPlan(data: ScriptureData): Plan {
         if (!r.approx) lecture.exact++;
       }
     }
+    if (aligned && yuanwenHtml !== undefined) {
+      for (const ql of quoteLayerCfgs) {
+        const items = f.content.get(ql.jsonKey) ?? [];
+        if (items.length === 0) continue;
+        const refs = alignLecture(
+          pl.texts.get(seg.segId) ?? [],
+          items.map((it, ord) => ({
+            ord,
+            html: it.html,
+            durationSec: typeof it.meta.duration === 'number' ? it.meta.duration : null,
+          })),
+          { parse: parseKaiLecture, minFragment: KAI_MIN_FRAGMENT },
+        );
+        yuanwenHtml = tagLectureRefs(yuanwenHtml, refs, quoteAttr[ql.code]);
+        const st = (quoteLayers[ql.code] ??= { segments: 0, total: 0, matched: 0, exact: 0 });
+        st.segments++;
+        st.total += refs.length;
+        for (const r of refs) {
+          if (!r) continue;
+          st.matched++;
+          if (!r.approx) st.exact++;
+        }
+      }
+    }
     if (locs) {
       const texts = pl.texts.get(seg.segId) ?? [];
       locs.forEach((l, i) => {
@@ -293,7 +334,12 @@ export function buildPlan(data: ScriptureData): Plan {
           html,
           plainText: plainText(html),
           source: it.source,
-          meta: layer === lectureLayer ? withBlocks(it) : it.meta,
+          meta:
+            layer === lectureLayer
+              ? withBlocks(it)
+              : quoteLayerCfgs.includes(layer)
+                ? withBlocks(it, parseKaiLecture)
+                : it.meta,
         };
         content.push({ ...row, contentHash: contentHash(row) });
       });
@@ -315,6 +361,7 @@ export function buildPlan(data: ScriptureData): Plan {
     content,
     sync,
     lecture,
+    quoteLayers,
     sentences,
     pageLines: located.stats,
   };

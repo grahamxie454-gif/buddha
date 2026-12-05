@@ -9,7 +9,6 @@ import { buildUnits } from './lectureUnits.js';
 import { parseHash, setHash } from './hashstate.js';
 import { scrollRangeToTop } from './scrollto.js';
 
-const HL_NAME = 'lect-sel';
 const hasHighlightApi = () =>
   typeof CSS !== 'undefined' && 'highlights' in CSS && typeof Highlight !== 'undefined';
 const smooth = () =>
@@ -24,11 +23,20 @@ function fmt(sec) {
 }
 
 /** @param {{select: Function, current: () => string|null, usable: (c:string)=>boolean, panel: (c:string)=>HTMLElement|null} | null} tabs */
-export function initLecture(tabs) {
-  const bar = document.getElementById('lect-bar');
+export function initLecture(tabs, barId = 'lect-bar') {
+  const bar = document.getElementById(barId);
   const left = document.getElementById('yuanwen-content');
   if (!bar || !left || !tabs) return;
   const layer = bar.dataset.layer;
+  // 日常講記是主播放列（id 無前綴、句子屬性 data-j）；廣海明月是第二條（前綴 gm-、data-g），
+  // 兩條各管各的音檔與標亮，由分頁決定顯示哪一條（barswitch.js，ADR 0055）。
+  const P = bar.dataset.prefix ?? '';
+  const attr = bar.dataset.attr ?? 'j';
+  const attrA = `${attr}a`;
+  const name = bar.dataset.name ?? '講記';
+  const primary = attr === 'j';
+  const HL_NAME = primary ? 'lect-sel' : `lect-sel-${attr}`;
+  const UNIT_CLS = primary ? 'is-lect-unit' : `is-${attr}-unit`;
   /** @type {{ord:number,title:string|null,audioUrl:string|null,blocks:[number,number|null,number][]}[]} */
   let tracks;
   try {
@@ -37,8 +45,8 @@ export function initLecture(tabs) {
     return;
   }
   const byOrd = new Map(tracks.map((t) => [t.ord, t]));
-  const audio = /** @type {HTMLAudioElement} */ (document.getElementById('lect-audio'));
-  const $ = (id) => document.getElementById(id);
+  const audio = /** @type {HTMLAudioElement} */ (document.getElementById(`${P}lect-audio`));
+  const $ = (id) => document.getElementById(P + id);
   const label = $('lb-label');
   const live = $('lb-live');
   const playBtn = $('lb-play');
@@ -57,7 +65,7 @@ export function initLecture(tabs) {
   }
   for (const list of frags.values()) {
     const first = list[0];
-    if (!first.dataset.j) continue;
+    if (!primary || !first.dataset[attr]) continue;
     // 沒有「合註」可跳的句子（沒有 .sent）由這裡負責鍵盤操作
     if (!first.querySelector('.sent[data-s]') && !first.closest('.sent[data-s]')) {
       first.setAttribute('role', 'button');
@@ -66,7 +74,7 @@ export function initLecture(tabs) {
   }
 
   // 單位：把這一段所有講次接成一條，再依讀誦切開
-  const { units, byBlock } = buildUnits(tracks);
+  const { units, byBlock } = buildUnits(tracks, { perTrack: !primary });
   /**
    * 句子的 data-j 對到的單位。「講次.區塊」是自動切的單位（含它的區塊）；
    * 「講次.區塊~講次.區塊」是站主、班長指定的起迄段（ADR 0050），可以跨面。
@@ -99,7 +107,7 @@ export function initLecture(tabs) {
     refCache.set(ref, r);
     return r;
   }
-  const sentUnitObj = (n) => unitForRef(frags.get(n)?.[0]?.dataset.j)?.unit;
+  const sentUnitObj = (n) => unitForRef(frags.get(n)?.[0]?.dataset[attr])?.unit;
   const firstSentOf = (unit) => {
     for (const n of frags.keys()) if (sentUnitObj(n) === unit) return n;
     return null;
@@ -166,7 +174,7 @@ export function initLecture(tabs) {
     const nextT = unit.parts[cur.pi + 1] ? byOrd.get(unit.parts[cur.pi + 1].ord) : null;
     const prevT = cur.pi > 0 ? byOrd.get(unit.parts[cur.pi - 1].ord) : null;
     label.textContent =
-      `講記 ${t?.title ?? ''}\u3000${fmt(r.start)} – ${r.end !== null ? fmt(r.end) : '結尾'}` +
+      `${name} ${t?.title ?? ''}\u3000${fmt(r.start)} – ${r.end !== null ? fmt(r.end) : '結尾'}` +
       `\u3000（${cur.unit.custom ? '指定範圍' : `第 ${cur.u + 1}／${units.length} 單位`}${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}` +
       `${prevT ? `，接續 ${prevT.title ?? '上一面'} 結尾` : ''}` +
       `${nextT ? `，播完會接續 ${nextT.title ?? '下一面'}` : ''}）`;
@@ -267,22 +275,36 @@ export function initLecture(tabs) {
     }
   }
 
-  /** 原文：點到的那一句 .is-lect-sel；同一單位的其他句 .is-lect-unit。 */
+  /** 原文：點到的那一句 .is-lect-sel；同一單位的其他句 .is-lect-unit（廣海明月為 .is-g-unit）。 */
   function markLeft(n) {
     for (const [k, list] of frags) {
       const inUnit = cur !== null && sentUnitObj(k) === cur.unit;
       for (const el of list) {
-        el.classList.toggle('is-lect-sel', k === n);
-        el.classList.toggle('is-lect-unit', inUnit && k !== n);
+        // 點到的那一句只由主播放列標（其他模組以它判斷「目前選了哪一句」）；第二條只標同單位的其他句
+        el.classList.toggle(primary ? 'is-lect-sel' : `is-${attr}-sel`, k === n);
+        el.classList.toggle(UNIT_CLS, inUnit && k !== n);
       }
     }
   }
+
+  // 第二條播放列（廣海明月）只在它的分頁顯示時才載入音檔、標亮；其他時候先記下位置，切過去再套用
+  let pendingPos = null;
+  function place(ref, o) {
+    if (primary || document.body.dataset.view === layer) setPos(ref, o);
+    else pendingPos = { ref, o };
+  }
+  document.addEventListener('viewchange', (e) => {
+    if (primary || e.detail?.layer !== layer || !pendingPos) return;
+    const p = pendingPos;
+    pendingPos = null;
+    setPos(p.ref, { ...p.o, scroll: true, announce: false });
+  });
 
   /** 定位到某單位（不播放）。ref 是原文句子 data-j 的內容。 */
   function setPos(ref, { approx = false, fixed = false, n = null, scroll = true, announce = true } = {}) {
     const r = unitForRef(ref);
     if (!r) {
-      label.textContent = '找不到這一句對應的講記位置。';
+      label.textContent = `找不到這一句對應的${name}位置。`;
       return;
     }
     const part0 = r.unit.parts[0];
@@ -294,7 +316,7 @@ export function initLecture(tabs) {
     render();
     paintHl({ scroll });
     markLeft(n);
-    if (announce) say(`講記音檔已定位到 ${fmt(part0.t0)}，按播放開始`);
+    if (announce) say(`${name}音檔已定位到 ${fmt(part0.t0)}，按播放開始`);
   }
 
   /** 換到這個單位的第 pi 段音檔（可能是另一面）；wantPlay 時載入完成就播。u 是自動單位序號（指定範圍可為 null）。 */
@@ -367,7 +389,7 @@ export function initLecture(tabs) {
       if (advance()) return;
       audio.pause();
       audio.currentTime = r.end;
-      say('本段講記播完，已暫停');
+      say(`本段${name}播完，已暫停`);
       endHint();
       updateProgress();
       return;
@@ -394,7 +416,9 @@ export function initLecture(tabs) {
         return;
       }
     }
-    for (const a of document.querySelectorAll('audio.lect-audio')) a.pause();
+    for (const a of document.querySelectorAll('audio.lect-audio, audio.lb-audio')) {
+      if (a !== audio) a.pause();
+    }
     const p = audio.play();
     if (p && typeof p.catch === 'function') {
       p.catch(() => {
@@ -434,7 +458,7 @@ export function initLecture(tabs) {
   });
   audio.addEventListener('error', () => {
     playAfterLoad = false;
-    label.textContent = '講記音檔載入失敗，請稍後再試。';
+    label.textContent = `${name}音檔載入失敗，請稍後再試。`;
     setPlayingUi(false);
   });
   audio.addEventListener('timeupdate', updateProgress);
@@ -442,7 +466,9 @@ export function initLecture(tabs) {
   document.addEventListener(
     'play',
     (e) => {
-      if (e.target instanceof Element && e.target.matches('audio.lect-audio')) audio.pause();
+      if (e.target instanceof Element && e.target !== audio && e.target.matches('audio.lect-audio, audio.lb-audio')) {
+        audio.pause();
+      }
     },
     true,
   );
@@ -669,8 +695,8 @@ export function initLecture(tabs) {
       : unitKey(target.ord, target.block);
     for (let k = from; k <= to; k++) {
       for (const el of frags.get(k) ?? []) {
-        el.dataset.j = key;
-        el.dataset.ja = '2';
+        el.dataset[attr] = key;
+        el.dataset[attrA] = '2';
       }
     }
     fix.from = null;
@@ -720,15 +746,17 @@ export function initLecture(tabs) {
       fixPickSentence(n);
       return;
     }
-    const ref = el.dataset.j;
+    const ref = el.dataset[attr];
     if (!ref) {
-      label.textContent = '這一句沒有對到講記音檔。';
+      label.textContent = `這一句沒有對到${name}音檔。`;
+      pendingPos = null;
       markLeft(null);
       return;
     }
-    setPos(ref, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n, scroll: true });
+    place(ref, { approx: el.dataset[attrA] === '1', fixed: el.dataset[attrA] === '2', n, scroll: true });
     // 沒有「合註」可跳的句子：自己切到講記分頁（有合註的句子由 sync.js 處理）
     const hasSent = el.querySelector('.sent[data-s]') || el.closest('.sent[data-s]');
+    if (!primary) return;
     if (!hasSent) setHash({ s: n });
     const here = tabs.current();
     if (!hasSent && here !== layer && here !== 'hezhu' && here !== 'comments' && tabs.usable(layer)) {
@@ -755,14 +783,14 @@ export function initLecture(tabs) {
   // 起始：網址帶 s= 時，把播放列定位到該句（不捲動、不播放）
   const s0 = parseHash().s;
   const first = s0 !== null ? frags.get(s0)?.[0] : null;
-  if (first?.dataset.j) {
-    setPos(first.dataset.j, { approx: first.dataset.ja === '1', fixed: first.dataset.ja === '2', n: s0, scroll: false, announce: false });
+  if (first?.dataset[attr]) {
+    place(first.dataset[attr], { approx: first.dataset[attrA] === '1', fixed: first.dataset[attrA] === '2', n: s0, scroll: false, announce: false });
   }
   addEventListener('hashchange', () => {
     const s = parseHash().s;
     const el = s !== null ? frags.get(s)?.[0] : null;
-    if (!el?.dataset.j || (cur && cur.n === s)) return;
-    setPos(el.dataset.j, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n: s, scroll: false, announce: false });
+    if (!el?.dataset[attr] || (cur && cur.n === s)) return;
+    place(el.dataset[attr], { approx: el.dataset[attrA] === '1', fixed: el.dataset[attrA] === '2', n: s, scroll: false, announce: false });
   });
   setPlayingUi(false);
 }

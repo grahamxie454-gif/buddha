@@ -67,6 +67,7 @@ export function initTabs(defaultLayer, syncLayer) {
     }
     for (const [c, p] of panels) p.hidden = c !== code;
     current = code;
+    document.dispatchEvent(new CustomEvent('layerchange', { detail: { layer: code } }));
     const panel = panels.get(code);
     if (panel) loadPanel(panel);
     if (scroller) scroller.scrollTop = scrollPos.get(code) ?? 0;

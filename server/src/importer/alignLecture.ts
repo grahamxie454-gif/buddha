@@ -156,6 +156,15 @@ export interface LectureInput {
 }
 
 const MIN_FRAGMENT = 5;
+/** 廣海明月、止觀初探的楷體引文常是短語，片段至少要這麼長才採用（避免誤配）。 */
+export const KAI_MIN_FRAGMENT = 8;
+
+export interface AlignOptions {
+  /** 解析一講（預設：日常講記，引文＝blockquote） */
+  parse?: (html: string, durationSec: number | null) => LectureParse;
+  /** 引文片段最少漢字數 */
+  minFragment?: number;
+}
 
 interface Anchor {
   start: number;
@@ -171,7 +180,10 @@ interface Anchor {
 export function alignLecture(
   sentences: ReadonlyArray<string>,
   lectures: ReadonlyArray<LectureInput>,
+  opts: AlignOptions = {},
 ): (LectureRef | null)[] {
+  const parse = opts.parse ?? parseLecture;
+  const minFragment = opts.minFragment ?? MIN_FRAGMENT;
   const out: (LectureRef | null)[] = sentences.map(() => null);
   if (sentences.length === 0 || lectures.length === 0) return out;
 
@@ -195,13 +207,13 @@ export function alignLecture(
 
   const anchors: Anchor[] = [];
   for (const lec of lectures) {
-    const parsed = parseLecture(lec.html, lec.durationSec);
+    const parsed = parse(lec.html, lec.durationSec);
     let cursor = 0;
     for (const q of parsed.quotes) {
       const frags = q.text
         .split(/[…⋯]+/u)
         .map(hanOnly)
-        .filter((f) => f.length >= MIN_FRAGMENT);
+        .filter((f) => f.length >= minFragment);
       if (frags.length === 0) continue;
       let p = full.indexOf(frags[0]!, cursor);
       if (p < 0) {
@@ -247,14 +259,96 @@ export function alignLecture(
   return out;
 }
 
+/** 原文句子上的屬性：日常講記 data-j／data-ja，廣海明月 data-g／data-ga，止觀初探 data-z／data-za。 */
+export type RefAttr = 'j' | 'g' | 'z';
+
 /** 在已加好 .sn 的原文 HTML 上，為每句加 `data-j="講次.區塊"` 與 `data-ja="0|1"`（只加屬性，不改文字）。 */
 export function tagLectureRefs(
   yuanwenHtml: string,
   refs: ReadonlyArray<LectureRef | null>,
+  attr: RefAttr = 'j',
 ): string {
   return yuanwenHtml.replace(/<span class="sn" data-n="(\d+)"/g, (m, n: string) => {
     const r = refs[Number(n) - 1];
     if (!r) return m;
-    return `<span class="sn" data-n="${n}" data-j="${r.ord}.${r.block}" data-ja="${r.approx ? 1 : 0}"`;
+    return `${m} data-${attr}="${r.ord}.${r.block}" data-${attr}a="${r.approx ? 1 : 0}"`;
   });
+}
+
+/**
+ * 廣海明月、止觀初探：講稿裡用楷體（span.scripture-kai）引原文；夾註（supannotation）不算引文。
+ * 時間區塊與日常講記相同（span.tc）。「引文」＝連續的楷體片段；一個區塊只要有引文就算有引文，
+ * 區塊內另有其他漢字就不是純引文。單位因此從引到原文的那一段開始，到下一次引原文之前。
+ */
+export function parseKaiLecture(html: string, durationSec: number | null): LectureParse {
+  const times: number[] = [];
+  const blockText: boolean[] = [false];
+  const blockQuote: boolean[] = [false];
+  const blockOther: boolean[] = [false];
+  const quotes: LectureQuote[] = [];
+  const stack: { kai: boolean; annot: boolean }[] = [];
+  let buf = '';
+  let bufBlock = 0;
+  const flush = () => {
+    if (hanOnly(buf).length >= KAI_MIN_FRAGMENT) {
+      quotes.push({ block: bufBlock, text: buf });
+      blockQuote[bufBlock] = true;
+    }
+    buf = '';
+  };
+  const parser = new Parser(
+    {
+      onopentag(name, attrs) {
+        const cls = (attrs.class ?? '').split(/\s+/);
+        const parent = stack[stack.length - 1];
+        if (name === 'span' && cls.includes('tc')) {
+          const t = Number(attrs['data-t']);
+          if (Number.isFinite(t) && t >= 0) {
+            flush();
+            times.push(t);
+            blockText.push(false);
+            blockQuote.push(false);
+            blockOther.push(false);
+          }
+          stack.push({ kai: false, annot: parent?.annot ?? false });
+          return;
+        }
+        stack.push({
+          kai: cls.includes('scripture-kai') || (parent?.kai ?? false),
+          annot:
+            cls.some((c) => c.startsWith('scripture-supannotation')) || (parent?.annot ?? false),
+        });
+      },
+      ontext(text) {
+        if (!HAN.test(text)) return;
+        blockText[blockText.length - 1] = true;
+        const top = stack[stack.length - 1];
+        if (top?.kai && !top.annot) {
+          if (buf === '') bufBlock = times.length;
+          buf += text;
+        } else {
+          // 夾註不打斷引文；其他漢字打斷
+          if (!top?.annot) {
+            flush();
+            blockOther[blockOther.length - 1] = true;
+          }
+        }
+      },
+      onclosetag() {
+        stack.pop();
+      },
+    },
+    { decodeEntities: true },
+  );
+  parser.write(html);
+  parser.end();
+  flush();
+  const blocks: LectureBlock[] = blockText.map((hasText, j) => ({
+    start: j === 0 ? 0 : times[j - 1]!,
+    end: j < times.length ? times[j]! : durationSec,
+    hasText,
+    hasQuote: blockQuote[j] ?? false,
+    pureQuote: (blockQuote[j] ?? false) && !(blockOther[j] ?? false),
+  }));
+  return { blocks, quotes, markers: times.length };
 }
