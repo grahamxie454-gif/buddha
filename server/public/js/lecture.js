@@ -7,6 +7,7 @@
 // 「連續播放」開啟時單位結尾不暫停，接著播下一個單位。
 import { buildUnits } from './lectureUnits.js';
 import { parseHash, setHash } from './hashstate.js';
+import { scrollRangeToTop } from './scrollto.js';
 
 const HL_NAME = 'lect-sel';
 const hasHighlightApi = () =>
@@ -261,8 +262,8 @@ export function initLecture(tabs) {
       for (const e of els) e.classList.add('is-sync-target');
       lastTarget = els;
     }
-    if (scroll && tabs.current() === layer && els[0]) {
-      els[0].scrollIntoView({ block: 'start', behavior: smooth() });
+    if (scroll && tabs.current() === layer && parts[0]) {
+      scrollRangeToTop(parts[0].range, panelEl() ?? document.body, smooth());
     }
   }
 

@@ -187,6 +187,11 @@
   content-visibility: auto;
   contain-intrinsic-size: auto 3.2rem;
 }
+/* 展開的那則要照真實高度排版：content-visibility 會把沒畫過的內容估成 3.2rem，
+   捲到講記某段時目標位置會一路飄掉（點原文句子後講記起點沒有置頂）。 */
+.lect[open] {
+  content-visibility: visible;
+}
 .lect-summary {
   cursor: pointer;
   padding: 0.6rem 0.9rem;

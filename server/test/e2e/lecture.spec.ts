@@ -290,6 +290,27 @@ test('點單位內的一句：同單位的原文句子與四家合註一起標�
   expect(covered).toBe(true);
 });
 
+test('點原文一句：講記對應單位的起點捲到講記面板最上方（再遠也一樣）', async ({ page }) => {
+  await page.getByRole('tab', { name: /日常老和尚講記/ }).click();
+  const sents = page.locator('#yuanwen-content .sn[data-j]');
+  const cnt = await sents.count();
+  for (const i of [3, Math.floor(cnt / 2), cnt - 3]) {
+    await sents.nth(i).click();
+    await expect
+      .poll(
+        () =>
+          page.evaluate(() => {
+            const h = CSS.highlights.get('lect-sel');
+            const r = h ? ([...h][0] as Range).getClientRects()[0] : null;
+            const pane = document.querySelector('#panel-jiangji')!.closest('.pane-scroll')!;
+            return r ? Math.round(r.top - pane.getBoundingClientRect().top) : null;
+          }),
+        { message: `第 ${i} 句的講記起點離面板頂端的距離` },
+      )
+      .toBeLessThan(40);
+  }
+});
+
 test('沒有對到講記的句子：提示，不改變播放位置', async ({ page }) => {
   const none = page.locator('#yuanwen-content .sn[data-n]:not([data-j])').first();
   if ((await none.count()) === 0) test.skip(true, '本段每句都有對應');
