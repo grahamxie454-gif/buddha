@@ -86,6 +86,14 @@ test('播放列固定在畫面底部，一開始提示點選原文', async ({ pa
   await expect(page.locator('#lb-play')).toHaveText('播放');
 });
 
+test('講記分頁各則不再有重複的原播放條（底部播放列取代）', async ({ page }) => {
+  await page.getByRole('tab', { name: /日常老和尚講記/ }).click();
+  await page.locator('#panel-jiangji .lect').first().locator('summary').click();
+  const bars = page.locator('#panel-jiangji audio.lect-audio');
+  expect(await bars.count()).toBeGreaterThan(0);
+  for (let i = 0; i < (await bars.count()); i++) await expect(bars.nth(i)).toBeHidden();
+});
+
 test('點一句：定位到該段起點（不自動播放）、講記分頁標亮對應段落、句子標色', async ({ page }) => {
   const el = exactSentence(page).nth(3);
   const j = (await el.getAttribute('data-j'))!;

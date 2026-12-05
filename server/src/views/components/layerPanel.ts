@@ -10,11 +10,17 @@ const HEZHU_LEGEND = html`<div class="legend" role="group" aria-label="顏色說
   <span class="legend-base">黑字為廣論原文</span>
 </div>`;
 
-function media(url: string | null): Raw {
+function media(url: string | null, wired: boolean): Raw {
   const m = classifyMedia(url);
   if (!m) return html``;
   if (m.kind === 'audio') {
-    return html`<audio class="lect-audio" controls preload="none" src="${m.url}">
+    return html`<audio
+      class="lect-audio"
+      ${wired ? html`data-wired="1"` : ''}
+      controls
+      preload="none"
+      src="${m.url}"
+    >
       <a href="${m.url}">下載音檔</a>
     </audio>`;
   }
@@ -25,14 +31,14 @@ function media(url: string | null): Raw {
   </p>`;
 }
 
-function lectureItem(item: ContentRow): Raw {
+function lectureItem(item: ContentRow, wired: boolean): Raw {
   return html`<details class="lect" data-ord="${item.ord}">
     <summary class="lect-summary">
       <span class="lect-title">${item.title ?? `第 ${item.ord + 1} 則`}</span>
     </summary>
     <div class="lect-body">
       ${item.rangeText ? html`<p class="lect-range">${item.rangeText}</p>` : ''}
-      ${media(item.audioUrl)}
+      ${media(item.audioUrl, wired)}
       <div class="content prose">${raw(item.html)}</div>
       ${sourceLine(item.source)}
     </div>
@@ -63,7 +69,7 @@ export function layerPanelBody(layer: LayerRow, items: ContentRow[]): Raw {
           </div>`
         : ''
     }
-    ${items.map(lectureItem)}${layerNotice(layer)}`;
+    ${items.map((i) => lectureItem(i, layer.code === 'jiangji'))}${layerNotice(layer)}`;
   }
   const item = items[0]!;
   return html`${layer.kind === 'hezhu' ? HEZHU_LEGEND : ''}
