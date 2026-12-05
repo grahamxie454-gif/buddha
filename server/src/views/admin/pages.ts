@@ -1,5 +1,6 @@
 import type { CommentRow } from '../../db/queries/comments.js';
 import { VISIBILITY_LABEL } from '../../services/comments.js';
+import { commentExcerpt } from '../../services/text.js';
 import type {
   AdminUserRow,
   BookAdminRow,
@@ -853,9 +854,7 @@ export function commentsAdminPage(
                         ${
                           c.deleted
                             ? html`<span class="muted">（作者已刪除）</span>`
-                            : html`<span class="cm-body"
-                                >${c.body.length > 120 ? `${c.body.slice(0, 120)}…` : c.body}</span
-                              >`
+                            : html`<span class="cm-body">${commentExcerpt(c.body, 120)}</span>`
                         }
                         ${
                           c.hidden

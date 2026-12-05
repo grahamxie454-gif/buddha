@@ -2,7 +2,7 @@ import type { OwnCommentRow } from '../db/queries/comments.js';
 import type { Viewer } from '../services/access.js';
 import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { VISIBILITY_LABEL } from '../services/comments.js';
-import { excerptOf, formatTaipei } from '../services/text.js';
+import { commentExcerpt, formatTaipei } from '../services/text.js';
 import { html, type Raw } from './html.js';
 import { renderPage } from './layout.js';
 
@@ -58,7 +58,7 @@ function segmentBlock(code: string, g: SegGroup): Raw {
           <span class="tag">${vis}</span>${c.isReply ? html`<span class="tag">回覆</span>` : ''}${
             c.hidden ? html`<span class="tag">已被隱藏</span>` : ''
           }
-          <a class="my-note-excerpt" href="${href}">${excerptOf(c.body)}</a>
+          <a class="my-note-excerpt" href="${href}">${commentExcerpt(c.body)}</a>
           <time class="note-time" datetime="${c.createdAt.toISOString()}"
             >${formatTaipei(c.createdAt)}</time
           >

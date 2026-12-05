@@ -1331,7 +1331,8 @@ html.lect-fix details.lect .content blockquote:hover {
   color: var(--fg);
 }
 .cm-body {
-  white-space: pre-wrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
   overflow-wrap: anywhere;
 }
 .cm-gone,
@@ -1366,4 +1367,59 @@ html.lect-fix details.lect .content blockquote:hover {
   background: var(--bg);
   border: 1px solid var(--rule);
   border-radius: 6px;
+}
+
+/* ---------- 留言內容的簡易 Markdown 與編輯工具列（ADR 0056） ---------- */
+.cm-body > :first-child {
+  margin-top: 0;
+}
+.cm-body > :last-child {
+  margin-bottom: 0;
+}
+.cm-body .md-p,
+.cm-body ul,
+.cm-body ol {
+  margin: 0 0 0.5em;
+}
+.cm-body ul,
+.cm-body ol {
+  padding-inline-start: 1.5em;
+}
+.cm-body li > ul,
+.cm-body li > ol {
+  margin: 0.15em 0 0;
+}
+.cm-body .md-quote {
+  margin: 0 0 0.5em;
+  padding: 0.1em 0.8em;
+  border-inline-start: 3px solid var(--kin);
+  color: var(--muted, inherit);
+}
+.cm-body .md-ind-1 {
+  margin-inline-start: 2em;
+}
+.cm-body .md-ind-2 {
+  margin-inline-start: 4em;
+}
+.cm-body .md-ind-3 {
+  margin-inline-start: 6em;
+}
+.cm-body .md-ind-4,
+.cm-body .md-ind-5 {
+  margin-inline-start: 8em;
+}
+.md-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+}
+.md-tool {
+  min-width: 2.4rem;
+}
+.md-tool.md-b {
+  font-weight: 700;
+}
+.md-tool.md-i {
+  font-style: italic;
 }

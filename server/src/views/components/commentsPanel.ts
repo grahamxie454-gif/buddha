@@ -44,6 +44,9 @@ export function commentsPanel(d: {
         placeholder="寫下心得、問題或提醒…"
         aria-describedby="cm-counter"
       ></textarea>
+      <p class="cm-md-hint">
+        上方按鈕可設定樣式；也可直接輸入 **粗體**、*斜體*、「- 」項目、「1. 」編號、「&gt; 」引用。
+      </p>
       <fieldset class="cm-vis">
         <legend>誰看得到</legend>
         <label><input type="radio" name="cm-vis" value="private" checked /> 私人（只有我）</label>

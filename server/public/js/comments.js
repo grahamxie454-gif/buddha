@@ -1,7 +1,9 @@
 // 原文逐句留言（ADR 0053）與整段留言（ADR 0054，取代舊的個人筆記）。
 // 點左欄原文一句，右欄「留言」分頁顯示那一句的留言；沒選句子時列出全段的留言（整段在最前、其後依句序）；
-// 輸入框隨時可用，可選「這一句」或「整段」。所有內容一律以 textContent 寫入，不當成 HTML。
+// 輸入框隨時可用，可選「這一句」或「整段」。留言內容是簡易 Markdown（ADR 0056），一律用 createElement 建 DOM（mdToDom），不經 innerHTML。
 import { parseHash } from './hashstate.js';
+import { mdToDom } from './md.js';
+import { attachToolbar } from './mdedit.js';
 import { request } from './request.js';
 
 const taipei = (iso) =>
@@ -36,6 +38,7 @@ export function initComments() {
   const quoteEl = root.querySelector('.cm-quote');
   const form = root.querySelector('.cm-form');
   const input = form.querySelector('.cm-input');
+  attachToolbar(input);
   const counter = form.querySelector('.note-counter');
   const save = form.querySelector('.cm-save');
   const errorBox = form.querySelector('.cm-error');
@@ -128,7 +131,9 @@ export function initComments() {
         why.textContent = `已隱藏（只有你和管理者看得到）：${c.hiddenReason ?? ''}${c.hiddenBy ? `\u3000— ${c.hiddenBy}` : ''}`;
         li.append(why);
       }
-      li.append(el('div', 'cm-body', c.body));
+      const bodyEl = el('div', 'cm-body');
+      bodyEl.append(mdToDom(c.body));
+      li.append(bodyEl);
     }
 
     const actions = el('div', 'cm-actions');
@@ -318,6 +323,7 @@ export function initComments() {
     ok.type = 'submit';
     const cancel = button('取消', '', () => f.remove());
     f.append(lab, field, el('div', 'cm-inline-actions'));
+    if (multiline) attachToolbar(field);
     f.lastChild.append(ok, cancel);
     f.addEventListener('submit', async (e) => {
       e.preventDefault();

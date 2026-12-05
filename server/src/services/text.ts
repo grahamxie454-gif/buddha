@@ -18,3 +18,22 @@ export function excerptOf(body: string, max = EXCERPT_CHARS): string {
 export function formatTaipei(d: Date): string {
   return new Date(d.getTime() + 8 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
 }
+
+/**
+ * 留言摘要（ADR 0056）：先去掉 Markdown 標記（粗體、斜體、項目、編號、引用），再照 excerptOf 取摘要。
+ * 與 public/js/md.js 的 mdPlain 規則一致；這裡不 import 它，因為伺服器建置不含 public/。
+ */
+export function commentExcerpt(body: string, max = EXCERPT_CHARS): string {
+  const plain = body
+    .split(/\r?\n/)
+    .map((l) =>
+      l
+        .replace(/^[ \t\u3000]*(?:[-*\u2022]|\d{1,3}[.)])[ \t]+/, '')
+        .replace(/^[ \t]{0,3}>[ \t]?/, '')
+        .replace(/\\([*\\])/g, '$1'),
+    )
+    .join('\n')
+    .replace(/\*\*(\S(?:.*?\S)?)\*\*/g, '$1')
+    .replace(/\*(\S(?:[^*]*?\S)?)\*/g, '$1');
+  return excerptOf(plain, max);
+}

@@ -210,3 +210,49 @@ test('整段留言（取代舊筆記）：不選句子就能寫，列在全段�
   await expect(page).toHaveURL(/\/lamrim\/4\.1\.1\.1\/#layer=comments/);
   await expect(page.locator('#panel-comments')).toBeVisible();
 });
+
+test('樣式工具列（ADR 0056）：粗體、斜體、項目、編號、縮排、引用；顯示成排版，內容仍不被當成 HTML', async ({
+  page,
+}) => {
+  await login(page, 'member@example.com');
+  await openComments(page);
+  const input = page.locator('#cm-input');
+  const tool = (name: string) => page.locator('.cm-form .md-toolbar').getByRole('button', { name });
+
+  await input.fill('重點在這裡');
+  await input.selectText();
+  await tool('粗體').click();
+  await expect(input).toHaveValue('**重點在這裡**');
+  await tool('粗體').click(); // 再按一次拿掉
+  await expect(input).toHaveValue('重點在這裡');
+  await page.keyboard.press('Control+i'); // 快速鍵
+  await expect(input).toHaveValue('*重點在這裡*');
+
+  await input.fill('甲\n乙\n丙');
+  await input.selectText();
+  await tool('項目').click();
+  await expect(input).toHaveValue('- 甲\n- 乙\n- 丙');
+  await tool('編號').click();
+  await expect(input).toHaveValue('1. 甲\n2. 乙\n3. 丙');
+  await tool('加縮排').click();
+  await expect(input).toHaveValue('  1. 甲\n  2. 乙\n  3. 丙');
+  await tool('減縮排').click();
+  await tool('項目').click();
+  await input.press('Control+z'); // 復原上一步：回到編號
+  await expect(input).toHaveValue('1. 甲\n2. 乙\n3. 丙');
+
+  await input.fill('**粗** 與 *斜* 與 <b>x</b>\n- 一\n  - 一之一\n- 二\n\n> 引文');
+  await page.locator('.cm-save').click();
+  const body = page.locator('.cm-item .cm-body');
+  await expect(body.locator('strong')).toHaveText('粗');
+  await expect(body.locator('em')).toHaveText('斜');
+  await expect(body.locator('ul > li')).toHaveCount(3);
+  await expect(body.locator('ul ul > li')).toHaveText('一之一');
+  await expect(body.locator('blockquote')).toHaveText('引文');
+  await expect(body).toContainText('<b>x</b>');
+  expect(await page.evaluate(() => document.querySelectorAll('.cm-body b').length)).toBe(0);
+
+  // 編輯時也有工具列
+  await page.getByRole('button', { name: '編輯', exact: true }).click();
+  await expect(page.locator('.cm-inline .md-toolbar')).toBeVisible();
+});
