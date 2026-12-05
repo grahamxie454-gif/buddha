@@ -68,7 +68,7 @@ BASE_URL=https://你的電腦名.你的tailnet名.ts.net      # 與第 3 步登�
 GOOGLE_CLIENT_ID=1234567890-abcdefg.apps.googleusercontent.com
 GOOGLE_CLIENT_SECRET=GOCSPX-xxxxxxxxxxxxxxxxxxxx
 OWNER_EMAIL=你的Google帳號@gmail.com
-SESSION_SECRET=（執行 openssl rand -hex 32 產生，貼上結果）
+SESSION_SECRET=（隨機字串；Windows 不需要 openssl，產生方式見 INSTALL.md「產生兩個隨機密碼」）
 ```
 
 然後重啟網站讓設定生效：

@@ -177,6 +177,8 @@ nano .env
 
 ### 產生兩個隨機密碼
 
+Windows 內建的 PowerShell 沒有 `openssl` 指令，請用下面的 PowerShell 版本；macOS／Linux 才用 `openssl`。
+
 ```powershell
 # 執行兩次，各複製一組結果
 $b = New-Object byte[] 32; [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($b); ($b | ForEach-Object { $_.ToString('x2') }) -join ''
