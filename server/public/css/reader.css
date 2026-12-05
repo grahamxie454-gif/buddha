@@ -1135,3 +1135,51 @@ html.js .js-fallback {
     justify-content: space-between;
   }
 }
+
+/* ---------- 講記對應的修正與回報（ADR 0047） ---------- */
+.lb-fix {
+  margin-top: 0.4rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px dashed var(--kin);
+  border-radius: 0.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+}
+.lb-fix[hidden] {
+  display: none;
+}
+.lb-fix-msg {
+  margin: 0;
+  flex: 1 1 18rem;
+  color: var(--kin-hi);
+}
+.lb-fix-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.sn.is-fix-range {
+  background: var(--sync-bg);
+  outline: 2px dashed var(--accent);
+  outline-offset: 1px;
+}
+html.lect-fix details.lect .content p,
+html.lect-fix details.lect .content blockquote {
+  cursor: pointer;
+}
+html.lect-fix details.lect .content p:hover,
+html.lect-fix details.lect .content blockquote:hover {
+  outline: 1px dashed var(--accent);
+  outline-offset: 2px;
+}
+
+/* 選一句原文後，沒有對應的層：淡化變灰（位置不動，仍可點開） */
+.tab.is-nomatch {
+  opacity: 0.55;
+}
+.tab.is-nomatch::after {
+  content: '・無對應';
+  font-size: 0.75em;
+}

@@ -35,10 +35,12 @@ import {
   adminHomePage,
   auditPage,
   classesPage,
+  lectureReportsPage,
   classPage,
   usersPage,
   type SegmentGroup,
 } from '../views/admin/pages.js';
+import { listReports, resolveReport } from '../services/lectureFix.js';
 import type { RouteDeps } from './deps.js';
 
 type Body = Record<string, unknown>;
@@ -183,6 +185,31 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
     page(reply, 200, await renderHome(req, takeFlash(req, reply, deps.baseUrl)));
   app.get('/admin', home);
   app.get('/admin/', home);
+
+  // ---- 講記對應回報（ADR 0047）：站主看全部、班長看自己班的 ----
+  const reportScope = (v: Viewer) =>
+    v.isOwner ? ({ all: true } as const) : { classIds: leaderClassIds(v) };
+  const renderReports = async (req: FastifyRequest, flash?: Flash | null) => {
+    const v = await me(req);
+    return lectureReportsPage(v, await listReports(deps.pool, reportScope(v)), flash);
+  };
+  app.get('/admin/lecture-reports', async (req, reply) =>
+    page(reply, 200, await renderReports(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  app.post('/admin/lecture-reports/:id/done', async (req, reply) => {
+    const id = parseId((req.params as { id: string }).id);
+    if (id === null) return notFound(req, reply);
+    const v = await me(req);
+    const r = await resolveReport(deps.pool, actorOf(v), id, reportScope(v));
+    if (!r.ok) return notFound(req, reply);
+    return finish(
+      req,
+      reply,
+      { ok: true, kind: 'ok', message: r.message },
+      '/admin/lecture-reports',
+      (f) => renderReports(req, f),
+    );
+  });
 
   // ---- 使用者（站主）----
   app.get('/admin/users', ownerOnly, async (req, reply) =>

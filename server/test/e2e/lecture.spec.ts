@@ -212,3 +212,131 @@ test('無障礙：播放列沒有 axe 違規；窄螢幕仍固定在底部', asy
     await page.screenshot({ path: join(SHOTS, 'lecture-mobile.png') });
   }
 });
+
+test.describe('沒有對應的頁籤淡化變灰（ADR 0047）', () => {
+  test('這一句在講記沒有對應：講記頁籤變灰並標「無對應」，位置不動、仍可點開；取消選取後恢復', async ({
+    page,
+  }) => {
+    // 讓一句沒有講記對應：拿掉它的 data-j
+    const n = await exactSentence(page).nth(3).getAttribute('data-n');
+    await page.evaluate((k) => {
+      for (const el of document.querySelectorAll(`#yuanwen-content .sn[data-n="${k}"]`)) {
+        el.removeAttribute('data-j');
+      }
+    }, n);
+    const tabs = await page.locator('[role="tab"]').allTextContents();
+    await page.locator(`#yuanwen-content .sent[data-s="${n}"]`).first().click();
+    const lect = page.locator('#tab-jiangji');
+    await expect(lect).toHaveClass(/is-nomatch/);
+    await expect(lect).toHaveAttribute('title', /沒有對應/);
+    if (SHOTS) {
+      mkdirSync(SHOTS, { recursive: true });
+      await page.screenshot({ path: join(SHOTS, 'lecture-tab-dimmed.png') });
+    }
+    await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
+    // 頁籤順序與數量不變，仍可點開
+    expect(await page.locator('[role="tab"]').allTextContents()).toEqual(tabs);
+    await lect.click();
+    await expect(page.locator('#panel-jiangji')).toBeVisible();
+    // 再點同一句取消選取：恢復
+    await page.locator(`#yuanwen-content .sent[data-s="${n}"]`).first().click();
+    await expect(lect).not.toHaveClass(/is-nomatch/);
+  });
+
+  test('有對應的句子：兩個逐句層的頁籤都不變灰；沒有逐句對應的層從不變灰', async ({ page }) => {
+    await exactSentence(page).nth(3).click();
+    if (SHOTS) {
+      mkdirSync(SHOTS, { recursive: true });
+      await page.screenshot({ path: join(SHOTS, 'lecture-tabs-normal.png') });
+    }
+    await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
+    await expect(page.locator('#tab-ghmy')).not.toHaveClass(/is-nomatch/);
+  });
+});
+
+test.describe('修正對應（班長）與回報（同學）', () => {
+  const asUser = async (page: Page, email: string) => {
+    const res = await page.request.post('/auth/test-login', { data: { email } });
+    expect(res.ok()).toBe(true);
+    await page.goto(SEG);
+    await page.locator('#lect-bar').waitFor();
+  };
+  const mapping = (page: Page, n: string | null) =>
+    page.evaluate((k) => {
+      const el = document.querySelector<HTMLElement>(`#yuanwen-content .sn[data-n="${k}"]`)!;
+      return [el.dataset.j, el.dataset.ja];
+    }, n);
+
+  test('班長：進入修正模式 → 點原文句 → 點講記正確段落 → 儲存；重新整理後仍在；還原自動', async ({
+    page,
+  }) => {
+    await asUser(page, 'pl-leader@example.com');
+    await expect(page.locator('#lb-report')).toHaveCount(0);
+    await page.locator('#lb-fix-open').click();
+    await expect(page.locator('#lb-fix')).toBeVisible();
+    await expect(page.locator('#lb-fix-save')).toBeDisabled();
+
+    const el = exactSentence(page).nth(3);
+    const n = await el.getAttribute('data-n');
+    const [, before] = (await mapping(page, n)) as string[];
+    expect(before).toBe('0');
+    await el.click();
+    await expect(page.locator('#lb-fix-msg')).toContainText(`已選第 ${n} 句`);
+    // 修正模式下點句子只是選範圍，不會觸發合註的對應
+    await expect(page.locator('#yuanwen-content .sent.is-selected')).toHaveCount(0);
+    await expect(el).toHaveClass(/is-fix-range/);
+
+    // 到講記分頁點一個「不同」的段落（第 1 則的第 5 個有文字的段落）
+    await page.locator('#tab-jiangji').click();
+    const paras = page.locator('#panel-jiangji details.lect[data-ord="0"] .content > p');
+    await expect(paras.nth(12)).toBeVisible();
+    await paras.nth(12).click();
+    await expect(page.locator('#lb-fix-msg')).toContainText('已選講記');
+    await expect(page.locator('#lb-fix-save')).toBeEnabled();
+    if (SHOTS) {
+      mkdirSync(SHOTS, { recursive: true });
+      await page.screenshot({ path: join(SHOTS, 'lecture-fix-mode.png') });
+    }
+    await page.locator('#lb-fix-save').click();
+    await expect(page.locator('#lb-fix-msg')).toContainText('已修正第');
+    const [j, ja] = (await mapping(page, n)) as string[];
+    expect(ja).toBe('2');
+
+    // 重新整理後仍是人工修正（存在資料庫、全站生效）
+    await page.reload();
+    await page.locator('#lect-bar').waitFor();
+    expect(await mapping(page, n)).toEqual([j, '2']);
+    // 另一個人（訪客）也看得到
+    const guest = await page
+      .context()
+      .browser()!
+      .newContext({ baseURL: page.url().split('/lamrim')[0] });
+    const gp = await guest.newPage();
+    await gp.goto(SEG);
+    expect(await mapping(gp, n)).toEqual([j, '2']);
+    await guest.close();
+
+    // 還原自動
+    await page.locator('#lb-fix-open').click();
+    await exactSentence(page).nth(0).waitFor();
+    await page.locator(`#yuanwen-content .sn[data-n="${n}"]`).first().click();
+    await page.locator('#lb-fix-reset').click();
+    await page.locator('#lect-bar').waitFor();
+    await expect.poll(async () => (await mapping(page, n))[1]).toBe('0');
+  });
+
+  test('一般同學：看不到修正按鈕；選一句後可按「這句對錯了」，同一句重複回報提示已回報過', async ({
+    page,
+  }) => {
+    await asUser(page, 'pl-member@example.com');
+    await expect(page.locator('#lb-fix-open')).toHaveCount(0);
+    await expect(page.locator('#lb-report')).toBeDisabled();
+    await exactSentence(page).nth(2).click();
+    await expect(page.locator('#lb-report')).toBeEnabled();
+    await page.locator('#lb-report').click();
+    await expect(page.locator('#lb-label')).toContainText('已回報給班長');
+    await page.locator('#lb-report').click();
+    await expect(page.locator('#lb-label')).toContainText('已回報過');
+  });
+});

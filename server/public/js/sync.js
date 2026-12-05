@@ -118,6 +118,8 @@ export function initSync(tabs, syncLayer) {
   }
 
   left.addEventListener('click', (e) => {
+    // 講記「修正對應」模式：點句子只是選修正範圍，不跳合註
+    if (document.documentElement.classList.contains('lect-fix')) return;
     const el = e.target instanceof Element ? e.target.closest('.sent[data-s]') : null;
     if (!el || !left.contains(el)) return;
     // 正在選取文字（要複製）時不當作點選
@@ -129,6 +131,7 @@ export function initSync(tabs, syncLayer) {
   });
   left.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' && e.key !== ' ') return;
+    if (document.documentElement.classList.contains('lect-fix')) return;
     const el = e.target instanceof Element ? e.target.closest('.sent[data-s]') : null;
     if (!el || e.target !== el) return;
     e.preventDefault();

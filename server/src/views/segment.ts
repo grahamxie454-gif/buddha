@@ -54,7 +54,14 @@ export interface SegmentPageData {
   /** 逐句對應的層代號（四家合註；此人看不到該層或本段沒有對到的句子時為 null） */
   syncLayer?: string | null;
   /** 原文逐句對應到講記音檔（日常老和尚講記）：層代號與各講的音檔、時間區塊；沒有對到的句子時省略 */
-  lecture?: { layer: string; tracks: LectureTrack[] } | null;
+  lecture?: {
+    layer: string;
+    tracks: LectureTrack[];
+    /** 站主或班長：可進入「修正對應」 */
+    canFix: boolean;
+    /** 一般登入者：可按「這句對錯了」回報 */
+    canReport: boolean;
+  } | null;
 }
 
 export function layerTabId(code: string): string {
@@ -198,7 +205,7 @@ function pageLineBar(d: SegmentPageData): Raw {
 }
 
 /** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
-function lectureBar(lec: { layer: string; tracks: LectureTrack[] }): Raw {
+function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
   const tracks = JSON.stringify(
     lec.tracks.map((t) => ({
       ord: t.ord,
@@ -214,6 +221,8 @@ function lectureBar(lec: { layer: string; tracks: LectureTrack[] }): Raw {
     aria-label="講記音檔播放列"
     data-layer="${lec.layer}"
     data-tracks="${tracks}"
+    ${lec.canFix ? html`data-can-fix="1"` : ''}
+    ${lec.canReport ? html`data-can-report="1"` : ''}
   >
     <audio id="lect-audio" preload="none"></audio>
     <p class="lb-label" id="lb-label">點選一句原文，講記音檔會定位到對應處，按「播放」開始。</p>
@@ -258,8 +267,46 @@ function lectureBar(lec: { layer: string; tracks: LectureTrack[] }): Raw {
         >
         <label><input type="checkbox" id="lb-cont" /> 連續播放</label>
         <button type="button" class="btn btn-small" id="lb-see">看講記文字</button>
+        ${
+          lec.canFix
+            ? html`<button
+                type="button"
+                class="btn btn-small"
+                id="lb-fix-open"
+                aria-pressed="false"
+              >
+                修正對應
+              </button>`
+            : ''
+        }
+        ${
+          lec.canReport
+            ? html`<button type="button" class="btn btn-small" id="lb-report" disabled>
+                這句對錯了
+              </button>`
+            : ''
+        }
       </div>
     </div>
+    ${
+      lec.canFix
+        ? html`<div class="lb-fix" id="lb-fix" hidden>
+            <p class="lb-fix-msg" id="lb-fix-msg">
+              修正模式：① 在原文點起句、再點迄句（只修一句就點一次）② 到「講記」分頁點正確的段落 ③
+              按「儲存修正」。
+            </p>
+            <div class="lb-fix-btns">
+              <button type="button" class="btn btn-small lb-play" id="lb-fix-save" disabled>
+                儲存修正
+              </button>
+              <button type="button" class="btn btn-small" id="lb-fix-reset" disabled>
+                還原自動
+              </button>
+              <button type="button" class="btn btn-small" id="lb-fix-exit">離開修正模式</button>
+            </div>
+          </div>`
+        : ''
+    }
     <p class="visually-hidden" id="lb-live" role="status" aria-live="polite"></p>
   </div>`;
 }

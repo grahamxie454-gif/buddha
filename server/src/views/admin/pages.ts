@@ -8,6 +8,7 @@ import type {
 } from '../../db/queries/admin.js';
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
+import type { ReportRow } from '../../services/lectureFix.js';
 import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';
 import { adminPage, csrfField, fmtTime } from './layout.js';
@@ -670,6 +671,81 @@ export function auditPage(d: AuditPageData): string {
     title: '操作紀錄',
     section: 'audit',
     path: '/admin/audit',
+    body,
+  });
+}
+
+// ---------- 講記回報（ADR 0047） ----------
+
+export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Flash | null) {
+  const open = rows.filter((r) => r.status === 'open');
+  const done = rows.filter((r) => r.status === 'done');
+  const table = (list: ReportRow[], withAction: boolean) =>
+    list.length === 0
+      ? html`<p class="muted">沒有資料。</p>`
+      : html`<table class="admin-table">
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>班級</th>
+              <th>回報者</th>
+              <th>段與句</th>
+              <th>備註</th>
+              ${withAction ? html`<th><span class="visually-hidden">操作</span></th>` : ''}
+            </tr>
+          </thead>
+          <tbody>
+            ${list.map(
+              (r) =>
+                html`<tr>
+                  <td>${fmtTime(r.createdAt)}</td>
+                  <td>${r.className ?? '（沒有班級）'}</td>
+                  <td>${r.reporter ?? '—'}</td>
+                  <td>
+                    <a href="/${r.scripture}/${r.segId}/#s=${r.n}">${r.segTitle} 第 ${r.n} 句</a
+                    ><br /><span class="muted">${r.excerpt}…</span>
+                  </td>
+                  <td>${r.note ?? '—'}</td>
+                  ${
+                    withAction
+                      ? html`<td>
+                          <form
+                            method="post"
+                            action="/admin/lecture-reports/${r.id}/done"
+                            class="inline-form"
+                          >
+                            ${csrfField(viewer)}
+                            <button class="btn btn-small" type="submit">
+                              標為已處理<span class="visually-hidden"
+                                >：${r.segTitle} 第 ${r.n} 句</span
+                              >
+                            </button>
+                          </form>
+                        </td>`
+                      : ''
+                  }
+                </tr>`,
+            )}
+          </tbody>
+        </table>`;
+  const body = html`<h1>講記對應回報</h1>
+    <p class="lead">
+      同學按「這句對錯了」的回報。點「段與句」到該句，用播放列的「修正對應」改正；修正後該句的回報會自動標為已處理。
+    </p>
+    <section aria-labelledby="h-open">
+      <h2 id="h-open">未處理（${open.length}）</h2>
+      ${table(open, true)}
+    </section>
+    <section aria-labelledby="h-done">
+      <h2 id="h-done">已處理</h2>
+      ${table(done, false)}
+    </section>`;
+  return adminPage({
+    viewer,
+    title: '講記回報',
+    section: 'reports',
+    path: '/admin/lecture-reports',
+    flash,
     body,
   });
 }

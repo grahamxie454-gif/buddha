@@ -1,4 +1,6 @@
 import type { FastifyPluginAsync } from 'fastify';
+import { applyLectureOverrides, loadOverrides } from '../services/lectureFix.js';
+import { canFixLecture } from './lectureFix.js';
 import {
   layerSizes,
   loadContent,
@@ -81,6 +83,20 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
       ? { ...rawYuanwen, html: markWeeklyBand(rawYuanwen.html, band) }
       : rawYuanwen;
 
+    // 日常老和尚講記：套用站主／班長的人工修正（ADR 0047）；原文有句子對到講記時，頁面底部加音檔播放列（ADR 0046）
+    const lecLayer = layers.others.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
+    let yuanwenOut = yuanwen;
+    if (lecLayer) {
+      const ov = await loadOverrides(deps.pool, seg.id);
+      if (ov.length > 0) yuanwenOut = { ...yuanwen, html: applyLectureOverrides(yuanwen.html, ov) };
+    }
+    const lecTracks =
+      lecLayer && yuanwenOut.html.includes('data-j="')
+        ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter(
+            (t) => t.audioUrl && t.blocks.length > 0,
+          )
+        : [];
+
     const tabs: PaneTab[] = layers.others.map((l) => {
       const s = sizes.get(l.id);
       const count = s?.count ?? 0;
@@ -108,14 +124,6 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         panel: notesPanel({ scripture: catalog.scripture.code, segId: seg.segId, notes }),
       });
     }
-    // 原文有句子對到日常老和尚講記時，頁面底部加音檔播放列（ADR 0046）
-    const lecLayer = layers.others.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
-    const lecTracks =
-      lecLayer && rawYuanwen.html.includes('data-j="')
-        ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter(
-            (t) => t.audioUrl && t.blocks.length > 0,
-          )
-        : [];
     const loginHref = `/auth/login?next=${encodeURIComponent(`/${catalog.scripture.code}/${seg.segId}/`)}`;
     const paneFooter = viewer
       ? html``
@@ -128,7 +136,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         viewer,
         baseUrl: deps.baseUrl,
         yuanwenLayer: layers.yuanwen,
-        yuanwen,
+        yuanwen: yuanwenOut,
         // meta description 一律取自未標示的原文（不含「本週起」標籤）
         descriptionHtml: rawYuanwen.html,
         tabs,
@@ -141,7 +149,14 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
         weekly,
         lecture:
-          lecLayer && lecTracks.length > 0 ? { layer: lecLayer.code, tracks: lecTracks } : null,
+          lecLayer && lecTracks.length > 0
+            ? {
+                layer: lecLayer.code,
+                tracks: lecTracks,
+                canFix: canFixLecture(viewer),
+                canReport: viewer !== null && !canFixLecture(viewer),
+              }
+            : null,
         // 班長（與站主，需有目前班級）可在原文上直接設定本週起點與終點
         weeklyClassId: cls && (cls.role === 'leader' || viewer?.isOwner === true) ? cls.id : null,
       }),

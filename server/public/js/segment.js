@@ -1,6 +1,7 @@
 import './layers.js';
 import { initDrawer } from './drawer.js';
 import { initLecture } from './lecture.js';
+import { initNoMatch } from './nomatch.js';
 import { initNotes } from './notes.js';
 import { initPageLine } from './pageline.js';
 import { saveProgress } from './progress.js';
@@ -18,6 +19,7 @@ if (reader) {
   const tabs = initTabs(defaultLayer, syncLayer || undefined);
   if (syncLayer) initSync(tabs, syncLayer);
   initLecture(tabs);
+  initNoMatch(syncLayer || undefined);
 }
 initNotes();
 initDrawer();

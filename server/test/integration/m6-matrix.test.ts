@@ -143,6 +143,23 @@ const ROWS: Row[] = [
     member: 403,
     leaderOther: 404,
   },
+  // 講記回報（ADR 0047）：班長看自己班的、站主看全部；:id 在矩陣裡填不成真的 id，所以處理一律 404（越權另有專門測試）
+  {
+    method: 'GET',
+    pattern: '/admin/lecture-reports',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 200,
+    owner: 200,
+  },
+  {
+    method: 'POST',
+    pattern: '/admin/lecture-reports/:id/done',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 404,
+    owner: 404,
+  },
   { method: 'GET', pattern: '/admin/audit', visitor: 302, member: 403, leaderOwn: 403, owner: 200 },
 ];
 

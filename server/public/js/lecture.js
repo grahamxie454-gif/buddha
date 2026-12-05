@@ -110,7 +110,9 @@ export function initLecture(tabs) {
     const idx = tb.indexOf(cur.block);
     label.textContent =
       `講記 ${t?.title ?? ''}\u3000${fmt(r?.start ?? 0)} – ${r?.end !== null && r?.end !== undefined ? fmt(r.end) : '結尾'}` +
-      (tb.length > 0 ? `\u3000（第 ${idx + 1}／${tb.length} 段${cur.approx ? '，解說中，位置約略' : ''}）` : '');
+      (tb.length > 0
+        ? `\u3000（第 ${idx + 1}／${tb.length} 段${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}）`
+        : '');
     $('lb-prev').disabled = idx <= 0;
     $('lb-next').disabled = idx < 0 || idx >= tb.length - 1;
     updateProgress();
@@ -209,9 +211,9 @@ export function initLecture(tabs) {
   }
 
   /** 定位到某講某區塊（不播放）。 */
-  function setPos(ord, block, { approx = false, n = null, scroll = true, announce = true } = {}) {
+  function setPos(ord, block, { approx = false, fixed = false, n = null, scroll = true, announce = true } = {}) {
     if (!loadTrack(ord)) return;
-    cur = { ord, block, approx, n };
+    cur = { ord, block, approx, fixed, n };
     const r = blockRange(ord, block);
     audio.pause();
     seekTo(r?.start ?? 0);
@@ -235,7 +237,7 @@ export function initLecture(tabs) {
         const end = b[1] ?? Infinity;
         if (t >= b[0] && t < end) {
           if (i !== cur.block && b[2]) {
-            cur = { ...cur, block: i, approx: false };
+            cur = { ...cur, block: i, approx: false, fixed: false };
             render();
             paintHl({ scroll: true });
           }
@@ -265,7 +267,7 @@ export function initLecture(tabs) {
       const tb = textBlocks(cur.ord);
       const next = tb[tb.indexOf(cur.block) + 1];
       if (next !== undefined) {
-        cur = { ...cur, block: next, approx: false };
+        cur = { ...cur, block: next, approx: false, fixed: false };
         render();
         paintHl({ scroll: true });
       }
@@ -335,7 +337,7 @@ export function initLecture(tabs) {
     const next = tb[tb.indexOf(cur.block) + dir];
     if (next === undefined) return;
     const wasPlaying = !audio.paused;
-    cur = { ...cur, block: next, approx: false };
+    cur = { ...cur, block: next, approx: false, fixed: false };
     const r = blockRange(cur.ord, next);
     seekTo(r?.start ?? 0);
     render();
@@ -372,6 +374,7 @@ export function initLecture(tabs) {
   // 講記分頁延後載入完成：補上標亮
   document.addEventListener('layerloaded', (e) => {
     const p = e.target instanceof Element ? e.target.closest('[role="tabpanel"]') : null;
+    if (p && p.dataset.layer === layer && fix) openAllItems();
     if (p && p.dataset.layer === layer && cur) paintHl({ scroll: false });
   });
   // 分頁切換到講記：標亮並捲到對應段落（用 hashchange 以外的點擊事件偵測）
@@ -380,9 +383,195 @@ export function initLecture(tabs) {
     if (tab && tab.dataset.layer === layer && cur) setTimeout(() => paintHl({ scroll: true }), 0);
   });
 
+
+  // ───── 修正對應（站主、班長）與回報（一般同學）：ADR 0047 ─────
+  const reader = document.querySelector('.reader');
+  const scriptureCode = reader?.dataset.scripture ?? '';
+  const segCode = reader?.dataset.segId ?? '';
+  const csrf = document.querySelector('meta[name="csrf-token"]')?.content ?? '';
+  const root = document.documentElement;
+  const fixBar = $('lb-fix');
+  const fixMsg = $('lb-fix-msg');
+  const fixOpen = $('lb-fix-open');
+  const reportBtn = $('lb-report');
+  /** @type {{from:number|null,to:number|null,awaitEnd:boolean,target:{ord:number,block:number}|null}|null} */
+  let fix = null;
+  let lastN = null;
+
+  async function api(method, url, body) {
+    const res = await fetch(url, {
+      method,
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf },
+      body: JSON.stringify(body),
+    });
+    let data = {};
+    try {
+      data = await res.json();
+    } catch {
+      // 略過
+    }
+    return { ok: res.ok, message: data.message ?? data.error ?? '操作失敗，請稍後再試。' };
+  }
+
+  function markFixRange() {
+    for (const [k, list] of frags) {
+      const on = fix && fix.from !== null && k >= fix.from && k <= (fix.to ?? fix.from);
+      for (const el of list) el.classList.toggle('is-fix-range', Boolean(on));
+    }
+  }
+
+  function updateFix() {
+    if (!fix) return;
+    markFixRange();
+    const parts = [];
+    if (fix.from === null) parts.push('① 在原文點要修正的起句');
+    else if (fix.awaitEnd) parts.push(`已選第 ${fix.from} 句；再點迄句（只修這一句就按下一步）`);
+    else parts.push(fix.from === fix.to ? `已選第 ${fix.from} 句` : `已選第 ${fix.from}～${fix.to} 句`);
+    if (fix.from !== null) {
+      if (fix.target) {
+        const tb = textBlocks(fix.target.ord);
+        const t = byOrd.get(fix.target.ord);
+        parts.push(`② 已選講記 ${t?.title ?? ''} 第 ${tb.indexOf(fix.target.block) + 1} 段`);
+      } else parts.push('② 到「講記」分頁點正確的段落');
+    }
+    fixMsg.textContent = `修正模式：${parts.join('；')}`;
+    $('lb-fix-save').disabled = !(fix.from !== null && fix.target);
+    $('lb-fix-reset').disabled = fix.from === null;
+  }
+
+  /** 修正模式：把講記各則全部展開，才點得到段落。 */
+  function openAllItems() {
+    for (const d of panelEl()?.querySelectorAll('details.lect') ?? []) d.open = true;
+  }
+
+  function setFixMode(on) {
+    fix = on ? { from: null, to: null, awaitEnd: false, target: null } : null;
+    root.classList.toggle('lect-fix', on);
+    if (fixBar) fixBar.hidden = !on;
+    fixOpen?.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (!on) markFixRange();
+    if (on) {
+      openAllItems();
+      updateFix();
+    }
+    say(on ? '已進入修正模式' : '已離開修正模式');
+  }
+
+  function fixPickSentence(n) {
+    if (!fix) return;
+    if (fix.from === null || !fix.awaitEnd) {
+      fix.from = n;
+      fix.to = n;
+      fix.awaitEnd = true;
+    } else {
+      fix.to = Math.max(fix.from, n);
+      fix.from = Math.min(fix.from, n);
+      fix.awaitEnd = false;
+    }
+    updateFix();
+  }
+
+  /** 講記分頁裡被點到的段落 → 區塊序號（在它之前的時間標記數）。 */
+  function blockOfNode(node) {
+    const item = node.closest('details.lect');
+    const body = item?.querySelector('.content');
+    if (!item || !body || !body.contains(node)) return null;
+    const para = node.closest('p, blockquote');
+    if (!para || !body.contains(para)) return null;
+    let j = 0;
+    for (const m of body.querySelectorAll('span.tc')) {
+      if (m.compareDocumentPosition(para) & Node.DOCUMENT_POSITION_FOLLOWING) j++;
+    }
+    return { ord: Number(item.dataset.ord), block: j };
+  }
+
+  document.addEventListener('click', (e) => {
+    if (!fix || !(e.target instanceof Element)) return;
+    const panel = e.target.closest('[role="tabpanel"]');
+    if (!panel || panel.dataset.layer !== layer || e.target.closest('summary, button, a, audio')) return;
+    const sel = getSelection();
+    if (sel && !sel.isCollapsed && sel.toString().trim() !== '') return;
+    const hit = blockOfNode(e.target);
+    if (!hit) return;
+    if (!blocksOf(hit.ord)[hit.block]?.[2]) {
+      say('這裡沒有文字，請點有講記文字的段落');
+      return;
+    }
+    fix.target = hit;
+    setPos(hit.ord, hit.block, { scroll: false, announce: false });
+    updateFix();
+  });
+
+  fixOpen?.addEventListener('click', () => setFixMode(!fix));
+  $('lb-fix-exit')?.addEventListener('click', () => setFixMode(false));
+  $('lb-fix-save')?.addEventListener('click', async () => {
+    if (!fix || fix.from === null || !fix.target) return;
+    const { from, to, target } = fix;
+    const r = await api('PUT', '/api/lecture-fix', {
+      scripture: scriptureCode,
+      segment: segCode,
+      from,
+      to,
+      item: target.ord,
+      block: target.block,
+    });
+    if (!r.ok) {
+      fixMsg.textContent = `沒有儲存：${r.message}`;
+      say(r.message);
+      return;
+    }
+    for (let k = from; k <= to; k++) {
+      for (const el of frags.get(k) ?? []) {
+        el.dataset.j = `${target.ord}.${target.block}`;
+        el.dataset.ja = '2';
+      }
+    }
+    fix.from = null;
+    fix.to = null;
+    fix.awaitEnd = false;
+    fix.target = null;
+    updateFix();
+    fixMsg.textContent = `${r.message}可繼續修正，或離開修正模式。`;
+    say(r.message);
+  });
+  $('lb-fix-reset')?.addEventListener('click', async () => {
+    if (!fix || fix.from === null) return;
+    const r = await api('DELETE', '/api/lecture-fix', {
+      scripture: scriptureCode,
+      segment: segCode,
+      from: fix.from,
+      to: fix.to,
+    });
+    if (!r.ok) {
+      fixMsg.textContent = `沒有還原：${r.message}`;
+      return;
+    }
+    say(r.message);
+    location.reload(); // 重新取得自動對應
+  });
+  reportBtn?.addEventListener('click', async () => {
+    if (lastN === null) return;
+    reportBtn.disabled = true;
+    const r = await api('POST', '/api/lecture-report', {
+      scripture: scriptureCode,
+      segment: segCode,
+      n: lastN,
+    });
+    label.textContent = r.message;
+    say(r.message);
+    reportBtn.disabled = false;
+  });
+
   // ───── 點原文一句 ─────
   function pick(el) {
     const n = Number(el.dataset.n);
+    lastN = n;
+    if (reportBtn) reportBtn.disabled = false;
+    if (fix) {
+      fixPickSentence(n);
+      return;
+    }
     const ref = el.dataset.j;
     if (!ref) {
       label.textContent = '這一句沒有對到講記音檔。';
@@ -390,7 +579,7 @@ export function initLecture(tabs) {
       return;
     }
     const [ord, block] = ref.split('.').map(Number);
-    setPos(ord, block, { approx: el.dataset.ja === '1', n, scroll: true });
+    setPos(ord, block, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n, scroll: true });
     // 沒有「合註」可跳的句子：自己切到講記分頁（有合註的句子由 sync.js 處理）
     const hasSent = el.querySelector('.sent[data-s]') || el.closest('.sent[data-s]');
     if (!hasSent) setHash({ s: n });
@@ -421,14 +610,14 @@ export function initLecture(tabs) {
   const first = s0 !== null ? frags.get(s0)?.[0] : null;
   if (first?.dataset.j) {
     const [ord, block] = first.dataset.j.split('.').map(Number);
-    setPos(ord, block, { approx: first.dataset.ja === '1', n: s0, scroll: false, announce: false });
+    setPos(ord, block, { approx: first.dataset.ja === '1', fixed: first.dataset.ja === '2', n: s0, scroll: false, announce: false });
   }
   addEventListener('hashchange', () => {
     const s = parseHash().s;
     const el = s !== null ? frags.get(s)?.[0] : null;
     if (!el?.dataset.j || (cur && cur.n === s)) return;
     const [ord, block] = el.dataset.j.split('.').map(Number);
-    setPos(ord, block, { approx: el.dataset.ja === '1', n: s, scroll: false, announce: false });
+    setPos(ord, block, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n: s, scroll: false, announce: false });
   });
   setPlayingUi(false);
 }

@@ -24,15 +24,16 @@ describe('遷移執行器（M1-2）', () => {
     return d;
   };
 
-  it('首次執行依序套用 0001_init、0002_page_lines，各記錄一列版本與 checksum', async () => {
+  it('首次執行依序套用 0001_init、0002_page_lines、0003_lecture_fixes，各記錄一列版本與 checksum', async () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
-    expect(r.applied).toEqual(['0001_init', '0002_page_lines']);
+    expect(r.applied).toEqual(['0001_init', '0002_page_lines', '0003_lecture_fixes']);
     const { rows } = await db.pool.query(
       'SELECT version, checksum FROM schema_migrations ORDER BY version',
     );
-    expect(rows).toHaveLength(2);
+    expect(rows).toHaveLength(3);
     expect(rows[0].version).toBe('0001_init');
     expect(rows[1].version).toBe('0002_page_lines');
+    expect(rows[2].version).toBe('0003_lecture_fixes');
     expect(rows[0].checksum).toMatch(/^[0-9a-f]{64}$/);
   });
 
@@ -40,7 +41,7 @@ describe('遷移執行器（M1-2）', () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
     expect(r.applied).toEqual([]);
     const { rows } = await db.pool.query('SELECT count(*)::int AS n FROM schema_migrations');
-    expect(rows[0].n).toBe(2);
+    expect(rows[0].n).toBe(3);
   });
 
   it('已套用的遷移檔被改動後失敗，訊息說明 checksum 不符與檔名', async () => {
@@ -54,7 +55,7 @@ describe('遷移執行器（M1-2）', () => {
     const d = copyDir();
     const f = join(d, '0001_init.sql');
     writeFileSync(f, readFileSync(f, 'utf8') + '\n-- tampered\n');
-    writeFileSync(join(d, '0003_should_not_run.sql'), 'CREATE TABLE mig_should_not_run (id int);');
+    writeFileSync(join(d, '0004_should_not_run.sql'), 'CREATE TABLE mig_should_not_run (id int);');
     await expect(migrate(db.pool, d)).rejects.toThrowError(/checksum 不符/);
     const { rows } = await db.pool.query("SELECT to_regclass('mig_should_not_run') AS t");
     expect(rows[0].t).toBeNull();
@@ -73,16 +74,16 @@ describe('遷移執行器（M1-2）', () => {
 
   it('新的遷移檔會被套用，且套用失敗時整檔回滾、不記錄版本', async () => {
     const d = copyDir();
-    writeFileSync(join(d, '0003_ok.sql'), 'CREATE TABLE mig_ok (id int);');
-    expect((await migrate(db.pool, d)).applied).toEqual(['0003_ok']);
+    writeFileSync(join(d, '0004_ok.sql'), 'CREATE TABLE mig_ok (id int);');
+    expect((await migrate(db.pool, d)).applied).toEqual(['0004_ok']);
 
     writeFileSync(
-      join(d, '0004_bad.sql'),
+      join(d, '0005_bad.sql'),
       'CREATE TABLE mig_half (id int); SELECT 1/0; CREATE TABLE mig_never (id int);',
     );
-    await expect(migrate(db.pool, d)).rejects.toThrowError(/0004_bad/);
+    await expect(migrate(db.pool, d)).rejects.toThrowError(/0005_bad/);
     const t = await db.pool.query(
-      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0004_bad')::int AS recorded`,
+      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0005_bad')::int AS recorded`,
     );
     expect(t.rows[0].half).toBeNull();
     expect(t.rows[0].recorded).toBe(0);
@@ -96,7 +97,7 @@ describe('遷移執行器（M1-2）', () => {
         migrate(fresh.pool, MIGRATIONS_DIR),
       ]);
       const appliedCounts = results.map((r) => r.applied.length).sort();
-      expect(appliedCounts).toEqual([0, 2]);
+      expect(appliedCounts).toEqual([0, 3]);
     } finally {
       await fresh.drop();
     }
@@ -144,7 +145,10 @@ describe('0002_page_lines：套用在已有舊式本週研討資料的資料庫�
       [cls, sc, seg, user],
     );
 
-    expect((await migrate(db.pool, MIGRATIONS_DIR)).applied).toEqual(['0002_page_lines']);
+    expect((await migrate(db.pool, MIGRATIONS_DIR)).applied).toEqual([
+      '0002_page_lines',
+      '0003_lecture_fixes',
+    ]);
 
     const { rows } = await db.pool.query(
       'SELECT segment_id, start_n, end_segment_id, end_n FROM weekly_study',

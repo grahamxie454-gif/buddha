@@ -14,6 +14,7 @@ import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { meRoutes } from './routes/me.js';
 import { notesRoutes } from './routes/notes.js';
+import { lectureFixRoutes } from './routes/lectureFix.js';
 import { weeklyRoutes } from './routes/weekly.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
@@ -221,6 +222,10 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     writeRateLimit: deps.notesRateLimit ?? { max: 120, timeWindowMs: 60_000 },
   });
   await app.register(weeklyRoutes, {
+    ...routeDeps,
+    writeRateLimit: deps.weeklyRateLimit ?? { max: 60, timeWindowMs: 60_000 },
+  });
+  await app.register(lectureFixRoutes, {
     ...routeDeps,
     writeRateLimit: deps.weeklyRateLimit ?? { max: 60, timeWindowMs: 60_000 },
   });
