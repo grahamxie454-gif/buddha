@@ -12,6 +12,7 @@ import { createOidcClient, type OidcClient } from './auth/oidc.js';
 import { createSessionGetViewer, memoizeViewer, registerSessionRefresh } from './auth/viewer.js';
 import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
+import { commentsRoutes } from './routes/comments.js';
 import { meRoutes } from './routes/me.js';
 import { notesRoutes } from './routes/notes.js';
 import { lectureFixRoutes } from './routes/lectureFix.js';
@@ -50,6 +51,7 @@ export interface AppDeps {
   authRateLimit?: { max: number; timeWindowMs: number };
   /** 筆記與進度寫入的速率限制（預設每來源每分鐘 120 次）；測試可調低 */
   notesRateLimit?: { max: number; timeWindowMs: number };
+  commentsRateLimit?: { max: number; timeWindowMs: number };
   /** 設定本週研討範圍（PUT /api/weekly）的速率限制（預設每人每分鐘 60 次）；測試可調低 */
   weeklyRateLimit?: { max: number; timeWindowMs: number };
   /** 日誌輸出目的地（預設 stdout）；測試用來檢查「越權與失敗只寫日誌」 */
@@ -230,6 +232,10 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   await app.register(notesRoutes, {
     ...routeDeps,
     writeRateLimit: deps.notesRateLimit ?? { max: 120, timeWindowMs: 60_000 },
+  });
+  await app.register(commentsRoutes, {
+    ...routeDeps,
+    writeRateLimit: deps.commentsRateLimit ?? { max: 120, timeWindowMs: 60_000 },
   });
   await app.register(weeklyRoutes, {
     ...routeDeps,

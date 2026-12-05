@@ -65,7 +65,8 @@ await pool.query(
   `INSERT INTO class_scriptures (class_id, scripture_id)
    SELECT c.id, s.id FROM classes c, scriptures s WHERE c.name = '頁行班' AND s.code = 'lamrim'`,
 );
-const app = await buildApp({ config, pool });
+// 端到端測試會大量使用測試登入；速率限制本身由整合測試驗證
+const app = await buildApp({ config, pool, authRateLimit: { max: 100_000, timeWindowMs: 60_000 } });
 await app.listen({ host: '127.0.0.1', port });
 console.log(`e2e 站台已啟動：http://127.0.0.1:${port}`);
 

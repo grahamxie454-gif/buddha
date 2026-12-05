@@ -7,7 +7,7 @@ const taipei = (iso) =>
   new Date(Date.parse(iso) + 8 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
 
 /** 送出請求；失敗時丟出帶 message 與 retryable 的 Error（重試只對網路、伺服器與登入逾時有意義）。 */
-async function request(method, url, payload) {
+export async function request(method, url, payload) {
   let res;
   try {
     res = await fetch(url, {

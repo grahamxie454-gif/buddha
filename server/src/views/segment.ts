@@ -28,6 +28,8 @@ export interface PaneTab {
   lecture?: boolean;
   /** 「我的筆記」分頁（M5）：沒有筆記時也不淡色，則數隨新增／刪除由 notes.js 更新 */
   notes?: boolean;
+  /** 「留言」分頁（ADR 0053）：同上，則數由 comments.js 更新 */
+  comments?: boolean;
 }
 
 export interface SegmentPageData {
@@ -119,7 +121,7 @@ function tabButton(t: PaneTab, active: boolean): Raw {
   return html`<button
     type="button"
     role="tab"
-    class="tab${t.count === 0 && !t.notes ? ' is-empty' : ''}"
+    class="tab${t.count === 0 && !t.notes && !t.comments ? ' is-empty' : ''}"
     id="${layerTabId(t.code)}"
     aria-controls="${layerPanelId(t.code)}"
     aria-selected="${active ? 'true' : 'false'}"
@@ -127,8 +129,11 @@ function tabButton(t: PaneTab, active: boolean): Raw {
     data-layer="${t.code}"
   >
     ${t.label}${
-      t.notes
-        ? html`<span class="tab-count" id="notes-count" ${t.count > 0 ? '' : html`hidden`}
+      t.notes || t.comments
+        ? html`<span
+            class="tab-count"
+            id="${t.comments ? 'comments-count' : 'notes-count'}"
+            ${t.count > 0 ? '' : html`hidden`}
             ><span class="visually-hidden">，共 </span><span class="n">${t.count}</span
             ><span class="visually-hidden">則</span></span
           >`

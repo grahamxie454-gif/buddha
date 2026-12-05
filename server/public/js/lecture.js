@@ -731,7 +731,7 @@ export function initLecture(tabs) {
     const hasSent = el.querySelector('.sent[data-s]') || el.closest('.sent[data-s]');
     if (!hasSent) setHash({ s: n });
     const here = tabs.current();
-    if (!hasSent && here !== layer && here !== 'hezhu' && tabs.usable(layer)) {
+    if (!hasSent && here !== layer && here !== 'hezhu' && here !== 'comments' && tabs.usable(layer)) {
       tabs.select(layer, { hash: true });
       paintHl({ scroll: true });
     }

@@ -166,6 +166,30 @@ const ROWS: Row[] = [
     member: 403,
     leaderOwn: 403,
   },
+  {
+    method: 'GET',
+    pattern: '/admin/comments',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 200,
+    owner: 200,
+  },
+  {
+    method: 'POST',
+    pattern: '/admin/comments/:id/hide',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 404,
+    owner: 404,
+  },
+  {
+    method: 'POST',
+    pattern: '/admin/comments/:id/unhide',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 404,
+    owner: 404,
+  },
   // 講記回報（ADR 0047）：班長看自己班的、站主看全部；:id 在矩陣裡填不成真的 id，所以處理一律 404（越權另有專門測試）
   {
     method: 'GET',

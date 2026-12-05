@@ -1199,3 +1199,137 @@ html.lect-fix details.lect .content blockquote:hover {
   content: '・無對應';
   font-size: 0.75em;
 }
+
+/* 原文逐句留言（ADR 0053） */
+.sn.has-cc::after {
+  content: attr(data-cc);
+  display: inline-block;
+  min-width: 1.15em;
+  margin-left: 0.2em;
+  padding: 0 0.3em;
+  vertical-align: super;
+  font-size: 0.62em;
+  font-family: system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--on-accent);
+  background: var(--accent);
+  border-radius: 999px;
+}
+.cm-hint {
+  margin: 0.2rem 0 0.8rem;
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+.cm-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.7rem;
+  padding: 0.5rem 0.7rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.cm-quote {
+  margin: 0;
+  font-weight: 600;
+}
+.cm-vis {
+  margin: 0.6rem 0;
+  padding: 0.4rem 0.7rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.cm-vis legend {
+  padding: 0 0.3rem;
+  font-weight: 600;
+}
+.cm-vis label {
+  display: block;
+  padding: 0.2rem 0;
+}
+.cm-status {
+  margin: 0.4rem 0;
+  color: var(--soft);
+}
+.cm-group {
+  margin: 0 0 1.2rem;
+}
+.cm-group-head {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+.cm-jump {
+  max-width: 100%;
+  text-align: left;
+  white-space: normal;
+}
+.cm-thread,
+.cm-replies {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cm-item {
+  margin: 0 0 0.7rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.cm-item.is-hidden {
+  background: var(--paper);
+  border-style: dashed;
+}
+.cm-reply {
+  margin: 0.5rem 0 0 0.9rem;
+  border-left: 3px solid var(--rule);
+}
+.cm-meta {
+  margin: 0 0 0.3rem;
+  color: var(--soft);
+  font-size: 0.88rem;
+}
+.cm-author {
+  color: var(--fg);
+}
+.cm-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cm-gone,
+.cm-hidden-note {
+  margin: 0.2rem 0;
+  color: var(--soft);
+  font-style: italic;
+}
+.cm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 0.4rem;
+}
+.cm-inline {
+  margin-top: 0.5rem;
+}
+.cm-inline-actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+.cm-reason {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}

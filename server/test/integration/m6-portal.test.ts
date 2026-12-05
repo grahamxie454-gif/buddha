@@ -164,7 +164,7 @@ describe('班級層設定（M6-12）', () => {
   const tabsOf = (body: string) =>
     [...body.matchAll(/role="tab"[^>]*data-layer="([a-z0-9]+)"/g)]
       .map((m) => m[1])
-      .filter((c) => c !== 'notes');
+      .filter((c) => c !== 'notes' && c !== 'comments');
   const setLayers = (cls: number, codes: string[]) =>
     owner.post(`/admin/classes/${cls}/books`, {
       scripture: 'mini',

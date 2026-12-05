@@ -1,3 +1,5 @@
+import type { CommentRow } from '../../db/queries/comments.js';
+import { VISIBILITY_LABEL } from '../../services/comments.js';
 import type {
   AdminUserRow,
   BookAdminRow,
@@ -789,6 +791,128 @@ export function booksPage(viewer: Viewer, books: BookAdminRow[], flash?: Flash |
   return adminPage({ viewer, title: '經書', section: 'books', path: '/admin/books', flash, body });
 }
 
+// ---------- 留言管理 ----------
+
+export type AdminCommentRow = CommentRow & {
+  scriptureCode: string;
+  segId: string;
+  segTitle: string;
+};
+
+export function commentsAdminPage(
+  viewer: Viewer,
+  rows: AdminCommentRow[],
+  hiddenOnly: boolean,
+  flash?: Flash | null,
+) {
+  const body = html`<h1>留言管理</h1>
+    <p class="lead">
+      ${viewer.isOwner ? '站主可管理所有班級與完全公開的留言。' : '班長可管理本班同學發表的同班級與完全公開的留言。'}
+      私人留言不會出現在這裡。隱藏後，其他人只看到「此留言已被隱藏」，作者和管理者仍看得到原文與原因。
+    </p>
+    <p>
+      <a href="/admin/comments" ${hiddenOnly ? '' : html`aria-current="page"`}>全部</a>
+      ｜
+      <a href="/admin/comments?hidden=1" ${hiddenOnly ? html`aria-current="page"` : ''}
+        >只看已隱藏</a
+      >
+    </p>
+    ${
+      rows.length === 0
+        ? html`<p class="empty">沒有符合的留言。</p>`
+        : html`<div class="table-wrap">
+            <table class="admin-table">
+              <caption class="visually-hidden">
+                留言
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">時間</th>
+                  <th scope="col">作者</th>
+                  <th scope="col">範圍</th>
+                  <th scope="col">位置</th>
+                  <th scope="col">內容</th>
+                  <th scope="col">操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.map(
+                  (c) =>
+                    html`<tr>
+                      <td>${fmtTime(c.createdAt)}</td>
+                      <td>${c.authorName}</td>
+                      <td>
+                        ${c.visibility === 'class' && c.className ? c.className : VISIBILITY_LABEL[c.visibility]}
+                      </td>
+                      <td>
+                        <a href="/${c.scriptureCode}/${c.segId}/#layer=comments&s=${c.n}"
+                          >${c.segTitle}・第 ${c.n} 句</a
+                        >
+                      </td>
+                      <td>
+                        ${
+                          c.deleted
+                            ? html`<span class="muted">（作者已刪除）</span>`
+                            : html`<span class="cm-body"
+                                >${c.body.length > 120 ? `${c.body.slice(0, 120)}…` : c.body}</span
+                              >`
+                        }
+                        ${
+                          c.hidden
+                            ? html`<br /><span class="tag tag-off">已隱藏</span>
+                                <span class="muted"
+                                  >${c.hiddenReason ?? ''}（${c.hiddenByName ?? '—'}）</span
+                                >`
+                            : ''
+                        }
+                      </td>
+                      <td>
+                        ${
+                          c.deleted
+                            ? html`<span class="muted">—</span>`
+                            : c.hidden
+                              ? html`<form
+                                  method="post"
+                                  action="/admin/comments/${c.id}/unhide"
+                                  class="inline-form"
+                                >
+                                  ${csrfField(viewer)}
+                                  <button class="btn btn-small" type="submit">取消隱藏</button>
+                                </form>`
+                              : html`<form
+                                  method="post"
+                                  action="/admin/comments/${c.id}/hide"
+                                  class="inline-form"
+                                >
+                                  ${csrfField(viewer)}
+                                  <label class="visually-hidden" for="hr-${c.id}">隱藏原因</label>
+                                  <input
+                                    id="hr-${c.id}"
+                                    name="reason"
+                                    required
+                                    maxlength="200"
+                                    placeholder="隱藏原因"
+                                  />
+                                  <button class="btn btn-small" type="submit">隱藏</button>
+                                </form>`
+                        }
+                      </td>
+                    </tr>`,
+                )}
+              </tbody>
+            </table>
+          </div>`
+    }`;
+  return adminPage({
+    viewer,
+    title: '留言管理',
+    section: 'comments',
+    path: '/admin/comments',
+    flash,
+    body,
+  });
+}
+
 // ---------- 操作紀錄 ----------
 
 const ACTION_LABEL: Record<string, string> = {
@@ -801,6 +925,8 @@ const ACTION_LABEL: Record<string, string> = {
   'class.archive': '封存班級',
   'class.unarchive': '取消封存',
   'class.books': '設定研讀的經典與層',
+  'comment.hide': '隱藏留言',
+  'comment.unhide': '取消隱藏留言',
   'book.edit': '修改經書設定',
   'layer.edit': '修改層設定',
   'member.add': '加入成員',

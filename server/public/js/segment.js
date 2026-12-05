@@ -1,4 +1,5 @@
 import './layers.js';
+import { initComments } from './comments.js';
 import { initDrawer } from './drawer.js';
 import { initLecture } from './lecture.js';
 import { initNoMatch } from './nomatch.js';
@@ -22,5 +23,6 @@ if (reader) {
   initNoMatch(syncLayer || undefined);
 }
 initNotes();
+initComments();
 initDrawer();
 initTree();

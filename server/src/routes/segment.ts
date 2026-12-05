@@ -8,6 +8,7 @@ import {
   type ContentRow,
   type LayerRow,
 } from '../db/queries/books.js';
+import { countVisibleComments } from '../db/queries/comments.js';
 import { listNotesOfSegment } from '../db/queries/notes.js';
 import { getWeeklyOfClass } from '../db/queries/weekly.js';
 import { canReadScripture, visibleLayers } from '../services/access.js';
@@ -16,7 +17,9 @@ import { bandOf, markWeeklyBand } from '../services/weekly.js';
 import type { ScriptureCatalog, SegmentInfo } from '../services/catalog.js';
 import { html, type Raw } from '../views/html.js';
 import { layerPanelBody } from '../views/components/layerPanel.js';
+import { commentsPanel } from '../views/components/commentsPanel.js';
 import { notesPanel } from '../views/components/notesPanel.js';
+import { commentViewerOf } from './comments.js';
 import { notFoundPage } from '../views/errors.js';
 import { renderPage } from '../views/layout.js';
 import { segmentPage, type PaneTab } from '../views/segment.js';
@@ -114,6 +117,23 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     // 預設分頁只看對照層（筆記分頁排在最後，不搶預設）
     const defaultTab = tabs.find((t) => t.count > 0)?.code ?? null;
     if (viewer) {
+      // 留言（ADR 0053）：只在登入者的 HTML 裡；清單由 comments.js 另外取得
+      const nComments = await countVisibleComments(
+        deps.pool,
+        await commentViewerOf(deps.pool, viewer),
+        seg.id,
+      );
+      tabs.push({
+        code: 'comments',
+        label: '留言',
+        count: nComments,
+        comments: true,
+        panel: commentsPanel({
+          scripture: catalog.scripture.code,
+          segId: seg.segId,
+          className: cls?.name ?? null,
+        }),
+      });
       // 筆記只在登入者的 HTML 裡，且只查本人的（M5）
       const notes = await listNotesOfSegment(deps.pool, viewer.id, seg.id);
       tabs.push({

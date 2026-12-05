@@ -14,7 +14,10 @@ import {
   type ClassRow,
 } from '../db/queries/admin.js';
 import type { Viewer } from '../services/access.js';
+import { listManageableComments } from '../db/queries/comments.js';
+import { setCommentHidden } from '../services/commentOps.js';
 import { listActiveInvites } from '../services/invites.js';
+import { commentViewerOf } from './comments.js';
 import {
   addMember,
   addUserByAdmin,
@@ -42,6 +45,7 @@ import {
   auditPage,
   booksPage,
   classesPage,
+  commentsAdminPage,
   lectureReportsPage,
   classPage,
   usersPage,
@@ -265,6 +269,40 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       setUserStatus(deps.pool, actorOf(await me(req)), id, bodyOf(req).status),
     ),
   );
+
+  // ---- 留言管理（站主與班長；ADR 0053）----
+  const renderComments = async (req: FastifyRequest, flash?: Flash | null) => {
+    const v = await me(req);
+    const hiddenOnly = (req.query as { hidden?: string }).hidden === '1';
+    const rows = await listManageableComments(deps.pool, await commentViewerOf(deps.pool, v), {
+      hiddenOnly,
+      limit: 200,
+    });
+    return commentsAdminPage(v, rows, hiddenOnly, flash);
+  };
+  app.get('/admin/comments', async (req, reply) =>
+    page(reply, 200, await renderComments(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  for (const action of ['hide', 'unhide'] as const) {
+    app.post<{ Params: { id: string } }>(`/admin/comments/:id/${action}`, async (req, reply) => {
+      const id = parseId(req.params.id);
+      if (id === null) return notFound(req, reply);
+      const v = await me(req);
+      const r = await setCommentHidden(
+        deps.pool,
+        { id: v.id, label: actorOf(v).label },
+        await commentViewerOf(deps.pool, v),
+        id,
+        action === 'hide',
+        bodyOf(req).reason,
+      );
+      if (!r.ok && r.status === 404) return notFound(req, reply);
+      const result: OpResult = r.ok
+        ? { ok: true, kind: 'ok', message: action === 'hide' ? '已隱藏這則留言。' : '已取消隱藏。' }
+        : { ok: false, status: r.status, message: r.error };
+      return finish(req, reply, result, '/admin/comments', (f) => renderComments(req, f));
+    });
+  }
 
   // ---- 經書與各層的顯示設定（僅站主；ADR 0052）----
   const renderBooks = async (req: FastifyRequest, flash?: Flash | null) =>
