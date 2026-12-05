@@ -6,6 +6,7 @@ import {
   listAudit,
   listAuditActors,
   listBookChoices,
+  listBooksForAdmin,
   listClassesForAdmin,
   listClassScriptureWeekly,
   listMembers,
@@ -26,6 +27,8 @@ import {
   renameUser,
   setClassArchived,
   setClassBooks,
+  setLayer,
+  setScripture,
   setMemberRole,
   setUserStatus,
   setWeekly,
@@ -37,6 +40,7 @@ import { notFoundPage, errorPage } from '../views/errors.js';
 import {
   adminHomePage,
   auditPage,
+  booksPage,
   classesPage,
   lectureReportsPage,
   classPage,
@@ -260,6 +264,43 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
     withUser(async (req, id) =>
       setUserStatus(deps.pool, actorOf(await me(req)), id, bodyOf(req).status),
     ),
+  );
+
+  // ---- 經書與各層的顯示設定（僅站主；ADR 0052）----
+  const renderBooks = async (req: FastifyRequest, flash?: Flash | null) =>
+    booksPage(await me(req), await listBooksForAdmin(deps.pool), flash);
+  app.get('/admin/books', ownerOnly, async (req, reply) =>
+    page(reply, 200, await renderBooks(req, takeFlash(req, reply, deps.baseUrl))),
+  );
+  app.post<{ Params: { code: string } }>('/admin/books/:code', ownerOnly, async (req, reply) => {
+    const b = bodyOf(req);
+    const r = await setScripture(deps.pool, actorOf(await me(req)), req.params.code, {
+      title: b.title,
+      shortTitle: b.shortTitle,
+      sortOrder: b.sortOrder,
+      isPublic: b.isPublic,
+    });
+    if (!r.ok && r.status === 404) return notFound(req, reply);
+    // 名稱等快取在目錄裡，改完清掉才會立刻生效
+    if (r.ok) deps.catalog.clear();
+    return finish(req, reply, r, '/admin/books', (f) => renderBooks(req, f));
+  });
+  app.post<{ Params: { code: string; layerId: string } }>(
+    '/admin/books/:code/layers/:layerId',
+    ownerOnly,
+    async (req, reply) => {
+      const lid = parseId(req.params.layerId);
+      if (lid === null) return notFound(req, reply);
+      const b = bodyOf(req);
+      const r = await setLayer(deps.pool, actorOf(await me(req)), lid, {
+        label: b.label,
+        sortOrder: b.sortOrder,
+        isEnabled: b.isEnabled,
+        isPublicDefault: b.isPublicDefault,
+      });
+      if (!r.ok && r.status === 404) return notFound(req, reply);
+      return finish(req, reply, r, '/admin/books', (f) => renderBooks(req, f));
+    },
   );
 
   // ---- 班級 ----

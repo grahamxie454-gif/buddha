@@ -24,7 +24,7 @@ describe('遷移執行器（M1-2）', () => {
     return d;
   };
 
-  it('首次執行依序套用 0001_init、0002_page_lines、0003_lecture_fixes、0004_lecture_fix_range、0005_class_invites，各記錄一列版本與 checksum', async () => {
+  it('首次執行依序套用 0001_init、0002_page_lines、0003_lecture_fixes、0004_lecture_fix_range、0005_class_invites、0006_book_admin_edited，各記錄一列版本與 checksum', async () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
     expect(r.applied).toEqual([
       '0001_init',
@@ -32,16 +32,18 @@ describe('遷移執行器（M1-2）', () => {
       '0003_lecture_fixes',
       '0004_lecture_fix_range',
       '0005_class_invites',
+      '0006_book_admin_edited',
     ]);
     const { rows } = await db.pool.query(
       'SELECT version, checksum FROM schema_migrations ORDER BY version',
     );
-    expect(rows).toHaveLength(5);
+    expect(rows).toHaveLength(6);
     expect(rows[0].version).toBe('0001_init');
     expect(rows[1].version).toBe('0002_page_lines');
     expect(rows[2].version).toBe('0003_lecture_fixes');
     expect(rows[3].version).toBe('0004_lecture_fix_range');
     expect(rows[4].version).toBe('0005_class_invites');
+    expect(rows[5].version).toBe('0006_book_admin_edited');
     expect(rows[0].checksum).toMatch(/^[0-9a-f]{64}$/);
   });
 
@@ -49,7 +51,7 @@ describe('遷移執行器（M1-2）', () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
     expect(r.applied).toEqual([]);
     const { rows } = await db.pool.query('SELECT count(*)::int AS n FROM schema_migrations');
-    expect(rows[0].n).toBe(5);
+    expect(rows[0].n).toBe(6);
   });
 
   it('已套用的遷移檔被改動後失敗，訊息說明 checksum 不符與檔名', async () => {
@@ -63,7 +65,7 @@ describe('遷移執行器（M1-2）', () => {
     const d = copyDir();
     const f = join(d, '0001_init.sql');
     writeFileSync(f, readFileSync(f, 'utf8') + '\n-- tampered\n');
-    writeFileSync(join(d, '0006_should_not_run.sql'), 'CREATE TABLE mig_should_not_run (id int);');
+    writeFileSync(join(d, '0007_should_not_run.sql'), 'CREATE TABLE mig_should_not_run (id int);');
     await expect(migrate(db.pool, d)).rejects.toThrowError(/checksum 不符/);
     const { rows } = await db.pool.query("SELECT to_regclass('mig_should_not_run') AS t");
     expect(rows[0].t).toBeNull();
@@ -71,7 +73,7 @@ describe('遷移執行器（M1-2）', () => {
 
   it('檔名不合規則、編號重複、已套用的遷移缺檔都會失敗', async () => {
     const a = copyDir();
-    writeFileSync(join(a, '0006 bad name.sql'), 'SELECT 1;');
+    writeFileSync(join(a, '0007 bad name.sql'), 'SELECT 1;');
     await expect(migrate(db.pool, a)).rejects.toThrowError(/名稱不合規則/);
     const b = copyDir();
     writeFileSync(join(b, '0001_other.sql'), 'SELECT 1;');
@@ -82,16 +84,16 @@ describe('遷移執行器（M1-2）', () => {
 
   it('新的遷移檔會被套用，且套用失敗時整檔回滾、不記錄版本', async () => {
     const d = copyDir();
-    writeFileSync(join(d, '0006_ok.sql'), 'CREATE TABLE mig_ok (id int);');
-    expect((await migrate(db.pool, d)).applied).toEqual(['0006_ok']);
+    writeFileSync(join(d, '0007_ok.sql'), 'CREATE TABLE mig_ok (id int);');
+    expect((await migrate(db.pool, d)).applied).toEqual(['0007_ok']);
 
     writeFileSync(
-      join(d, '0007_bad.sql'),
+      join(d, '0008_bad.sql'),
       'CREATE TABLE mig_half (id int); SELECT 1/0; CREATE TABLE mig_never (id int);',
     );
-    await expect(migrate(db.pool, d)).rejects.toThrowError(/0007_bad/);
+    await expect(migrate(db.pool, d)).rejects.toThrowError(/0008_bad/);
     const t = await db.pool.query(
-      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0007_bad')::int AS recorded`,
+      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0008_bad')::int AS recorded`,
     );
     expect(t.rows[0].half).toBeNull();
     expect(t.rows[0].recorded).toBe(0);
@@ -105,7 +107,7 @@ describe('遷移執行器（M1-2）', () => {
         migrate(fresh.pool, MIGRATIONS_DIR),
       ]);
       const appliedCounts = results.map((r) => r.applied.length).sort();
-      expect(appliedCounts).toEqual([0, 5]);
+      expect(appliedCounts).toEqual([0, 6]);
     } finally {
       await fresh.drop();
     }
@@ -158,6 +160,7 @@ describe('0002_page_lines：套用在已有舊式本週研討資料的資料庫�
       '0003_lecture_fixes',
       '0004_lecture_fix_range',
       '0005_class_invites',
+      '0006_book_admin_edited',
     ]);
 
     const { rows } = await db.pool.query(

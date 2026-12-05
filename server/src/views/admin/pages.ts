@@ -1,5 +1,6 @@
 import type {
   AdminUserRow,
+  BookAdminRow,
   AuditRow,
   BookChoice,
   ClassListItem,
@@ -31,6 +32,10 @@ export function adminHomePage(viewer: Viewer, classes: ClassListItem[], flash?: 
             <li class="card">
               <h3><a href="/admin/classes">班級</a></h3>
               <p>建立班級、指定班長、設定班級研讀的經典與層。</p>
+            </li>
+            <li class="card">
+              <h3><a href="/admin/books">經書</a></h3>
+              <p>設定每部經書與各層的名稱、排序、是否啟用、訪客可不可以看。</p>
             </li>
             <li class="card">
               <h3><a href="/admin/audit">操作紀錄</a></h3>
@@ -612,6 +617,178 @@ export function classPage(d: ClassPageData): string {
   });
 }
 
+// ---------- 經書 ----------
+
+const LAYER_KIND: Record<string, string> = {
+  yuanwen: '原文',
+  fazun: '法尊原譯',
+  hezhu: '四家合註',
+  lecture: '講記',
+};
+
+export function booksPage(viewer: Viewer, books: BookAdminRow[], flash?: Flash | null) {
+  const body = html`<h1>經書</h1>
+    <p class="lead">
+      設定每部經書與各層的顯示方式。書本內容由匯入程式維護，這裡不改內容。
+      改過名稱或排序後，之後重新匯入不會再蓋掉。
+    </p>
+    ${books.map(
+      (b) =>
+        html`<section aria-labelledby="h-book-${b.code}">
+          <h2 id="h-book-${b.code}">
+            ${b.title}${b.adminEdited ? html` <span class="tag">名稱已自訂</span>` : ''}
+          </h2>
+          <p class="muted">
+            代號 <span class="mono">${b.code}</span>・${b.segmentCount} 段・匯入時間
+            ${fmtTime(b.importedAt)}
+          </p>
+          <form method="post" action="/admin/books/${b.code}" class="admin-form">
+            ${csrfField(viewer)}
+            <p>
+              <label for="bt-${b.code}">名稱</label>
+              <input
+                id="bt-${b.code}"
+                name="title"
+                value="${b.title}"
+                required
+                maxlength="100"
+                size="30"
+              />
+            </p>
+            <p>
+              <label for="bs-${b.code}">簡稱</label>
+              <input
+                id="bs-${b.code}"
+                name="shortTitle"
+                value="${b.shortTitle ?? ''}"
+                maxlength="50"
+              />
+            </p>
+            <p>
+              <label for="bo-${b.code}">排序</label>
+              <input
+                id="bo-${b.code}"
+                name="sortOrder"
+                value="${b.sortOrder}"
+                inputmode="numeric"
+                required
+                size="6"
+              />
+              <span class="hint">數字小的排前面。</span>
+            </p>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  name="isPublic"
+                  value="1"
+                  ${b.isPublic ? html`checked` : ''}
+                />
+                訪客可閱讀這部經書
+              </label>
+            </p>
+            <button class="btn btn-gold" type="submit">儲存經書設定</button>
+          </form>
+          <h3>各層</h3>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <caption class="visually-hidden">
+                ${b.title}的層
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">名稱</th>
+                  <th scope="col">排序</th>
+                  <th scope="col">啟用</th>
+                  <th scope="col">訪客預設可見</th>
+                  <th scope="col">內容</th>
+                  <th scope="col">儲存</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${b.layers.map((l) => {
+                  const fixed = l.kind === 'yuanwen';
+                  const f = `ly-${l.id}`;
+                  return html`<tr>
+                    <td>
+                      <form id="${f}" method="post" action="/admin/books/${b.code}/layers/${l.id}">
+                        ${csrfField(viewer)}
+                      </form>
+                      <label class="visually-hidden" for="${f}-label">${l.label} 的名稱</label>
+                      <input
+                        id="${f}-label"
+                        form="${f}"
+                        name="label"
+                        value="${l.label}"
+                        required
+                        maxlength="30"
+                        size="12"
+                      />
+                      <span class="muted"
+                        >${LAYER_KIND[l.kind] ?? l.kind}${l.adminEdited ? '・已自訂' : ''}</span
+                      >
+                    </td>
+                    <td>
+                      <label class="visually-hidden" for="${f}-sort">${l.label} 的排序</label>
+                      <input
+                        id="${f}-sort"
+                        form="${f}"
+                        name="sortOrder"
+                        value="${l.sortOrder}"
+                        inputmode="numeric"
+                        required
+                        size="5"
+                      />
+                    </td>
+                    <td>
+                      ${
+                        fixed
+                          ? html`<span class="muted">永遠顯示</span>`
+                          : html`<label
+                              ><input
+                                type="checkbox"
+                                form="${f}"
+                                name="isEnabled"
+                                value="1"
+                                ${l.isEnabled ? html`checked` : ''}
+                              /><span class="visually-hidden">${l.label} 啟用</span></label
+                            >`
+                      }
+                    </td>
+                    <td>
+                      ${
+                        fixed
+                          ? html`<span class="muted">—</span>`
+                          : html`<label
+                              ><input
+                                type="checkbox"
+                                form="${f}"
+                                name="isPublicDefault"
+                                value="1"
+                                ${l.isPublicDefault ? html`checked` : ''}
+                              /><span class="visually-hidden">${l.label} 訪客預設可見</span></label
+                            >`
+                      }
+                    </td>
+                    <td>${l.itemCount} 筆</td>
+                    <td>
+                      <button class="btn btn-small" type="submit" form="${f}">
+                        儲存<span class="visually-hidden">：${l.label}</span>
+                      </button>
+                    </td>
+                  </tr>`;
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p class="hint">
+            「訪客預設可見」：沒登入、或所屬班級沒有另外勾選時看到的層。班級要看哪些層，在各班級頁設定。
+          </p>
+        </section>`,
+    )}`;
+  return adminPage({ viewer, title: '經書', section: 'books', path: '/admin/books', flash, body });
+}
+
 // ---------- 操作紀錄 ----------
 
 const ACTION_LABEL: Record<string, string> = {
@@ -624,6 +801,8 @@ const ACTION_LABEL: Record<string, string> = {
   'class.archive': '封存班級',
   'class.unarchive': '取消封存',
   'class.books': '設定研讀的經典與層',
+  'book.edit': '修改經書設定',
+  'layer.edit': '修改層設定',
   'member.add': '加入成員',
   'invite.create': '產生邀請連結',
   'invite.revoke': '作廢邀請連結',

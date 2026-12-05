@@ -462,6 +462,133 @@ export async function revokeInvite(
   });
 }
 
+// ---------- 經書與各層的顯示設定（僅站主；ADR 0052）----------
+
+const intIn = (v: unknown, min: number, max: number): number | null => {
+  if (typeof v !== 'string' || !/^-?\d{1,6}$/.test(v.trim())) return null;
+  const n = Number(v.trim());
+  return n >= min && n <= max ? n : null;
+};
+const checked = (v: unknown) => v === '1' || v === 'on' || v === 'true';
+
+export async function setScripture(
+  pool: Pool,
+  actor: Actor,
+  code: string,
+  input: { title: unknown; shortTitle: unknown; sortOrder: unknown; isPublic: unknown },
+): Promise<OpResult> {
+  const title = clean(input.title);
+  const shortTitle = clean(input.shortTitle) || null;
+  const sortOrder = intIn(input.sortOrder, -9999, 9999);
+  if (!title) return { ok: false, status: 400, message: '經書名稱不可空白。' };
+  if (title.length > 100 || (shortTitle?.length ?? 0) > 50) {
+    return { ok: false, status: 400, message: '經書名稱過長（全名 100 字、簡稱 50 字內）。' };
+  }
+  if (sortOrder === null) {
+    return { ok: false, status: 400, message: '排序請填 -9999 到 9999 的整數。' };
+  }
+  const isPublic = checked(input.isPublic);
+  return run(pool, async (db) => {
+    const { rows } = await db.query<{
+      id: string;
+      title: string;
+      short_title: string | null;
+      sort_order: number;
+      is_public: boolean;
+    }>(
+      `SELECT id, title, short_title, sort_order, is_public FROM scriptures WHERE code = $1 FOR UPDATE`,
+      [code],
+    );
+    const b = rows[0];
+    if (!b) throw new OpError(404, '找不到這部經書。');
+    const before = {
+      title: b.title,
+      shortTitle: b.short_title,
+      sortOrder: b.sort_order,
+      isPublic: b.is_public,
+    };
+    const after = { title, shortTitle, sortOrder, isPublic };
+    if (JSON.stringify(before) === JSON.stringify(after)) return noop('沒有變更。');
+    // 名稱或排序有改才標記「站主改過」，之後匯入不再覆蓋；只改公開開關不影響匯入
+    const nameChanged =
+      before.title !== title || before.shortTitle !== shortTitle || before.sortOrder !== sortOrder;
+    await db.query(
+      `UPDATE scriptures SET title = $2, short_title = $3, sort_order = $4, is_public = $5,
+              admin_edited = admin_edited OR $6 WHERE id = $1`,
+      [b.id, title, shortTitle, sortOrder, isPublic, nameChanged],
+    );
+    await writeAudit(db, {
+      actorId: actor.id,
+      actorLabel: actor.label,
+      action: 'book.edit',
+      targetType: 'scripture',
+      targetId: code,
+      detail: { before, after },
+    });
+    return done(`已更新「${title}」的設定。`);
+  });
+}
+
+export async function setLayer(
+  pool: Pool,
+  actor: Actor,
+  layerId: number,
+  input: { label: unknown; sortOrder: unknown; isEnabled: unknown; isPublicDefault: unknown },
+): Promise<OpResult> {
+  const label = clean(input.label);
+  const sortOrder = intIn(input.sortOrder, -9999, 9999);
+  if (!label) return { ok: false, status: 400, message: '層的名稱不可空白。' };
+  if (label.length > 30) return { ok: false, status: 400, message: '層的名稱不可超過 30 字。' };
+  if (sortOrder === null) {
+    return { ok: false, status: 400, message: '排序請填 -9999 到 9999 的整數。' };
+  }
+  return run(pool, async (db) => {
+    const { rows } = await db.query<{
+      id: string;
+      kind: string;
+      code: string;
+      scode: string;
+      label: string;
+      sort_order: number;
+      is_enabled: boolean;
+      is_public_default: boolean;
+    }>(
+      `SELECT l.id, l.kind, l.code, s.code AS scode, l.label, l.sort_order, l.is_enabled, l.is_public_default
+         FROM layers l JOIN scriptures s ON s.id = l.scripture_id WHERE l.id = $1 FOR UPDATE OF l`,
+      [layerId],
+    );
+    const b = rows[0];
+    if (!b) throw new OpError(404, '找不到這一層。');
+    // 原文層永遠顯示，不能停用、也沒有「訪客預設可見」的選擇
+    const yuanwen = b.kind === 'yuanwen';
+    const isEnabled = yuanwen ? true : checked(input.isEnabled);
+    const isPublicDefault = yuanwen ? b.is_public_default : checked(input.isPublicDefault);
+    const before = {
+      label: b.label,
+      sortOrder: b.sort_order,
+      isEnabled: b.is_enabled,
+      isPublicDefault: b.is_public_default,
+    };
+    const after = { label, sortOrder, isEnabled, isPublicDefault };
+    if (JSON.stringify(before) === JSON.stringify(after)) return noop('沒有變更。');
+    const nameChanged = before.label !== label || before.sortOrder !== sortOrder;
+    await db.query(
+      `UPDATE layers SET label = $2, sort_order = $3, is_enabled = $4, is_public_default = $5,
+              admin_edited = admin_edited OR $6 WHERE id = $1`,
+      [b.id, label, sortOrder, isEnabled, isPublicDefault, nameChanged],
+    );
+    await writeAudit(db, {
+      actorId: actor.id,
+      actorLabel: actor.label,
+      action: 'layer.edit',
+      targetType: 'layer',
+      targetId: `${b.scode}/${b.code}`,
+      detail: { before, after },
+    });
+    return done(`已更新「${label}」層的設定。`);
+  });
+}
+
 // ---------- 班級研讀的經典與層（僅站主）----------
 
 const asList = (v: unknown): string[] =>

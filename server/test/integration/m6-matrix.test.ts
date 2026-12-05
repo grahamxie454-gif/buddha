@@ -157,6 +157,15 @@ const ROWS: Row[] = [
     member: 403,
     leaderOther: 404,
   },
+  { method: 'GET', pattern: '/admin/books', visitor: 302, member: 403, leaderOwn: 403, owner: 200 },
+  { method: 'POST', pattern: '/admin/books/:code', visitor: 302, member: 403, leaderOwn: 403 },
+  {
+    method: 'POST',
+    pattern: '/admin/books/:code/layers/:layerId',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 403,
+  },
   // 講記回報（ADR 0047）：班長看自己班的、站主看全部；:id 在矩陣裡填不成真的 id，所以處理一律 404（越權另有專門測試）
   {
     method: 'GET',
@@ -184,7 +193,9 @@ const fill = (pattern: string, classId: number) =>
     .replace('/classes/:id', `/classes/${classId}`)
     .replace('/users/:id', `/users/${t.ids.memberA}`)
     .replace(':userId', String(t.ids.memberB))
-    .replace(':inviteId', '999999');
+    .replace(':inviteId', '999999')
+    .replace(':layerId', '999999')
+    .replace(':code', 'mini');
 
 /** 會被拒絕的請求不得改變任何資料：與管理有關的表全部快照。 */
 async function snapshot(): Promise<string> {

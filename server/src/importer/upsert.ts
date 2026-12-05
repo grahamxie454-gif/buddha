@@ -68,10 +68,15 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
   // ---- scriptures ----
   const sc = plan.scripture;
   const exS = (
-    await c.query<{ id: string; title: string; short_title: string | null; sort_order: number }>(
-      'SELECT id, title, short_title, sort_order FROM scriptures WHERE code = $1',
-      [sc.code],
-    )
+    await c.query<{
+      id: string;
+      title: string;
+      short_title: string | null;
+      sort_order: number;
+      admin_edited: boolean;
+    }>('SELECT id, title, short_title, sort_order, admin_edited FROM scriptures WHERE code = $1', [
+      sc.code,
+    ])
   ).rows[0];
   let scriptureId: number;
   if (!exS) {
@@ -86,10 +91,12 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
     tables.scriptures.added++;
   } else {
     scriptureId = Number(exS.id);
+    // 站主在後台改過名稱／排序：以站主的為準，不被匯入資料覆蓋（ADR 0052）
     if (
-      exS.title !== sc.title ||
-      exS.short_title !== sc.shortTitle ||
-      exS.sort_order !== sc.sortOrder
+      !exS.admin_edited &&
+      (exS.title !== sc.title ||
+        exS.short_title !== sc.shortTitle ||
+        exS.sort_order !== sc.sortOrder)
     ) {
       await c.query('UPDATE scriptures SET title=$2, short_title=$3, sort_order=$4 WHERE id=$1', [
         scriptureId,
@@ -144,12 +151,13 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
         kind: string;
         label: string;
         sort_order: number;
+        admin_edited: boolean;
         source_title: string | null;
         work_ids: string[];
         notice_url: string | null;
         notice_text: string | null;
       }>(
-        'SELECT id, code, kind, label, sort_order, source_title, work_ids, notice_url, notice_text FROM layers WHERE scripture_id = $1',
+        'SELECT id, code, kind, label, sort_order, admin_edited, source_title, work_ids, notice_url, notice_text FROM layers WHERE scripture_id = $1',
         [scriptureId],
       )
     ).rows.map((r) => [r.code, r]),
@@ -177,10 +185,13 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
       tables.layers.added++;
     } else {
       layerId.set(l.code, Number(ex.id));
+      // 站主改過名稱／排序的層沿用站主的值
+      const label = ex.admin_edited ? ex.label : l.label;
+      const sortOrder = ex.admin_edited ? ex.sort_order : l.sortOrder;
       const unchanged =
         ex.kind === l.kind &&
-        ex.label === l.label &&
-        ex.sort_order === l.sortOrder &&
+        ex.label === label &&
+        ex.sort_order === sortOrder &&
         ex.source_title === l.sourceTitle &&
         same(ex.work_ids, l.workIds) &&
         ex.notice_url === l.noticeUrl &&
@@ -188,16 +199,7 @@ export async function upsertPlan(c: pg.PoolClient, plan: Plan): Promise<UpsertRe
       if (!unchanged) {
         await c.query(
           'UPDATE layers SET kind=$2, label=$3, sort_order=$4, source_title=$5, work_ids=$6, notice_url=$7, notice_text=$8 WHERE id=$1',
-          [
-            ex.id,
-            l.kind,
-            l.label,
-            l.sortOrder,
-            l.sourceTitle,
-            l.workIds,
-            l.noticeUrl,
-            l.noticeText,
-          ],
+          [ex.id, l.kind, label, sortOrder, l.sourceTitle, l.workIds, l.noticeUrl, l.noticeText],
         );
         tables.layers.updated++;
       } else tables.layers.unchanged++;
