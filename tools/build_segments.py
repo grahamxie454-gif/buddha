@@ -392,6 +392,7 @@ def build_section(key, sec, nodes, report):
         for sid in ids:
             lect[sid].setdefault(lkey, []).append(item)
 
+    base_sq = squeeze(base.full)
     for work, lkey in cfg["lectures"]:
         d = os.path.join(RAW, work)
         vols = sorted(int(f[:-5]) for f in os.listdir(d) if f[:-5].isdigit())
@@ -425,6 +426,13 @@ def build_section(key, sec, nodes, report):
                 if ids:
                     break
                 outside = True
+            if not ids and not outside and work == "B000027" and not NO_QUOTE_PLACE.search(front_text(v.get("front")) or ""):
+                # 沒有頁行範圍（或範圍對不到）：用引文位置歸段（ADR 0049）
+                placed = place_by_quotes(base_sq[0], base_sq[1], clean_lecture(v["body"]))
+                if placed:
+                    ids = seg_ids(*placed)
+                    if ids:
+                        report.setdefault("placed_by_quotes", []).append((key, v.get("title"), ids))
             if ids:
                 add(lkey, work, vn, v, ids)
                 last = ids
@@ -499,6 +507,37 @@ def main():
     print(f"{total} 段；缺起句 {len(report['missing'])}；未對齊講次 {report['unmapped']}")
 
 
+NO_QUOTE_PLACE = re.compile(r"略論|金剛乘|附[一二]|簡介")
+
+
+def quote_positions(bs, html):
+    """一講的引文（blockquote）在原文（已去標點的 bs）裡各自唯一出現的位置。"""
+    pos = []
+    for q in re.findall(r"<blockquote.*?</blockquote>", html, re.S):
+        text = re.sub(r"<[^>]+>", "", q)
+        for frag in re.split(r"…+|⋯+", text):
+            ns, _ = squeeze(frag)
+            if len(ns) < 5:
+                continue
+            i = bs.find(ns)
+            if i >= 0 and bs.find(ns, i + 1) < 0:
+                pos.append(i)
+            break
+    return pos
+
+
+def place_by_quotes(bs, bk, html):
+    """沒有「廣論段落」頁行範圍的講次：用它引用的原文位置決定歸在哪幾段。傳回 (起, 迄) 原文位置或 None。"""
+    pos = sorted(quote_positions(bs, html))
+    if len(pos) < 3:
+        return None
+    med = pos[len(pos) // 2]
+    pos = [x for x in pos if abs(x - med) < 20000]   # 去掉誤配到很遠處的
+    if len(pos) < 3:
+        return None
+    return bk[pos[0]], bk[pos[-1]]
+
+
 def head_has_text(html):
     """這一講在第一段引文（blockquote）之前有沒有講解文字：有的話，那是上一講最後一個單位的延續。"""
     i = html.find("<blockquote")
@@ -519,13 +558,16 @@ def add_continuations(work, lkey, vols, jiangji_vn, add, lect):
     for sid, vns in per_seg.items():
         for vn in sorted(vns):
             nxt = vn + 1
-            if nxt in vns or nxt not in vset:
-                continue
-            v = load(work, str(nxt))
-            html = clean_lecture(v["body"])
-            if not head_has_text(html):
-                continue
-            add(lkey, work, nxt, v, [sid], continuation=True)
+            # 下一講沒有任何引文（整講都是前一個單位的延續）時，再往後接
+            while nxt not in vns and nxt in vset:
+                v = load(work, str(nxt))
+                html = clean_lecture(v["body"])
+                if not head_has_text(html):
+                    break
+                add(lkey, work, nxt, v, [sid], continuation=True)
+                if "<blockquote" in html:
+                    break
+                nxt += 1
         items = lect[sid].get(lkey)
         if items:
             items.sort(key=lambda it: it["title"] or "")
