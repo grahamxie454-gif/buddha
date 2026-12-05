@@ -66,6 +66,22 @@ beforeAll(async () => {
       }),
     ],
   );
+  await t.q(
+    `INSERT INTO segment_layer_content (segment_id, layer_id, ord, title, audio_url, html, plain_text, source, meta, content_hash)
+     VALUES ($1,$2,1,'001B','https://cdn.amec.amrtf.org/volumeMedia/B000027/2/x',$3,'x','{}',$4,'h2')`,
+    [
+      seg,
+      layer,
+      '<p class="no-indent"><span class="tc" data-t="9"></span></p><p>後續講解。<span class="tc" data-t="80"></span></p>',
+      JSON.stringify({
+        blocks: [
+          [0, 9, 0],
+          [9, 80, 1],
+          [80, null, 0],
+        ],
+      }),
+    ],
+  );
 });
 afterAll(async () => {
   await t.close();
@@ -163,6 +179,47 @@ describe('修正的驗證與效果', () => {
     expect(attr(await page(null), 2)).toContain('data-j="0.1" data-ja="2"');
     const a = await audit('lecture.fix');
     expect(a[1]!.detail.before).toEqual([{ n: 2, item: '001A', block: 2 }]);
+  });
+
+  it('起迄段：同一講的範圍、跨面的範圍都能存，頁面上 data-j 寫成「起~迄」；稽核有迄段', async () => {
+    expect(
+      (await fix(leaderA, { from: 2, to: 3, block: 1, toItem: 0, toBlock: 2 })).statusCode,
+    ).toBe(200);
+    expect(attr(await page(null), 2)).toContain('data-j="0.1~0.2" data-ja="2"');
+    expect((await audit('lecture.fix'))[0]!.detail).toMatchObject({
+      after: { item: '001A', block: 1, toItem: '001A', toBlock: 2 },
+    });
+    // 再改成跨到下一面
+    expect(
+      (await fix(leaderA, { from: 2, to: 3, block: 2, toItem: 1, toBlock: 1 })).statusCode,
+    ).toBe(200);
+    const html = await page(null);
+    expect(attr(html, 3)).toContain('data-j="0.2~1.1" data-ja="2"');
+    const a = await audit('lecture.fix');
+    expect(a[1]!.detail.before[0]).toMatchObject({ toItem: '001A', toBlock: 2 });
+    // 迄段與起段相同：等於只指定起段（對到所屬單位），不留迄段
+    expect(
+      (await fix(leaderA, { from: 2, to: 3, block: 1, toItem: 0, toBlock: 1 })).statusCode,
+    ).toBe(200);
+    expect(attr(await page(null), 2)).toContain('data-j="0.1" data-ja="2"');
+    expect((await overrides())[0]!.to_item_title).toBeNull();
+  });
+
+  it('起迄段不合理：迄在起之前、只給一半、迄段沒有文字或不存在 → 400，且不改資料', async () => {
+    expect((await fix(leaderA, { block: 2, toItem: 0, toBlock: 1 })).statusCode).toBe(400);
+    expect((await fix(leaderA, { item: 1, block: 1, toItem: 0, toBlock: 2 })).statusCode).toBe(400);
+    expect((await fix(leaderA, { block: 1, toItem: 0 })).statusCode).toBe(400);
+    expect((await fix(leaderA, { block: 1, toBlock: 2 })).statusCode).toBe(400);
+    expect((await fix(leaderA, { block: 1, toItem: 0, toBlock: 3 })).statusCode).toBe(400); // 沒有文字
+    expect((await fix(leaderA, { block: 1, toItem: 9, toBlock: 1 })).statusCode).toBe(400);
+    expect(await overrides()).toHaveLength(0);
+  });
+
+  it('迄段的講次不見了：這筆修正失效，不會錯指', async () => {
+    await fix(leaderA, { from: 2, to: 3, block: 1, toItem: 1, toBlock: 1 });
+    await t.q(`UPDATE segment_layer_content SET title = '001C' WHERE title = '001B'`);
+    expect(attr(await page(null), 2)).toContain('data-ja="0"'); // 回到自動值
+    await t.q(`UPDATE segment_layer_content SET title = '001B' WHERE title = '001C'`);
   });
 
   it('不合理的輸入 400／404，且不改資料', async () => {

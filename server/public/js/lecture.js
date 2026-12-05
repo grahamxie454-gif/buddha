@@ -66,20 +66,42 @@ export function initLecture(tabs) {
 
   // 單位：把這一段所有講次接成一條，再依讀誦切開
   const { units, byBlock } = buildUnits(tracks);
-  const unitOfRef = (ref) => {
-    const [o, b] = String(ref ?? '').split('.').map(Number);
-    return byBlock.get(`${o}.${b}`);
-  };
-  /** 每句原文所屬的單位 */
-  const sentUnit = new Map();
-  for (const [n, list] of frags) {
-    const u = unitOfRef(list[0].dataset.j);
-    if (u !== undefined) sentUnit.set(n, u);
+  /**
+   * 句子的 data-j 對到的單位。「講次.區塊」是自動切的單位（含它的區塊）；
+   * 「講次.區塊~講次.區塊」是站主、班長指定的起迄段（ADR 0050），可以跨面。
+   * 回傳 { unit, idx（自動單位的序號，起迄段取起段所在的單位）, key } 或 null。
+   */
+  const refCache = new Map();
+  function unitForRef(ref) {
+    if (!ref) return null;
+    if (refCache.has(ref)) return refCache.get(ref);
+    let r = null;
+    const m = /^(\d+)\.(\d+)~(\d+)\.(\d+)$/.exec(ref);
+    if (m) {
+      const [o1, b1, o2, b2] = m.slice(1).map(Number);
+      const i1 = tracks.findIndex((t) => t.ord === o1);
+      const i2 = tracks.findIndex((t) => t.ord === o2);
+      const parts = [];
+      for (let i = i1; i1 >= 0 && i <= i2; i++) {
+        const t = tracks[i];
+        const bs = t.blocks ?? [];
+        const from = i === i1 ? b1 : bs.findIndex((b) => b[2] === 1);
+        const to = i === i2 ? b2 + 1 : bs.length;
+        if (from < 0 || from >= to || !bs[from] || !bs[to - 1]) continue;
+        parts.push({ ord: t.ord, from, to, t0: Number(bs[from][0]), t1: bs[to - 1][1] ?? null });
+      }
+      if (parts.length > 0) r = { unit: { parts, custom: true }, idx: byBlock.get(`${o1}.${b1}`) ?? null, key: ref };
+    } else {
+      const idx = byBlock.get(ref);
+      if (idx !== undefined) r = { unit: units[idx], idx, key: ref };
+    }
+    refCache.set(ref, r);
+    return r;
   }
-  const firstSentOf = (u) => {
-    let best = null;
-    for (const [n, k] of sentUnit) if (k === u && (best === null || n < best)) best = n;
-    return best;
+  const sentUnitObj = (n) => unitForRef(frags.get(n)?.[0]?.dataset.j)?.unit;
+  const firstSentOf = (unit) => {
+    for (const n of frags.keys()) if (sentUnitObj(n) === unit) return n;
+    return null;
   };
   /** 修正儲存後本機更新：改成所屬單位的起點，同一單位的句子才有相同的 data-j */
   const unitKey = (ord, block) => {
@@ -89,7 +111,7 @@ export function initLecture(tabs) {
   };
 
   // 目前位置：單位、第幾段音檔（跨面時一個單位有兩段）
-  let cur = null; // { u, pi, approx, fixed, n }
+  let cur = null; // { unit, u（自動單位序號或 null）, pi, approx, fixed, n }
   let pending = null; // 等 metadata 載入後要跳的秒數
   let playAfterLoad = false; // 換到下一面的音檔後，載入完成就接著播
   let raf = 0;
@@ -114,7 +136,7 @@ export function initLecture(tabs) {
     if (live) live.textContent = t;
   };
 
-  const curUnit = () => units[cur.u];
+  const curUnit = () => cur.unit;
   const curPart = () => curUnit().parts[cur.pi];
   function blocksOf(ord) {
     return byOrd.get(ord)?.blocks ?? [];
@@ -144,11 +166,11 @@ export function initLecture(tabs) {
     const prevT = cur.pi > 0 ? byOrd.get(unit.parts[cur.pi - 1].ord) : null;
     label.textContent =
       `講記 ${t?.title ?? ''}\u3000${fmt(r.start)} – ${r.end !== null ? fmt(r.end) : '結尾'}` +
-      `\u3000（第 ${cur.u + 1}／${units.length} 單位${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}` +
+      `\u3000（${cur.unit.custom ? '指定範圍' : `第 ${cur.u + 1}／${units.length} 單位`}${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}` +
       `${prevT ? `，接續 ${prevT.title ?? '上一面'} 結尾` : ''}` +
       `${nextT ? `，播完會接續 ${nextT.title ?? '下一面'}` : ''}）`;
-    $('lb-prev').disabled = cur.u <= 0;
-    $('lb-next').disabled = cur.u >= units.length - 1;
+    $('lb-prev').disabled = cur.u === null || cur.u <= 0;
+    $('lb-next').disabled = cur.u === null || cur.u >= units.length - 1;
     updateProgress();
   }
 
@@ -247,7 +269,7 @@ export function initLecture(tabs) {
   /** 原文：點到的那一句 .is-lect-sel；同一單位的其他句 .is-lect-unit。 */
   function markLeft(n) {
     for (const [k, list] of frags) {
-      const inUnit = cur !== null && sentUnit.get(k) === cur.u;
+      const inUnit = cur !== null && sentUnitObj(k) === cur.unit;
       for (const el of list) {
         el.classList.toggle('is-lect-sel', k === n);
         el.classList.toggle('is-lect-unit', inUnit && k !== n);
@@ -255,17 +277,17 @@ export function initLecture(tabs) {
     }
   }
 
-  /** 定位到某單位（不播放）。ord／block 是原文句子 data-j 的內容。 */
-  function setPos(ord, block, { approx = false, fixed = false, n = null, scroll = true, announce = true } = {}) {
-    const u = byBlock.get(`${ord}.${block}`);
-    if (u === undefined) {
+  /** 定位到某單位（不播放）。ref 是原文句子 data-j 的內容。 */
+  function setPos(ref, { approx = false, fixed = false, n = null, scroll = true, announce = true } = {}) {
+    const r = unitForRef(ref);
+    if (!r) {
       label.textContent = '找不到這一句對應的講記位置。';
       return;
     }
-    const part0 = units[u].parts[0];
+    const part0 = r.unit.parts[0];
     if (!loadTrack(part0.ord)) return;
     playAfterLoad = false;
-    cur = { u, pi: 0, approx, fixed, n };
+    cur = { unit: r.unit, u: r.idx, pi: 0, approx, fixed, n };
     audio.pause();
     seekTo(part0.t0);
     render();
@@ -274,13 +296,20 @@ export function initLecture(tabs) {
     if (announce) say(`講記音檔已定位到 ${fmt(part0.t0)}，按播放開始`);
   }
 
-  /** 換到這個單位的第 pi 段音檔（可能是另一面）；wantPlay 時載入完成就播。 */
-  function goPart(u, pi, wantPlay, { seekStart = true } = {}) {
-    const part = units[u].parts[pi];
+  /** 換到這個單位的第 pi 段音檔（可能是另一面）；wantPlay 時載入完成就播。u 是自動單位序號（指定範圍可為 null）。 */
+  function goPart(unit, u, pi, wantPlay, { seekStart = true } = {}) {
+    const part = unit.parts[pi];
     const changed = byOrd.get(part.ord)?.audioUrl !== currentSrc;
     if (!loadTrack(part.ord)) return;
-    const sameUnit = cur?.u === u;
-    cur = { u, pi, approx: false, fixed: false, n: sameUnit ? cur.n : firstSentOf(u) };
+    const sameUnit = cur?.unit === unit;
+    cur = {
+      unit,
+      u,
+      pi,
+      approx: sameUnit ? cur.approx : false,
+      fixed: sameUnit ? cur.fixed : false,
+      n: sameUnit ? cur.n : firstSentOf(unit),
+    };
     if (seekStart) seekTo(part.t0);
     render();
     if (!sameUnit) {
@@ -292,18 +321,18 @@ export function initLecture(tabs) {
       else play();
     }
   }
-  const goUnit = (u, wantPlay, opts) => goPart(u, 0, wantPlay, opts);
+  const goUnit = (u, wantPlay, opts) => goPart(units[u], u, 0, wantPlay, opts);
 
   /** 到了這段音檔的結尾：同一單位還有下一面就換面接著播；連續播放時接著播下一個單位。 */
   function advance() {
     if (!cur || playAfterLoad) return false;
     const unit = curUnit();
     if (cur.pi < unit.parts.length - 1) {
-      goPart(cur.u, cur.pi + 1, true);
+      goPart(cur.unit, cur.u, cur.pi + 1, true);
       say(`已接續播放下一面 ${byOrd.get(curPart().ord)?.title ?? ''}`);
       return true;
     }
-    if (settings.cont && cur.u < units.length - 1) {
+    if (settings.cont && cur.u !== null && cur.u < units.length - 1) {
       const next = units[cur.u + 1].parts[0];
       const part = curPart();
       // 同一面緊接著的下一個單位：不用重新定位，聲音不中斷
@@ -356,10 +385,10 @@ export function initLecture(tabs) {
     const r = partRange(curPart());
     if (r.end !== null && audio.currentTime >= r.end - 0.05 && !settings.cont) {
       if (cur.pi < curUnit().parts.length - 1) {
-        goPart(cur.u, cur.pi + 1, true);
+        goPart(cur.unit, cur.u, cur.pi + 1, true);
         return;
       }
-      if (cur.u < units.length - 1) {
+      if (cur.u !== null && cur.u < units.length - 1) {
         goUnit(cur.u + 1, true);
         return;
       }
@@ -429,10 +458,10 @@ export function initLecture(tabs) {
   }
   $('lb-replay').addEventListener('click', () => {
     if (!cur) return;
-    goUnit(cur.u, true);
+    goPart(cur.unit, cur.u, 0, true);
   });
   function move(dir) {
-    if (!cur) return;
+    if (!cur || cur.u === null) return;
     const u = cur.u + dir;
     if (u < 0 || u >= units.length) return;
     goUnit(u, !audio.paused);
@@ -487,7 +516,7 @@ export function initLecture(tabs) {
   const fixMsg = $('lb-fix-msg');
   const fixOpen = $('lb-fix-open');
   const reportBtn = $('lb-report');
-  /** @type {{from:number|null,to:number|null,awaitEnd:boolean,target:{ord:number,block:number}|null}|null} */
+  /** @type {{from:number|null,to:number|null,awaitEnd:boolean,target:{ord:number,block:number}|null,targetEnd:{ord:number,block:number}|null,awaitTargetEnd:boolean}|null} */
   let fix = null;
   let lastN = null;
 
@@ -522,11 +551,14 @@ export function initLecture(tabs) {
     else if (fix.awaitEnd) parts.push(`已選第 ${fix.from} 句；再點迄句（只修這一句就按下一步）`);
     else parts.push(fix.from === fix.to ? `已選第 ${fix.from} 句` : `已選第 ${fix.from}～${fix.to} 句`);
     if (fix.from !== null) {
-      if (fix.target) {
-        const tb = textBlocks(fix.target.ord);
-        const t = byOrd.get(fix.target.ord);
-        parts.push(`② 已選講記 ${t?.title ?? ''} 第 ${tb.indexOf(fix.target.block) + 1} 段`);
-      } else parts.push('② 到「講記」分頁點正確的段落');
+      const describe = (x) =>
+        `${byOrd.get(x.ord)?.title ?? ''} 第 ${textBlocks(x.ord).indexOf(x.block) + 1} 段`;
+      if (!fix.target) parts.push('② 到「講記」分頁點正確的起段');
+      else if (fix.awaitTargetEnd) {
+        parts.push(`② 已選講記起段 ${describe(fix.target)}；再點迄段（只對一段就直接儲存）`);
+      } else if (fix.targetEnd) {
+        parts.push(`② 已選講記 ${describe(fix.target)} 到 ${describe(fix.targetEnd)}`);
+      } else parts.push(`② 已選講記 ${describe(fix.target)}（含它所屬的整個單位）`);
     }
     fixMsg.textContent = `修正模式：${parts.join('；')}`;
     $('lb-fix-save').disabled = !(fix.from !== null && fix.target);
@@ -539,7 +571,9 @@ export function initLecture(tabs) {
   }
 
   function setFixMode(on) {
-    fix = on ? { from: null, to: null, awaitEnd: false, target: null } : null;
+    fix = on
+      ? { from: null, to: null, awaitEnd: false, target: null, targetEnd: null, awaitTargetEnd: false }
+      : null;
     root.classList.toggle('lect-fix', on);
     if (fixBar) fixBar.hidden = !on;
     fixOpen?.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -591,8 +625,22 @@ export function initLecture(tabs) {
       say('這裡沒有文字，請點有講記文字的段落');
       return;
     }
-    fix.target = hit;
-    setPos(hit.ord, hit.block, { scroll: false, announce: false });
+    // 先點起段、再點迄段（和選原文句子一樣）；迄段在起段之前時自動對調
+    const order = (x) => tracks.findIndex((t) => t.ord === x.ord) * 100000 + x.block;
+    if (!fix.target || !fix.awaitTargetEnd) {
+      fix.target = hit;
+      fix.targetEnd = null;
+      fix.awaitTargetEnd = true;
+    } else {
+      const [a, b] = order(hit) < order(fix.target) ? [hit, fix.target] : [fix.target, hit];
+      fix.target = a;
+      fix.targetEnd = order(a) === order(b) ? null : b;
+      fix.awaitTargetEnd = false;
+    }
+    const ref = fix.targetEnd
+      ? `${fix.target.ord}.${fix.target.block}~${fix.targetEnd.ord}.${fix.targetEnd.block}`
+      : `${fix.target.ord}.${fix.target.block}`;
+    setPos(ref, { scroll: false, announce: false });
     updateFix();
   });
 
@@ -600,7 +648,7 @@ export function initLecture(tabs) {
   $('lb-fix-exit')?.addEventListener('click', () => setFixMode(false));
   $('lb-fix-save')?.addEventListener('click', async () => {
     if (!fix || fix.from === null || !fix.target) return;
-    const { from, to, target } = fix;
+    const { from, to, target, targetEnd } = fix;
     const r = await api('PUT', '/api/lecture-fix', {
       scripture: scriptureCode,
       segment: segCode,
@@ -608,25 +656,28 @@ export function initLecture(tabs) {
       to,
       item: target.ord,
       block: target.block,
+      ...(targetEnd ? { toItem: targetEnd.ord, toBlock: targetEnd.block } : {}),
     });
     if (!r.ok) {
       fixMsg.textContent = `沒有儲存：${r.message}`;
       say(r.message);
       return;
     }
-    const key = unitKey(target.ord, target.block);
-    const u = byBlock.get(`${target.ord}.${target.block}`);
+    const key = targetEnd
+      ? `${target.ord}.${target.block}~${targetEnd.ord}.${targetEnd.block}`
+      : unitKey(target.ord, target.block);
     for (let k = from; k <= to; k++) {
       for (const el of frags.get(k) ?? []) {
         el.dataset.j = key;
         el.dataset.ja = '2';
       }
-      if (u !== undefined) sentUnit.set(k, u);
     }
     fix.from = null;
     fix.to = null;
     fix.awaitEnd = false;
     fix.target = null;
+    fix.targetEnd = null;
+    fix.awaitTargetEnd = false;
     updateFix();
     fixMsg.textContent = `${r.message}可繼續修正，或離開修正模式。`;
     say(r.message);
@@ -674,8 +725,7 @@ export function initLecture(tabs) {
       markLeft(null);
       return;
     }
-    const [ord, block] = ref.split('.').map(Number);
-    setPos(ord, block, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n, scroll: true });
+    setPos(ref, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n, scroll: true });
     // 沒有「合註」可跳的句子：自己切到講記分頁（有合註的句子由 sync.js 處理）
     const hasSent = el.querySelector('.sent[data-s]') || el.closest('.sent[data-s]');
     if (!hasSent) setHash({ s: n });
@@ -705,15 +755,13 @@ export function initLecture(tabs) {
   const s0 = parseHash().s;
   const first = s0 !== null ? frags.get(s0)?.[0] : null;
   if (first?.dataset.j) {
-    const [ord, block] = first.dataset.j.split('.').map(Number);
-    setPos(ord, block, { approx: first.dataset.ja === '1', fixed: first.dataset.ja === '2', n: s0, scroll: false, announce: false });
+    setPos(first.dataset.j, { approx: first.dataset.ja === '1', fixed: first.dataset.ja === '2', n: s0, scroll: false, announce: false });
   }
   addEventListener('hashchange', () => {
     const s = parseHash().s;
     const el = s !== null ? frags.get(s)?.[0] : null;
     if (!el?.dataset.j || (cur && cur.n === s)) return;
-    const [ord, block] = el.dataset.j.split('.').map(Number);
-    setPos(ord, block, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n: s, scroll: false, announce: false });
+    setPos(el.dataset.j, { approx: el.dataset.ja === '1', fixed: el.dataset.ja === '2', n: s, scroll: false, announce: false });
   });
   setPlayingUi(false);
 }

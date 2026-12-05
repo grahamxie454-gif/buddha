@@ -64,6 +64,8 @@ export const lectureFixRoutes: FastifyPluginAsync<LectureFixRouteOptions> = asyn
         to: b.to,
         item: b.item,
         block: b.block,
+        toItem: b.toItem,
+        toBlock: b.toBlock,
       });
       if (!r.ok) return fail(reply, r.status, r.message);
       return reply.header('cache-control', 'no-store').send({ message: r.message });

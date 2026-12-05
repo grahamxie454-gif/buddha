@@ -454,7 +454,68 @@ test.describe('修正對應（班長）與回報（同學）', () => {
     await page.locator(`#yuanwen-content .sn[data-n="${n}"]`).first().click();
     await page.locator('#lb-fix-reset').click();
     await page.locator('#lect-bar').waitFor();
-    await expect.poll(async () => (await mapping(page, n))[1]).toBe('0');
+    // 按「還原」後頁面會重新載入，期間 evaluate 可能遇到頁面切換，等穩定再判斷
+    await expect
+      .poll(async () => {
+        try {
+          return (await mapping(page, n))[1];
+        } catch {
+          return null;
+        }
+      })
+      .toBe('0');
+  });
+
+  test('班長：講記先點起段、再點迄段，儲存成「起~迄」範圍，重新整理後仍在，標亮涵蓋起迄兩段', async ({
+    page,
+  }) => {
+    await asUser(page, 'pl-leader@example.com');
+    await page.locator('#lb-fix-open').click();
+    const el = exactSentence(page).nth(2);
+    const n = await el.getAttribute('data-n');
+    await el.click();
+    await page.locator('#tab-jiangji').click();
+    const paras = page.locator('#panel-jiangji details.lect[data-ord="0"] .content > p');
+    await expect(paras.nth(30)).toBeVisible();
+    await paras.nth(8).click();
+    await expect(page.locator('#lb-fix-msg')).toContainText('再點迄段');
+    await paras.nth(30).click();
+    await expect(page.locator('#lb-fix-msg')).toContainText('到');
+    await expect(page.locator('#lb-label')).toContainText('指定範圍');
+    await page.locator('#lb-fix-save').click();
+    await expect(page.locator('#lb-fix-msg')).toContainText('已修正第');
+    const [j] = (await mapping(page, n)) as string[];
+    expect(j).toMatch(/^\d+\.\d+~\d+\.\d+$/);
+    await page.reload();
+    await page.locator('#lect-bar').waitFor();
+    expect((await mapping(page, n))[0]).toBe(j);
+    // 點這一句：播放列定位到起段、標亮範圍涵蓋到迄段
+    await page.locator(`#yuanwen-content .sn[data-n="${n}"]`).first().click();
+    await expect(page.locator('#lb-label')).toContainText('指定範圍');
+    await page.getByRole('tab', { name: /日常老和尚講記/ }).click();
+    await expect
+      .poll(() =>
+        page.evaluate(() => {
+          const h = CSS.highlights.get('lect-sel');
+          return h ? [...h].map((r) => r.toString().length).reduce((a, b) => a + b, 0) : 0;
+        }),
+      )
+      .toBeGreaterThan(20);
+    // 還原
+    await page.locator('#lb-fix-open').click();
+    await page.locator(`#yuanwen-content .sn[data-n="${n}"]`).first().click();
+    await page.locator('#lb-fix-reset').click();
+    await page.locator('#lect-bar').waitFor();
+    // 按「還原」後頁面會重新載入，期間 evaluate 可能遇到頁面切換，等穩定再判斷
+    await expect
+      .poll(async () => {
+        try {
+          return (await mapping(page, n))[1];
+        } catch {
+          return null;
+        }
+      })
+      .toBe('0');
   });
 
   test('一般同學：看不到修正按鈕；選一句後可按「這句對錯了」，同一句重複回報提示已回報過', async ({

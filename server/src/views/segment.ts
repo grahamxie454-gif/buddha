@@ -292,7 +292,8 @@ function lectureBar(lec: NonNullable<SegmentPageData['lecture']>): Raw {
       lec.canFix
         ? html`<div class="lb-fix" id="lb-fix" hidden>
             <p class="lb-fix-msg" id="lb-fix-msg">
-              修正模式：① 在原文點起句、再點迄句（只修一句就點一次）② 到「講記」分頁點正確的段落 ③
+              修正模式：① 在原文點起句、再點迄句（只修一句就點一次）②
+              到「講記」分頁點起段、再點迄段（只對一段就點一次，會帶出它所屬的整個單位）③
               按「儲存修正」。
             </p>
             <div class="lb-fix-btns">

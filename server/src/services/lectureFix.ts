@@ -30,6 +30,8 @@ class FixError extends Error {
 }
 
 const MAX_RANGE = 200;
+/** 起迄段最多跨幾講（B 面接下一講 A 面…） */
+const MAX_ITEM_SPAN = 2;
 const LECTURE_LAYER = 'jiangji';
 
 const toInt = (v: unknown): number | null => {
@@ -82,6 +84,9 @@ export interface FixInput {
   /** 講記項目的順序（segment_layer_content.ord） */
   item: unknown;
   block: unknown;
+  /** 迄段（選填）：有的話對到「起段到迄段」整段，可跨面（ADR 0050） */
+  toItem?: unknown;
+  toBlock?: unknown;
 }
 
 /** 把第 from～to 句指到某一講的某一段（有文字的區塊）。 */
@@ -104,29 +109,63 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
     if (sents.rows.length !== b - a + 1)
       throw new FixError(400, '找不到指定的句子，請重新整理頁面後再試。');
 
-    const it = await db.query<{ title: string | null; blocks: unknown }>(
-      `SELECT c.title, c.meta->'blocks' AS blocks
-         FROM segment_layer_content c JOIN layers l ON l.id = c.layer_id
-        WHERE c.segment_id = $1 AND l.code = $2 AND c.ord = $3`,
-      [segmentId, LECTURE_LAYER, item],
-    );
-    const row = it.rows[0];
-    const blocks = Array.isArray(row?.blocks)
-      ? (row.blocks as [number, number | null, number, number?][])
-      : [];
-    if (!row?.title || !blocks[block] || blocks[block]![2] !== 1) {
+    const lookup = async (ord: number) => {
+      const it = await db.query<{ title: string | null; blocks: unknown }>(
+        `SELECT c.title, c.meta->'blocks' AS blocks
+           FROM segment_layer_content c JOIN layers l ON l.id = c.layer_id
+          WHERE c.segment_id = $1 AND l.code = $2 AND c.ord = $3`,
+        [segmentId, LECTURE_LAYER, ord],
+      );
+      const r = it.rows[0];
+      const bs = Array.isArray(r?.blocks)
+        ? (r.blocks as [number, number | null, number, number?][])
+        : [];
+      return { title: r?.title ?? null, blocks: bs };
+    };
+    const row = await lookup(item);
+    if (!row.title || !row.blocks[block] || row.blocks[block]![2] !== 1) {
       throw new FixError(400, '這一講沒有這個段落，請重新整理頁面後再試。');
     }
+    // 迄段（選填）
+    let to: { title: string; block: number } | null = null;
+    const toItem = input.toItem === undefined || input.toItem === null ? null : toInt(input.toItem);
+    const toBlock =
+      input.toBlock === undefined || input.toBlock === null ? null : toInt(input.toBlock);
+    if (toItem !== null || toBlock !== null) {
+      if (toItem === null || toBlock === null)
+        throw new FixError(400, '迄段的講次與段落要一起指定。');
+      if (toItem !== item || toBlock !== block) {
+        if (toItem < item || (toItem === item && toBlock < block)) {
+          throw new FixError(400, '迄段不可在起段之前，請重新選擇。');
+        }
+        if (toItem - item > MAX_ITEM_SPAN) {
+          throw new FixError(400, `起迄段最多跨 ${MAX_ITEM_SPAN + 1} 講。`);
+        }
+        const end = toItem === item ? row : await lookup(toItem);
+        if (!end.title || !end.blocks[toBlock] || end.blocks[toBlock]![2] !== 1) {
+          throw new FixError(400, '迄段沒有這個段落，請重新整理頁面後再試。');
+        }
+        to = { title: end.title, block: toBlock };
+      }
+    }
 
-    const before = await db.query<{ n: number; item_title: string; block: number }>(
-      `SELECT n, item_title, block FROM lecture_overrides WHERE segment_id = $1 AND n BETWEEN $2 AND $3 ORDER BY n`,
+    const before = await db.query<{
+      n: number;
+      item_title: string;
+      block: number;
+      to_item_title: string | null;
+      to_block: number | null;
+    }>(
+      `SELECT n, item_title, block, to_item_title, to_block FROM lecture_overrides WHERE segment_id = $1 AND n BETWEEN $2 AND $3 ORDER BY n`,
       [segmentId, a, b],
     );
     await db.query(
-      `INSERT INTO lecture_overrides (segment_id, n, item_title, block, excerpt, set_by)
-       SELECT $1, d.n, $4, $5, d.excerpt, $6 FROM unnest($2::int[], $3::text[]) AS d(n, excerpt)
+      `INSERT INTO lecture_overrides
+         (segment_id, n, item_title, block, to_item_title, to_block, excerpt, set_by)
+       SELECT $1, d.n, $4, $5, $7, $8, d.excerpt, $6 FROM unnest($2::int[], $3::text[]) AS d(n, excerpt)
        ON CONFLICT (segment_id, n) DO UPDATE
          SET item_title = EXCLUDED.item_title, block = EXCLUDED.block,
+             to_item_title = EXCLUDED.to_item_title, to_block = EXCLUDED.to_block,
              excerpt = EXCLUDED.excerpt, set_by = EXCLUDED.set_by, set_at = now()`,
       [
         segmentId,
@@ -135,6 +174,8 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
         row.title,
         block,
         actor.id,
+        to?.title ?? null,
+        to?.block ?? null,
       ],
     );
     // 這些句子的回報視為已處理
@@ -153,8 +194,13 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
         scripture: code,
         from: a,
         to: b,
-        after: { item: row.title, block },
-        before: before.rows.map((r) => ({ n: r.n, item: r.item_title, block: r.block })),
+        after: { item: row.title, block, ...(to ? { toItem: to.title, toBlock: to.block } : {}) },
+        before: before.rows.map((r) => ({
+          n: r.n,
+          item: r.item_title,
+          block: r.block,
+          ...(r.to_item_title ? { toItem: r.to_item_title, toBlock: r.to_block } : {}),
+        })),
       },
     });
     return {
@@ -176,9 +222,15 @@ export function clearLectureOverride(
     if (!code || !segId) throw new FixError(400, '請指定經典與段。');
     const [a, b] = parseRange(input.from, input.to);
     const segmentId = await findSegment(db, code, segId);
-    const del = await db.query<{ n: number; item_title: string; block: number }>(
+    const del = await db.query<{
+      n: number;
+      item_title: string;
+      block: number;
+      to_item_title: string | null;
+      to_block: number | null;
+    }>(
       `DELETE FROM lecture_overrides WHERE segment_id = $1 AND n BETWEEN $2 AND $3
-       RETURNING n, item_title, block`,
+       RETURNING n, item_title, block, to_item_title, to_block`,
       [segmentId, a, b],
     );
     if (del.rows.length === 0) {
@@ -194,7 +246,12 @@ export function clearLectureOverride(
         scripture: code,
         from: a,
         to: b,
-        before: del.rows.map((r) => ({ n: r.n, item: r.item_title, block: r.block })),
+        before: del.rows.map((r) => ({
+          n: r.n,
+          item: r.item_title,
+          block: r.block,
+          ...(r.to_item_title ? { toItem: r.to_item_title, toBlock: r.to_block } : {}),
+        })),
       },
     });
     return { ok: true as const, message: `已還原 ${del.rows.length} 句為自動對應。` };
@@ -205,6 +262,9 @@ export interface OverrideRow {
   n: number;
   ord: number;
   block: number;
+  /** 指定了起迄段時的迄段（ADR 0050） */
+  toOrd?: number;
+  toBlock?: number;
 }
 
 /** 某段目前有效的人工修正：講次標題找得到、區塊存在、句子沒變（excerpt 相同）者才算。 */
@@ -212,31 +272,57 @@ export async function loadOverrides(
   db: Pick<pg.Pool, 'query'>,
   segmentId: number,
 ): Promise<OverrideRow[]> {
-  const { rows } = await db.query<{ n: number; ord: number; block: number; blocks: unknown }>(
-    `SELECT o.n, c.ord, o.block, c.meta->'blocks' AS blocks
+  const { rows } = await db.query<{
+    n: number;
+    ord: number;
+    block: number;
+    blocks: unknown;
+    to_ord: number | null;
+    to_block: number | null;
+    to_title: string | null;
+    to_blocks: unknown;
+  }>(
+    `SELECT o.n, c.ord, o.block, c.meta->'blocks' AS blocks,
+            c2.ord AS to_ord, o.to_block, o.to_item_title AS to_title, c2.meta->'blocks' AS to_blocks
        FROM lecture_overrides o
        JOIN segment_sentences s ON s.segment_id = o.segment_id AND s.n = o.n AND s.excerpt = o.excerpt
        JOIN layers l ON l.code = $2
        JOIN segment_layer_content c
          ON c.segment_id = o.segment_id AND c.layer_id = l.id AND c.title = o.item_title
+       LEFT JOIN segment_layer_content c2
+         ON c2.segment_id = o.segment_id AND c2.layer_id = l.id AND c2.title = o.to_item_title
       WHERE o.segment_id = $1
       ORDER BY o.n`,
     [segmentId, LECTURE_LAYER],
   );
-  return rows
-    .filter((r) => Array.isArray(r.blocks) && (r.blocks as unknown[])[r.block] !== undefined)
-    .map((r) => {
-      // 與自動對應一致：改成所屬「單位」的起點區塊，同一單位的句子才會一起標亮（ADR 0049）
-      const bs = (r.blocks as [number, number | null, number, number?][]).map((b) => ({
-        hasText: b[2] === 1,
-        hasQuote: (b[3] ?? 0) > 0,
-        pureQuote: b[3] === 2,
-      }));
-      return { n: r.n, ord: r.ord, block: unitStartBlock(bs, r.block) };
-    });
+  const out: OverrideRow[] = [];
+  for (const r of rows) {
+    if (!Array.isArray(r.blocks) || (r.blocks as unknown[])[r.block] === undefined) continue;
+    if (r.to_title !== null) {
+      // 迄段的講次或區塊不見了：這筆修正失效
+      if (
+        r.to_ord === null ||
+        r.to_block === null ||
+        !Array.isArray(r.to_blocks) ||
+        (r.to_blocks as unknown[])[r.to_block] === undefined
+      ) {
+        continue;
+      }
+      out.push({ n: r.n, ord: r.ord, block: r.block, toOrd: r.to_ord, toBlock: r.to_block });
+      continue;
+    }
+    // 只指定起段：改成所屬「單位」的起點區塊，同一單位的句子才會一起標亮（ADR 0049）
+    const bs = (r.blocks as [number, number | null, number, number?][]).map((b) => ({
+      hasText: b[2] === 1,
+      hasQuote: (b[3] ?? 0) > 0,
+      pureQuote: b[3] === 2,
+    }));
+    out.push({ n: r.n, ord: r.ord, block: unitStartBlock(bs, r.block) });
+  }
+  return out;
 }
 
-/** 在原文 HTML 套用人工修正：改寫（或補上）該句 .sn 的 data-j，data-ja 設為 2（人工修正）。 */
+/** 在原文 HTML 套用人工修正：改寫（或補上）該句 .sn 的 data-j，data-ja 設為 2（人工修正）。起迄段寫成「講次.區塊~講次.區塊」。 */
 export function applyLectureOverrides(html: string, overrides: ReadonlyArray<OverrideRow>): string {
   if (overrides.length === 0) return html;
   const byN = new Map(overrides.map((o) => [o.n, o]));
@@ -244,7 +330,12 @@ export function applyLectureOverrides(html: string, overrides: ReadonlyArray<Ove
     /<span class="sn" data-n="(\d+)"(?: data-j="[^"]*" data-ja="\d")?/g,
     (m, n: string) => {
       const o = byN.get(Number(n));
-      return o ? `<span class="sn" data-n="${n}" data-j="${o.ord}.${o.block}" data-ja="2"` : m;
+      if (!o) return m;
+      const ref =
+        o.toOrd !== undefined && o.toBlock !== undefined
+          ? `${o.ord}.${o.block}~${o.toOrd}.${o.toBlock}`
+          : `${o.ord}.${o.block}`;
+      return `<span class="sn" data-n="${n}" data-j="${ref}" data-ja="2"`;
     },
   );
 }
