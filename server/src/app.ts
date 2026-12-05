@@ -201,10 +201,10 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   app.setNotFoundHandler(async (req, reply) => {
     const isApi = req.url.startsWith('/api/');
     if (isApi) return reply.code(404).send({ error: '找不到' });
-    reply
-      .code(404)
-      .type('text/html; charset=utf-8')
-      .send(notFoundPage({ viewer: await viewerOrNull(req) }));
+    // 先取得登入者再回應，並 return reply：@fastify/static 找不到檔案時走這裡，
+    // 若先回傳再回應會造成「標頭已送出」的錯誤日誌
+    const viewer = await viewerOrNull(req);
+    return reply.code(404).type('text/html; charset=utf-8').send(notFoundPage({ viewer }));
   });
 
   app.setErrorHandler(async (err: FastifyError, req, reply) => {
@@ -218,10 +218,11 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
           ? '操作太頻繁，請稍後再試。'
           : '無法處理這個請求，請檢查網址或內容。';
     if (isApi) return reply.code(status >= 500 ? 500 : status).send({ error: message });
-    reply
+    const viewer = await viewerOrNull(req);
+    return reply
       .code(status >= 500 ? 500 : status)
       .type('text/html; charset=utf-8')
-      .send(errorPage(status >= 500 ? 500 : status, message, await viewerOrNull(req)));
+      .send(errorPage(status >= 500 ? 500 : status, message, viewer));
   });
 
   await app.register(healthRoutes, { pool });
