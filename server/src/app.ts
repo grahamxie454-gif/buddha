@@ -69,13 +69,17 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
       level: config.LOG_LEVEL,
       ...(deps.logStream ? { stream: deps.logStream } : {}),
       serializers: {
-        // 不把 OAuth 的 code／state 寫進日誌
+        // 不把 OAuth 的 code／state、邀請連結權杖寫進日誌
         req(req) {
           const url = String(req.url ?? '');
           const path = url.split('?')[0]!;
           return {
             method: req.method,
-            url: path.startsWith('/auth/') ? path : url,
+            url: path.startsWith('/join/')
+              ? '/join/:token'
+              : path.startsWith('/auth/')
+                ? path
+                : url,
             host: req.host,
             remoteAddress: req.ip,
           };
