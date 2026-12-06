@@ -1,7 +1,7 @@
 // Service Worker（ADR 0057）。只快取「書本內容」讓斷線時還能看讀過的頁面；
 // 私人內容（留言、後台、我的頁面、登入、API）一律不快取。登出時由 pwa.js 清掉所有 buddha- 開頭的快取。
 // 在線上時一律先向伺服器要最新的（網路優先），所以更新網站後不會卡在舊版。
-const VERSION = 'v1';
+const VERSION = 'v2'; // v2（ADR 0062）：換楷體字型，清掉舊快取
 const PAGES = `buddha-pages-${VERSION}`;
 const ASSETS = `buddha-assets-${VERSION}`;
 const MAX_PAGES = 300;

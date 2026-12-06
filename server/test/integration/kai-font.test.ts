@@ -4,7 +4,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { PUBLIC_DIR } from '../../src/db/paths.js';
 import { startReaderEnv, type ReaderEnv } from '../helpers/reader.js';
 
-/** 自帶楷體（ADR 0059）：分片 CSS 與字型檔齊全、可長期快取、段落頁載入它、授權全文隨附。 */
+/** 自帶楷體（ADR 0059、0062）：分片 CSS 與字型檔齊全、可長期快取、段落頁載入它、授權全文隨附。 */
 
 let env: ReaderEnv;
 beforeAll(async () => {
@@ -16,14 +16,14 @@ afterAll(async () => {
 
 describe('自帶楷體', () => {
   const css = readFileSync(join(PUBLIC_DIR, 'css', 'kai-font.css'), 'utf8');
-  const files = [...css.matchAll(/url\('(\/static\/fonts\/lxgw-wenkai-tc\/[^']+\.woff2)'\)/g)].map(
+  const files = [...css.matchAll(/url\('(\/static\/fonts\/tw-kai\/[^']+\.woff2)'\)/g)].map(
     (m) => m[1]!,
   );
 
   it('CSS 有分片宣告（含 unicode-range），每一片對應的字型檔都存在', () => {
-    expect(files.length).toBeGreaterThan(100);
+    expect(files.length).toBeGreaterThan(20);
     expect((css.match(/unicode-range:/g) ?? []).length).toBe(files.length);
-    expect(css).toContain("font-family: 'LXGW WenKai TC'");
+    expect(css).toContain("font-family: 'TW-Kai'");
     expect(css).toContain('font-display: swap');
     for (const f of files)
       expect(existsSync(join(PUBLIC_DIR, f.replace('/static/', ''))), f).toBe(true);
@@ -38,7 +38,7 @@ describe('自帶楷體', () => {
     expect(c.headers['cache-control']).toBe('no-cache');
     const ofl = await env.app.inject({
       method: 'GET',
-      url: '/static/fonts/lxgw-wenkai-tc/OFL.txt',
+      url: '/static/fonts/tw-kai/OFL.txt',
     });
     expect(ofl.statusCode).toBe(200);
     expect(ofl.body).toContain('SIL Open Font License');
@@ -50,7 +50,7 @@ describe('自帶楷體', () => {
     const site = readFileSync(join(PUBLIC_DIR, 'css', 'site.css'), 'utf8');
     const kai = /--kai:([^;]+);/.exec(site)![1]!;
     expect(kai.indexOf("'標楷體'")).toBeGreaterThan(-1);
-    expect(kai.indexOf("'LXGW WenKai TC'")).toBeGreaterThan(kai.indexOf("'標楷體'"));
-    expect(kai.indexOf("'LXGW WenKai TC'")).toBeLessThan(kai.indexOf("'Noto Serif TC'"));
+    expect(kai.indexOf("'TW-Kai'")).toBeGreaterThan(kai.indexOf("'標楷體'"));
+    expect(kai.indexOf("'TW-Kai'")).toBeLessThan(kai.indexOf("'Noto Serif TC'"));
   });
 });
