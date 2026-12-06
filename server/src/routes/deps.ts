@@ -9,4 +9,6 @@ export interface RouteDeps {
   getViewer: GetViewer;
   /** BASE_URL（無結尾斜線） */
   baseUrl: string;
+  /** 匯入用的來源資料目錄（後台「講次歸段」套用時重新匯入用） */
+  dataDir?: string;
 }

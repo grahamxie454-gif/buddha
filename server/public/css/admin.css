@@ -186,3 +186,43 @@
   cursor: pointer;
   color: var(--soft);
 }
+
+/* ---------- 講次歸段（ADR 0063） ---------- */
+.notice {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.4rem;
+  background: var(--paper);
+}
+.notice p {
+  margin: 0 0 0.5rem;
+}
+.placement-seg {
+  margin-top: 1.5rem;
+}
+.placement-list {
+  list-style: decimal;
+  padding-inline-start: 1.6rem;
+}
+.placement-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.placement-title {
+  flex: 1 1 18rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+}
+.placement-ops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}

@@ -47,6 +47,10 @@ export function adminHomePage(viewer: Viewer, classes: ClassListItem[], flash?: 
               <p>設定每部經書與各層的名稱、排序、是否啟用、訪客可不可以看。</p>
             </li>
             <li class="card">
+              <h3><a href="/admin/placement">講次歸段</a></h3>
+              <p>調整日常講記、廣海明月、止觀初探的講次歸在哪一段與排列順序。</p>
+            </li>
+            <li class="card">
               <h3><a href="/admin/audit">操作紀錄</a></h3>
               <p>查看誰在何時做了什麼，可依班級與操作者篩選。</p>
             </li>

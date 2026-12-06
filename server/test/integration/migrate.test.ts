@@ -24,7 +24,7 @@ describe('遷移執行器（M1-2）', () => {
     return d;
   };
 
-  it('首次執行依序套用 0001_init、0002_page_lines、0003_lecture_fixes、0004_lecture_fix_range、0005_class_invites、0006_book_admin_edited、0007_comments、0008_notes_into_comments、0009_fix_layers，各記錄一列版本與 checksum', async () => {
+  it('首次執行依序套用 0001_init、0002_page_lines、0003_lecture_fixes、0004_lecture_fix_range、0005_class_invites、0006_book_admin_edited、0007_comments、0008_notes_into_comments、0009_fix_layers、0010_layer_arrangements，各記錄一列版本與 checksum', async () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
     expect(r.applied).toEqual([
       '0001_init',
@@ -36,11 +36,12 @@ describe('遷移執行器（M1-2）', () => {
       '0007_comments',
       '0008_notes_into_comments',
       '0009_fix_layers',
+      '0010_layer_arrangements',
     ]);
     const { rows } = await db.pool.query(
       'SELECT version, checksum FROM schema_migrations ORDER BY version',
     );
-    expect(rows).toHaveLength(9);
+    expect(rows).toHaveLength(10);
     expect(rows[0].version).toBe('0001_init');
     expect(rows[1].version).toBe('0002_page_lines');
     expect(rows[2].version).toBe('0003_lecture_fixes');
@@ -50,6 +51,7 @@ describe('遷移執行器（M1-2）', () => {
     expect(rows[6].version).toBe('0007_comments');
     expect(rows[7].version).toBe('0008_notes_into_comments');
     expect(rows[8].version).toBe('0009_fix_layers');
+    expect(rows[9].version).toBe('0010_layer_arrangements');
     expect(rows[0].checksum).toMatch(/^[0-9a-f]{64}$/);
   });
 
@@ -57,7 +59,7 @@ describe('遷移執行器（M1-2）', () => {
     const r = await migrate(db.pool, MIGRATIONS_DIR);
     expect(r.applied).toEqual([]);
     const { rows } = await db.pool.query('SELECT count(*)::int AS n FROM schema_migrations');
-    expect(rows[0].n).toBe(9);
+    expect(rows[0].n).toBe(10);
   });
 
   it('已套用的遷移檔被改動後失敗，訊息說明 checksum 不符與檔名', async () => {
@@ -94,12 +96,12 @@ describe('遷移執行器（M1-2）', () => {
     expect((await migrate(db.pool, d)).applied).toEqual(['0099_ok']);
 
     writeFileSync(
-      join(d, '0010_bad.sql'),
+      join(d, '0098_bad.sql'),
       'CREATE TABLE mig_half (id int); SELECT 1/0; CREATE TABLE mig_never (id int);',
     );
-    await expect(migrate(db.pool, d)).rejects.toThrowError(/0010_bad/);
+    await expect(migrate(db.pool, d)).rejects.toThrowError(/0098_bad/);
     const t = await db.pool.query(
-      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0010_bad')::int AS recorded`,
+      `SELECT to_regclass('mig_half') AS half, (SELECT count(*) FROM schema_migrations WHERE version='0098_bad')::int AS recorded`,
     );
     expect(t.rows[0].half).toBeNull();
     expect(t.rows[0].recorded).toBe(0);
@@ -113,7 +115,7 @@ describe('遷移執行器（M1-2）', () => {
         migrate(fresh.pool, MIGRATIONS_DIR),
       ]);
       const appliedCounts = results.map((r) => r.applied.length).sort();
-      expect(appliedCounts).toEqual([0, 9]);
+      expect(appliedCounts).toEqual([0, 10]);
     } finally {
       await fresh.drop();
     }
@@ -170,6 +172,7 @@ describe('0002_page_lines：套用在已有舊式本週研討資料的資料庫�
       '0007_comments',
       '0008_notes_into_comments',
       '0009_fix_layers',
+      '0010_layer_arrangements',
     ]);
 
     const { rows } = await db.pool.query(
@@ -236,6 +239,7 @@ describe('0008_notes_into_comments：舊筆記搬成整段私人留言（ADR 005
     cpSync(MIGRATIONS_DIR, before, { recursive: true });
     rmSync(join(before, '0008_notes_into_comments.sql'));
     rmSync(join(before, '0009_fix_layers.sql'));
+    rmSync(join(before, '0010_layer_arrangements.sql'));
     expect((await migrate(db.pool, before)).applied).toHaveLength(7);
 
     const one = async (sql: string, p: unknown[] = []) =>
@@ -274,6 +278,7 @@ describe('0008_notes_into_comments：舊筆記搬成整段私人留言（ADR 005
     expect((await migrate(db.pool, MIGRATIONS_DIR)).applied).toEqual([
       '0008_notes_into_comments',
       '0009_fix_layers',
+      '0010_layer_arrangements',
     ]);
 
     const { rows } = await db.pool.query(

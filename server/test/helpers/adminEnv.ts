@@ -56,13 +56,17 @@ export async function startAdminEnv(
   opts: {
     logStream?: { write: (msg: string) => void };
     deps?: Partial<AppDeps>;
+    /** 額外環境變數（例如 DATA_DIR） */
+    env?: Record<string, string>;
   } = {},
 ): Promise<AdminEnv> {
   const env = await startAuthEnv({
     withBooks: true,
-    ...(opts.logStream || opts.deps
+    ...(opts.logStream || opts.deps || opts.env
       ? {
-          ...(opts.logStream ? { env: { LOG_LEVEL: 'info' } } : {}),
+          ...(opts.logStream || opts.env
+            ? { env: { ...(opts.logStream ? { LOG_LEVEL: 'info' } : {}), ...opts.env } }
+            : {}),
           deps: { ...(opts.logStream ? { logStream: opts.logStream } : {}), ...opts.deps },
         }
       : {}),

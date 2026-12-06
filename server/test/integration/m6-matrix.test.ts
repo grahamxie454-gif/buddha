@@ -168,6 +168,15 @@ const ROWS: Row[] = [
   },
   {
     method: 'GET',
+    pattern: '/admin/placement',
+    visitor: 302,
+    member: 403,
+    leaderOwn: 403,
+  },
+  { method: 'POST', pattern: '/admin/placement/edit', visitor: 302, member: 403, leaderOwn: 403 },
+  { method: 'POST', pattern: '/admin/placement/apply', visitor: 302, member: 403, leaderOwn: 403 },
+  {
+    method: 'GET',
     pattern: '/admin/comments',
     visitor: 302,
     member: 403,

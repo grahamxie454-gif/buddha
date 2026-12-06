@@ -169,7 +169,13 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   const catalog = new CatalogStore(pool);
   const getViewer = memoizeViewer(deps.getViewer ?? createSessionGetViewer(pool, config));
   if (!deps.getViewer) registerSessionRefresh(app, config);
-  const routeDeps = { pool, catalog, getViewer, baseUrl: config.BASE_URL };
+  const routeDeps = {
+    pool,
+    catalog,
+    getViewer,
+    baseUrl: config.BASE_URL,
+    dataDir: config.DATA_DIR,
+  };
   app.decorate('catalog', catalog);
 
   // CSRF：所有寫入型請求（架構 §5.4）；測試登入只在測試環境才有，不檢查

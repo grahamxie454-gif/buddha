@@ -34,7 +34,7 @@ export interface AdminPageOptions {
   viewer: Viewer;
   title: string;
   /** 目前所在（導覽標示用）：home | users | classes | audit */
-  section: 'home' | 'users' | 'classes' | 'books' | 'comments' | 'audit' | 'reports';
+  section: 'home' | 'users' | 'classes' | 'books' | 'comments' | 'audit' | 'reports' | 'placement';
   path: string;
   flash?: Flash | null | undefined;
   body: Raw;
@@ -59,6 +59,7 @@ export function adminPage(o: AdminPageOptions): string {
           ${o.viewer.isOwner ? link('users', '/admin/users', '使用者') : ''}
           ${link('classes', '/admin/classes', '班級')}
           ${o.viewer.isOwner ? link('books', '/admin/books', '經書') : ''}
+          ${o.viewer.isOwner ? link('placement', '/admin/placement', '講次歸段') : ''}
           ${link('reports', '/admin/lecture-reports', '講記回報')}
           ${link('comments', '/admin/comments', '留言管理')}
           ${o.viewer.isOwner ? link('audit', '/admin/audit', '操作紀錄') : ''}

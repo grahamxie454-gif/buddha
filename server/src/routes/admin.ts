@@ -52,6 +52,13 @@ import {
   type SegmentGroup,
 } from '../views/admin/pages.js';
 import { listReports, resolveReport } from '../services/lectureFix.js';
+import {
+  applyPlacement,
+  editPlacement,
+  getSegmentPlacement,
+  pendingPlacement,
+} from '../services/placement.js';
+import { placementPage } from '../views/admin/placement.js';
 import type { RouteDeps } from './deps.js';
 
 type Body = Record<string, unknown>;
@@ -229,6 +236,88 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       { ok: true, kind: 'ok', message: r.message },
       '/admin/lecture-reports',
       (f) => renderReports(req, f),
+    );
+  });
+
+  // ---- 講次歸段與排序（ADR 0063，站主）----
+  const placementUrl = (code: string, seg: string) =>
+    `/admin/placement?scripture=${encodeURIComponent(code)}&seg=${encodeURIComponent(seg)}`;
+  const renderPlacement = async (
+    req: FastifyRequest,
+    q: { scripture?: unknown; seg?: unknown },
+    flash?: Flash | null,
+  ) => {
+    const v = await me(req);
+    const code = typeof q.scripture === 'string' && q.scripture ? q.scripture : 'lamrim';
+    const catalog = await deps.catalog.get(code);
+    const groups = (catalog?.sections ?? []).map((sec) => ({
+      sectionTitle: sec.title,
+      segments: sec.segments.map((g) => ({ segId: g.segId, title: g.title })),
+    }));
+    const all = groups.flatMap((g) => g.segments);
+    const segId =
+      typeof q.seg === 'string' && all.some((g) => g.segId === q.seg)
+        ? q.seg
+        : (all[0]?.segId ?? '');
+    const placement = segId ? await getSegmentPlacement(deps.pool, code, segId) : null;
+    const at = all.findIndex((g) => g.segId === segId);
+    return placementPage({
+      viewer: v,
+      scripture: { code, title: catalog?.scripture.title ?? code },
+      groups,
+      placement,
+      prev: at > 0 ? all[at - 1]!.segId : null,
+      next: at >= 0 && at < all.length - 1 ? all[at + 1]!.segId : null,
+      pending: await pendingPlacement(deps.pool, code),
+      flash,
+    });
+  };
+  app.get('/admin/placement', ownerOnly, async (req, reply) => {
+    const q = req.query as { scripture?: unknown; seg?: unknown };
+    const code = typeof q.scripture === 'string' && q.scripture ? q.scripture : 'lamrim';
+    if (!(await deps.catalog.get(code))) return notFound(req, reply);
+    return page(reply, 200, await renderPlacement(req, q, takeFlash(req, reply, deps.baseUrl)));
+  });
+  app.post('/admin/placement/edit', ownerOnly, async (req, reply) => {
+    const b = bodyOf(req);
+    let work = b.work;
+    let volume = b.volume;
+    if (typeof b.item === 'string' && b.item.includes('#')) {
+      [work, volume] = b.item.split('#');
+    }
+    const code = typeof b.scripture === 'string' ? b.scripture : '';
+    const seg = typeof b.seg === 'string' ? b.seg : '';
+    const r = await editPlacement(deps.pool, actorOf(await me(req)), {
+      scripture: code,
+      seg,
+      layer: b.layer,
+      op: b.op,
+      work,
+      volume,
+      target: b.target,
+    });
+    if (!r.ok && r.status === 404 && r.message === '找不到這部經書。') return notFound(req, reply);
+    return finish(
+      req,
+      reply,
+      r.ok ? { ok: true, kind: 'ok', message: r.message } : r,
+      placementUrl(code, seg),
+      (f) => renderPlacement(req, { scripture: code, seg }, f),
+    );
+  });
+  app.post('/admin/placement/apply', ownerOnly, async (req, reply) => {
+    const b = bodyOf(req);
+    const code = typeof b.scripture === 'string' ? b.scripture : '';
+    const seg = typeof b.seg === 'string' ? b.seg : '';
+    const v = await me(req);
+    const r = await applyPlacement(deps.pool, actorOf(v), code, deps.dataDir ?? '/data');
+    if (r.ok) deps.catalog.clear();
+    return finish(
+      req,
+      reply,
+      r.ok ? { ok: true, kind: 'ok', message: r.message } : r,
+      placementUrl(code, seg),
+      (f) => renderPlacement(req, { scripture: code, seg }, f),
     );
   });
 
