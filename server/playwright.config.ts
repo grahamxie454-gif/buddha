@@ -14,6 +14,8 @@ export default defineConfig({
   use: {
     baseURL: external ?? `http://127.0.0.1:${port}`,
     viewport: { width: 1280, height: 800 },
+    // Service Worker 會讓 page.route 攔不到請求；預設封鎖，只有 pwa.spec.ts 開啟
+    serviceWorkers: 'block',
     // 以 root 執行（容器、沙箱）時 Chromium 需要 --no-sandbox
     // PW_CHROMIUM_PATH：指定現成的 Chromium（沙箱內預裝的版本與 Playwright 版本不一定相符）
     launchOptions: {

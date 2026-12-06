@@ -19,6 +19,7 @@ import { lectureFixRoutes } from './routes/lectureFix.js';
 import { weeklyRoutes } from './routes/weekly.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
+import { pwaRoutes } from './routes/pwa.js';
 import { robotsRoutes } from './routes/robots.js';
 import { scriptureRoutes } from './routes/scripture.js';
 import { segmentRoutes } from './routes/segment.js';
@@ -227,6 +228,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
 
   await app.register(healthRoutes, { pool });
   await app.register(robotsRoutes);
+  await app.register(pwaRoutes);
   await app.register(authRoutes, {
     ...routeDeps,
     config,

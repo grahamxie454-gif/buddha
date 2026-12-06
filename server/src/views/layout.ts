@@ -64,15 +64,26 @@ export function renderPage({
         ${viewer?.csrfToken ? html`<meta name="csrf-token" content="${viewer.csrfToken}" />` : ''}
         <meta name="color-scheme" content="light dark" />
         <meta name="theme-color" content="#0a0f2e" />
-        <link rel="icon" href="data:," />
+        <link rel="icon" href="/static/icons/icon.svg" type="image/svg+xml" />
+        <link rel="icon" href="/static/icons/favicon-32.png" sizes="32x32" type="image/png" />
+        <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png" />
+        <link rel="manifest" href="/manifest.webmanifest" />
         <link rel="stylesheet" href="/static/css/site.css" />
         ${styles.map((s) => html`<link rel="stylesheet" href="/static/css/${s}" />`)} ${head ?? ''}
-        ${scripts.map((s) => html`<script type="module" src="/static/js/${s}"></script>`)}
+        ${['pwa.js', ...scripts].map((s) => html`<script type="module" src="/static/js/${s}"></script>`)}
       </head>
       <body class="${bodyClass ?? ''}">
         <a class="skip-link" href="#main">跳到主要內容</a>
         <header class="site-header">
-          <a class="brand" href="/">${SITE_NAME}</a>
+          <a class="brand" href="/"
+            ><img
+              class="brand-logo"
+              src="/static/icons/icon.svg"
+              alt=""
+              width="30"
+              height="30"
+            />${SITE_NAME}</a
+          >
           <span class="sub">逐段對讀・自學研討</span>
           <nav class="site-nav" aria-label="網站">
             <a href="/heartsutra/">心經</a>

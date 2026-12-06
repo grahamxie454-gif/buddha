@@ -91,6 +91,25 @@ a {
   letter-spacing: 0.08em;
   text-decoration: none;
 }
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.brand-logo {
+  border-radius: 8px;
+  flex: none;
+}
+.offline-bar {
+  padding: 0.4rem 1rem;
+  background: var(--kin);
+  color: var(--kon);
+  font-size: 0.9rem;
+  text-align: center;
+}
+.offline-bar[hidden] {
+  display: none;
+}
 .site-header .sub {
   color: var(--mist);
   font-size: 0.85rem;

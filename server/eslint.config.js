@@ -8,6 +8,8 @@ export default tseslint.config(
   ...tseslint.configs.recommended,
   // 瀏覽器端 ES module（public/js）
   { files: ['public/js/**/*.js'], languageOptions: { globals: globals.browser } },
+  // Service Worker（public/sw.js）
+  { files: ['public/sw.js'], languageOptions: { globals: globals.serviceworker } },
   {
     rules: {
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
