@@ -107,12 +107,41 @@ export function shiftIndent(value, s, e, dir) {
 const TOOLS = [
   { id: 'bold', label: '粗體', title: '粗體（Ctrl+B）', cls: 'md-b', run: (v, s, e) => toggleWrap(v, s, e, '**') },
   { id: 'italic', label: '斜體', title: '斜體（Ctrl+I）', cls: 'md-i', run: (v, s, e) => toggleWrap(v, s, e, '*') },
-  { id: 'bullet', label: '項目', title: '項目符號（- ）', run: toggleBullet },
-  { id: 'number', label: '編號', title: '編號（1. 2. 3.）', run: toggleNumber },
+  { id: 'bullet', label: '項目', title: '項目符號', run: toggleBullet },
+  { id: 'number', label: '編號', title: '編號清單', run: toggleNumber },
   { id: 'outdent', label: '減縮排', title: '減少縮排', run: (v, s, e) => shiftIndent(v, s, e, -1) },
   { id: 'indent', label: '加縮排', title: '增加縮排', run: (v, s, e) => shiftIndent(v, s, e, 1) },
-  { id: 'quote', label: '引用', title: '引用（> ）', run: toggleQuote },
+  { id: 'quote', label: '引用', title: '引用', run: toggleQuote },
 ];
+
+// 工具列圖示：24×24、描邊、currentColor（與 views/components/icons.ts 同風格）。
+const ICONS = {
+  bold: '<path d="M7 5h6a3.5 3.5 0 0 1 0 7H7z"/><path d="M7 12h7a3.5 3.5 0 0 1 0 7H7z"/>',
+  italic: '<path d="M10 5h8"/><path d="M6 19h8"/><path d="M15 5 9 19"/>',
+  bullet:
+    '<path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/>',
+  number:
+    '<path d="M10 6h10"/><path d="M10 12h10"/><path d="M10 18h10"/><path d="M4 5l1.5-1v4.5"/><path d="M3.5 14.5c0-1 .8-1.5 1.6-1.5s1.4.5 1.4 1.3c0 .8-.6 1.2-2.9 3.2H6.7"/>',
+  outdent: '<path d="M3 5h18"/><path d="M13 10h8"/><path d="M13 14h8"/><path d="M3 19h18"/><path d="M8 9l-4 3 4 3z"/>',
+  indent: '<path d="M3 5h18"/><path d="M13 10h8"/><path d="M13 14h8"/><path d="M3 19h18"/><path d="M4 9l4 3-4 3z"/>',
+  quote:
+    '<path d="M10 8H6a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h3v1.5A2.5 2.5 0 0 1 6.5 18"/><path d="M19 8h-4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h3v1.5a2.5 2.5 0 0 1-2.5 2.5"/>',
+};
+const SVG_NS = 'http://www.w3.org/2000/svg';
+function toolIcon(id) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('width', '18');
+  svg.setAttribute('height', '18');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '2');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = ICONS[id] ?? '';
+  return svg;
+}
 
 function apply(ta, edit) {
   ta.focus();
@@ -141,7 +170,8 @@ export function attachToolbar(ta) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = `btn btn-small md-tool ${t.cls ?? ''}`.trim();
-    b.textContent = t.label;
+    b.append(toolIcon(t.id));
+    b.setAttribute('aria-label', t.label);
     b.title = t.title;
     b.addEventListener('mousedown', (e) => e.preventDefault()); // 不搶走輸入框的焦點與選取
     b.addEventListener('click', () => run(t));
