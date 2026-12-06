@@ -32,7 +32,14 @@ class FixError extends Error {
 const MAX_RANGE = 200;
 /** 起迄段最多跨幾講（B 面接下一講 A 面…） */
 const MAX_ITEM_SPAN = 2;
-const LECTURE_LAYER = 'jiangji';
+/** 可以修正的對照層與它在原文句子上的屬性（ADR 0055、0061） */
+export const FIX_LAYERS = { jiangji: 'j', ghmy: 'g', zhenru: 'z' } as const;
+export type FixLayer = keyof typeof FIX_LAYERS;
+const parseLayer = (v: unknown): FixLayer => {
+  if (v === undefined || v === null || v === '') return 'jiangji';
+  if (typeof v === 'string' && Object.hasOwn(FIX_LAYERS, v)) return v as FixLayer;
+  throw new FixError(400, '不支援這一層的對應修正。');
+};
 
 const toInt = (v: unknown): number | null => {
   const n = typeof v === 'string' && /^\d{1,9}$/.test(v) ? Number(v) : v;
@@ -77,6 +84,8 @@ function parseRange(from: unknown, to: unknown): [number, number] {
 }
 
 export interface FixInput {
+  /** 對照層（預設日常講記） */
+  layer?: unknown;
   scripture: unknown;
   segment: unknown;
   from: unknown;
@@ -92,6 +101,7 @@ export interface FixInput {
 /** 把第 from～to 句指到某一講的某一段（有文字的區塊）。 */
 export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput) {
   return run(pool, async (db) => {
+    const layerCode = parseLayer(input.layer);
     const code = clean(input.scripture);
     const segId = clean(input.segment);
     const item = toInt(input.item);
@@ -114,7 +124,7 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
         `SELECT c.title, c.meta->'blocks' AS blocks
            FROM segment_layer_content c JOIN layers l ON l.id = c.layer_id
           WHERE c.segment_id = $1 AND l.code = $2 AND c.ord = $3`,
-        [segmentId, LECTURE_LAYER, ord],
+        [segmentId, layerCode, ord],
       );
       const r = it.rows[0];
       const bs = Array.isArray(r?.blocks)
@@ -138,8 +148,13 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
         if (toItem < item || (toItem === item && toBlock < block)) {
           throw new FixError(400, '迄段不可在起段之前，請重新選擇。');
         }
-        if (toItem - item > MAX_ITEM_SPAN) {
-          throw new FixError(400, `起迄段最多跨 ${MAX_ITEM_SPAN + 1} 講。`);
+        // 廣海明月、止觀初探每講是獨立的一集，起迄段必須在同一講
+        const maxSpan = layerCode === 'jiangji' ? MAX_ITEM_SPAN : 0;
+        if (toItem - item > maxSpan) {
+          throw new FixError(
+            400,
+            maxSpan === 0 ? '起迄段要在同一講裡。' : `起迄段最多跨 ${MAX_ITEM_SPAN + 1} 講。`,
+          );
         }
         const end = toItem === item ? row : await lookup(toItem);
         if (!end.title || !end.blocks[toBlock] || end.blocks[toBlock]![2] !== 1) {
@@ -156,14 +171,14 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
       to_item_title: string | null;
       to_block: number | null;
     }>(
-      `SELECT n, item_title, block, to_item_title, to_block FROM lecture_overrides WHERE segment_id = $1 AND n BETWEEN $2 AND $3 ORDER BY n`,
-      [segmentId, a, b],
+      `SELECT n, item_title, block, to_item_title, to_block FROM lecture_overrides WHERE segment_id = $1 AND layer = $4 AND n BETWEEN $2 AND $3 ORDER BY n`,
+      [segmentId, a, b, layerCode],
     );
     await db.query(
       `INSERT INTO lecture_overrides
-         (segment_id, n, item_title, block, to_item_title, to_block, excerpt, set_by)
-       SELECT $1, d.n, $4, $5, $7, $8, d.excerpt, $6 FROM unnest($2::int[], $3::text[]) AS d(n, excerpt)
-       ON CONFLICT (segment_id, n) DO UPDATE
+         (segment_id, layer, n, item_title, block, to_item_title, to_block, excerpt, set_by)
+       SELECT $1, $9, d.n, $4, $5, $7, $8, d.excerpt, $6 FROM unnest($2::int[], $3::text[]) AS d(n, excerpt)
+       ON CONFLICT (segment_id, layer, n) DO UPDATE
          SET item_title = EXCLUDED.item_title, block = EXCLUDED.block,
              to_item_title = EXCLUDED.to_item_title, to_block = EXCLUDED.to_block,
              excerpt = EXCLUDED.excerpt, set_by = EXCLUDED.set_by, set_at = now()`,
@@ -176,13 +191,14 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
         actor.id,
         to?.title ?? null,
         to?.block ?? null,
+        layerCode,
       ],
     );
     // 這些句子的回報視為已處理
     await db.query(
       `UPDATE lecture_reports SET status = 'done', handled_by = $2, handled_at = now()
-        WHERE segment_id = $1 AND n BETWEEN $3 AND $4 AND status = 'open'`,
-      [segmentId, actor.id, a, b],
+        WHERE segment_id = $1 AND layer = $5 AND n BETWEEN $3 AND $4 AND status = 'open'`,
+      [segmentId, actor.id, a, b, layerCode],
     );
     await writeAudit(db, {
       actorId: actor.id,
@@ -192,6 +208,7 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
       targetId: segId,
       detail: {
         scripture: code,
+        ...(layerCode === 'jiangji' ? {} : { layer: layerCode }),
         from: a,
         to: b,
         after: { item: row.title, block, ...(to ? { toItem: to.title, toBlock: to.block } : {}) },
@@ -214,9 +231,10 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
 export function clearLectureOverride(
   pool: Pool,
   actor: FixActor,
-  input: { scripture: unknown; segment: unknown; from: unknown; to: unknown },
+  input: { layer?: unknown; scripture: unknown; segment: unknown; from: unknown; to: unknown },
 ) {
   return run(pool, async (db) => {
+    const layerCode = parseLayer(input.layer);
     const code = clean(input.scripture);
     const segId = clean(input.segment);
     if (!code || !segId) throw new FixError(400, '請指定經典與段。');
@@ -229,9 +247,9 @@ export function clearLectureOverride(
       to_item_title: string | null;
       to_block: number | null;
     }>(
-      `DELETE FROM lecture_overrides WHERE segment_id = $1 AND n BETWEEN $2 AND $3
+      `DELETE FROM lecture_overrides WHERE segment_id = $1 AND layer = $4 AND n BETWEEN $2 AND $3
        RETURNING n, item_title, block, to_item_title, to_block`,
-      [segmentId, a, b],
+      [segmentId, a, b, layerCode],
     );
     if (del.rows.length === 0) {
       return { ok: true as const, message: '這些句子沒有人工修正，維持自動對應。' };
@@ -244,6 +262,7 @@ export function clearLectureOverride(
       targetId: segId,
       detail: {
         scripture: code,
+        ...(layerCode === 'jiangji' ? {} : { layer: layerCode }),
         from: a,
         to: b,
         before: del.rows.map((r) => ({
@@ -271,6 +290,7 @@ export interface OverrideRow {
 export async function loadOverrides(
   db: Pick<pg.Pool, 'query'>,
   segmentId: number,
+  layer: FixLayer = 'jiangji',
 ): Promise<OverrideRow[]> {
   const { rows } = await db.query<{
     n: number;
@@ -291,9 +311,9 @@ export async function loadOverrides(
          ON c.segment_id = o.segment_id AND c.layer_id = l.id AND c.title = o.item_title
        LEFT JOIN segment_layer_content c2
          ON c2.segment_id = o.segment_id AND c2.layer_id = l.id AND c2.title = o.to_item_title
-      WHERE o.segment_id = $1
+      WHERE o.segment_id = $1 AND o.layer = $2
       ORDER BY o.n`,
-    [segmentId, LECTURE_LAYER],
+    [segmentId, layer],
   );
   const out: OverrideRow[] = [];
   for (const r of rows) {
@@ -323,7 +343,12 @@ export async function loadOverrides(
 }
 
 /** 在原文 HTML 套用人工修正：改寫（或補上）該句 .sn 的 data-j，data-ja 設為 2（人工修正）。起迄段寫成「講次.區塊~講次.區塊」。 */
-export function applyLectureOverrides(html: string, overrides: ReadonlyArray<OverrideRow>): string {
+export function applyLectureOverrides(
+  html: string,
+  overrides: ReadonlyArray<OverrideRow>,
+  layer: FixLayer = 'jiangji',
+): string {
+  const attr = FIX_LAYERS[layer];
   if (overrides.length === 0) return html;
   const byN = new Map(overrides.map((o) => [o.n, o]));
   // 整個開頭標籤一起處理：data-j／data-ja 不一定緊接在 data-n 後面（ADR 0055 之後前面還有 data-g／data-z）
@@ -334,14 +359,15 @@ export function applyLectureOverrides(html: string, overrides: ReadonlyArray<Ove
       o.toOrd !== undefined && o.toBlock !== undefined
         ? `${o.ord}.${o.block}~${o.toOrd}.${o.toBlock}`
         : `${o.ord}.${o.block}`;
-    const others = rest.replace(/ data-ja?="[^"]*"/g, '');
-    return `<span class="sn" data-n="${n}" data-j="${ref}" data-ja="2"${others}>`;
+    const others = rest.replace(new RegExp(` data-${attr}a?="[^"]*"`, 'g'), '');
+    return `<span class="sn" data-n="${n}" data-${attr}="${ref}" data-${attr}a="2"${others}>`;
   });
 }
 
 // ---------- 回報 ----------
 
 export interface ReportInput {
+  layer?: unknown;
   scripture: unknown;
   segment: unknown;
   n: unknown;
@@ -354,6 +380,7 @@ export function reportLecture(
   input: ReportInput,
 ) {
   return run(pool, async (db) => {
+    const layerCode = parseLayer(input.layer);
     const code = clean(input.scripture);
     const segId = clean(input.segment);
     const n = toInt(input.n);
@@ -366,10 +393,10 @@ export function reportLecture(
     );
     if (!s.rows[0]) throw new FixError(400, '找不到這一句，請重新整理頁面後再試。');
     const ins = await db.query(
-      `INSERT INTO lecture_reports (segment_id, n, excerpt, reporter_id, class_id, note)
-       VALUES ($1, $2, $3, $4, $5, $6)
-       ON CONFLICT (reporter_id, segment_id, n) WHERE status = 'open' DO NOTHING`,
-      [segmentId, n, s.rows[0].excerpt, reporter.id, reporter.classId, note],
+      `INSERT INTO lecture_reports (segment_id, layer, n, excerpt, reporter_id, class_id, note)
+       VALUES ($1, $7, $2, $3, $4, $5, $6)
+       ON CONFLICT (reporter_id, segment_id, layer, n) WHERE status = 'open' DO NOTHING`,
+      [segmentId, n, s.rows[0].excerpt, reporter.id, reporter.classId, note, layerCode],
     );
     return {
       ok: true as const,
@@ -386,6 +413,7 @@ export function reportLecture(
 export interface ReportRow {
   id: number;
   scripture: string;
+  layer: FixLayer;
   segId: string;
   segTitle: string;
   n: number;
@@ -407,6 +435,7 @@ export async function listReports(
   const { rows } = await db.query<{
     id: string;
     code: string;
+    layer: FixLayer;
     seg_id: string;
     seg_title: string;
     n: number;
@@ -417,7 +446,7 @@ export async function listReports(
     status: 'open' | 'done';
     created_at: Date;
   }>(
-    `SELECT r.id, sc.code, g.seg_id, g.title AS seg_title, r.n, r.excerpt, u.display_name AS reporter,
+    `SELECT r.id, sc.code, r.layer, g.seg_id, g.title AS seg_title, r.n, r.excerpt, u.display_name AS reporter,
             c.name AS class_name, r.note, r.status, r.created_at
        FROM lecture_reports r
        JOIN segments g ON g.id = r.segment_id
@@ -432,6 +461,7 @@ export async function listReports(
   return rows.map((r) => ({
     id: Number(r.id),
     scripture: r.code,
+    layer: r.layer,
     segId: r.seg_id,
     segTitle: r.seg_title,
     n: r.n,

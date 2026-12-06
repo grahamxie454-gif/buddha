@@ -13,7 +13,13 @@ import type {
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
 import type { InviteRow } from '../../services/invites.js';
-import type { ReportRow } from '../../services/lectureFix.js';
+import type { FixLayer, ReportRow } from '../../services/lectureFix.js';
+
+const FIX_LAYER_NAME: Record<FixLayer, string> = {
+  jiangji: '日常講記',
+  ghmy: '廣海明月',
+  zhenru: '止觀初探',
+};
 import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';
 import { adminPage, csrfField, fmtTime } from './layout.js';
@@ -1059,6 +1065,7 @@ export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Fl
               <th>時間</th>
               <th>班級</th>
               <th>回報者</th>
+              <th>層</th>
               <th>段與句</th>
               <th>備註</th>
               ${withAction ? html`<th><span class="visually-hidden">操作</span></th>` : ''}
@@ -1071,8 +1078,11 @@ export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Fl
                   <td>${fmtTime(r.createdAt)}</td>
                   <td>${r.className ?? '（沒有班級）'}</td>
                   <td>${r.reporter ?? '—'}</td>
+                  <td>${FIX_LAYER_NAME[r.layer]}</td>
                   <td>
-                    <a href="/${r.scripture}/${r.segId}/#s=${r.n}">${r.segTitle} 第 ${r.n} 句</a
+                    <a
+                      href="/${r.scripture}/${r.segId}/#${r.layer === 'jiangji' ? '' : `layer=${r.layer}&`}s=${r.n}"
+                      >${r.segTitle} 第 ${r.n} 句</a
                     ><br /><span class="muted">${r.excerpt}…</span>
                   </td>
                   <td>${r.note ?? '—'}</td>
@@ -1098,9 +1108,9 @@ export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Fl
             )}
           </tbody>
         </table>`;
-  const body = html`<h1>講記對應回報</h1>
+  const body = html`<h1>對應回報</h1>
     <p class="lead">
-      同學按「這句對錯了」的回報。點「段與句」到該句，用播放列的「修正對應」改正；修正後該句的回報會自動標為已處理。
+      同學按「這句對錯了」的回報（日常講記、廣海明月、止觀初探）。點「段與句」到該句，用該層的「修正對應」改正；修正後該句的回報會自動標為已處理。
     </p>
     <section aria-labelledby="h-open">
       <h2 id="h-open">未處理（${open.length}）</h2>

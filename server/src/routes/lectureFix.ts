@@ -58,6 +58,7 @@ export const lectureFixRoutes: FastifyPluginAsync<LectureFixRouteOptions> = asyn
       }
       const b = bodyOf(req);
       const r = await setLectureOverride(deps.pool, actorOf(viewer), {
+        layer: b.layer,
         scripture: b.scripture,
         segment: b.segment,
         from: b.from,
@@ -80,6 +81,7 @@ export const lectureFixRoutes: FastifyPluginAsync<LectureFixRouteOptions> = asyn
       if (!canFixLecture(viewer)) return fail(reply, 403, '只有站主和班長可以修正講記對應。');
       const b = bodyOf(req);
       const r = await clearLectureOverride(deps.pool, actorOf(viewer), {
+        layer: b.layer,
         scripture: b.scripture,
         segment: b.segment,
         from: b.from,
@@ -100,7 +102,7 @@ export const lectureFixRoutes: FastifyPluginAsync<LectureFixRouteOptions> = asyn
       const r = await reportLecture(
         deps.pool,
         { ...actorOf(viewer), classId: cls?.id ?? null },
-        { scripture: b.scripture, segment: b.segment, n: b.n, note: b.note },
+        { layer: b.layer, scripture: b.scripture, segment: b.segment, n: b.n, note: b.note },
       );
       if (!r.ok) return fail(reply, r.status, r.message);
       return reply.header('cache-control', 'no-store').send({ message: r.message });

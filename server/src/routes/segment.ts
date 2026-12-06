@@ -91,6 +91,14 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
       const ov = await loadOverrides(deps.pool, seg.id);
       if (ov.length > 0) yuanwenOut = { ...yuanwen, html: applyLectureOverrides(yuanwen.html, ov) };
     }
+    // 廣海明月、止觀初探的人工修正（ADR 0061）：同樣在原文句子上改寫 data-g／data-z
+    for (const code of ['ghmy', 'zhenru'] as const) {
+      if (!layers.others.some((l) => l.kind === 'lecture' && l.code === code)) continue;
+      const ov = await loadOverrides(deps.pool, seg.id, code);
+      if (ov.length > 0) {
+        yuanwenOut = { ...yuanwenOut, html: applyLectureOverrides(yuanwenOut.html, ov, code) };
+      }
+    }
     const lecTracks =
       lecLayer && yuanwenOut.html.includes('data-j="')
         ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter(
@@ -185,6 +193,10 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
             : null,
         weekly,
         quoteLayers,
+        quoteFix: {
+          canFix: canFixLecture(viewer),
+          canReport: viewer !== null && !canFixLecture(viewer),
+        },
         lecture:
           lecLayer && lecTracks.length > 0
             ? {

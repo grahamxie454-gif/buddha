@@ -70,3 +70,43 @@ export function buildUnits(tracks, opts = {}) {
   });
   return { units, byBlock };
 }
+
+/**
+ * 句子上的 data-j／g／z 對到的單位（ADR 0049、0050）。
+ * 「講次.區塊」是自動切的單位（含它的區塊）；「講次.區塊~講次.區塊」是站主、班長指定的起迄段，可以跨面。
+ * 回傳的函式：ref → { unit, idx（自動單位的序號，起迄段取起段所在的單位）, key } 或 null。
+ * @param {{ord:number,blocks:(number|null)[][]}[]} tracks
+ * @param {{parts:object[]}[]} units
+ * @param {Map<string,number>} byBlock
+ */
+export function unitResolver(tracks, units, byBlock) {
+  const cache = new Map();
+  return function unitForRef(ref) {
+    if (!ref) return null;
+    if (cache.has(ref)) return cache.get(ref);
+    let r = null;
+    const m = /^(\d+)\.(\d+)~(\d+)\.(\d+)$/.exec(ref);
+    if (m) {
+      const [o1, b1, o2, b2] = m.slice(1).map(Number);
+      const i1 = tracks.findIndex((t) => t.ord === o1);
+      const i2 = tracks.findIndex((t) => t.ord === o2);
+      const parts = [];
+      for (let i = i1; i1 >= 0 && i <= i2; i++) {
+        const t = tracks[i];
+        const bs = t.blocks ?? [];
+        const from = i === i1 ? b1 : bs.findIndex((b) => b[2] === 1);
+        const to = i === i2 ? b2 + 1 : bs.length;
+        if (from < 0 || from >= to || !bs[from] || !bs[to - 1]) continue;
+        parts.push({ ord: t.ord, from, to, t0: Number(bs[from][0]), t1: bs[to - 1][1] ?? null });
+      }
+      if (parts.length > 0) {
+        r = { unit: { parts, custom: true }, idx: byBlock.get(`${o1}.${b1}`) ?? null, key: ref };
+      }
+    } else {
+      const idx = byBlock.get(ref);
+      if (idx !== undefined) r = { unit: units[idx], idx, key: ref };
+    }
+    cache.set(ref, r);
+    return r;
+  };
+}

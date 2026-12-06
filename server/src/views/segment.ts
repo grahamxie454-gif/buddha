@@ -70,6 +70,8 @@ export interface SegmentPageData {
     ghmy?: { layer: string; tracks: LectureTrack[] } | null;
     zhenru?: { layer: string; tracks: LectureTrack[] } | null;
   };
+  /** 廣海明月、止觀初探的對應修正（站主、班長）與回報（一般登入者）；ADR 0061 */
+  quoteFix?: { canFix: boolean; canReport: boolean };
 }
 
 export function layerTabId(code: string): string {
@@ -333,7 +335,7 @@ function lectureBar(
         ? html`<div class="lb-fix" id="${P}lb-fix" hidden>
             <p class="lb-fix-msg" id="${P}lb-fix-msg">
               修正模式：① 在原文點起句、再點迄句（只修一句就點一次）②
-              到「講記」分頁點起段、再點迄段（只對一段就點一次，會帶出它所屬的整個單位）③
+              到「${o.name}」分頁點起段、再點迄段（只對一段就點一次，會帶出它所屬的整個單位）③
               按「儲存修正」。
             </p>
             <div class="lb-fix-btns">
@@ -402,8 +404,8 @@ export function segmentPage(d: SegmentPageData): string {
           prefix: 'gm-',
           attr: 'g',
           name: '廣海明月',
-          canFix: false,
-          canReport: false,
+          canFix: d.quoteFix?.canFix ?? false,
+          canReport: d.quoteFix?.canReport ?? false,
         })
       : '';
   const zr = d.quoteLayers?.zhenru;
@@ -415,6 +417,46 @@ export function segmentPage(d: SegmentPageData): string {
           data-layer="${zr.layer}"
           data-tracks="${JSON.stringify(zr.tracks.map((t) => ({ ord: t.ord, title: t.title, blocks: t.blocks })))}"
         ></div>`
+      : '';
+  // 止觀初探沒有播放列：修正（站主、班長）或回報（一般登入者）放在分頁列下方的小工具列，只在止觀初探分頁顯示
+  const zrFix =
+    zr && zr.tracks.length > 0 && (d.quoteFix?.canFix || d.quoteFix?.canReport)
+      ? html`<div class="zr-fixbar" id="zr-fixbar" hidden>
+          <p class="lb-label" id="zr-lb-label">
+            點選一句原文，止觀初探會標出對應處；發現對錯了可以${d.quoteFix?.canFix ? '進入修正模式' : '回報'}。
+          </p>
+          <div class="lb-opts">
+            ${d.quoteFix?.canFix ? iconBtn('zr-lb-fix-open', 'fix', '修正對應', raw('aria-pressed="false"')) : ''}
+            ${d.quoteFix?.canReport ? iconBtn('zr-lb-report', 'report', '這句對錯了', raw('disabled')) : ''}
+          </div>
+          ${
+            d.quoteFix?.canFix
+              ? html`<div class="lb-fix" id="zr-lb-fix" hidden>
+                  <p class="lb-fix-msg" id="zr-lb-fix-msg">
+                    修正模式：① 在原文點起句、再點迄句（只修一句就點一次）②
+                    到「止觀初探」分頁點起段、再點迄段 ③ 按「儲存修正」。
+                  </p>
+                  <div class="lb-fix-btns">
+                    <button
+                      type="button"
+                      class="btn btn-small lb-play"
+                      id="zr-lb-fix-save"
+                      disabled
+                    >
+                      儲存修正
+                    </button>
+                    <button type="button" class="btn btn-small" id="zr-lb-fix-reset" disabled>
+                      還原自動
+                    </button>
+                    <button type="button" class="btn btn-small" id="zr-lb-fix-exit">
+                      離開修正模式
+                    </button>
+                  </div>
+                </div>`
+              : ''
+          }
+          <p class="visually-hidden" id="zr-lb-live" role="status" aria-live="polite"></p>
+        </div>`
       : '';
   // 原文標題旁的「?」說明（取代原文下方幾列常駐的說明文字）
   const jumpLabel = d.tabs.find((t) => t.code === d.jumpLayer)?.label;
@@ -535,6 +577,7 @@ export function segmentPage(d: SegmentPageData): string {
                     <div class="tabs" role="tablist" aria-label="對照層">
                       ${d.tabs.map((t) => tabButton(t, t.code === active))}
                     </div>
+                    ${zrFix}
                   </div>
                   <div class="pane-scroll" tabindex="0" id="right-scroll">
                     ${d.tabs.map((t) => tabPanel(t, t.code === active))}

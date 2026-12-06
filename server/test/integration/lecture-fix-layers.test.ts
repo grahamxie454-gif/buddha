@@ -1,0 +1,229 @@
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { AUTH_BASE_URL } from '../helpers/authEnv.js';
+import { EMAILS, startAdminEnv, type AdminEnv, type Session } from '../helpers/adminEnv.js';
+
+/**
+ * ADR 0061：對應修正與回報延伸到廣海明月（data-g）與止觀初探（data-z）。
+ * 迷你經典 1.1 段：3 句原文；日常講記、廣海明月、止觀初探各一講。
+ */
+let t: AdminEnv;
+let owner: Session;
+let leaderA: Session;
+let memberA: Session;
+
+const SENT = ['甲乙丙丁戊己。', '庚辛壬癸子丑。', '寅卯辰巳午未。'];
+const sn = (n: number) =>
+  `<span class="sn" data-n="${n}" data-j="0.1" data-ja="0" data-g="0.1" data-ga="0" data-z="0.1" data-za="0" data-p="1" data-l="${n}" data-a="1"><span class="sent" data-s="${n}">${SENT[n - 1]}</span></span>`;
+const TAPE =
+  '<p class="no-indent"><span class="tc" data-t="5"></span></p><blockquote><p>甲乙丙丁戊己</p></blockquote><p>解說一。<span class="tc" data-t="60"></span></p><p>解說二。<span class="tc" data-t="120"></span></p>';
+const META = JSON.stringify({
+  blocks: [
+    [0, 5, 0],
+    [5, 60, 1],
+    [60, 120, 1],
+    [120, null, 0],
+  ],
+});
+let segId = 0;
+
+beforeAll(async () => {
+  t = await startAdminEnv({ deps: { weeklyRateLimit: { max: 100_000, timeWindowMs: 60_000 } } });
+  owner = await t.login(EMAILS.owner);
+  leaderA = await t.login(EMAILS.leaderA);
+  memberA = await t.login(EMAILS.memberA);
+  segId = Number(
+    (
+      await t.q(`SELECT g.id FROM segments g JOIN scriptures s ON s.id = g.scripture_id
+                  WHERE s.code = 'mini' AND g.seg_id = '1.1'`)
+    )[0]!.id,
+  );
+  await t.q('DELETE FROM segment_sentences WHERE segment_id = $1', [segId]);
+  for (let n = 1; n <= 3; n++) {
+    await t.q(
+      `INSERT INTO segment_sentences (segment_id, n, page, line, approx, excerpt) VALUES ($1,$2,1,$2,true,$3)`,
+      [segId, n, SENT[n - 1]],
+    );
+  }
+  await t.q(
+    `UPDATE segment_layer_content SET html = $2
+      WHERE segment_id = $1 AND layer_id IN (SELECT id FROM layers WHERE kind = 'yuanwen')`,
+    [segId, `<p>${sn(1)}${sn(2)}${sn(3)}</p>`],
+  );
+  const scriptureId = (await t.q(`SELECT id FROM scriptures WHERE code = 'mini'`))[0]!.id;
+  const jiangji = (
+    await t.q(`SELECT id FROM layers WHERE scripture_id = $1 AND code = 'jiangji'`, [scriptureId])
+  )[0]!.id;
+  await t.q('UPDATE layers SET is_public_default = true WHERE id = $1', [jiangji]);
+  await t.q('DELETE FROM segment_layer_content WHERE segment_id = $1 AND layer_id = $2', [
+    segId,
+    jiangji,
+  ]);
+  const add = async (layerId: unknown, ord: number, title: string, audio: string | null) =>
+    t.q(
+      `INSERT INTO segment_layer_content (segment_id, layer_id, ord, title, audio_url, html, plain_text, source, meta, content_hash)
+       VALUES ($1,$2,$3,$4,$5,$6,'x','{}',$7,$8)`,
+      [segId, layerId, ord, title, audio, TAPE, META, `h-${layerId}-${ord}`],
+    );
+  await add(jiangji, 0, '001A', 'https://cdn.amec.amrtf.org/volumeMedia/B000027/1/x');
+  for (const [code, label, sort] of [
+    ['ghmy', '廣海明月', 8],
+    ['zhenru', '止觀初探', 9],
+  ] as const) {
+    const id = (
+      await t.q(
+        `INSERT INTO layers (scripture_id, code, kind, label, sort_order, is_public_default)
+         VALUES ($1,$2,'lecture',$3,$4,true) RETURNING id`,
+        [scriptureId, code, label, sort],
+      )
+    )[0]!.id;
+    await add(
+      id,
+      0,
+      `${code}-1`,
+      code === 'ghmy' ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x' : null,
+    );
+  }
+});
+afterAll(async () => {
+  await t.close();
+});
+beforeEach(async () => {
+  await t.q('DELETE FROM lecture_overrides');
+  await t.q('DELETE FROM lecture_reports');
+  await t.q('DELETE FROM audit_log WHERE action IN ($1, $2)', ['lecture.fix', 'lecture.unfix']);
+});
+
+const call = (
+  s: Session,
+  method: 'PUT' | 'DELETE' | 'POST',
+  url: string,
+  body: Record<string, unknown>,
+) =>
+  s.b.req({
+    method,
+    url,
+    payload: JSON.stringify(body),
+    headers: { 'content-type': 'application/json', origin: AUTH_BASE_URL, 'x-csrf-token': s.csrf },
+  });
+const fix = (s: Session, layer: string, extra: Record<string, unknown> = {}) =>
+  call(s, 'PUT', '/api/lecture-fix', {
+    layer,
+    scripture: 'mini',
+    segment: '1.1',
+    from: 2,
+    to: 3,
+    item: 0,
+    block: 2,
+    ...extra,
+  });
+const page = async (s: Session | null) =>
+  (await (s ?? { get: (u: string) => t.env.browser().get(u) }).get('/mini/1.1/')).body;
+const tag = (html: string, n: number) =>
+  new RegExp(`<span class="sn" data-n="${n}"([^>]*)>`).exec(html)![1]!;
+
+describe('廣海明月、止觀初探的對應修正', () => {
+  it('廣海明月：只改 data-g／data-ga，其他層不動；資料與稽核都記下層', async () => {
+    expect((await fix(leaderA, 'ghmy')).statusCode).toBe(200);
+    const a = tag(await page(null), 2);
+    expect(a).toContain('data-g="0.2" data-ga="2"');
+    expect(a).toContain('data-j="0.1" data-ja="0"');
+    expect(a).toContain('data-z="0.1" data-za="0"');
+    expect(
+      (await t.q('SELECT layer, n FROM lecture_overrides ORDER BY n')).map((r) => [r.layer, r.n]),
+    ).toEqual([
+      ['ghmy', 2],
+      ['ghmy', 3],
+    ]);
+    const log = await t.q(`SELECT detail FROM audit_log WHERE action = 'lecture.fix'`);
+    expect(log[0]!.detail).toMatchObject({ layer: 'ghmy', from: 2, to: 3 });
+  });
+
+  it('止觀初探：只改 data-z／data-za；與日常講記的修正互不影響，也可各自還原', async () => {
+    expect((await fix(leaderA, 'zhenru', { block: 1 })).statusCode).toBe(200);
+    expect((await fix(leaderA, 'jiangji')).statusCode).toBe(200);
+    const html = await page(null);
+    expect(tag(html, 2)).toContain('data-z="0.1" data-za="2"');
+    expect(tag(html, 2)).toContain('data-j="0.2" data-ja="2"');
+    expect(tag(html, 2)).toContain('data-g="0.1" data-ga="0"');
+    const del = await call(leaderA, 'DELETE', '/api/lecture-fix', {
+      layer: 'zhenru',
+      scripture: 'mini',
+      segment: '1.1',
+      from: 2,
+      to: 3,
+    });
+    expect(del.statusCode).toBe(200);
+    const after = await page(null);
+    expect(tag(after, 2)).toContain('data-za="0"');
+    expect(tag(after, 2)).toContain('data-ja="2"'); // 日常講記的修正還在
+  });
+
+  it('廣海明月、止觀初探的起迄段必須在同一講；不支援的層代號 400', async () => {
+    expect((await fix(leaderA, 'zhenru', { block: 1, toItem: 0, toBlock: 2 })).statusCode).toBe(
+      200,
+    );
+    expect((await fix(leaderA, 'ghmy', { block: 1, toItem: 1, toBlock: 1 })).statusCode).toBe(400);
+    expect((await fix(leaderA, 'hezhu')).statusCode).toBe(400);
+    expect((await fix(leaderA, 'nope')).statusCode).toBe(400);
+    expect(await t.q(`SELECT 1 FROM lecture_overrides WHERE layer = 'ghmy'`)).toHaveLength(0);
+  });
+
+  it('權限同日常講記：一般同學不能修正（403）', async () => {
+    expect((await fix(memberA, 'ghmy')).statusCode).toBe(403);
+    expect((await fix(memberA, 'zhenru')).statusCode).toBe(403);
+    expect((await fix(owner, 'zhenru')).statusCode).toBe(200);
+  });
+
+  it('回報記下層；同一人同一層同一句只留一則；後台清單標出層；修正後自動結案', async () => {
+    const rep = (layer: string) =>
+      call(memberA, 'POST', '/api/lecture-report', {
+        layer,
+        scripture: 'mini',
+        segment: '1.1',
+        n: 2,
+      });
+    expect((await rep('zhenru')).statusCode).toBe(200);
+    expect((await rep('zhenru')).statusCode).toBe(200); // 重複：不新增
+    expect((await rep('ghmy')).statusCode).toBe(200);
+    expect(
+      (await t.q(`SELECT layer FROM lecture_reports WHERE status = 'open' ORDER BY layer`)).map(
+        (r) => r.layer,
+      ),
+    ).toEqual(['ghmy', 'zhenru']);
+    const list = (await owner.get('/admin/lecture-reports')).body;
+    expect(list).toContain('止觀初探');
+    expect(list).toContain('廣海明月');
+    await fix(leaderA, 'zhenru');
+    expect(
+      (await t.q(`SELECT layer, status FROM lecture_reports ORDER BY layer`)).map((r) => [
+        r.layer,
+        r.status,
+      ]),
+    ).toEqual([
+      ['ghmy', 'open'],
+      ['zhenru', 'done'],
+    ]);
+  });
+});
+
+describe('頁面上的修正／回報入口', () => {
+  it('班長：廣海明月播放列有修正鈕、止觀初探有分頁頂端工具列；訪客兩者都沒有', async () => {
+    const lead = await page(leaderA);
+    expect(lead).toContain('id="gm-lb-fix-open"');
+    expect(lead).toContain('id="gm-lb-fix-save"');
+    expect(lead).toContain('id="zr-fixbar"');
+    expect(lead).toContain('id="zr-lb-fix-open"');
+    const guest = await page(null);
+    expect(guest).not.toContain('gm-lb-fix-open');
+    expect(guest).not.toContain('gm-lb-report');
+    expect(guest).not.toContain('zr-fixbar');
+  });
+
+  it('一般同學：只有「這句對錯了」，沒有修正鈕', async () => {
+    const m = await page(memberA);
+    expect(m).toContain('id="gm-lb-report"');
+    expect(m).toContain('id="zr-lb-report"');
+    expect(m).not.toContain('gm-lb-fix-open');
+    expect(m).not.toContain('zr-lb-fix-open');
+  });
+});
