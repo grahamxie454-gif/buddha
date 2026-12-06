@@ -235,6 +235,10 @@ SECTIONS = {
     },
 }
 SERIAL = {"ghmy", "zhenru"}   # 依講次順序連續的系列：未標段落者依前一講歸段
+# 站主指定的歸段（內容一開口就進入下一個科判，但講次前面沒有標段落，依前一講次會放錯）：(作品, 卷) → 科判節點
+PLACE_OVERRIDE = {
+    ("B000211", 50): "Z6.2.1.3.2.1.2.1.1",   # 止觀初探 0050：從「説其所欲」開始，不是「必須善明所破之因相」
+}
 
 
 def vols_of(spec):
@@ -433,6 +437,9 @@ def build_section(key, sec, nodes, report):
                     ids = seg_ids(*placed)
                     if ids:
                         report.setdefault("placed_by_quotes", []).append((key, v.get("title"), ids))
+            if (work, vn) in PLACE_OVERRIDE and PLACE_OVERRIDE[(work, vn)] in lect:
+                ids = [PLACE_OVERRIDE[(work, vn)]]
+                outside = False
             if ids:
                 add(lkey, work, vn, v, ids)
                 last = ids
