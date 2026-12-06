@@ -170,6 +170,15 @@ test.describe.serial('班長設定本週研討範圍', () => {
     await expect(start).toHaveAttribute('aria-disabled', 'true');
     await expect(end).toHaveAttribute('aria-disabled', 'true');
     await expect(start).toHaveAttribute('aria-describedby', 'pl-live');
+    // 圖示按鈕（沒有文字），與「顯示頁行」同一列、靠右
+    expect((await start.innerText()).trim()).toBe('');
+    await expect(start.locator('svg')).toHaveCount(1);
+    const tb = (await leader.locator('.pl-toggle').boundingBox())!;
+    const sb = (await start.boundingBox())!;
+    const eb = (await end.boundingBox())!;
+    expect(Math.abs(sb.y + sb.height / 2 - (tb.y + tb.height / 2))).toBeLessThan(20);
+    expect(sb.x).toBeGreaterThan(tb.x + tb.width);
+    expect(eb.x).toBeGreaterThan(sb.x);
     await start.focus();
     await expect(start).toBeFocused();
     await leader.keyboard.press('Enter'); // 鍵盤按下：說明原因（Playwright 的 click 會等 aria-disabled 變可用）
@@ -202,7 +211,7 @@ test.describe.serial('班長設定本週研討範圍', () => {
       leader.waitForEvent('load'),
       leader.getByRole('button', { name: '設為本週終點' }).click(),
     ]);
-    await expect(leader.locator('.week-note')).toContainText(`P${a.page}-L${a.line}`);
+    await expect(leader.locator('#yw-help')).toContainText(`P${a.page}-L${a.line}`);
     // 範圍內每句有標示、範圍外沒有
     const flags = await leader.evaluate(() =>
       [...document.querySelectorAll<HTMLElement>('#yuanwen-content .sn')].reduce<
@@ -248,7 +257,7 @@ test.describe.serial('班長設定本週研討範圍', () => {
     await member.waitForURL(new RegExp(`#s=${a.n}`));
     await expect(sentence(member, a.n)).toBeInViewport();
     await expect(member.getByRole('button', { name: '設為本週起點' })).toHaveCount(0);
-    await expect(member.locator('.week-note')).toBeVisible();
+    await expect(member.locator('#yw-help')).toContainText('本週研討範圍');
   });
 
   test('後台輸入頁-行：伺服器解析成句並顯示解析結果；格式錯誤顯示錯誤', async ({ browser }) => {

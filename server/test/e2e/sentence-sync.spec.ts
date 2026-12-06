@@ -49,7 +49,8 @@ async function axeViolations(page: Page) {
 
 test.describe('桌機', () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto(SEG);
+    // 這組測試專看四家合註的逐句對應，所以從合註分頁開始（點原文預設跳日常講記，見後面的測試）
+    await page.goto(`${SEG}#layer=hezhu`);
     await page.locator('#yuanwen-content.sync-on').waitFor();
   });
 
@@ -69,12 +70,10 @@ test.describe('桌機', () => {
     );
   });
 
-  test('點一句：切到合註、網址寫入、標亮對應範圍、標記進入可見區、宣告狀態', async ({ page }) => {
-    await page
-      .getByRole('tab', { name: /^講記|廣海明月|日常/ })
-      .first()
-      .click();
-    await expect(page.locator('#tab-hezhu')).toHaveAttribute('aria-selected', 'false');
+  test('點一句：（在合註分頁）網址寫入、標亮對應範圍、標記進入可見區；不離開合註', async ({
+    page,
+  }) => {
+    await expect(page.locator('#tab-hezhu')).toHaveAttribute('aria-selected', 'true');
     await sent(page, 12).click();
     await expect(page.locator('#tab-hezhu')).toHaveAttribute('aria-selected', 'true');
     await expect(page.locator('#panel-hezhu')).toBeVisible();
@@ -83,7 +82,6 @@ test.describe('桌機', () => {
     await expect(sent(page, 12)).toHaveAttribute('aria-pressed', 'true');
     expect(await highlighted(page)).toBeTruthy();
     await expect.poll(() => anchorVisible(page, 12)).toBe(true);
-    await expect(page.locator('#sync-live')).toHaveText('已對應到四家合註');
     // 標亮範圍從本句引文開始，到下一句引文之前（含其後的註解）
     const text = (await highlighted(page))!;
     const here = await anchor(page, 12).evaluate((a) => a.parentElement!.textContent ?? '');
@@ -91,6 +89,40 @@ test.describe('桌機', () => {
     expect(text.length).toBeGreaterThan(10);
     // 沒有重新載入頁面（沒有導覽請求）：同一份 DOM 仍在
     expect(await page.evaluate(() => performance.getEntriesByType('navigation').length)).toBe(1);
+  });
+
+  test('在別的分頁（如法尊原譯）點一句：預設跳到日常講記；那一句沒有講記對應就改跳合註', async ({
+    page,
+  }) => {
+    // 1.2.1 沒有講記對齊，換一段有的（4.1.1.1）
+    await page.goto('/lamrim/4.1.1.1/#layer=fazun');
+    await page.locator('#yuanwen-content.sync-on').waitFor();
+    const both = await page.evaluate(() => {
+      const has = (n: string) =>
+        document.querySelector(`#yuanwen-content .sn[data-n="${n}"][data-j]`);
+      const out: { withJ: number | null; withoutJ: number | null } = {
+        withJ: null,
+        withoutJ: null,
+      };
+      for (const el of document.querySelectorAll<HTMLElement>('#yuanwen-content .sent[data-s]')) {
+        const n = el.dataset.s!;
+        if (has(n)) out.withJ ??= Number(n);
+        else out.withoutJ ??= Number(n);
+      }
+      return out;
+    });
+    expect(both.withJ).not.toBeNull();
+    await sent(page, both.withJ!).click();
+    await expect(page.locator('#tab-jiangji')).toHaveAttribute('aria-selected', 'true');
+    expect(page.url()).toMatch(new RegExp(`#layer=jiangji&s=${both.withJ}$`));
+    // 合註在背景也標好了
+    expect(await highlighted(page)).toBeTruthy();
+    if (both.withoutJ !== null) {
+      await page.locator('#tab-fazun').click();
+      await sent(page, both.withoutJ).click();
+      await expect(page.locator('#tab-hezhu')).toHaveAttribute('aria-selected', 'true');
+      await expect(page.locator('#sync-live')).toHaveText('已對應到四家合註');
+    }
   });
 
   test('點另一句：標亮與選取狀態移到新的一句', async ({ page }) => {
@@ -196,9 +228,9 @@ test.describe('桌機', () => {
       const res = await route.fetch();
       let body = await res.text();
       body = body.replace(
-        /(<div\s+role="tabpanel"[^>]*data-layer="hezhu")([\s\S]*?>)[\s\S]*?(<div\s+role="tabpanel")/,
-        (_m, a, b, c) =>
-          `${a} data-src="${SEG}layer/hezhu/" ${b}<p class="loading" role="status">載入中…</p></div>${c}`,
+        /(<div\s+role="tabpanel"[^>]*data-layer="hezhu")([\s\S]*?>)[\s\S]*?(?=\s*<\/div>\s*<p class="pane-foot")/,
+        (_m, a, b) =>
+          `${a} data-src="${SEG}layer/hezhu/" ${b}<p class="loading" role="status">載入中…</p></div>`,
       );
       const headers = { ...res.headers() };
       delete headers['content-encoding'];
@@ -239,7 +271,8 @@ test.describe('桌機', () => {
       // @ts-expect-error 模擬舊瀏覽器
       delete window.Highlight;
     });
-    await page.goto(SEG);
+    await page.goto('about:blank'); // beforeEach 已開過同一網址，要真的重新載入初始化腳本才會生效
+    await page.goto(`${SEG}#layer=hezhu`);
     await page.locator('#yuanwen-content.sync-on').waitFor();
     await sent(page, 9).click();
     await expect(page.locator('#panel-hezhu .is-sync-target')).toHaveCount(1);
@@ -253,7 +286,7 @@ test.describe('手機（單欄分頁）', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
 
   test('點一句後顯示合註分頁，標記捲到分頁列下方，沒有橫向捲軸', async ({ page }) => {
-    await page.goto(SEG);
+    await page.goto(`${SEG}#layer=hezhu`);
     await page.locator('#yuanwen-content.sync-on').waitFor();
     await sent(page, 7).tap();
     await expect(page.locator('#tab-hezhu')).toHaveAttribute('aria-selected', 'true');

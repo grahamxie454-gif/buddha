@@ -83,7 +83,7 @@ test('播放列固定在畫面底部，一開始提示點選原文', async ({ pa
   const vh = page.viewportSize()!.height;
   // 底部是播放列，其下只剩一行頁尾
   expect(b!.y + b!.height).toBeGreaterThan(vh - 60);
-  await expect(page.locator('#lb-play')).toHaveText('播放');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '播放');
 });
 
 test('講記分頁各則不再有重複的原播放條（底部播放列取代）', async ({ page }) => {
@@ -101,7 +101,7 @@ test('點一句：定位到該段起點（不自動播放）、講記分頁標�
   const [ord, block] = j.split('.').map(Number);
   await el.click();
   await expect(page.locator('#lb-label')).toContainText('講記');
-  await expect(page.locator('#lb-play')).toHaveText('播放');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '播放');
   // 沒有自動播放
   expect(
     await page.evaluate(() => (document.getElementById('lect-audio') as HTMLAudioElement).paused),
@@ -132,26 +132,26 @@ test('按播放後，到該段結尾自動暫停；再按播放接著聽下一�
   await exactSentence(page).nth(3).click();
   const end = Number(await page.locator('#lb-seek').getAttribute('max'));
   await page.locator('#lb-play').click();
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   const label1 = await page.locator('#lb-label').textContent();
   // 這裡 currentTime 從起點 +（end-1）可能已超過；直接設到結尾前 2 秒
   await page.evaluate((e) => {
     (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 2;
   }, end);
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(2.5));
-  await expect(page.locator('#lb-play')).toHaveText('播放');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '播放');
   await expect(page.locator('#lb-live')).toContainText('本段講記播完');
   // 再按播放：換到下一段（若還有）
   await page.locator('#lb-play').click();
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   const label2 = await page.locator('#lb-label').textContent();
   expect(label2).not.toBe(label1);
 });
 
 test('連續播放開啟時不在段尾暫停', async ({ page }) => {
   await exactSentence(page).nth(3).click();
-  await page.locator('#lb-cont').check();
+  await page.locator('label.lb-icon-toggle').first().click(); // 圖示開關：點外面的標籤
   const end = Number(await page.locator('#lb-seek').getAttribute('max'));
   await page.locator('#lb-play').click();
   await page.evaluate((e) => {
@@ -159,7 +159,7 @@ test('連續播放開啟時不在段尾暫停', async ({ page }) => {
   }, end);
   await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(3));
   await page.waitForTimeout(150);
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
 });
 
 test('上一段／下一段、快進快退、重播本段', async ({ page }) => {
@@ -179,7 +179,7 @@ test('上一段／下一段、快進快退、重播本段', async ({ page }) => 
     ),
   ).toBe(min0 + 10);
   await page.locator('#lb-replay').click();
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   expect(
     await page.evaluate(
       () => (document.getElementById('lect-audio') as HTMLAudioElement).currentTime,
@@ -232,7 +232,7 @@ test('單位跨到下一面：播到面尾自動換面接著播，到單位結�
     )
     .toBe(2);
   await page.locator('#lb-play').click();
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   const aEnd = Number(await page.locator('#lb-seek').getAttribute('max'));
   await page.evaluate((e) => {
     (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
@@ -241,7 +241,7 @@ test('單位跨到下一面：播到面尾自動換面接著播，到單位結�
   // 換到 B 面的音檔、仍在播放，並從 B 面接續處開始
   await expect(page.locator('#lb-label')).toContainText(`講記 ${b.title}`);
   await expect(page.locator('#lb-label')).toContainText(`接續 ${a.title}`);
-  await expect(page.locator('#lb-play')).toHaveText('暫停');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '暫停');
   expect(
     await page.evaluate(() => (document.getElementById('lect-audio') as HTMLAudioElement).src),
   ).toBe(b.audioUrl);
@@ -256,7 +256,7 @@ test('單位跨到下一面：播到面尾自動換面接著播，到單位結�
     (document.getElementById('lect-audio') as HTMLAudioElement).currentTime = e - 1;
   }, bEnd);
   await page.evaluate(() => (window as never as { __advance: (s: number) => void }).__advance(1.5));
-  await expect(page.locator('#lb-play')).toHaveText('播放');
+  await expect(page.locator('#lb-play')).toHaveAttribute('aria-label', '播放');
   await expect(page.locator('#lb-live')).toContainText('本段講記播完');
   if (SHOTS) {
     mkdirSync(SHOTS, { recursive: true });

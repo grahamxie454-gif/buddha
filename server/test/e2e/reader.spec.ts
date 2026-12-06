@@ -133,7 +133,8 @@ test.describe('右欄分頁（3.5-8）', () => {
 
   test('大層延後載入：第一次打開才取得，講記每則為收合的 <details>', async ({ page }) => {
     await page.goto('/lamrim/0/');
-    expect(await page.locator('details.lect').count()).toBe(0);
+    // 預設分頁是日常講記（會先載入）；廣海明月還沒打開，所以沒有內容
+    expect(await page.locator('#panel-ghmy details.lect').count()).toBe(0);
     const reqs: string[] = [];
     page.on('request', (r) => reqs.push(r.url()));
     await page.getByRole('tab', { name: /廣海明月/ }).click();

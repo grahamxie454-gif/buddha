@@ -13,8 +13,9 @@ const smooth = () =>
  * @param {{select: Function, current: () => string|null, usable: (c:string)=>boolean,
  *   panel: (c:string)=>HTMLElement|null, label: (c:string)=>string} | null} tabs
  * @param {string} syncLayer 合註的層代號
+ * @param {string} [jumpLayer] 點原文一句預設跳到的層（日常講記）；沒有講記對應的句子才改跳合註
  */
-export function initSync(tabs, syncLayer) {
+export function initSync(tabs, syncLayer, jumpLayer) {
   const left = document.getElementById('yuanwen-content');
   const live = document.getElementById('sync-live');
   if (!tabs || !syncLayer || !tabs.usable(syncLayer) || !left) return;
@@ -106,23 +107,27 @@ export function initSync(tabs, syncLayer) {
     if (!bySent.has(n)) return;
     selected = n;
     markLeft(n);
-    // 切到合註分頁（窄螢幕也一樣：點完就顯示合註）
+    // 預設跳到日常講記的對應處（那一句沒有講記對應時才跳合註）；窄螢幕也一樣，點完就顯示。
     // （網址還原時尊重網址指定的分頁，不強制切換）
-    // （正在看講記分頁時不搶走：講記由 lecture.js 標亮，合註在背景一併標好）
+    // （正在看講記類分頁時不搶走：各講記由 lecture.js 標亮，合註在背景一併標好）
     // （正在看「留言」分頁時也不離開：要在那裡針對這一句寫留言）
-    // （廣海明月、止觀初探也一樣：有逐句對應的講記類層各自標亮）
+    // （正在看合註時也不離開：那是使用者自己選的）
+    const hasLecture = jumpLayer && tabs.usable(jumpLayer) && left.querySelector(`.sn[data-n="${n}"][data-j]`);
+    const jump = hasLecture ? jumpLayer : syncLayer;
     const stay =
       ['lect-bar', 'gm-lect-bar', 'zr-data'].some(
         (id) => document.getElementById(id)?.dataset.layer === tabs.current(),
-      ) || tabs.current() === 'comments';
-    if (switchTab && !stay && tabs.current() !== syncLayer) tabs.select(syncLayer, { hash: true });
+      ) ||
+      tabs.current() === 'comments' ||
+      tabs.current() === syncLayer;
+    if (switchTab && !stay && tabs.current() !== jump) tabs.select(jump, { hash: true });
     const panel = tabs.panel(syncLayer);
     if (fromHash) scrollTo(bySent.get(n)[0], { center: true, behavior: 'auto' });
     // 延後載入的層還沒載入：先不畫，載入完成後由 layerloaded 接手
     if (panel && panel.dataset.src && panel.dataset.loaded !== '1') clearRight();
     else applyRight({ behavior: fromHash ? 'auto' : smooth() });
-    setHash(fromHash || stay ? { s: n } : { layer: syncLayer, s: n });
-    if (!fromHash && !stay) say(`已對應到${tabs.label(syncLayer) || '四家合註'}`);
+    setHash(fromHash || stay ? { s: n } : { layer: jump, s: n });
+    if (!fromHash && !stay) say(`已對應到${tabs.label(jump) || '四家合註'}`);
   }
 
   function clear({ announce = true } = {}) {

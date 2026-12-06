@@ -197,7 +197,9 @@ export function initLecture(tabs, barId = 'lect-bar') {
   }
 
   function setPlayingUi(on) {
-    playBtn.textContent = on ? '暫停' : '播放';
+    const act = on ? '暫停' : '播放';
+    playBtn.setAttribute('aria-label', act);
+    playBtn.title = act;
     playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
   }
 
@@ -759,7 +761,8 @@ export function initLecture(tabs, barId = 'lect-bar') {
     if (!primary) return;
     if (!hasSent) setHash({ s: n });
     const here = tabs.current();
-    if (!hasSent && here !== layer && here !== 'hezhu' && here !== 'comments' && tabs.usable(layer)) {
+    const stay = ['gm-lect-bar', 'zr-data'].some((id) => document.getElementById(id)?.dataset.layer === here);
+    if (!hasSent && here !== layer && here !== 'hezhu' && here !== 'comments' && !stay && tabs.usable(layer)) {
       tabs.select(layer, { hash: true });
       paintHl({ scroll: true });
     }

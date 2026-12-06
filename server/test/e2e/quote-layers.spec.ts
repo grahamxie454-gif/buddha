@@ -76,11 +76,15 @@ const main = (page: Page) => page.locator('#lect-bar');
 const exactG = (page: Page) => page.locator('#yuanwen-content .sn[data-g][data-ga="0"]');
 const tab = (page: Page, name: RegExp) => page.getByRole('tab', { name });
 
-test('播放列跟著分頁：廣海明月分頁顯示廣海明月的播放列，其他分頁顯示日常講記的', async ({
+test('播放列跟著分頁：日常講記、廣海明月各顯示自己的，沒有音檔對照的分頁自動關閉', async ({
   page,
 }) => {
-  await tab(page, /四家合註/).click();
+  // 預設分頁是日常講記
   await expect(main(page)).toBeVisible();
+  await expect(gm(page)).toBeHidden();
+  // 沒有音檔對照的分頁：播放列自動關閉
+  await tab(page, /四家合註/).click();
+  await expect(main(page)).toBeHidden();
   await expect(gm(page)).toBeHidden();
   await tab(page, /廣海明月/).click();
   await expect(gm(page)).toBeVisible();
@@ -103,7 +107,7 @@ test('在廣海明月分頁點一句：播放列定位到該單位起點（不�
   const [ord] = g.split('.').map(Number);
   await el.click();
   await expect(page.locator('#gm-lb-label')).toContainText('廣海明月');
-  await expect(page.locator('#gm-lb-play')).toHaveText('播放');
+  await expect(page.locator('#gm-lb-play')).toHaveAttribute('aria-label', '播放');
   expect(
     await page.evaluate(
       () => (document.getElementById('gm-lect-audio') as HTMLAudioElement).paused,
@@ -124,11 +128,13 @@ test('在廣海明月分頁點一句：播放列定位到該單位起點（不�
   expect(hl && hl.length).toBeGreaterThan(5);
 });
 
-test('按播放到單位結尾自動暫停；切到別的分頁會暫停被收起的那條', async ({ page }) => {
+test('按播放到單位結尾自動暫停；切到另一條播放列的分頁會暫停；播放中切到沒有音檔的分頁不關', async ({
+  page,
+}) => {
   await tab(page, /廣海明月/).click();
   await exactG(page).nth(1).click();
   await page.locator('#gm-lb-play').click();
-  await expect(page.locator('#gm-lb-play')).toHaveText('暫停');
+  await expect(page.locator('#gm-lb-play')).toHaveAttribute('aria-label', '暫停');
   const end = Number(await page.locator('#gm-lb-seek').getAttribute('max'));
   const start = Number(await page.locator('#gm-lb-seek').getAttribute('min'));
   await page.evaluate(
@@ -139,15 +145,29 @@ test('按播放到單位結尾自動暫停；切到別的分頁會暫停被收�
       ),
     ['gm-lect-audio', end - start + 1],
   );
-  await expect(page.locator('#gm-lb-play')).toHaveText('播放', { timeout: 3000 });
+  await expect(page.locator('#gm-lb-play')).toHaveAttribute('aria-label', '播放', {
+    timeout: 3000,
+  });
   await page.locator('#gm-lb-play').click();
-  await expect(page.locator('#gm-lb-play')).toHaveText('暫停');
+  await expect(page.locator('#gm-lb-play')).toHaveAttribute('aria-label', '暫停');
+  // 播放中切到沒有音檔的分頁（四家合註）：還在播放，所以播放列先不關
+  await tab(page, /四家合註/).click();
+  await expect(gm(page)).toBeVisible();
+  await expect(main(page)).toBeHidden();
+  // 暫停後，沒有音檔對照的分頁就自動關閉播放列
+  await page.locator('#gm-lb-play').click();
+  await expect(gm(page)).toBeHidden();
+  // 再播放、切到日常講記分頁：廣海明月那條暫停並收起
+  await tab(page, /廣海明月/).click();
+  await page.locator('#gm-lb-play').click();
   await tab(page, /日常老和尚講記/).click();
   expect(
     await page.evaluate(
       () => (document.getElementById('gm-lect-audio') as HTMLAudioElement).paused,
     ),
   ).toBe(true);
+  await expect(gm(page)).toBeHidden();
+  await expect(main(page)).toBeVisible();
 });
 
 test('在別的分頁點句子：先記位置，切到廣海明月分頁才載入並標亮（不為看不到的播放列載入音檔）', async ({

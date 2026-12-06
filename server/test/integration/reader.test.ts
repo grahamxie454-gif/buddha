@@ -431,7 +431,11 @@ describe('M3-13 出處與聲明', () => {
     expect(left).toContain('月光藏〈智慧財產權聲明〉');
     const panels = body.split('role="tabpanel"').slice(1);
     expect(panels.length).toBeGreaterThanOrEqual(5);
-    for (const p of panels) expect(p).toContain('https://amec.amrtf.org/copyright');
+    // 延後載入的層（data-src）在片段裡才有出處，這裡只檢查已內嵌的層
+    // （分頁順序改過之後，最後一個面板不一定是延後載入的那個，不能再靠頁尾連結混過去）
+    const inline = panels.filter((p) => !/\bdata-src="/.test(p.slice(0, p.indexOf('>'))));
+    expect(inline.length).toBeGreaterThanOrEqual(4);
+    for (const p of inline) expect(p).toContain('https://amec.amrtf.org/copyright');
     // 止觀的原文與法尊原譯來源著作不同，各自顯示（M2-5）
     const fz = await get('/lamrim/Z1/layer/zhenru/?fragment=1');
     const items = fz.body.match(/<details class="lect" data-ord="\d+">/g)!.length;

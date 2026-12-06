@@ -126,8 +126,15 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         lazySrc: `/${catalog.scripture.code}/${seg.segId}/layer/${l.code}/`,
       };
     });
-    // 預設分頁只看對照層（留言分頁排在最後，不搶預設）
-    const defaultTab = tabs.find((t) => t.count > 0)?.code ?? null;
+    // 分頁順序（站主要求）：留言在最左；法尊原譯、四家合註移到最右，其餘（日常講記、廣海明月…）維持原順序。
+    // 預設分頁：日常講記有內容就先開它，否則第一個有內容的對照層（留言不搶預設）。
+    const hezhuCode = layers.others.find((l) => l.kind === 'hezhu')?.code;
+    const rank = (code: string) => (code === 'fazun' ? 2 : code === hezhuCode ? 3 : 1);
+    tabs.sort((a, b) => rank(a.code) - rank(b.code)); // Array.prototype.sort 是穩定排序
+    const defaultTab =
+      tabs.find((t) => t.code === 'jiangji' && t.count > 0)?.code ??
+      tabs.find((t) => t.count > 0)?.code ??
+      null;
     if (viewer) {
       // 留言（ADR 0053）：只在登入者的 HTML 裡；清單由 comments.js 另外取得
       const nComments = await countVisibleComments(
@@ -135,7 +142,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         await commentViewerOf(deps.pool, viewer),
         seg.id,
       );
-      tabs.push({
+      tabs.unshift({
         code: 'comments',
         label: '留言',
         count: nComments,
@@ -169,7 +176,13 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         ),
         paneFooter,
         defaultTab,
-        syncLayer: layers.others.find((l) => l.kind === 'hezhu')?.code ?? null,
+        syncLayer: hezhuCode ?? null,
+        // 點原文一句預設跳到這一層（日常講記；沒有逐句對應時才用合註）
+        jumpLayer:
+          tabs.some((t) => t.code === 'jiangji' && t.count > 0) &&
+          yuanwenOut.html.includes(' data-j="')
+            ? 'jiangji'
+            : null,
         weekly,
         quoteLayers,
         lecture:

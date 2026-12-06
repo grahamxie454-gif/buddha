@@ -11,6 +11,7 @@ import { rangeLabel, weeklyBadges, type WeeklyRange } from '../services/weekly.j
 import { tocDrawer } from './components/drawer.js';
 import { kepanTree } from './components/kepanTree.js';
 import { emptyPanelBody, layerPanelBody } from './components/layerPanel.js';
+import { icon, type IconName } from './components/icons.js';
 import { layerNotice, sourceLine } from './components/sourceBlock.js';
 import { html, raw, type Raw } from './html.js';
 import { renderPage } from './layout.js';
@@ -53,6 +54,8 @@ export interface SegmentPageData {
   defaultTab: string | null;
   /** 逐句對應的層代號（四家合註；此人看不到該層或本段沒有對到的句子時為 null） */
   syncLayer?: string | null;
+  /** 點原文一句預設跳到的層（日常講記）；null 表示沒有逐句對應 */
+  jumpLayer?: string | null;
   /** 原文逐句對應到講記音檔（日常老和尚講記）：層代號與各講的音檔、時間區塊；沒有對到的句子時省略 */
   lecture?: {
     layer: string;
@@ -166,14 +169,12 @@ function tabPanel(t: PaneTab, active: boolean): Raw {
   </div>`;
 }
 
-/** 原文上方的工具列：顯示頁行開關、點句後的頁行說明；班長另有設為起點／終點。 */
+/** 原文上方的工具列：顯示頁行開關、點句後的頁行說明（同一列）；班長的設為本週起點／終點是靠右的圖示鈕。 */
 function pageLineBar(d: SegmentPageData): Raw {
   const code = d.catalog.scripture.code;
-  return html`<div class="pl-bar js-only" id="pl-bar">
+  return html`<div class="pl-bar" id="pl-bar">
     <label class="pl-toggle"><input type="checkbox" id="pl-toggle" /> 顯示頁行</label>
-    <p class="pl-live" id="pl-live" role="status" aria-live="polite">
-      點選一句原文，可看到它的書本頁行。
-    </p>
+    <p class="pl-live" id="pl-live" role="status" aria-live="polite"></p>
     ${
       d.weeklyClassId
         ? html`<div
@@ -185,28 +186,46 @@ function pageLineBar(d: SegmentPageData): Raw {
           >
             <button
               type="button"
-              class="btn btn-small"
+              class="btn btn-small btn-icon"
               id="wk-set-start"
               data-which="start"
               aria-disabled="true"
               aria-describedby="pl-live"
+              aria-label="設為本週起點"
+              title="設為本週起點"
             >
-              設為本週起點
+              ${icon('start')}
             </button>
             <button
               type="button"
-              class="btn btn-small"
+              class="btn btn-small btn-icon"
               id="wk-set-end"
               data-which="end"
               aria-disabled="true"
               aria-describedby="pl-live"
+              aria-label="設為本週終點"
+              title="設為本週終點"
             >
-              設為本週終點
+              ${icon('end')}
             </button>
           </div>`
         : ''
     }
   </div>`;
+}
+
+/** 圖示按鈕（名稱用 aria-label 與提示文字）。 */
+function iconBtn(id: string, name: IconName, label: string, extra: Raw | '' = ''): Raw {
+  return html`<button
+    type="button"
+    class="btn btn-small btn-icon"
+    id="${id}"
+    aria-label="${label}"
+    title="${label}"
+    ${extra}
+  >
+    ${icon(name)}
+  </button>`;
 }
 
 /** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
@@ -259,18 +278,22 @@ function lectureBar(
     </p>
     <div class="lb-row">
       <div class="lb-ctl" role="group" aria-label="播放控制">
-        <button type="button" class="btn btn-small" id="${P}lb-prev" disabled>上一段</button>
-        <button type="button" class="btn btn-small" id="${P}lb-back" aria-label="快退 10 秒">
-          −10 秒
+        ${iconBtn(`${P}lb-prev`, 'prev', '上一段', raw('disabled'))}
+        ${iconBtn(`${P}lb-back`, 'back10', '快退 10 秒')}
+        <button
+          type="button"
+          class="btn btn-small btn-icon lb-play"
+          id="${P}lb-play"
+          aria-pressed="false"
+          aria-label="播放"
+          title="播放"
+        >
+          <span class="lb-ico-play">${icon('play')}</span
+          ><span class="lb-ico-pause">${icon('pause')}</span>
         </button>
-        <button type="button" class="btn btn-small lb-play" id="${P}lb-play" aria-pressed="false">
-          播放
-        </button>
-        <button type="button" class="btn btn-small" id="${P}lb-fwd" aria-label="快進 10 秒">
-          +10 秒
-        </button>
-        <button type="button" class="btn btn-small" id="${P}lb-next" disabled>下一段</button>
-        <button type="button" class="btn btn-small" id="${P}lb-replay">重播本段</button>
+        ${iconBtn(`${P}lb-fwd`, 'fwd10', '快進 10 秒')}
+        ${iconBtn(`${P}lb-next`, 'next', '下一段', raw('disabled'))}
+        ${iconBtn(`${P}lb-replay`, 'replay', '重播本段')}
       </div>
       <div class="lb-prog">
         <span id="${P}lb-cur" aria-hidden="true">0:00</span>
@@ -296,27 +319,13 @@ function lectureBar(
             <option value="2">2×</option>
           </select></label
         >
-        <label><input type="checkbox" id="${P}lb-cont" /> 連續播放</label>
-        <button type="button" class="btn btn-small" id="${P}lb-see">看${o.name}文字</button>
-        ${
-          o.canFix
-            ? html`<button
-                type="button"
-                class="btn btn-small"
-                id="${P}lb-fix-open"
-                aria-pressed="false"
-              >
-                修正對應
-              </button>`
-            : ''
-        }
-        ${
-          o.canReport
-            ? html`<button type="button" class="btn btn-small" id="${P}lb-report" disabled>
-                這句對錯了
-              </button>`
-            : ''
-        }
+        <label class="lb-icon-toggle" title="連續播放">
+          <input type="checkbox" id="${P}lb-cont" class="visually-hidden" />
+          ${icon('repeat')}<span class="visually-hidden">連續播放</span>
+        </label>
+        ${iconBtn(`${P}lb-see`, 'text', `看${o.name}文字`)}
+        ${o.canFix ? iconBtn(`${P}lb-fix-open`, 'fix', '修正對應', raw('aria-pressed="false"')) : ''}
+        ${o.canReport ? iconBtn(`${P}lb-report`, 'report', '這句對錯了', raw('disabled')) : ''}
       </div>
     </div>
     ${
@@ -407,6 +416,41 @@ export function segmentPage(d: SegmentPageData): string {
           data-tracks="${JSON.stringify(zr.tracks.map((t) => ({ ord: t.ord, title: t.title, blocks: t.blocks })))}"
         ></div>`
       : '';
+  // 原文標題旁的「?」說明（取代原文下方幾列常駐的說明文字）
+  const jumpLabel = d.tabs.find((t) => t.code === d.jumpLayer)?.label;
+  const helpHtml: Raw | null = (() => {
+    const parts: Raw[] = [];
+    if (jumpLabel) {
+      parts.push(
+        html`<p>
+          點選一句原文，右欄跳到「${jumpLabel}」對應處${
+            syncLabel && syncLayer ? html`（那一句沒有講記時，改跳「${syncLabel}」）` : ''
+          }；再點一次取消。
+        </p>`,
+      );
+    } else if (syncLayer && syncLabel) {
+      parts.push(html`<p>點選一句原文，右欄跳到「${syncLabel}」對應處；再點一次取消。</p>`);
+    }
+    if (hasLines) {
+      parts.push(
+        html`<p>
+          勾選「顯示頁行」，每句前面會標出書本頁行；點一句原文，旁邊會說明它在書本的哪一頁哪一行。
+        </p>`,
+      );
+    }
+    if (d.weekly && inRange) {
+      parts.push(
+        html`<p>
+          本週研討範圍：<strong>${rangeLabel(d.weekly)}</strong>。本段屬於範圍內的原文以底線標出${
+            d.weekly.start.segId === seg.segId && d.weekly.start.n !== null
+              ? '，起點標有「本週起」'
+              : ''
+          }。
+        </p>`,
+      );
+    }
+    return parts.length > 0 ? html`${parts}` : null;
+  })();
   const body = html`<div
       class="reader"
       data-scripture="${code}"
@@ -414,6 +458,7 @@ export function segmentPage(d: SegmentPageData): string {
       data-seg-title="${seg.title}"
       data-default-layer="${active ?? ''}"
       ${syncLayer ? html`data-sync-layer="${syncLayer}"` : ''}
+      ${d.jumpLayer ? html`data-jump-layer="${d.jumpLayer}"` : ''}
     >
       <div class="reader-head">
         ${crumbs(catalog, seg)}
@@ -444,24 +489,26 @@ export function segmentPage(d: SegmentPageData): string {
       <p class="visually-hidden" id="sync-live" role="status" aria-live="polite"></p>
       <div class="reader-cols">
         <section class="pane pane-left" aria-labelledby="h-yuanwen">
-          <h2 class="pane-title" id="h-yuanwen">${yuanwenLabel}</h2>
-          ${
-            syncLayer
-              ? html`<p class="sync-hint js-only">點選一句原文，右欄跳到「${syncLabel}」對應處</p>`
-              : ''
-          }
+          <div class="pane-head">
+            <h2 class="pane-title" id="h-yuanwen">${yuanwenLabel}</h2>
+            ${
+              helpHtml
+                ? html`<button
+                    type="button"
+                    class="btn btn-small btn-icon help-btn"
+                    id="yw-help-btn"
+                    aria-expanded="false"
+                    aria-controls="yw-help"
+                    aria-label="使用說明"
+                    title="使用說明"
+                  >
+                    ${icon('help')}
+                  </button>`
+                : ''
+            }
+          </div>
+          ${helpHtml ? html`<div class="help-pop" id="yw-help" role="note" hidden>${helpHtml}</div>` : ''}
           ${hasLines ? pageLineBar(d) : ''}
-          ${
-            d.weekly && inRange
-              ? html`<p class="week-note" id="week-note">
-                  本週研討範圍：<strong>${rangeLabel(d.weekly)}</strong>。本段屬於範圍內的原文以底線標出${
-                    d.weekly.start.segId === seg.segId && d.weekly.start.n !== null
-                      ? '，起點標有「本週起」'
-                      : ''
-                  }。
-                </p>`
-              : ''
-          }
           <div class="pane-scroll" tabindex="0">
             <div class="content prose scripture-kai-block layer-yuanwen" id="yuanwen-content">
               ${raw(d.yuanwen.html)}

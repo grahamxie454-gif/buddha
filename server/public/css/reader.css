@@ -954,14 +954,18 @@ html.js .js-fallback {
   cursor: pointer;
 }
 .pl-live {
-  flex: 1 1 14rem;
+  flex: 1 1 8rem;
+  min-width: 0;
   margin: 0;
   color: var(--soft);
 }
+.pl-live:empty {
+  display: none;
+}
 .pl-leader {
   display: flex;
-  flex-wrap: wrap;
   gap: 0.4rem;
+  margin-inline-start: auto;
 }
 .pl-leader .btn[aria-disabled='true'] {
   opacity: 0.55;
@@ -1474,4 +1478,125 @@ html.lect-fix details.lect .content blockquote:hover {
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
     font-size: 0.95rem;
   }
+}
+
+/* ---------- 版面調整（站主 2026-12-06）：圖示按鈕、原文標題旁的「?」說明、窄螢幕固定標題列 ---------- */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.3rem 0.45rem;
+}
+.btn-icon .icon {
+  display: block;
+}
+.lb-ico-pause {
+  display: none;
+}
+.lb-play[aria-pressed='true'] .lb-ico-play {
+  display: none;
+}
+.lb-play[aria-pressed='true'] .lb-ico-pause {
+  display: inline;
+}
+.lb-icon-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  min-height: 2.2rem;
+  padding: 0.3rem 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.lb-icon-toggle:has(input:checked) {
+  background: var(--kin);
+  color: var(--kon);
+  border-color: var(--kin);
+}
+.lb-icon-toggle:has(input:focus-visible) {
+  outline: 2px solid var(--kin-hi);
+  outline-offset: 2px;
+}
+.pane-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+.pane-head .pane-title {
+  flex: 1;
+  border-bottom: 0;
+}
+.help-btn {
+  margin-inline-end: 0.6rem;
+  color: var(--accent);
+}
+.help-pop {
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+  font-size: 0.9rem;
+  color: var(--fg);
+}
+.help-pop p {
+  margin: 0.25rem 0;
+}
+.help-pop[hidden] {
+  display: none;
+}
+@media (max-width: 900px) {
+  /* 標題與科判控制固定在最上面，不跟著捲動；為了不佔太多直向空間，收掉麵包屑與科判／頁碼那一行 */
+  .reader-head {
+    position: sticky;
+    top: 0;
+    z-index: 15;
+    padding: 0.3rem 0.75rem;
+  }
+  .reader-head .crumbs,
+  .reader-head .reader-meta {
+    display: none;
+  }
+  .reader-title-row {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    margin-top: 0;
+  }
+  .reader-title {
+    flex: 1;
+    min-width: 0;
+  }
+  .reader-title h1 {
+    font-size: 1.05rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .reader-actions {
+    width: auto;
+    flex: none;
+    gap: 0.3rem;
+  }
+  .reader-actions .btn {
+    flex: none;
+    padding-inline: 0.5rem;
+    font-size: 0.9rem;
+  }
+  .tabs-wrap {
+    top: var(--head-h, 0px);
+  }
+  .hz-anchor {
+    scroll-margin-top: calc(var(--head-h, 0px) + 4.5rem);
+  }
+}
+
+/* 沒有 JavaScript 時，這些靠 JS 才有作用的控制不顯示（.js-only 的 display:revert !important 會蓋掉 flex，所以不用它） */
+html:not(.js) .pl-bar,
+html:not(.js) .help-btn {
+  display: none;
 }
