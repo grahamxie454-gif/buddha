@@ -45,6 +45,11 @@ async function networkFirst(req, cacheName, { timeout = NET_TIMEOUT_MS, fallback
   const cache = await caches.open(cacheName);
   try {
     const res = await fetchWithTimeout(req, timeout);
+    if (res.status >= 500) {
+      // 連得到代理但站台沒在跑（例如主機關機、更新中）：有存過的就用存的，沒有才顯示伺服器的回應
+      const old = await cache.match(req);
+      return old ?? res;
+    }
     if (storable(res)) {
       await cache.put(req, res.clone());
       if (cacheName === PAGES) await trim(cache);

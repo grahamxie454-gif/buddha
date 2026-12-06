@@ -58,6 +58,11 @@ test('讀過的頁面斷線後還能開；沒讀過的顯示離線頁；有離�
   await page.goto('/lamrim/2.1/');
   await expect(page.getByRole('heading', { name: '目前沒有網路' })).toBeVisible();
   await context.setOffline(false);
+  // 連得到但伺服器回 5xx（主機關機、更新中）：讀過的頁面改用存下的版本
+  await context.route(`**${SEG}`, (route) => route.fulfill({ status: 502, body: 'Bad Gateway' }));
+  await page.goto(SEG);
+  await expect(page.locator('#yuanwen-content')).toBeVisible();
+  await context.unroute(`**${SEG}`);
   await page.goto(SEG);
   await expect(page.locator('.offline-bar')).toBeHidden();
 });
