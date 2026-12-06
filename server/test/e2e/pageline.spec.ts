@@ -10,6 +10,8 @@ import { join } from 'node:path';
  *   SHOTS_DIR=/mnt/project-files/lamrim/pageline-screenshots PW_CHROMIUM_PATH=... npx playwright test pageline
  */
 const SEG = '/lamrim/1.2.1/';
+/** 原書沒排出行的頁（P.6）上的段：頁行退回估算，會標「約」 */
+const APPROX_SEG = '/lamrim/1.3.1/';
 const dir = process.env.SHOTS_DIR;
 const LEADER = 'pl-leader@example.com';
 const MEMBER = 'pl-member@example.com';
@@ -79,7 +81,7 @@ test.describe.serial('顯示頁行', () => {
   test('預設不顯示；打開後每句前有 Pn-Ln 標籤（估算的有「約」），記住選擇，複製不帶標籤', async ({
     page,
   }) => {
-    await page.goto(SEG);
+    await page.goto(APPROX_SEG);
     const toggle = page.getByLabel('顯示頁行');
     await expect(toggle).not.toBeChecked();
     const first = await lineInfo(page, 0);
@@ -120,29 +122,26 @@ test.describe.serial('顯示頁行', () => {
     await expect(page.getByRole('button', { name: '設為本週起點' })).toHaveCount(0);
   });
 
-  test('止觀（只靠段起訖頁內插）的句子：標籤與說明都寫「約（可能差數行）」；有頁碼標記的段沒有', async ({
+  test('止觀的句子也用原書排版的頁行（ADR 0064）：不再標「約」；原書沒排出行的頁才標約', async ({
     page,
   }) => {
     await page.goto('/lamrim/Z1/');
-    const rough = page.locator('#yuanwen-content .sn[data-a="2"]');
-    expect(await rough.count()).toBeGreaterThan(0);
+    // 不再有「只靠內插」的句子；每句都是原書排版的行
+    expect(await page.locator('#yuanwen-content .sn[data-a="2"]').count()).toBe(0);
+    expect(await page.locator('#yuanwen-content .sn[data-a="1"]').count()).toBe(0);
+    expect(await page.locator('#yuanwen-content .sn[data-a="0"]').count()).toBeGreaterThan(0);
     await page.getByLabel('顯示頁行').check();
-    const n = Number(await rough.first().getAttribute('data-n'));
-    const el = page.locator(`#yuanwen-content .sn[data-n="${n}"]`).first();
-    const [p, l] = await el.evaluate((e) => [
+    const first = page.locator('#yuanwen-content .sn[data-a="0"]').first();
+    const [n, p, l] = await first.evaluate((e) => [
+      (e as HTMLElement).dataset.n,
       (e as HTMLElement).dataset.p,
       (e as HTMLElement).dataset.l,
     ]);
-    expect(await beforeContent(page, `#yuanwen-content .sn[data-n="${n}"]`)).toBe(
-      `"約（可能差數行） P${p}-L${l}"`,
-    );
-    await clickSentence(page, n);
-    await expect(page.locator('#pl-live')).toContainText('約（可能差數行）');
+    expect(await beforeContent(page, `#yuanwen-content .sn[data-n="${n}"]`)).toBe(`"P${p}-L${l}"`);
+    await clickSentence(page, Number(n));
     await expect(page.locator('#pl-live')).toContainText(`P${p}-L${l}`);
+    await expect(page.locator('#pl-live')).not.toContainText('約');
     await page.getByLabel('顯示頁行').uncheck();
-    // 有文中頁碼標記的段：沒有這個標示
-    await page.goto(SEG);
-    expect(await page.locator('#yuanwen-content .sn[data-a="2"]').count()).toBe(0);
   });
 
   test('窄螢幕：工具列不造成橫向捲動', async ({ page }) => {

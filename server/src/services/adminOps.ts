@@ -994,7 +994,7 @@ export async function setWeeklyTyped(
   const bad = (raw: string, name: string): OpResult => ({
     ok: false,
     status: 400,
-    message: `${name}「${echo(raw)}」不是正確的頁-行；請輸入像 5-4 的格式（第 5 頁第 4 行，行為 1 至 13）。`,
+    message: `${name}「${echo(raw)}」不是正確的頁-行；請輸入像 5-4 的格式（第 5 頁第 4 行，行為 1 至 13；P.175、230、285、290 為 1 至 14）。`,
   });
   const ps = rawStart ? parseTypedLine(rawStart) : null;
   const pe = rawEnd ? parseTypedLine(rawEnd) : null;

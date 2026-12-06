@@ -385,12 +385,12 @@ describe('後台輸入頁-行（POST /admin/classes/:id/weekly/range）', () => 
     expect((await typed(leaderA, { start: '', end: '  ' })).statusCode).toBe(400);
   });
 
-  it('格式錯誤、行超出 1–13、該頁沒有原文、終點在起點前：400，錯誤訊息直接顯示在頁面上', async () => {
+  it('格式錯誤、行超出 1–14、該頁沒有原文、終點在起點前：400，錯誤訊息直接顯示在頁面上', async () => {
     const forms: Array<Record<string, string>> = [
       { start: 'abc' },
       { start: '5' },
       { start: '5-0' },
-      { start: '5-14' },
+      { start: '5-15' },
       { start: '0-3' },
       { end: '5-x' },
       { start: '99-1' },

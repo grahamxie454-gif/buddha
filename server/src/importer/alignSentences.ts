@@ -72,10 +72,18 @@ interface Ev {
   classes?: string;
 }
 
+/** 福智版每一行的起點標記（`<span class="lm" data-p data-l>`，ADR 0064）：u＝緊接其後的單位索引。 */
+interface LineMark {
+  u: number;
+  page: number;
+  line: number;
+}
+
 interface Scan {
   src: string;
   units: Unit[];
   evs: Ev[];
+  lms: LineMark[];
 }
 
 const BLOCK_TAGS = new Set([
@@ -108,6 +116,7 @@ function decodeEntity(e: string): string {
 function scan(src: string): Scan {
   const units: Unit[] = [];
   const evs: Ev[] = [];
+  const lms: LineMark[] = [];
   // 開啟中的元素：事件序號與是否為科判／夾註
   const stack: { name: string; ev: number; outline: boolean; annot: boolean; pg: boolean }[] = [];
   let outlineDepth = 0;
@@ -123,6 +132,12 @@ function scan(src: string): Scan {
         const outline = /\b(scripture-outline|pg)\b/.test(classes);
         const annot = /\bsupannotation-/.test(classes);
         const isPg = /\bpg\b/.test(classes);
+        if (name === 'span' && /\blm\b/.test(classes)) {
+          const page = Number(attrs['data-p']);
+          const line = Number(attrs['data-l']);
+          if (Number.isInteger(page) && Number.isInteger(line))
+            lms.push({ u: units.length, page, line });
+        }
         if (BLOCK_TAGS.has(name)) block++;
         evs.push({
           kind: 'open',
@@ -192,7 +207,7 @@ function scan(src: string): Scan {
   );
   parser.write(src);
   parser.end();
-  return { src, units, evs };
+  return { src, units, evs, lms };
 }
 
 // ───────────────────────── 移除既有標記（冪等） ─────────────────────────
@@ -307,6 +322,8 @@ export interface SentenceLayout {
   sentStarts: number[];
   /** 每一句的文字（去頭尾空白） */
   texts: string[];
+  /** 福智版每行起點（u＝緊接其後的 units 索引）；沒有行標記的資料為空陣列 */
+  lineMarks: { u: number; page: number; line: number }[];
 }
 
 /** 把原文 HTML 攤成排版估算用的單位序列與切句結果（句序號與 alignSentences 的 n 相同）。 */
@@ -353,7 +370,12 @@ export function layoutSentences(html: string): SentenceLayout {
     sentStarts.push(at[first]!);
     texts.push(textOf(sc.units, s).trim());
   }
-  return { units, sentStarts, texts };
+  const lineMarks = sc.lms.map((m) => {
+    let j = m.u;
+    while (j < sc.units.length && at[j]! < 0) j++;
+    return { u: j < sc.units.length ? at[j]! : units.length, page: m.page, line: m.line };
+  });
+  return { units, sentStarts, texts, lineMarks };
 }
 
 // ───────────────────────── 字元對齊 ─────────────────────────

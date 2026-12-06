@@ -7,14 +7,14 @@ import { REAL_DATA_DIR } from '../helpers/importer.js';
 
 /** 頁行估算（ADR 0045）在真實資料 data/lamrim 上的覆蓋率與準確度。 */
 describe('真實資料的頁行估算', () => {
-  it('每一句都有頁行；用講記的「廣論段落」當標準答案，估算夠準（門檻低於實測，防止退步）', async () => {
+  it('每一句都有頁行；行標記與講記的「廣論段落」相符，估算器仍夠準（門檻低於實測，防止退步）', async () => {
     const read = await readScripture(REAL_DATA_DIR, 'lamrim');
     const plan = buildPlan(read.data!);
     const inputs = pageLineInputs(
       read.data!,
       plan.segments.map((s) => s.segId),
     );
-    expect(inputs.segs.length).toBe(369);
+    expect(inputs.segs.length).toBe(411);
     const res = pageLinesOf(inputs);
     const acc = evaluateAccuracy(inputs.segs, inputs.anchors);
     const proxy = evaluateRangeProxy(inputs.segs, inputs.anchors);
@@ -28,20 +28,20 @@ describe('真實資料的頁行估算', () => {
     expect(res.stats.sentences).toBeGreaterThan(6000);
     // 講記定點幾乎都找得到（435 個，找不到的是文字對不上）
     expect(res.stats.anchorsLocated / res.stats.anchorsTotal).toBeGreaterThanOrEqual(0.98);
-    expect(res.stats.exact).toBeGreaterThan(250);
-    // 只靠內插的句子（止觀）一律另標 byRange（介面顯示「約（可能差數行）」）；有頁碼標記的與精確的都不是
-    let rough = 0;
+    // ADR 0064：頁行取自福智版 PDF 的行標記，幾乎所有句子都是精確的；
+    // 只有原書沒排出行的頁（P.1、6、222、243）上的句子退回估算
+    expect(res.stats.lineMarked).toBeGreaterThan(res.stats.sentences - 120);
+    expect(res.stats.exact).toBeGreaterThan(res.stats.sentences - 120);
+    // 與講記手抄稿的「廣論段落」頁行對照（手抄稿本身偶有一兩行誤差）
+    const both = res.stats.anchorAgree + res.stats.anchorDisagree;
+    expect(both).toBeGreaterThan(250);
+    expect(res.stats.anchorAgree / both).toBeGreaterThanOrEqual(0.88);
+    // 退回估算的句子，標為估算（approx）
     for (const locs of res.bySeg.values()) {
       for (const l of locs) {
-        if (!l) continue;
-        if (l.byRange) {
-          rough++;
-          expect(l.approx).toBe(true);
-        }
+        if (l && !l.approx) expect(l.byRange).toBe(false);
       }
     }
-    expect(rough).toBeGreaterThan(1000);
-    expect(rough).toBeLessThanOrEqual(res.stats.byRange);
     // 有頁碼標記的段（約八成句子）：模型本身與留一法都要準
     expect(acc.points).toBeGreaterThan(600);
     expect(acc.model.within1).toBeGreaterThanOrEqual(0.97);

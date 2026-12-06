@@ -3,7 +3,7 @@
 用法：python tools/build_segments.py
 需要先執行 tools/fetch_amec.py。只用 Python 標準函式庫。
 """
-import difflib, html, json, os, re, sys
+import bisect, difflib, html, json, os, re, sys
 from html.parser import HTMLParser
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -11,6 +11,8 @@ RAW = os.path.join(ROOT, "data", "amec", "raw")
 OUT = os.path.join(ROOT, "data", "lamrim", "segments")
 KEPAN = os.path.join(ROOT, "data", "lamrim", "kepan.json")
 READER = "https://amec.amrtf.org/reader/{}/{}"
+PAGELINES = os.path.join(ROOT, "data", "lamrim", "pagelines.json")
+HAN = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002ffff]")
 
 VOID = {"br", "img", "hr", "meta", "link", "input", "wbr"}
 DROP_CLASSES = {"seek-to", "toc-anchor"}
@@ -39,6 +41,8 @@ class Flat(HTMLParser):
         self.stack = []       # (tag, dropped, annot)
         self.in_body = False
         self.root_map = []    # 僅原文（非箋註）字元在全文中的位置
+        self.lns = []         # 福智版每一行的起點 [(全文位置, 頁, 行)]（ADR 0064）；slice_html 輸出成 span.lm
+        self.lns_pos = []
 
     def handle_starttag(self, tag, attrs):
         if tag == "body":
@@ -100,6 +104,112 @@ def flatten(bodies):
     return p
 
 
+_GL = {}
+
+
+def han_positions(full):
+    return [i for i, c in enumerate(full) if HAN.match(c)]
+
+
+def global_rows():
+    """福智版 PDF 每一行的起點（ADR 0064）：[(全書漢字序, 頁, 行)]。
+
+    data/lamrim/pagelines.json 由 tools/build_pagelines.py 從福智版《廣論》PDF 的排版產生；
+    h 是月光藏 B000026 卷一至卷二十四串接後只算漢字的序號，每筆附起頭六字以便驗證，
+    位置偏了就在 ±40 內找回，找不到的捨棄（該行改由原本的估算）。
+    """
+    if "rows" in _GL:
+        return _GL
+    if not os.path.exists(PAGELINES):
+        _GL.update(rows=[], hv={}, H="", stat={})
+        return _GL
+    hv, parts = {}, []
+    for v in range(1, 25):
+        if not os.path.exists(os.path.join(RAW, "B000026", f"{v}.json")):
+            break
+        f = flatten([load("B000026", str(v))["body"]])
+        hs = "".join(c for c in f.full if HAN.match(c))
+        hv[v] = len(hs)
+        parts.append(hs)
+    H = "".join(parts)
+    d = json.load(open(PAGELINES, encoding="utf-8"))
+    rows, stat = [], {"ok": 0, "moved": 0, "dropped": 0}
+    for pg, lst in d["pages"].items():
+        for k, (h, key) in enumerate(lst, 1):
+            if H[h:h + len(key)] == key:
+                stat["ok"] += 1
+            else:
+                alt = next((h + dx for dx in sorted(range(-40, 41), key=abs) if H[h + dx:h + dx + len(key)] == key), None)
+                if alt is None:
+                    stat["dropped"] += 1
+                    continue
+                h = alt
+                stat["moved"] += 1
+            rows.append((h, int(pg), k))
+    rows.sort()
+    _GL.update(rows=rows, hv=hv, H=H, stat=stat)
+    return _GL
+
+
+def attach_lines(p, vols):
+    """把福智版行起點掛到 p（由 B000026 的連續卷 vols 攤平而成）上，位置為 p.full 的字元位置。"""
+    g = global_rows()
+    if not g["rows"] or any(v not in g["hv"] for v in vols):
+        return
+    gofs = sum(g["hv"][v] for v in range(1, vols[0]))
+    hp = han_positions(p.full)
+    p.lns = [(hp[h - gofs], pg, ln) for h, pg, ln in g["rows"] if gofs <= h < gofs + len(hp)]
+    p.lns_pos = [x[0] for x in p.lns]
+
+
+def map_lines(src, aligner, dst):
+    """把 src 上的行起點經序列比對搬到 dst（校訂本）；對不到者略過，同一位置只留最後一個。"""
+    out = {}
+    for pos, pg, ln in src.lns:
+        x = aligner.map(pos)
+        if x is not None:
+            out[x] = (x, pg, ln)
+    dst.lns = [out[k] for k in sorted(out)]
+    dst.lns_pos = [x[0] for x in dst.lns]
+
+
+def append_tail(base, tail, cut):
+    """把 tail（法尊原譯攤平）從全文位置 cut 起接到 base 後面：事件、文字、頁碼錨點、行起點一併接上。"""
+    shift = len(base.full) - cut
+    stack, started = [], False
+    for e in tail.ev:
+        k = e[0]
+        if not started:
+            if k == "open":
+                stack.append(e)
+                continue
+            if k == "close":
+                if stack:
+                    stack.pop()
+                continue
+            if k == "void":
+                continue
+            if k == "text":
+                if e[2] + len(e[1]) <= cut:
+                    continue
+            elif e[2] < cut:        # page / tc
+                continue
+            started = True
+            base.ev.extend(stack)
+        if k == "text":
+            lo = max(0, cut - e[2])
+            base.ev.append(("text", e[1][lo:], e[2] + lo + shift))
+        elif k in ("page", "tc"):
+            base.ev.append((k, e[1], e[2] + shift))
+        else:
+            base.ev.append(e)
+    old = len(base.full)
+    base.full += tail.full[cut:]
+    base.root_map.extend(range(old, len(base.full)))
+    base.root = "".join(base.full[i] for i in base.root_map)
+    return old
+
+
 def attrs_str(a):
     return "".join(f' {k}="{html.escape(v, quote=True)}"' for k, v in a.items())
 
@@ -137,11 +247,22 @@ def slice_html(p, a, b):
             if not started:
                 started = True
                 out.extend(f"<{t}{attrs_str(at)}>" for _, t, at in stack)
-            out.append(html.escape(s[max(0, a - off):b - off], quote=False))
+            lo, hi = max(0, a - off), min(len(s), b - off)
+            cut = lo
+            if p.lns:
+                i0 = bisect.bisect_left(p.lns_pos, off + lo)
+                while i0 < len(p.lns) and p.lns[i0][0] < off + hi:
+                    pos, pg, ln = p.lns[i0]
+                    out.append(html.escape(s[cut:pos - off], quote=False))
+                    out.append(f"\x01{pg},{ln}\x01")   # 同 tc：暫以記號代替，避免空標籤清除
+                    cut = pos - off
+                    i0 += 1
+            out.append(html.escape(s[cut:hi], quote=False))
     out.extend(f"</{t}>" for _, t, _ in reversed(stack)) if started else None
     h = "".join(out)
     h = re.sub(r"<(\w+)(?: [^>]*)?>\s*</\1>", "", h)  # 去除空標籤
     h = re.sub(r"\x00(\d+)\x00", r'<span class="tc" data-t="\1"></span>', h)
+    h = re.sub(r"\x01(\d+),(\d+)\x01", r'<span class="lm" data-p="\1" data-l="\2"></span>', h)
     return h.strip()
 
 
@@ -228,8 +349,10 @@ SECTIONS = {
         "lectures": [("B000027", "jiangji")], "near_page": True,
     },
     "zhiguan": {
-        "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": None,
-        "fazun": ("B000026", list(range(14, 20))),
+        "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": "出版後記",
+        # 校訂本只到卷十九 P.452 第 3 行：之後（P.452–560）接法尊原譯（ADR 0064），從 tail 的起句處接上
+        "tail": (("B000026", list(range(19, 25))), "第二破所破太狹"),
+        "fazun": ("B000026", list(range(14, 25))),
         "hezhu": ("B000029", [27, 28, 29, 30]),
         "lectures": [("B000027", "jiangji"), ("B000036", "zhenru"), ("B000211", "zhenru")],
     },
@@ -329,6 +452,15 @@ def build_section(key, sec, nodes, report):
     cfg = SECTIONS[key]
     base_vols = vols_of(cfg["base"])
     base = flatten([v["body"] for _, _, v in base_vols])
+    tail_off = None
+    if cfg.get("tail"):
+        tail_vols = vols_of([cfg["tail"][0]])
+        tail = flatten([v["body"] for _, _, v in tail_vols])
+        tcut = tail.full.find(cfg["tail"][1])
+        assert tcut >= 0, "tail 起句找不到"
+        tail_off = append_tail(base, tail, tcut)
+    if cfg["base"][0][0] == "B000026":   # 福智版每行起點（ADR 0064）：只有以法尊原譯為本的篇章直接掛
+        attach_lines(base, cfg["base"][0][1])
     segs = [n for n in nodes if n.get("segment")]
     # 只有第一部有頁碼標記（毗缽舍那校訂本無頁碼）
     anchored_end = len(flatten([v["body"] for w, _, v in base_vols if w == cfg["base"][0][0]]).full)
@@ -363,6 +495,9 @@ def build_section(key, sec, nodes, report):
         fz = flatten([v["body"] for _, _, v in fz_vols])
         fz_al = Aligner(base.full, fz.full)       # 校訂本 → 法尊
         fz_back = Aligner(fz.full, base.full)     # 法尊 → 校訂本
+        attach_lines(fz, cfg["fazun"][1])
+        map_lines(fz, fz_back, base)              # 校訂本的行起點由法尊對應過來（有差異處為近似）
+        fz.lns, fz.lns_pos = [], []               # 法尊層本身不標行（頁碼 〔P.n〕 已在）
     # 合註
     hz_vols = hz = None
     hz_cut = {}
@@ -474,16 +609,20 @@ def build_section(key, sec, nodes, report):
 
     os.makedirs(OUT, exist_ok=True)
     base_src = src_info(base_vols, "、".join(str(v) for _, v, _ in base_vols))
+    tail_src = src_info(tail_vols, "、".join(str(v) for _, v, _ in tail_vols)) if tail_off is not None else None
     for s in segs:
         a, b = seg_range[s["id"]]
+        in_tail = tail_off is not None and a >= tail_off
         d = {"id": s["id"], "section": key, "title": s["title"],
              "startPage": page_at(base, a) or first_page, "endPage": page_at(base, b - 1),
-             "yuanwen": {"html": slice_html(base, a, b), "source": base_src}}
+             "yuanwen": {"html": slice_html(base, a, b), "source": tail_src if in_tail else base_src}}
         if fz is not None:
             fa, fb = fz_al.map(a), fz_al.map(b) if b < len(base.full) else len(fz.full)
             if fa is not None and fb is not None and fb > fa:
-                d["fazun"] = {"html": slice_html(fz, fa, fb), "startPage": page_at(fz, fa),
-                              "source": src_info(fz_vols, f"{fz_vols[0][1]}–{fz_vols[-1][1]}")}
+                # 接在後面的法尊原譯段落（P.452 起）原文就是法尊原譯，不再重複放一層
+                if not in_tail:
+                    d["fazun"] = {"html": slice_html(fz, fa, fb), "startPage": page_at(fz, fa),
+                                  "source": src_info(fz_vols, f"{fz_vols[0][1]}–{fz_vols[-1][1]}")}
                 # 頁碼一律用福智版《廣論》頁碼；校訂本頁碼另存
                 if a < anchored_end:
                     d["yuanwen"]["startPage"], d["yuanwen"]["endPage"] = d["startPage"], d["endPage"]

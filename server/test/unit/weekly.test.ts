@@ -84,7 +84,7 @@ describe('後台輸入的頁-行', () => {
   ])('%s', (input, want) => {
     expect(parseTypedLine(input)).toEqual(want);
   });
-  it.each(['', '5', '5-', '-4', '5-0', '5-14', '0-3', 'a-b', '5-4-3', '5-L', '1e3-4'])(
+  it.each(['', '5', '5-', '-4', '5-0', '5-15', '0-3', 'a-b', '5-4-3', '5-L', '1e3-4'])(
     '格式不對：%j → null',
     (input) => {
       expect(parseTypedLine(input)).toBeNull();

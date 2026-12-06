@@ -83,7 +83,7 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     expect(await count(db.pool, 'kepan_nodes')).toBe(preorder.length);
     expect(await count(db.pool, 'layers')).toBe(6);
     // 規格寫的現況數字（資料更新時請連同規格一起改）
-    expect([segFiles.length, preorder.length]).toEqual([369, 572]);
+    expect([segFiles.length, preorder.length]).toEqual([411, 621]);
     const per = await q(
       'SELECT s.key, count(*)::int AS n FROM segments g JOIN sections s ON s.id = g.section_id GROUP BY s.key ORDER BY s.key',
     );
@@ -116,9 +116,9 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     }
   });
 
-  it('M2-3 outOfScope 節點存在、非段、沒有段列', async () => {
+  it('M2-3 outOfScope 節點（若有）非段、沒有段列', async () => {
+    // ADR 0064：原文補齊到 P.560 後，現行資料已沒有 outOfScope 節點；機制仍保留給日後新增的經典
     const oos = preorder.filter((x) => x.node.outOfScope).map((x) => x.node.id);
-    expect(oos.length).toBeGreaterThan(0);
     const rows = await q<{ node_id: string; is_segment: boolean }>(
       'SELECT node_id, is_segment FROM kepan_nodes WHERE out_of_scope',
     );

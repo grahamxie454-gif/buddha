@@ -37,7 +37,7 @@ function locsOf(y: string): (SentLoc | null)[] {
 }
 
 describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
-  it('369 段：有合註的段落整體 ≥ 90% 的句子對到，且不改任何文字', async () => {
+  it('411 段：有合註的段落整體 ≥ 90% 的句子對到，且不改任何文字', async () => {
     const read = await readScripture(REAL_DATA_DIR, 'lamrim');
     expect(read.errors).toEqual([]);
     const plan = buildPlan(read.data!);
@@ -49,7 +49,7 @@ describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
       else r.h = c.html;
       rows.set(c.segId, r);
     }
-    expect(plan.segments.length).toBe(369);
+    expect(plan.segments.length).toBe(411);
 
     let total = 0;
     let matched = 0;

@@ -64,13 +64,13 @@ export function startHref(r: WeeklyRange): string {
   return r.start.n === null ? base : `${base}#s=${r.start.n}`;
 }
 
-/** 後台輸入的「頁-行」（5-4、P5-L4）；行須在 1–13。 */
+/** 後台輸入的「頁-行」（5-4、P5-L4）；行須在 1–13（P.175、230、285、290 為 1–14）。 */
 export function parseTypedLine(raw: string): { page: number; line: number } | null {
   const m = /^\s*P?\s*(\d{1,4})\s*[-－–—]\s*L?\s*(\d{1,2})\s*$/i.exec(raw);
   if (!m) return null;
   const page = Number(m[1]);
   const line = Number(m[2]);
-  if (page < 1 || line < 1 || line > 13) return null;
+  if (page < 1 || line < 1 || line > 14) return null;
   return { page, line };
 }
 

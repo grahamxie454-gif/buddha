@@ -40,6 +40,7 @@ export function pageLineInputs(data: ScriptureData, segIds: string[]): PageLineI
       endPage: f.endPage,
       units: lay.units,
       sentStarts: lay.sentStarts,
+      lineMarks: lay.lineMarks,
     });
     out.texts.set(id, lay.texts);
     out.yuanwenHtml.set(id, html);

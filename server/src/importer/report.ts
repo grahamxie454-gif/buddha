@@ -104,7 +104,7 @@ export function formatReport(r: ImportReport): string {
     lines.push('');
     lines.push(
       `頁行：${p.sentences} 句，有頁行 ${p.located} 句（頁碼取自文中標記 ${p.byMarker}、取自段起訖頁內插 ${p.byRange}），` +
-        `其中依講記定點精確 ${p.exact} 句；講記定點 ${p.anchorsLocated}／${p.anchorsTotal} 則找到對應位置`,
+        `其中依福智版 PDF 行標記 ${p.lineMarked} 句、依講記定點精確 ${p.exact - p.lineMarked} 句；講記定點 ${p.anchorsLocated}／${p.anchorsTotal} 則找到對應位置`,
     );
   }
   if (r.warnings.length > 0) {

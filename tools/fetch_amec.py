@@ -11,7 +11,7 @@ import argparse, json, os, sys, time, urllib.request
 CDN = "https://cdn.amec.amrtf.org"
 # 目前需要的範圍；None 表示全部卷
 WORKS = {
-    "B000026": list(range(1, 20)),  # 廣論 卷一至卷三（道前基礎）、卷三至卷十三（三士道）、卷十四至十九（止觀）
+    "B000026": list(range(1, 25)),  # 廣論 卷一至卷二十四（道前基礎、三士道、止觀至全書結尾 P.560）
     "B000029": list(range(1, 13)) + [27, 28, 29, 30],  # 四家合註：道前基礎、下士道起、奢摩他
     "B000027": None,               # 廣論手抄稿（南普陀版）日常老和尚
     "B000035": None,               # 廣海明月

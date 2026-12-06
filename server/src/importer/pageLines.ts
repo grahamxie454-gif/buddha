@@ -15,9 +15,16 @@ import type { LUnit, SentLoc } from './alignSentences.js';
 
 export const LINES_PER_PAGE = 13;
 /**
- * 例外頁（由講記頁行驗證）：第 1 頁是書名頁，全頁只有 9 行（頁首標題不在行內，LL1＝第 9 行）。
+ * 例外頁：第 1 頁是書名頁，全頁只有 9 行（頁首標題不在行內，LL1＝第 9 行，由講記頁行驗證）；
+ * P.175、230、285、290 標題較多，原書排了 14 行（由原書 PDF 排版得知，ADR 0064）。
  */
-export const PAGE_LINES: Readonly<Record<number, number>> = { 1: 9 };
+export const PAGE_LINES: Readonly<Record<number, number>> = {
+  1: 9,
+  175: 14,
+  230: 14,
+  285: 14,
+  290: 14,
+};
 export const linesOnPage = (page: number) => PAGE_LINES[page] ?? LINES_PER_PAGE;
 /** 這些頁的標題（h1–h6）不占行 */
 const HEADING_FREE_PAGES = new Set([1]);
@@ -36,7 +43,7 @@ export const RANGE_DENSITY = 440;
 
 export interface LineRef {
   page: number;
-  /** 1–13，由頁首算起 */
+  /** 1–13（少數頁 14），由頁首算起 */
   line: number;
 }
 
@@ -46,7 +53,7 @@ export function parseLineRef(s: string): LineRef | null {
   if (!m) return null;
   const page = Number(m[1]);
   const k = Number(m[3]);
-  if (page < 1 || k < 1 || k > LINES_PER_PAGE) return null;
+  if (page < 1 || k < 1) return null;
   const n = linesOnPage(page);
   if (k > n) return null;
   return { page, line: m[2] === 'L' ? k : n + 1 - k };
@@ -90,6 +97,8 @@ export interface SegInput {
   units: LUnit[];
   /** 每句第一個漢字在 units 的位置（句序號＝索引＋1） */
   sentStarts: number[];
+  /** 福智版每行起點（ADR 0064，由原書 PDF 排版得來）；有的話優先於估算 */
+  lineMarks?: { u: number; page: number; line: number }[];
 }
 
 export interface PageLineResult {
@@ -107,6 +116,11 @@ export interface PageLineStats {
   /** 頁碼取自文中標記／取自段起訖頁內插的句數 */
   byMarker: number;
   byRange: number;
+  /** 頁行直接取自福智版 PDF 行標記的句數（ADR 0064） */
+  lineMarked: number;
+  /** 行標記句中同時有講記定點者：頁行一致／不一致的句數 */
+  anchorAgree: number;
+  anchorDisagree: number;
   /** 解析並定位成功的講記定點數 */
   anchorsLocated: number;
   anchorsTotal: number;
@@ -467,15 +481,46 @@ export function computePageLines(segs: SegInput[], anchors: AnchorInput[]): Page
     located: 0,
     byMarker: 0,
     byRange: 0,
+    lineMarked: 0,
+    anchorAgree: 0,
+    anchorDisagree: 0,
     anchorsLocated: new Set(points.map((p) => p.anchor)).size,
     anchorsTotal: anchors.length,
   };
   const bySeg = new Map<string, (SentLoc | null)[]>();
   let base = 0;
+  // 行標記：跨段沿用上一個標記（段首可能落在一行的中間）；頁碼與本段起訖頁差太遠就不採用
+  let carry: { page: number; line: number } | null = null;
   for (const [si, seg] of segs.entries()) {
     const out: (SentLoc | null)[] = [];
+    const marks = seg.lineMarks ?? [];
+    let k = 0;
     for (const u of seg.sentStarts) {
       stats.sentences++;
+      while (k < marks.length && marks[k]!.u <= u) carry = marks[k++]!;
+      const lo = seg.startPage === null ? null : seg.startPage - 1;
+      const hi =
+        (seg.endPage ?? seg.startPage) === null ? null : (seg.endPage ?? seg.startPage)! + 1;
+      // 原書這一頁沒有行標記（沒有排出行的頁，如 P.1、6、222、243）：文中頁碼比標記新，改用估算
+      const here = st.mode[si] === 'marker' ? st.page[base + u]! : -1;
+      if (
+        carry &&
+        (here < 0 || here === carry.page) &&
+        (lo === null || carry.page >= lo) &&
+        (hi === null || carry.page <= hi)
+      ) {
+        const ex0 = exact.get(base + u);
+        if (ex0 !== undefined) {
+          // 講記定點（手抄稿標的頁行）與原書排版對照：用來看講記頁行的可信度
+          if (ex0 === carry.line && st.page[base + u] === carry.page) stats.anchorAgree++;
+          else stats.anchorDisagree++;
+        }
+        out.push({ page: carry.page, line: carry.line, approx: false, byRange: false });
+        stats.located++;
+        stats.exact++;
+        stats.lineMarked++;
+        continue;
+      }
       const g = base + u;
       const page = st.page[g]!;
       if (page < 0) {

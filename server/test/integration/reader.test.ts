@@ -115,9 +115,9 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
         'SELECT node_id FROM kepan_nodes WHERE out_of_scope ORDER BY sort_order',
       )
     ).rows;
-    expect(oos.length).toBeGreaterThan(0);
-    expect(body.match(/<li class="kp-node kp-out"/g)).toHaveLength(oos.length);
-    expect(body.match(/月光藏尚未出版/g)!.length).toBeGreaterThanOrEqual(oos.length);
+    // 原文補齊到 P.560 後（ADR 0064）現行資料沒有 outOfScope 節點；有的話照舊要求灰色不可點
+    expect(body.match(/<li class="kp-node kp-out"/g) ?? []).toHaveLength(oos.length);
+    expect((body.match(/月光藏尚未出版/g) ?? []).length).toBeGreaterThanOrEqual(oos.length);
     for (const o of oos) {
       expect(body).not.toContain(`href="/lamrim/${o.node_id}/"`);
     }
@@ -138,7 +138,7 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
 });
 
 describe('M3-3／M3-4／M3-5 全部段落頁', () => {
-  it('369 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
+  it('411 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
     expect(segs.length).toBeGreaterThanOrEqual(100);
     const yuan = new Map(
       (
@@ -248,8 +248,8 @@ describe('M3-18 404', () => {
       await db.pool.query<{ node_id: string }>(
         'SELECT node_id FROM kepan_nodes WHERE out_of_scope ORDER BY sort_order LIMIT 1',
       )
-    ).rows[0]!.node_id;
-    for (const id of ['nope', mid, oos]) {
+    ).rows[0]?.node_id;
+    for (const id of ['nope', mid, ...(oos ? [oos] : [])]) {
       const res = await get(`/lamrim/${id}/`);
       expect(res.statusCode, id).toBe(404);
       expect(res.body).toContain('href="/lamrim/"');
