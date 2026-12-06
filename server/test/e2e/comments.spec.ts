@@ -190,6 +190,8 @@ test('整段留言（取代舊筆記）：不選句子就能寫，列在全段�
 
   // 選了句子，改選「整段」送出：送出後回到全段清單，整段在最前面
   await sentence(page, 2).click();
+  // 先等「點句子」的處理完成（預設改成「這一句」），才改選「整段」：不然兩者會搶先後
+  await expect(page.getByLabel('這一句', { exact: true })).toBeChecked();
   await page.getByLabel('整段', { exact: true }).check();
   await page.locator('#cm-input').fill('選了句子但寫整段');
   await page.locator('.cm-save').click();

@@ -1,5 +1,6 @@
 import './layers.js';
 import { initComments } from './comments.js';
+import { initBackToText } from './backtotext.js';
 import { initBarSwitch } from './barswitch.js';
 import { initDrawer } from './drawer.js';
 import { initLecture } from './lecture.js';
@@ -25,6 +26,7 @@ if (reader) {
   initQuoteHighlight(tabs);
   initBarSwitch(tabs);
   initNoMatch(syncLayer || undefined);
+  initBackToText();
 }
 initComments();
 initDrawer();

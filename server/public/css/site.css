@@ -23,7 +23,7 @@
 
   /* 明體（宋體）用於箋註、講記等非原文；楷體用於廣論原文（ADR 0031） */
   --serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', 'Source Han Serif TC', serif;
-  --kai: 'Kaiti TC', 'BiauKai', 'DFKai-SB', 'KaiTi', 'STKaiti', '標楷體', 'Noto Serif TC',
+  --kai: 'Kaiti TC', 'BiauKai', 'DFKai-SB', 'KaiTi', 'STKaiti', '標楷體', 'LXGW WenKai TC', 'Noto Serif TC',
     'Songti TC', 'PMingLiU', 'Source Han Serif TC', serif;
   --fangsong: 'FangSong', 'STFangsong', 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
   --sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;

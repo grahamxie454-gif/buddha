@@ -33,6 +33,8 @@ export function initNoMatch(syncLayer) {
 
   function apply() {
     const n = selectedN();
+    // 讓「回原文」（backtotext.js）知道目前選的是哪一句
+    document.dispatchEvent(new CustomEvent('sentenceselect', { detail: { n } }));
     const mark = (code, matched) => {
       const tab = tabOf(code);
       if (!tab) return;

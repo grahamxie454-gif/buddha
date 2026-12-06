@@ -66,6 +66,15 @@ async function networkFirst(req, cacheName, { timeout = NET_TIMEOUT_MS, fallback
   }
 }
 
+async function cacheFirst(req, cacheName) {
+  const cache = await caches.open(cacheName);
+  const hit = await cache.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (storable(res)) await cache.put(req, res.clone());
+  return res;
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
@@ -100,6 +109,11 @@ self.addEventListener('fetch', (event) => {
         fallback: async () => (await caches.open(PAGES)).match('/offline'),
       }),
     );
+    return;
+  }
+  // 字型分片檔不會變：快取優先，沒有才下載（離線讀書要靠它）
+  if (url.pathname.startsWith('/static/fonts/')) {
+    event.respondWith(cacheFirst(req, ASSETS));
     return;
   }
   if (url.pathname.startsWith('/static/')) {

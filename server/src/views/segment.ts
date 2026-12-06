@@ -474,6 +474,17 @@ export function segmentPage(d: SegmentPageData): string {
           ${
             d.tabs.length > 0
               ? html`<div class="tabs-wrap">
+                    <div class="back-strip" id="back-strip" hidden>
+                      <button type="button" class="back-strip-text" id="back-strip-jump"></button>
+                      <button
+                        type="button"
+                        class="btn btn-small back-strip-toggle"
+                        id="back-strip-toggle"
+                        aria-expanded="true"
+                      >
+                        收合
+                      </button>
+                    </div>
                     <div class="tabs" role="tablist" aria-label="對照層">
                       ${d.tabs.map((t) => tabButton(t, t.code === active))}
                     </div>
@@ -490,6 +501,7 @@ export function segmentPage(d: SegmentPageData): string {
       </div>
     </div>
     ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture, { ...MAIN_BAR, canFix: d.lecture.canFix, canReport: d.lecture.canReport }) : ''}
+    <button type="button" class="btn back-fab" id="back-fab" hidden>回原文</button>
     ${gmBar} ${zrData} ${tocDrawer(tree)}`;
 
   return renderPage({
@@ -498,7 +510,7 @@ export function segmentPage(d: SegmentPageData): string {
     viewer: d.viewer,
     path: `/${code}/${seg.segId}/`,
     head,
-    styles: ['reader.css'],
+    styles: ['kai-font.css', 'reader.css'],
     scripts: ['segment.js'],
     bodyClass: 'page-segment',
     wide: true,

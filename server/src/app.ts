@@ -149,9 +149,11 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
     setHeaders(res, filePath) {
       res.header(
         'cache-control',
-        /\.(js|css)$/.test(filePath) || config.NODE_ENV !== 'production'
-          ? 'no-cache'
-          : 'public, max-age=3600',
+        /[\\/]fonts[\\/]/.test(filePath)
+          ? 'public, max-age=31536000, immutable' // 字型檔內容不會變（檔名含片號）
+          : /\.(js|css)$/.test(filePath) || config.NODE_ENV !== 'production'
+            ? 'no-cache'
+            : 'public, max-age=3600',
       );
     },
   });

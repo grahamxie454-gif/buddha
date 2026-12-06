@@ -1423,3 +1423,55 @@ html.lect-fix details.lect .content blockquote:hover {
 .md-tool.md-i {
   font-style: italic;
 }
+
+/* ---------- 手機／平板：回原文（ADR 0058） ---------- */
+.back-strip,
+.back-fab {
+  display: none;
+}
+@media (max-width: 900px) {
+  html.js .back-strip:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.75rem;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+  .back-strip-text {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.95rem;
+    text-align: start;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+  .back-strip-text::before {
+    content: '↑ ';
+    color: var(--accent);
+  }
+  html.js .back-fab:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    position: fixed;
+    right: 0.75rem;
+    bottom: calc(var(--bar-h, 0px) + 0.9rem);
+    z-index: 30;
+    min-height: 44px;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    background: var(--kon);
+    color: var(--kin-hi);
+    border: 2px solid var(--kin);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+    font-size: 0.95rem;
+  }
+}
