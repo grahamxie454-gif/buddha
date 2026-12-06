@@ -9,7 +9,7 @@ const asUser = async (page: Page, email: string, seg: string) => {
   const res = await page.request.post('/auth/test-login', { data: { email } });
   expect(res.ok()).toBe(true);
   await page.goto(seg);
-  await page.locator('#zr-data, #gm-lect-bar').first().waitFor({ state: 'attached' });
+  await page.locator('#zr-lect-bar, #gm-lect-bar').first().waitFor({ state: 'attached' });
 };
 const attrOf = (page: Page, n: string, attr: string) =>
   page.evaluate(
@@ -21,11 +21,11 @@ const attrOf = (page: Page, n: string, attr: string) =>
   );
 
 test.describe('止觀初探', () => {
-  test('班長：工具列只在止觀初探分頁出現；修正 → 儲存 → 重新整理仍在；還原自動', async ({
+  test('班長：止觀初探播放列（含修正鈕）只在止觀初探分頁出現；修正 → 儲存 → 重新整理仍在；還原自動', async ({
     page,
   }) => {
     await asUser(page, 'pl-leader@example.com', ZR_SEG);
-    const bar = page.locator('#zr-fixbar');
+    const bar = page.locator('#zr-lect-bar');
     await page.locator('#tab-fazun').click();
     await expect(bar).toBeHidden();
     await page.locator('#tab-zhenru').click();
@@ -60,7 +60,7 @@ test.describe('止觀初探', () => {
 
     // 重新整理後仍是人工修正
     await page.reload();
-    await page.locator('#zr-data').waitFor({ state: 'attached' });
+    await page.locator('#zr-lect-bar').waitFor({ state: 'attached' });
     expect(await attrOf(page, n, 'z')).toEqual([ref, '2']);
 
     // 還原自動
@@ -92,14 +92,14 @@ test.describe('止觀初探', () => {
     await expect(page.locator('#zr-lb-label')).toContainText('已回報過');
   });
 
-  test('訪客看不到工具列；班長的工具列沒有 axe 違規', async ({ page }) => {
+  test('訪客沒有修正／回報鈕；班長的止觀初探播放列沒有 axe 違規', async ({ page }) => {
     await page.goto(ZR_SEG);
-    await page.locator('#zr-data').waitFor({ state: 'attached' });
-    await expect(page.locator('#zr-fixbar')).toHaveCount(0);
+    await page.locator('#zr-lect-bar').waitFor({ state: 'attached' });
+    await expect(page.locator('#zr-lb-fix-open, #zr-lb-report')).toHaveCount(0);
     await asUser(page, 'pl-leader@example.com', ZR_SEG);
     await page.locator('#tab-zhenru').click();
     await page.locator('#zr-lb-fix-open').click();
-    const r = await new AxeBuilder({ page }).include('#zr-fixbar').analyze();
+    const r = await new AxeBuilder({ page }).include('#zr-lect-bar').analyze();
     expect(r.violations).toEqual([]);
   });
 });

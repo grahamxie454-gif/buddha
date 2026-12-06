@@ -8,7 +8,6 @@ import { initStickyHead } from './stickyhead.js';
 import { initLecture } from './lecture.js';
 import { initNoMatch } from './nomatch.js';
 import { initPageLine } from './pageline.js';
-import { initQuoteHighlight } from './quotehl.js';
 import { saveProgress } from './progress.js';
 import { initSync } from './sync.js';
 import { initTabs } from './tabs.js';
@@ -26,7 +25,7 @@ if (reader) {
   if (syncLayer) initSync(tabs, syncLayer, jumpLayer || undefined);
   initLecture(tabs);
   initLecture(tabs, 'gm-lect-bar');
-  initQuoteHighlight(tabs);
+  initLecture(tabs, 'zr-lect-bar');
   initBarSwitch(tabs);
   initNoMatch(syncLayer || undefined);
   initBackToText();

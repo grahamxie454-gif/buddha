@@ -1603,31 +1603,3 @@ html:not(.js) .help-btn {
   display: none;
 }
 
-/* ---------- 止觀初探分頁的修正／回報工具列（ADR 0061）：沒有播放列，放在分頁列下方 ---------- */
-.zr-fixbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem 0.8rem;
-  padding: 0.35rem 0.75rem;
-  border-top: 1px solid var(--rule);
-  background: var(--paper);
-  color: var(--fg);
-  font-size: 0.9rem;
-}
-.zr-fixbar[hidden] {
-  display: none;
-}
-.zr-fixbar .lb-label {
-  margin: 0;
-  flex: 1 1 14rem;
-  color: inherit;
-  font-family: inherit;
-}
-.zr-fixbar .lb-fix {
-  flex: 1 1 100%;
-  margin-top: 0;
-}
-.zr-fixbar .lb-fix-msg {
-  color: inherit;
-}

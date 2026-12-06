@@ -80,7 +80,9 @@ beforeAll(async () => {
       id,
       0,
       `${code}-1`,
-      code === 'ghmy' ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x' : null,
+      code === 'ghmy'
+        ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x'
+        : 'https://cdn.amec.amrtf.org/volumeMedia/B000036/1/x',
     );
   }
 });
@@ -207,16 +209,18 @@ describe('廣海明月、止觀初探的對應修正', () => {
 });
 
 describe('頁面上的修正／回報入口', () => {
-  it('班長：廣海明月播放列有修正鈕、止觀初探有分頁頂端工具列；訪客兩者都沒有', async () => {
+  it('班長：廣海明月、止觀初探的播放列都有修正鈕；訪客都沒有', async () => {
     const lead = await page(leaderA);
     expect(lead).toContain('id="gm-lb-fix-open"');
     expect(lead).toContain('id="gm-lb-fix-save"');
-    expect(lead).toContain('id="zr-fixbar"');
+    expect(lead).toContain('id="zr-lect-bar"');
+    expect(lead).toContain('id="zr-lb-fix-save"');
     expect(lead).toContain('id="zr-lb-fix-open"');
     const guest = await page(null);
     expect(guest).not.toContain('gm-lb-fix-open');
     expect(guest).not.toContain('gm-lb-report');
-    expect(guest).not.toContain('zr-fixbar');
+    expect(guest).not.toContain('zr-lb-fix-open');
+    expect(guest).not.toContain('zr-lb-report');
   });
 
   it('一般同學：只有「這句對錯了」，沒有修正鈕', async () => {

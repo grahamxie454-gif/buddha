@@ -7,7 +7,7 @@ import { Browser } from '../helpers/authEnv.js';
 import { createTestDatabase, testEnv, type TestDatabase } from '../helpers/db.js';
 import { REAL_DATA_DIR } from '../helpers/importer.js';
 
-/** 段落頁：廣海明月的第二條播放列與止觀初探的資料（ADR 0055）。 */
+/** 段落頁：廣海明月、止觀初探的播放列（ADR 0055、0065）。 */
 describe('段落頁輸出：廣海明月、止觀初探', () => {
   let db: TestDatabase;
   let app: FastifyInstance;
@@ -62,21 +62,27 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     throw new Error('找不到兩層都有對應的段');
   });
 
-  it('止觀初探有對應的段：只有資料元素 #zr-data（沒有音檔、沒有播放列）', async () => {
+  it('止觀初探有對應的段：第三條播放列（前綴 zr-、data-attr=z）帶各講 mp3，不再有 #zr-data', async () => {
     const body = await get('Z3');
-    expect(body).toMatch(/id="zr-data"[^>]*hidden/);
-    expect(body).toMatch(/id="zr-data"[^>]*data-layer="zhenru"/);
-    expect(body).not.toContain('id="zr-lect-bar"');
+    expect(body).toMatch(/id="zr-lect-bar"[^>]*data-layer="zhenru"/);
+    expect(body).toMatch(/id="zr-lect-bar"[^>]*data-attr="z"/);
+    expect(body).toContain('id="zr-lb-play"');
+    expect(body).toContain('id="zr-lect-audio"');
+    expect(body).not.toContain('id="zr-data"');
     expect(body).toMatch(/<span class="sn" data-n="\d+"[^>]*data-z="[^"]+" data-za="\d"/);
-    expect(tracksOf(body, 'zr-data').length).toBeGreaterThan(0);
+    const tracks = tracksOf(body, 'zr-lect-bar');
+    expect(tracks.length).toBeGreaterThan(0);
+    expect(
+      tracks.every((t) => (t.audioUrl ?? '').includes('cdn.amec.amrtf.org/volumeMedia/')),
+    ).toBe(true);
     // 止觀篇沒有廣海明月
     expect(body).not.toContain('id="gm-lect-bar"');
   });
 
-  it('沒有這兩層的段落：沒有第二條播放列也沒有 #zr-data，原文沒有 data-g／data-z', async () => {
+  it('沒有這兩層的段落：沒有第二、第三條播放列，原文沒有 data-g／data-z', async () => {
     const body = await get('4.1.1.1');
     expect(body).not.toContain('gm-lect-bar');
-    expect(body).not.toContain('id="zr-data"');
+    expect(body).not.toContain('zr-lect-bar');
     expect(body).not.toMatch(/ data-[gz]="/);
   });
 

@@ -367,7 +367,8 @@ describe('M3-15 大段的首次繪製與延後載入', () => {
   });
 
   it('YouTube 連結不當作音檔：只有 cdn.amec.amrtf.org 用 <audio>，其餘為連結', async () => {
-    const res = await get('/lamrim/Z1/layer/zhenru/?fragment=1');
+    // 止觀初探多數講有 mp3（ADR 0065）；只有 YouTube 的那一講（0096）仍是連結
+    const res = await get('/lamrim/Z6.2.1.3.2.1.2.1.2.1.3/layer/zhenru/?fragment=1');
     expect(res.body).toContain('youtu.be');
     expect(res.body).not.toMatch(/<audio[^>]*youtu/);
     expect(res.body).toMatch(

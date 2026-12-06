@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
 /**
- * 原文逐句 → 廣海明月（有音檔：第二條播放列）、止觀初探（只標亮）端到端（ADR 0055）。
+ * 原文逐句 → 廣海明月（第二條播放列）、止觀初探（第三條播放列）端到端（ADR 0055、0065）。
  * 月光藏音檔在測試環境連不上，這裡以假的媒體元素取代，驗證的是介面與「到單位結尾暫停」的邏輯。
  */
 
@@ -190,13 +190,14 @@ test('廣海明月沒有對到的句子：頁籤淡化；點有對到的句子�
   await expect(tab(page, /廣海明月/)).not.toHaveClass(/is-nomatch/);
 });
 
-test('止觀初探：點一句，分頁把引到這句的那一段標亮並展開；原文同段標色；不出現播放列', async ({
+test('止觀初探：點一句，分頁把引到這句的那一段標亮並展開；原文同段標色；播放列跟著分頁、音檔定位', async ({
   page,
 }) => {
   await page.goto(ZR_SEG);
-  await page.locator('#zr-data').waitFor({ state: 'attached' });
+  await page.locator('#zr-lect-bar').waitFor({ state: 'attached' });
   await expect(page.locator('#gm-lect-bar')).toHaveCount(0);
   await tab(page, /止觀初探/).click();
+  await expect(page.locator('#zr-lect-bar')).toBeVisible();
   const el = page.locator('#yuanwen-content .sn[data-z][data-za="0"]').nth(2);
   const z = (await el.getAttribute('data-z'))!;
   const n = await el.getAttribute('data-n');
@@ -211,6 +212,19 @@ test('止觀初探：點一句，分頁把引到這句的那一段標亮並展�
     return h ? [...h].map((r) => r.toString()).join('') : null;
   });
   expect(hl && hl.length).toBeGreaterThan(5);
+  // 播放列：音檔已定位到該段（不自動播）
+  const src = await page.evaluate(
+    () => (document.getElementById('zr-lect-audio') as HTMLMediaElement).src,
+  );
+  expect(src).toContain('/volumeMedia/');
+  expect(
+    await page.evaluate(
+      () => (document.getElementById('zr-lect-audio') as HTMLMediaElement).paused,
+    ),
+  ).toBe(true);
+  // 換到別的分頁：止觀初探播放列收起
+  await tab(page, /法尊/).click();
+  await expect(page.locator('#zr-lect-bar')).toBeHidden();
 });
 
 test('無障礙：廣海明月播放列沒有 axe 違規', async ({ page }) => {

@@ -65,7 +65,7 @@ export interface SegmentPageData {
     /** 一般登入者：可按「這句對錯了」回報 */
     canReport: boolean;
   } | null;
-  /** 原文逐句對應到廣海明月（有音檔：另有一條播放列）與止觀初探（只標亮）；ADR 0055 */
+  /** 原文逐句對應到廣海明月、止觀初探（各有一條播放列）；ADR 0055、0065 */
   quoteLayers?: {
     ghmy?: { layer: string; tracks: LectureTrack[] } | null;
     zhenru?: { layer: string; tracks: LectureTrack[] } | null;
@@ -232,10 +232,10 @@ function iconBtn(id: string, name: IconName, label: string, extra: Raw | '' = ''
 
 /** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
 interface BarOpts {
-  /** 元素 id 前綴：主播放列（日常講記）為空字串；廣海明月為 'gm-' */
+  /** 元素 id 前綴：主播放列（日常講記）為空字串；廣海明月為 'gm-'、止觀初探為 'zr-' */
   prefix: string;
-  /** 原文句子上的屬性：j（日常講記）、g（廣海明月） */
-  attr: 'j' | 'g';
+  /** 原文句子上的屬性：j（日常講記）、g（廣海明月）、z（止觀初探） */
+  attr: 'j' | 'g' | 'z';
   /** 顯示名稱 */
   name: string;
   /** 站主、班長的修正與一般登入者的回報（只有日常講記） */
@@ -396,7 +396,7 @@ export function segmentPage(d: SegmentPageData): string {
   // 原文的每句都帶頁行（data-p／data-l／data-a）：提供「顯示頁行」與起訖設定
   const hasLines = /<span class="sn"[^>]*data-p="/.test(d.yuanwen.html);
   const inRange = d.weekly ? d.weekly.covered.includes(seg.segId) : false;
-  // 廣海明月：有音檔才加第二條播放列（分頁在廣海明月時顯示它）；止觀初探只標亮，不接音檔（ADR 0055）
+  // 廣海明月、止觀初探：有音檔才加第二、第三條播放列（分頁在該層時顯示它；ADR 0055、0065）
   const gm = d.quoteLayers?.ghmy;
   const gmBar =
     gm && gm.tracks.length > 0
@@ -409,54 +409,15 @@ export function segmentPage(d: SegmentPageData): string {
         })
       : '';
   const zr = d.quoteLayers?.zhenru;
-  const zrData =
+  const zrBar =
     zr && zr.tracks.length > 0
-      ? html`<div
-          id="zr-data"
-          hidden
-          data-layer="${zr.layer}"
-          data-tracks="${JSON.stringify(zr.tracks.map((t) => ({ ord: t.ord, title: t.title, blocks: t.blocks })))}"
-        ></div>`
-      : '';
-  // 止觀初探沒有播放列：修正（站主、班長）或回報（一般登入者）放在分頁列下方的小工具列，只在止觀初探分頁顯示
-  const zrFix =
-    zr && zr.tracks.length > 0 && (d.quoteFix?.canFix || d.quoteFix?.canReport)
-      ? html`<div class="zr-fixbar" id="zr-fixbar" hidden>
-          <p class="lb-label" id="zr-lb-label">
-            點選一句原文，止觀初探會標出對應處；發現對錯了可以${d.quoteFix?.canFix ? '進入修正模式' : '回報'}。
-          </p>
-          <div class="lb-opts">
-            ${d.quoteFix?.canFix ? iconBtn('zr-lb-fix-open', 'fix', '修正對應', raw('aria-pressed="false"')) : ''}
-            ${d.quoteFix?.canReport ? iconBtn('zr-lb-report', 'report', '這句對錯了', raw('disabled')) : ''}
-          </div>
-          ${
-            d.quoteFix?.canFix
-              ? html`<div class="lb-fix" id="zr-lb-fix" hidden>
-                  <p class="lb-fix-msg" id="zr-lb-fix-msg">
-                    修正模式：① 在原文點起句、再點迄句（只修一句就點一次）②
-                    到「止觀初探」分頁點起段、再點迄段 ③ 按「儲存修正」。
-                  </p>
-                  <div class="lb-fix-btns">
-                    <button
-                      type="button"
-                      class="btn btn-small lb-play"
-                      id="zr-lb-fix-save"
-                      disabled
-                    >
-                      儲存修正
-                    </button>
-                    <button type="button" class="btn btn-small" id="zr-lb-fix-reset" disabled>
-                      還原自動
-                    </button>
-                    <button type="button" class="btn btn-small" id="zr-lb-fix-exit">
-                      離開修正模式
-                    </button>
-                  </div>
-                </div>`
-              : ''
-          }
-          <p class="visually-hidden" id="zr-lb-live" role="status" aria-live="polite"></p>
-        </div>`
+      ? lectureBar(zr, {
+          prefix: 'zr-',
+          attr: 'z',
+          name: '止觀初探',
+          canFix: d.quoteFix?.canFix ?? false,
+          canReport: d.quoteFix?.canReport ?? false,
+        })
       : '';
   // 原文標題旁的「?」說明（取代原文下方幾列常駐的說明文字）
   const jumpLabel = d.tabs.find((t) => t.code === d.jumpLayer)?.label;
@@ -577,7 +538,6 @@ export function segmentPage(d: SegmentPageData): string {
                     <div class="tabs" role="tablist" aria-label="對照層">
                       ${d.tabs.map((t) => tabButton(t, t.code === active))}
                     </div>
-                    ${zrFix}
                   </div>
                   <div class="pane-scroll" tabindex="0" id="right-scroll">
                     ${d.tabs.map((t) => tabPanel(t, t.code === active))}
@@ -592,7 +552,7 @@ export function segmentPage(d: SegmentPageData): string {
     </div>
     ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture, { ...MAIN_BAR, canFix: d.lecture.canFix, canReport: d.lecture.canReport }) : ''}
     <button type="button" class="btn back-fab" id="back-fab" hidden>回原文</button>
-    ${gmBar} ${zrData} ${tocDrawer(tree)}`;
+    ${gmBar} ${zrBar} ${tocDrawer(tree)}`;
 
   return renderPage({
     title,

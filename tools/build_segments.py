@@ -520,7 +520,9 @@ def build_section(key, sec, nodes, report):
     jiangji_vn = {}
 
     def add(lkey, work, vn, v, ids, inferred=False, continuation=False):
-        media = (v.get("media") or [{}])[0]
+        # 優先用 mp3（止觀初探第一個媒體是 YouTube，但同一講也附 mp3，時間點相同；ADR 0065）
+        medias = v.get("media") or [{}]
+        media = next((m for m in medias if m.get("mediaType") == "audio/mpeg"), medias[0])
         item = {"title": v.get("title"), "range": front_text(v.get("front")),
                 "audio": media.get("src"), "duration": media.get("duration"),
                 "html": clean_lecture(v["body"]),

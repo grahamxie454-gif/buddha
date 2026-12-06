@@ -106,7 +106,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
           )
         : [];
 
-    // 廣海明月（有音檔）與止觀初探：原文句子帶 data-g／data-z 才取各講的時間區塊（ADR 0055）
+    // 廣海明月、止觀初探（都有音檔）：原文句子帶 data-g／data-z 才取各講的時間區塊（ADR 0055、0065）
     const quoteLayer = async (code: string, attr: 'g' | 'z', needAudio: boolean) => {
       const l = layers.others.find((x) => x.kind === 'lecture' && x.code === code);
       if (!l || !yuanwenOut.html.includes(` data-${attr}="`)) return null;
@@ -117,7 +117,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     };
     const quoteLayers = {
       ghmy: await quoteLayer('ghmy', 'g', true),
-      zhenru: await quoteLayer('zhenru', 'z', false),
+      zhenru: await quoteLayer('zhenru', 'z', true),
     };
 
     const tabs: PaneTab[] = layers.others.map((l) => {

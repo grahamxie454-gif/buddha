@@ -11,7 +11,7 @@ export function initNoMatch(syncLayer) {
   const lectLayers = [
     ['lect-bar', 'j'],
     ['gm-lect-bar', 'g'],
-    ['zr-data', 'z'],
+    ['zr-lect-bar', 'z'],
   ]
     .map(([id, attr]) => [document.getElementById(id)?.dataset.layer, attr])
     .filter(([layer]) => Boolean(layer));
