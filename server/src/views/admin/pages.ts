@@ -282,7 +282,7 @@ function invitesSection(d: ClassPageData): Raw {
       <p class="hint">${hint}</p>
       ${
         inv
-          ? html`<p>
+          ? html`<p class="invite-link">
                 <label for="${id}" class="visually-hidden">${label}</label>
                 <input
                   id="${id}"
@@ -291,9 +291,20 @@ function invitesSection(d: ClassPageData): Raw {
                   value="${d.baseUrl}/join/${inv.token}"
                   size="60"
                 />
+                <button
+                  class="btn invite-copy"
+                  type="button"
+                  data-copy-invite="${id}"
+                  aria-label="複製${label}"
+                  title="複製到剪貼簿"
+                  hidden
+                >
+                  <span class="invite-copy-icon" aria-hidden="true"></span>
+                </button>
               </p>
               <p class="muted">
                 到期：${fmtTime(inv.expiresAt)}${role === 'member' ? html`・已有 ${inv.useCount} 人使用` : ''}
+                <span id="${id}-copy-status" class="invite-copy-status" role="status"></span>
               </p>
               <form method="post" action="${base}/${inv.id}/revoke" class="inline-form">
                 ${csrfField(viewer)}
@@ -627,6 +638,7 @@ export function classPage(d: ClassPageData): string {
     section: 'classes',
     path: base,
     flash: d.flash,
+    scripts: ['invite-copy.js'],
     body,
   });
 }

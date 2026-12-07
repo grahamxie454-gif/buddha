@@ -174,6 +174,44 @@
   margin: 0;
 }
 
+.invite-link {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.invite-link input {
+  min-width: 0;
+}
+.invite-copy {
+  flex: 0 0 2.75rem;
+  padding: 0;
+}
+.invite-copy[hidden] {
+  display: none;
+}
+.invite-copy-icon {
+  position: relative;
+  width: 1.15rem;
+  height: 1.15rem;
+}
+.invite-copy-icon::before,
+.invite-copy-icon::after {
+  content: '';
+  position: absolute;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+.invite-copy-icon::before {
+  inset: 0 0 0.25rem 0.25rem;
+}
+.invite-copy-icon::after {
+  inset: 0.25rem 0.25rem 0 0;
+  background: var(--paper);
+}
+.invite-copy-status:not(:empty) {
+  margin-inline-start: 0.5rem;
+}
+
 /* 本週研討範圍（ADR 0045） */
 .weekly-points {
   margin: 0.2rem 0 0.8rem;

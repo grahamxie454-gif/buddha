@@ -37,6 +37,7 @@ export interface AdminPageOptions {
   section: 'home' | 'users' | 'classes' | 'books' | 'comments' | 'audit' | 'reports' | 'placement';
   path: string;
   flash?: Flash | null | undefined;
+  scripts?: string[];
   body: Raw;
 }
 
@@ -50,6 +51,7 @@ export function adminPage(o: AdminPageOptions): string {
     title: o.title,
     viewer: o.viewer,
     path: o.path,
+    scripts: o.scripts ?? [],
     styles: ['admin.css'],
     bodyClass: 'page-admin',
     body: html`<div class="admin">
