@@ -12,7 +12,7 @@ import type {
 } from '../../db/queries/admin.js';
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
-import type { InviteRow } from '../../services/invites.js';
+import type { InviteRole, InviteRow } from '../../services/invites.js';
 import type { FixLayer, ReportRow } from '../../services/lectureFix.js';
 
 const FIX_LAYER_NAME: Record<FixLayer, string> = {
@@ -23,7 +23,7 @@ const FIX_LAYER_NAME: Record<FixLayer, string> = {
 };
 import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';
-import { adminPage, csrfField, fmtTime } from './layout.js';
+import { adminPage, csrfField, flashBox, fmtTime } from './layout.js';
 
 // ---------- 首頁 ----------
 
@@ -263,13 +263,14 @@ export interface ClassPageData {
   invites: InviteRow[];
   baseUrl: string;
   flash?: Flash | null | undefined;
+  inviteFlashRole?: InviteRole | undefined;
 }
 
 function invitesSection(d: ClassPageData): Raw {
   const { viewer, cls } = d;
   if (cls.archived) return html``;
   const base = `/admin/classes/${cls.id}/invites`;
-  const one = (role: 'member' | 'leader'): Raw => {
+  const one = (role: InviteRole): Raw => {
     const inv = d.invites.find((i) => i.role === role);
     const label = role === 'leader' ? '班長邀請連結' : '成員邀請連結';
     const hint =
@@ -277,8 +278,9 @@ function invitesSection(d: ClassPageData): Raw {
         ? '只能用一次，用過就失效；對方用 Google 登入後自動成為本班班長。'
         : '7 天內有效、不限人數；同學用 Google 登入後自動加入本班。';
     const id = `inv-${role}`;
-    return html`<div class="invite-box">
+    return html`<div id="invite-${role}" class="invite-box">
       <h3>${label}</h3>
+      ${flashBox(d.inviteFlashRole === role ? d.flash : null)}
       <p class="hint">${hint}</p>
       ${
         inv
@@ -637,7 +639,7 @@ export function classPage(d: ClassPageData): string {
     title: cls.name,
     section: 'classes',
     path: base,
-    flash: d.flash,
+    flash: d.inviteFlashRole ? null : d.flash,
     scripts: ['invite-copy.js'],
     body,
   });
