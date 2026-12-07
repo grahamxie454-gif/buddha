@@ -99,8 +99,8 @@ describe('guidePage', () => {
   const catalog = buildCatalog(realRows());
   const page = guidePage({ catalog, viewer: null, weekly: null });
 
-  it('五個篇章色塊、五個修心量連結、全書規模', () => {
-    for (const key of ['daoqian', 'xiashi', 'zhongshi', 'shangshi', 'zhiguan']) {
+  it('六個篇章色塊、修心量連結、全書規模', () => {
+    for (const key of ['daoqian', 'xiashi', 'zhongshi', 'shangshi', 'zhiguan', 'fulu']) {
       expect(page).toContain(`gblk gblk-${key}`);
     }
     expect(page).toMatch(new RegExp(`${catalog.segments.length}\\s+段`));

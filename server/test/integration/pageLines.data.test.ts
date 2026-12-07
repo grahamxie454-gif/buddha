@@ -14,7 +14,7 @@ describe('真實資料的頁行估算', () => {
       read.data!,
       plan.segments.map((s) => s.segId),
     );
-    expect(inputs.segs.length).toBe(411);
+    expect(inputs.segs.length).toBe(426);
     const res = pageLinesOf(inputs);
     const acc = evaluateAccuracy(inputs.segs, inputs.anchors);
     const proxy = evaluateRangeProxy(inputs.segs, inputs.anchors);
@@ -26,12 +26,17 @@ describe('真實資料的頁行估算', () => {
     // 覆蓋：每一句都有頁行，行在 1–13
     expect(res.stats.located).toBe(res.stats.sentences);
     expect(res.stats.sentences).toBeGreaterThan(6000);
-    // 講記定點幾乎都找得到（435 個，找不到的是文字對不上）
-    expect(res.stats.anchorsLocated / res.stats.anchorsTotal).toBeGreaterThanOrEqual(0.98);
+    // 講記定點幾乎都找得到（找不到的是文字對不上）；附錄（略論止觀章，ADR 0071）
+    // 的法尊略譯文字與手抄稿引文用字略有出入，少數定點找不到，所以門檻放到 0.95
+    expect(res.stats.anchorsLocated / res.stats.anchorsTotal).toBeGreaterThanOrEqual(0.95);
     // ADR 0064：頁行取自福智版 PDF 的行標記，幾乎所有句子都是精確的；
     // 只有原書沒排出行的頁（P.1、6、222、243）上的句子退回估算
-    expect(res.stats.lineMarked).toBeGreaterThan(res.stats.sentences - 120);
-    expect(res.stats.exact).toBeGreaterThan(res.stats.sentences - 120);
+    // 附錄（ADR 0071）的法尊略譯沒有頁碼與行標記，頁行全是由手抄稿推算，不計入
+    let fulu = 0;
+    for (const [segId, locs] of res.bySeg) if (segId.startsWith('F')) fulu += locs.length;
+    expect(fulu).toBeGreaterThan(200);
+    expect(res.stats.lineMarked).toBeGreaterThan(res.stats.sentences - fulu - 120);
+    expect(res.stats.exact).toBeGreaterThan(res.stats.sentences - fulu - 120);
     // 與講記手抄稿的「廣論段落」頁行對照（手抄稿本身偶有一兩行誤差）
     const both = res.stats.anchorAgree + res.stats.anchorDisagree;
     expect(both).toBeGreaterThan(250);

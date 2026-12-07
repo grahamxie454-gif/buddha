@@ -348,6 +348,13 @@ SECTIONS = {
         "fazun": None, "hezhu": None,
         "lectures": [("B000027", "jiangji")], "near_page": True,
     },
+    # 附錄：福智版廣論 P.561–585 是《菩提道次第略論》止觀章（法尊略譯，月光藏 B000067 卷 10；ADR 0071）。
+    # 原文沒有頁碼標記：pagemin 只收南普陀手抄稿中標頁 ≥561 的講次；pagecal 以這些講次的頁行定點內插頁碼。
+    "fulu": {
+        "base": [("B000067", [10])], "end": None,
+        "fazun": None, "hezhu": None,
+        "lectures": [("B000027", "jiangji")], "pagemin": 561, "pagecal": True,
+    },
     "zhiguan": {
         "base": [("B000083", [2, 3, 4]), ("B000364", [2, 3, 4])], "end": "出版後記",
         # 校訂本只到卷十九 P.452 第 3 行：之後（P.452–560）接法尊原譯（ADR 0064），從 tail 的起句處接上
@@ -362,6 +369,7 @@ SERIAL = {"ghmy", "zhenru", "fengshan"}   # 依講次順序連續的系列：未
 PLACE_OVERRIDE = {
     ("B000027", 1): "0",   # 南普陀 001A「菩提道次第廣論簡介～宗喀巴大師簡介」：沒有原文可對，放在全書開頭第一段，可讀可播
     ("B000027", 2): "0",   # 南普陀 001B「宗喀巴大師簡介」：同上
+    ("B000027", 303): "F1.4",   # 南普陀 152A：標「P581-LL7 ~ P581-LL」（頁行寫法不全）、前半是附錄止觀章的雙運，之後接讀廣論 P342–343
     ("B000211", 50): "Z6.2.1.3.2.1.2.1.1",   # 止觀初探 0050：從「説其所欲」開始，不是「必須善明所破之因相」
     ("B000211", 88): "Z6.2.1.3.2.1.2.1.2.1.3",   # 止觀初探 0088（425頁倒數第6行）：只在「諸中觀師如何答彼」；起句「明顯句論」太短，誤配到前面兩段
 }
@@ -543,10 +551,13 @@ def build_section(key, sec, nodes, report):
         # 鳳山寺版橫跨三個篇章：只有第一個篇章（道前基礎）以第一段承接卷首的前言，其他篇章不預設
         last = [segs[0]["id"]] if lkey in SERIAL and (lkey != "fengshan" or key == "daoqian") else None
         unm = 0
+        prev_end = 0   # 附錄（pagemin）：上一講對到的原文位置，起句對不到的講次從這裡接到末句
         for vn in vols:
             v = load(work, str(vn))
             ids, outside, foreign = [], False, False
             for kind, p0, q0, q1 in quote_ranges(v.get("front")):
+                if cfg.get("pagemin") and p0 < cfg["pagemin"]:   # 附錄只收標頁 ≥561 的講次（與廣論相同的句子很多，不可誤配）
+                    continue
                 if kind == "jiaoding" or (kind == "fazun" and fz is None):
                     text, guide = base, base
                 else:
@@ -558,12 +569,21 @@ def build_section(key, sec, nodes, report):
                     foreign = True
                     continue
                 lo = next((e[2] for e in guide.ev if e[0] == "page" and e[1] == p0), 0)
+                if cfg.get("pagemin"):
+                    lo = prev_end   # 附錄篇幅短、頁碼無標記：從上一講對到的位置往後找，避免對到前面相同的詞句
                 hit = find_quote(text.full, q0, q1, max(0, lo - 400)) or (find_quote(text.full, q0, q1, 0) if lo else None)
+                if not hit and cfg.get("pagemin"):
+                    # 講次自己的科判序號與原文不同（如南普陀 143B 的「卯三正行」）：改用末句位置
+                    k = find_phrase(text.full, q1)
+                    if k >= 0:
+                        hit = (min(prev_end, k), k)
                 if not hit and pages and cfg.get("near_page"):
                     hit = find_near(text.full, q0, q1, lo)
                 if not hit:
                     continue
                 i, j = hit
+                if cfg.get("pagemin"):
+                    prev_end = j
                 if text is fz:
                     i, j = fz_back.map(i), fz_back.map(j)
                     if i is None or j is None:
@@ -596,7 +616,7 @@ def build_section(key, sec, nodes, report):
             else:
                 unm += 1
         report["unmapped"][f"{key}:{work}"] = unm
-        if work == "B000027":
+        if work == "B000027" and not cfg.get("pagemin"):
             add_continuations(work, lkey, vols, jiangji_vn, add, lect)
 
     # 校訂本篇章：把福智版頁碼寫回科判節點（目錄顯示用）
@@ -613,6 +633,39 @@ def build_section(key, sec, nodes, report):
     else:
         first_page = None
 
+    # 附錄：原文沒有頁碼標記，以講次標的「廣論段落」頁碼（起句在原文的位置）內插
+    pg_at = None
+    if cfg.get("pagecal"):
+        pts = [(0, cfg["pagemin"])]
+        for vn in range(0, 400):
+            fn = os.path.join(RAW, "B000027", f"{vn}.json")
+            if not os.path.exists(fn):
+                continue
+            for kind, p0, q0, q1 in quote_ranges(load("B000027", str(vn)).get("front")):
+                if p0 >= cfg["pagemin"] and q0:
+                    i = find_phrase(base.full, q0)
+                    if i >= 0:
+                        pts.append((i, p0))
+        pts.append((len(base.full), 586))   # 最後一頁是 P.585：內插到 586 再取整數部分
+        pts.sort()
+        mono, hi = [], cfg["pagemin"]
+        for x, pgn in pts:   # 頁碼只增不減
+            hi = max(hi, pgn)
+            mono.append((x, hi))
+
+        def pg_at(off):
+            lo_x, lo_p = mono[0]
+            for x, pgn in mono:
+                if x <= off:
+                    lo_x, lo_p = x, pgn
+                else:
+                    nx, np_ = x, pgn
+                    return min(585, int(lo_p + (np_ - lo_p) * (off - lo_x) / max(1, nx - lo_x)))
+            return min(585, lo_p)
+        for n in nodes:
+            if n["id"] in starts:
+                n["startPage"] = pg_at(starts[n["id"]])
+
     os.makedirs(OUT, exist_ok=True)
     base_src = src_info(base_vols, "、".join(str(v) for _, v, _ in base_vols))
     tail_src = src_info(tail_vols, "、".join(str(v) for _, v, _ in tail_vols)) if tail_off is not None else None
@@ -620,7 +673,8 @@ def build_section(key, sec, nodes, report):
         a, b = seg_range[s["id"]]
         in_tail = tail_off is not None and a >= tail_off
         d = {"id": s["id"], "section": key, "title": s["title"],
-             "startPage": page_at(base, a) or first_page, "endPage": page_at(base, b - 1),
+             "startPage": pg_at(a) if pg_at else page_at(base, a) or first_page,
+             "endPage": pg_at(b - 1) if pg_at else page_at(base, b - 1),
              "yuanwen": {"html": slice_html(base, a, b), "source": tail_src if in_tail else base_src}}
         if fz is not None:
             fa, fb = fz_al.map(a), fz_al.map(b) if b < len(base.full) else len(fz.full)

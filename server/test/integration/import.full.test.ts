@@ -83,7 +83,7 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     expect(await count(db.pool, 'kepan_nodes')).toBe(preorder.length);
     expect(await count(db.pool, 'layers')).toBe(7);
     // 規格寫的現況數字（資料更新時請連同規格一起改）
-    expect([segFiles.length, preorder.length]).toEqual([411, 621]);
+    expect([segFiles.length, preorder.length]).toEqual([426, 646]);
     const per = await q(
       'SELECT s.key, count(*)::int AS n FROM segments g JOIN sections s ON s.id = g.section_id GROUP BY s.key ORDER BY s.key',
     );
@@ -107,7 +107,7 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     );
     // 同一篇章的段相鄰，篇章依道次排列
     const order = secs.map((r) => r.key).filter((k, i, all) => k !== all[i - 1]);
-    expect(order).toEqual(['daoqian', 'xiashi', 'zhongshi', 'shangshi', 'zhiguan']);
+    expect(order).toEqual(['daoqian', 'xiashi', 'zhongshi', 'shangshi', 'zhiguan', 'fulu']);
     // 頁碼取自段檔
     const pages = await q('SELECT seg_id, start_page, end_page FROM segments');
     for (const p of pages) {

@@ -115,6 +115,17 @@ export const NODE_TAGS: Readonly<Record<string, GuideTag | null>> = {
   Z8: X,
   Z9: null,
   Z10: null,
+  // 附錄：略論止觀章（P.561–585，ADR 0071）
+  F1: B,
+  'F1.1': L,
+  'F1.2': X,
+  'F1.2.1': X,
+  'F1.2.2': M,
+  'F1.3': B,
+  'F1.3.1': X,
+  'F1.3.2': B,
+  'F1.4': X,
+  F2: null,
 };
 
 /** 各篇章在總覽圖上的目標與簡介（篇章代號 → 文字）。 */
@@ -127,6 +138,10 @@ export const SECTION_BLURBS: Readonly<Record<string, { goal: string; summary: st
   zhongshi: { goal: '出離生死', summary: '苦諦、集諦、十二緣起、三學。' },
   shangshi: { goal: '成佛利他', summary: '發菩提心（七重因果、自他相換），學六度四攝。' },
   zhiguan: { goal: '空正見', summary: '奢摩他（止）與毗缽舍那（觀），並略說金剛乘。' },
+  fulu: {
+    goal: '止觀略要',
+    summary: '福智版附錄：《菩提道次第略論》止觀章，把修止、修觀、止觀雙運濃縮成二十多頁。',
+  },
 };
 
 /** 總覽圖畫到第幾層（科判樹第一層為 1）。 */

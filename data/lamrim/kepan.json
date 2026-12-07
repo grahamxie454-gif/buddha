@@ -5876,6 +5876,255 @@
      "startPage": 559
     }
    ]
+  },
+  {
+   "key": "fulu",
+   "title": "附錄：略論止觀章（P.561–585）",
+   "textBase": {
+    "work": "B000067",
+    "volumes": [
+     10
+    ],
+    "version": "1.0",
+    "note": "福智版廣論附錄《菩提道次第略論》止觀章（法尊略譯）；startOffset 為第 10 卷 body 純文字的字元位置；原文無頁碼標記，startPage 由手抄稿（南普陀）標的廣論段落頁行內插（ADR 0071）。"
+   },
+   "tree": [
+    {
+     "id": "F1",
+     "title": "別於後二度修學法",
+     "level": 1,
+     "startOffset": 0,
+     "startPhrase": null,
+     "children": [
+      {
+       "id": "F1.1",
+       "title": "止觀自性",
+       "level": 2,
+       "startOffset": 0,
+       "startPhrase": null,
+       "segment": true,
+       "startPage": 561
+      },
+      {
+       "id": "F1.2",
+       "title": "學止法",
+       "level": 2,
+       "startOffset": 437,
+       "startPhrase": "丑二學止法分二",
+       "children": [
+        {
+         "id": "F1.2.1",
+         "title": "修止法",
+         "level": 3,
+         "startOffset": 437,
+         "startPhrase": "丑二學止法分二",
+         "children": [
+          {
+           "id": "F1.2.1.1",
+           "title": "加行",
+           "level": 4,
+           "startOffset": 437,
+           "startPhrase": "丑二學止法分二",
+           "segment": true,
+           "startPage": 561
+          },
+          {
+           "id": "F1.2.1.2",
+           "title": "正行",
+           "level": 4,
+           "startOffset": 750,
+           "startPhrase": "卯二正行分二",
+           "children": [
+            {
+             "id": "F1.2.1.2.1",
+             "title": "明住心之所緣",
+             "level": 5,
+             "startOffset": 750,
+             "startPhrase": "卯二正行分二",
+             "children": [
+              {
+               "id": "F1.2.1.2.1.1",
+               "title": "總明所緣",
+               "level": 6,
+               "startOffset": 750,
+               "startPhrase": "卯二正行分二",
+               "segment": true,
+               "startPage": 562
+              },
+              {
+               "id": "F1.2.1.2.1.2",
+               "title": "此處所緣",
+               "level": 6,
+               "startOffset": 1237,
+               "startPhrase": "巳二此處所緣三摩地王經云",
+               "segment": true,
+               "startPage": 563
+              }
+             ],
+             "startPage": 562
+            },
+            {
+             "id": "F1.2.1.2.2",
+             "title": "明如何修住心",
+             "level": 5,
+             "startOffset": 1610,
+             "startPhrase": "辰二明如何修住心辨中邊論云",
+             "segment": true,
+             "startPage": 564
+            }
+           ],
+           "startPage": 562
+          }
+         ],
+         "startPage": 561
+        },
+        {
+         "id": "F1.2.2",
+         "title": "修止量",
+         "level": 3,
+         "startOffset": 4175,
+         "startPhrase": "寅二修止量第九住心",
+         "segment": true,
+         "startPage": 569
+        }
+       ],
+       "startPage": 561
+      },
+      {
+       "id": "F1.3",
+       "title": "學觀法",
+       "level": 2,
+       "startOffset": 4717,
+       "startPhrase": "丑三學觀法分二",
+       "children": [
+        {
+         "id": "F1.3.1",
+         "title": "總明觀資糧",
+         "level": 3,
+         "startOffset": 4717,
+         "startPhrase": "丑三學觀法分二",
+         "segment": true,
+         "startPage": 570
+        },
+        {
+         "id": "F1.3.2",
+         "title": "別明決擇見",
+         "level": 3,
+         "startOffset": 4944,
+         "startPhrase": "寅二別明決擇見分二",
+         "children": [
+          {
+           "id": "F1.3.2.1",
+           "title": "明染汙無明",
+           "level": 4,
+           "startOffset": 4944,
+           "startPhrase": "寅二別明決擇見分二",
+           "segment": true,
+           "startPage": 570
+          },
+          {
+           "id": "F1.3.2.2",
+           "title": "尋求無我見",
+           "level": 4,
+           "startOffset": 5612,
+           "startPhrase": "卯二尋求無我見分二",
+           "children": [
+            {
+             "id": "F1.3.2.2.1",
+             "title": "決擇人無我",
+             "level": 5,
+             "startOffset": 5612,
+             "startPhrase": "卯二尋求無我見分二",
+             "segment": true,
+             "startPage": 574
+            },
+            {
+             "id": "F1.3.2.2.2",
+             "title": "決擇法無我",
+             "level": 5,
+             "startOffset": 7089,
+             "startPhrase": "辰二決擇法無我分二",
+             "children": [
+              {
+               "id": "F1.3.2.2.2.1",
+               "title": "決擇有為法無自性",
+               "level": 6,
+               "startOffset": 7089,
+               "startPhrase": "辰二決擇法無我分二",
+               "children": [
+                {
+                 "id": "F1.3.2.2.2.1.1",
+                 "title": "決擇色法",
+                 "level": 7,
+                 "startOffset": 7089,
+                 "startPhrase": "辰二決擇法無我分二",
+                 "segment": true,
+                 "startPage": 575
+                },
+                {
+                 "id": "F1.3.2.2.2.1.2",
+                 "title": "決擇心法",
+                 "level": 7,
+                 "startOffset": 7319,
+                 "startPhrase": "午二決擇心法如今日之識",
+                 "segment": true,
+                 "startPage": 576
+                },
+                {
+                 "id": "F1.3.2.2.2.1.3",
+                 "title": "決擇不相應行",
+                 "level": 7,
+                 "startOffset": 7437,
+                 "startPhrase": "午三決擇不相應行例如一年",
+                 "segment": true,
+                 "startPage": 576
+                }
+               ],
+               "startPage": 575
+              },
+              {
+               "id": "F1.3.2.2.2.2",
+               "title": "決擇無為法無自性",
+               "level": 6,
+               "startOffset": 7536,
+               "startPhrase": "巳二決擇無為法無自性如虛空界",
+               "segment": true,
+               "startPage": 576
+              }
+             ],
+             "startPage": 575
+            }
+           ],
+           "startPage": 574
+          }
+         ],
+         "startPage": 570
+        }
+       ],
+       "startPage": 570
+      },
+      {
+       "id": "F1.4",
+       "title": "學雙運法",
+       "level": 2,
+       "startOffset": 9253,
+       "startPhrase": "丑四學雙運法若未先得止觀",
+       "segment": true,
+       "startPage": 579
+      }
+     ],
+     "startPage": 561
+    },
+    {
+     "id": "F2",
+     "title": "別於金剛乘修學之法",
+     "level": 1,
+     "startOffset": 10783,
+     "startPhrase": "辛二別於金剛乘修學之法者如是於諸顯密共道",
+     "segment": true,
+     "startPage": 583
+    }
+   ]
   }
  ]
 }

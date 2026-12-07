@@ -10,7 +10,7 @@ test('首頁有入口卡片，點進導讀頁；總覽圖可展開、點節點�
   await page.getByRole('link', { name: /如何學習廣論/ }).click();
   await expect(page).toHaveURL(/\/lamrim\/guide\/$/);
   await expect(page.getByRole('heading', { level: 1, name: '如何學習廣論' })).toBeVisible();
-  await expect(page.locator('.gblk')).toHaveCount(5);
+  await expect(page.locator('.gblk')).toHaveCount(6);
 
   // 道前基礎「4」預設收合；點箭頭展開後看得到「4.1」
   const four = page.locator('.gblk-daoqian summary', { hasText: '如何正以教授引導學徒之次第' });
