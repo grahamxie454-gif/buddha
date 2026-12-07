@@ -367,6 +367,7 @@ SECTIONS = {
 SERIAL = {"ghmy", "zhenru", "fengshan"}   # 依講次順序連續的系列：未標段落者依前一講歸段
 # 站主指定的歸段（內容一開口就進入下一個科判，但講次前面沒有標段落，依前一講次會放錯）：(作品, 卷) → 科判節點
 PLACE_OVERRIDE = {
+    ("B000027", 0): "0",   # 南普陀 卷0「前言」（出版說明，只有文字、沒有音檔）：放在第一段開頭（Graham 2026-12-07）
     ("B000027", 1): "0",   # 南普陀 001A「菩提道次第廣論簡介～宗喀巴大師簡介」：沒有原文可對，放在全書開頭第一段，可讀可播
     ("B000027", 2): "0",   # 南普陀 001B「宗喀巴大師簡介」：同上
     ("B000027", 303): "F1.4",   # 南普陀 152A：標「P581-LL7 ~ P581-LL」（頁行寫法不全）、前半是附錄止觀章的雙運，之後接讀廣論 P342–343
@@ -777,7 +778,7 @@ def add_continuations(work, lkey, vols, jiangji_vn, add, lect):
                 nxt += 1
         items = lect[sid].get(lkey)
         if items:
-            items.sort(key=lambda it: it["title"] or "")
+            items.sort(key=lambda it: (it["title"] != "前言", it["title"] or ""))   # 卷0「前言」排最前
 
 
 def clean_lecture(body):
