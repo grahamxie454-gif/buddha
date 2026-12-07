@@ -79,11 +79,24 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(body).not.toContain('id="gm-lect-bar"');
   });
 
-  it('沒有這兩層的段落：沒有第二、第三條播放列，原文沒有 data-g／data-z', async () => {
-    const body = await get('4.1.1.1');
+  it('鳳山寺版有對應的段：第四條播放列（前綴 fs-、data-attr=f）帶各卷 mp3；原文句帶 data-f', async () => {
+    const body = await get('2.1');
+    expect(body).toMatch(/id="fs-lect-bar"[^>]*data-layer="fengshan"/);
+    expect(body).toMatch(/id="fs-lect-bar"[^>]*data-attr="f"/);
+    expect(body).toContain('id="fs-lb-play"');
+    expect(body).toContain('id="fs-lect-audio"');
+    expect(body).toMatch(/<span class="sn" data-n="\d+"[^>]*data-f="[^"]+" data-fa="\d"/);
+    const tracks = tracksOf(body, 'fs-lect-bar');
+    expect(tracks.length).toBeGreaterThan(0);
+    expect(tracks.every((t) => (t.audioUrl ?? '').includes('/volumeMedia/B000028/'))).toBe(true);
+  });
+
+  it('沒有這幾層的段落：沒有第二、三、四條播放列，原文沒有 data-g／data-z／data-f', async () => {
+    const body = await get('S1'); // 上士道
     expect(body).not.toContain('gm-lect-bar');
     expect(body).not.toContain('zr-lect-bar');
-    expect(body).not.toMatch(/ data-[gz]="/);
+    expect(body).not.toContain('fs-lect-bar');
+    expect(body).not.toMatch(/ data-[gzf]="/);
   });
 
   it('廣海明月分頁的各講音檔條仍在（只有日常講記的原播放條在有播放列時被隱藏）', async () => {

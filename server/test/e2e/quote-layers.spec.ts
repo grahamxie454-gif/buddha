@@ -227,6 +227,28 @@ test('止觀初探：點一句，分頁把引到這句的那一段標亮並展�
   await expect(page.locator('#zr-lect-bar')).toBeHidden();
 });
 
+test('鳳山寺版：點一句，分頁標亮該單位、播放列只在該分頁顯示並定位音檔（ADR 0067）', async ({
+  page,
+}) => {
+  await page.goto(GM_SEG);
+  await page.locator('#fs-lect-bar').waitFor({ state: 'attached' });
+  await tab(page, /鳳山寺版/).click();
+  await expect(page.locator('#fs-lect-bar')).toBeVisible();
+  await expect(page.locator('#gm-lect-bar')).toBeHidden();
+  const el = page.locator('#yuanwen-content .sn[data-f][data-fa="0"]').first();
+  const n = await el.getAttribute('data-n');
+  await el.click();
+  await expect(page.locator(`#yuanwen-content .sn[data-n="${n}"].is-f-sel`).first()).toBeVisible();
+  const src = await page.evaluate(
+    () => (document.getElementById('fs-lect-audio') as HTMLMediaElement).src,
+  );
+  expect(src).toContain('/volumeMedia/B000028/');
+  await tab(page, /法尊|四家合註/)
+    .first()
+    .click();
+  await expect(page.locator('#fs-lect-bar')).toBeHidden();
+});
+
 test('無障礙：廣海明月播放列沒有 axe 違規', async ({ page }) => {
   await tab(page, /廣海明月/).click();
   await exactG(page).first().click();

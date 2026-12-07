@@ -26,6 +26,7 @@ if (reader) {
   initLecture(tabs);
   initLecture(tabs, 'gm-lect-bar');
   initLecture(tabs, 'zr-lect-bar');
+  initLecture(tabs, 'fs-lect-bar');
   initBarSwitch(tabs);
   initNoMatch(syncLayer || undefined);
   initBackToText();

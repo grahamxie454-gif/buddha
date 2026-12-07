@@ -19,6 +19,7 @@ const FIX_LAYER_NAME: Record<FixLayer, string> = {
   jiangji: '日常講記',
   ghmy: '廣海明月',
   zhenru: '止觀初探',
+  fengshan: '鳳山寺版手抄稿',
 };
 import { pointLabel, rangeLabel, type WeeklyRange } from '../../services/weekly.js';
 import { html, type Raw } from '../html.js';

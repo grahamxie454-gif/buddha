@@ -33,7 +33,7 @@ const MAX_RANGE = 200;
 /** 起迄段最多跨幾講（B 面接下一講 A 面…） */
 const MAX_ITEM_SPAN = 2;
 /** 可以修正的對照層與它在原文句子上的屬性（ADR 0055、0061） */
-export const FIX_LAYERS = { jiangji: 'j', ghmy: 'g', zhenru: 'z' } as const;
+export const FIX_LAYERS = { jiangji: 'j', ghmy: 'g', zhenru: 'z', fengshan: 'f' } as const;
 export type FixLayer = keyof typeof FIX_LAYERS;
 const parseLayer = (v: unknown): FixLayer => {
   if (v === undefined || v === null || v === '') return 'jiangji';

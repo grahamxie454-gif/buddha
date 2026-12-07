@@ -536,7 +536,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
     if (!primary) return;
     if (!hasSent) setHash({ s: n });
     const here = tabs.current();
-    const stay = ['gm-lect-bar', 'zr-lect-bar'].some((id) => document.getElementById(id)?.dataset.layer === here);
+    const stay = ['gm-lect-bar', 'zr-lect-bar', 'fs-lect-bar'].some((id) => document.getElementById(id)?.dataset.layer === here);
     if (!hasSent && here !== layer && here !== 'hezhu' && here !== 'comments' && !stay && tabs.usable(layer)) {
       tabs.select(layer, { hash: true });
       paintHl({ scroll: true });

@@ -69,6 +69,7 @@ export interface SegmentPageData {
   quoteLayers?: {
     ghmy?: { layer: string; tracks: LectureTrack[] } | null;
     zhenru?: { layer: string; tracks: LectureTrack[] } | null;
+    fengshan?: { layer: string; tracks: LectureTrack[] } | null;
   };
   /** 廣海明月、止觀初探的對應修正（站主、班長）與回報（一般登入者）；ADR 0061 */
   quoteFix?: { canFix: boolean; canReport: boolean };
@@ -232,10 +233,10 @@ function iconBtn(id: string, name: IconName, label: string, extra: Raw | '' = ''
 
 /** 底部固定的講記音檔播放列（ADR 0046）：點原文一句後定位到對應時間，按播放才開始，到該段結尾暫停。 */
 interface BarOpts {
-  /** 元素 id 前綴：主播放列（日常講記）為空字串；廣海明月為 'gm-'、止觀初探為 'zr-' */
+  /** 元素 id 前綴：主播放列（日常講記）為空字串；廣海明月為 'gm-'、止觀初探為 'zr-'、鳳山寺版為 'fs-' */
   prefix: string;
-  /** 原文句子上的屬性：j（日常講記）、g（廣海明月）、z（止觀初探） */
-  attr: 'j' | 'g' | 'z';
+  /** 原文句子上的屬性：j（日常講記）、g（廣海明月）、z（止觀初探）、f（鳳山寺版手抄稿） */
+  attr: 'j' | 'g' | 'z' | 'f';
   /** 顯示名稱 */
   name: string;
   /** 站主、班長的修正與一般登入者的回報（只有日常講記） */
@@ -419,6 +420,17 @@ export function segmentPage(d: SegmentPageData): string {
           canReport: d.quoteFix?.canReport ?? false,
         })
       : '';
+  const fs = d.quoteLayers?.fengshan;
+  const fsBar =
+    fs && fs.tracks.length > 0
+      ? lectureBar(fs, {
+          prefix: 'fs-',
+          attr: 'f',
+          name: '鳳山寺版',
+          canFix: d.quoteFix?.canFix ?? false,
+          canReport: d.quoteFix?.canReport ?? false,
+        })
+      : '';
   // 原文標題旁的「?」說明（取代原文下方幾列常駐的說明文字）
   const jumpLabel = d.tabs.find((t) => t.code === d.jumpLayer)?.label;
   const helpHtml: Raw | null = (() => {
@@ -552,7 +564,7 @@ export function segmentPage(d: SegmentPageData): string {
     </div>
     ${d.lecture && d.lecture.tracks.length > 0 ? lectureBar(d.lecture, { ...MAIN_BAR, canFix: d.lecture.canFix, canReport: d.lecture.canReport }) : ''}
     <button type="button" class="btn back-fab" id="back-fab" hidden>回原文</button>
-    ${gmBar} ${zrBar} ${tocDrawer(tree)}`;
+    ${gmBar} ${zrBar} ${fsBar} ${tocDrawer(tree)}`;
 
   return renderPage({
     title,

@@ -260,7 +260,7 @@ export function alignLecture(
 }
 
 /** 原文句子上的屬性：日常講記 data-j／data-ja，廣海明月 data-g／data-ga，止觀初探 data-z／data-za。 */
-export type RefAttr = 'j' | 'g' | 'z';
+export type RefAttr = 'j' | 'g' | 'z' | 'f';
 
 /** 在已加好 .sn 的原文 HTML 上，為每句加 `data-j="講次.區塊"` 與 `data-ja="0|1"`（只加屬性，不改文字）。 */
 export function tagLectureRefs(

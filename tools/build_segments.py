@@ -327,7 +327,7 @@ SECTIONS = {
         "base": [("B000026", [1, 2, 3])], "end": "第二正取心要分三",
         "fazun": None,
         "hezhu": ("B000029", [2, 3, 4, 5, 6]),
-        "lectures": [("B000027", "jiangji"), ("B000035", "ghmy")],
+        "lectures": [("B000027", "jiangji"), ("B000028", "fengshan"), ("B000035", "ghmy")],
     },
     # 三士道（ADR 0044）：講記只用手抄稿（廣海明月目前只出到皈敬頌至道前基礎的 P.15）；
     # 合註月光藏只出到下士道。near_page：整段引文對不到時（標點、異體字或頁行寫法不一），
@@ -336,12 +336,12 @@ SECTIONS = {
         "base": [("B000026", [3, 4, 5])], "end": None,
         "fazun": None,
         "hezhu": ("B000029", [7, 8, 9, 10, 11, 12]),
-        "lectures": [("B000027", "jiangji")], "near_page": True,
+        "lectures": [("B000027", "jiangji"), ("B000028", "fengshan")], "near_page": True,
     },
     "zhongshi": {
         "base": [("B000026", [6, 7])], "end": None,
         "fazun": None, "hezhu": None,
-        "lectures": [("B000027", "jiangji")], "near_page": True,
+        "lectures": [("B000027", "jiangji"), ("B000028", "fengshan")], "near_page": True,
     },
     "shangshi": {
         "base": [("B000026", [8, 9, 10, 11, 12, 13])], "end": None,
@@ -357,7 +357,7 @@ SECTIONS = {
         "lectures": [("B000027", "jiangji"), ("B000036", "zhenru"), ("B000211", "zhenru")],
     },
 }
-SERIAL = {"ghmy", "zhenru"}   # 依講次順序連續的系列：未標段落者依前一講歸段
+SERIAL = {"ghmy", "zhenru", "fengshan"}   # 依講次順序連續的系列：未標段落者依前一講歸段
 # 站主指定的歸段（內容一開口就進入下一個科判，但講次前面沒有標段落，依前一講次會放錯）：(作品, 卷) → 科判節點
 PLACE_OVERRIDE = {
     ("B000211", 50): "Z6.2.1.3.2.1.2.1.1",   # 止觀初探 0050：從「説其所欲」開始，不是「必須善明所破之因相」
@@ -415,9 +415,9 @@ def quote_ranges(front):
     out = []
     for f in front or []:
         t, v = f.get("title") or "", f.get("value") or ""
-        if "段落" not in t or "手抄" in t or "入門" in t:
+        if ("段落" not in t and t != "廣論") or "手抄" in t or "入門" in t:   # B000028 卷 31 欄名只寫「廣論」
             continue
-        m = re.match(r"\s*P(\d+)-L+\d+(?:\s*~\s*P(\d+)-L+\d+)?\s*(.*)", v)
+        m = re.match(r"\s*P(\d+)-?L+\d+(?:\s*~\s*P(\d+)-?L+\d+)?\s*(.*)", v)   # B000028 卷 60 寫成「P173LL3」（缺 -）
         if not m:
             continue
         parts = re.split(r"…+|⋯+|\.{3,}", m.group(3))
@@ -538,11 +538,12 @@ def build_section(key, sec, nodes, report):
     for work, lkey in cfg["lectures"]:
         d = os.path.join(RAW, work)
         vols = sorted(int(f[:-5]) for f in os.listdir(d) if f[:-5].isdigit())
-        last = [segs[0]["id"]] if lkey in SERIAL else None
+        # 鳳山寺版橫跨三個篇章：只有第一個篇章（道前基礎）以第一段承接卷首的前言，其他篇章不預設
+        last = [segs[0]["id"]] if lkey in SERIAL and (lkey != "fengshan" or key == "daoqian") else None
         unm = 0
         for vn in vols:
             v = load(work, str(vn))
-            ids, outside = [], False
+            ids, outside, foreign = [], False, False
             for kind, p0, q0, q1 in quote_ranges(v.get("front")):
                 if kind == "jiaoding" or (kind == "fazun" and fz is None):
                     text, guide = base, base
@@ -552,6 +553,7 @@ def build_section(key, sec, nodes, report):
                     continue
                 pages = {e[1] for e in guide.ev if e[0] == "page"}
                 if pages and p0 not in pages:      # 講的是別篇章的頁碼：不比對，避免短引文誤配
+                    foreign = True
                     continue
                 lo = next((e[2] for e in guide.ev if e[0] == "page" and e[1] == p0), 0)
                 hit = find_quote(text.full, q0, q1, max(0, lo - 400)) or (find_quote(text.full, q0, q1, 0) if lo else None)
@@ -587,7 +589,7 @@ def build_section(key, sec, nodes, report):
             elif outside:
                 last = None
                 unm += 1
-            elif lkey in SERIAL and last and work != "B000027":
+            elif lkey in SERIAL and last and work != "B000027" and not foreign:   # 頁碼在別的篇章：不依前一講歸段
                 add(lkey, work, vn, v, last, inferred=True)
             else:
                 unm += 1

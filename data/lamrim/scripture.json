@@ -64,12 +64,25 @@
       ]
     },
     {
+      "code": "fengshan",
+      "kind": "lecture",
+      "label": "鳳山寺版講記（手抄稿）",
+      "jsonKey": "fengshan",
+      "shape": "list",
+      "order": 5,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論手抄稿（鳳山寺版）",
+      "workIds": [
+        "B000028"
+      ]
+    },
+    {
       "code": "ghmy",
       "kind": "lecture",
       "label": "廣海明月",
       "jsonKey": "ghmy",
       "shape": "list",
-      "order": 5,
+      "order": 6,
       "publicDefault": true,
       "sourceTitle": "廣海明月",
       "workIds": [
@@ -82,7 +95,7 @@
       "label": "真如老師廣論止觀初探",
       "jsonKey": "zhenru",
       "shape": "list",
-      "order": 6,
+      "order": 7,
       "publicDefault": true,
       "sourceTitle": "廣論止觀初探（奢摩他、毗缽舍那）",
       "workIds": [
@@ -105,6 +118,9 @@
           "code": "jiangji"
         },
         {
+          "code": "fengshan"
+        },
+        {
           "code": "ghmy"
         }
       ]
@@ -120,6 +136,9 @@
         },
         {
           "code": "jiangji"
+        },
+        {
+          "code": "fengshan"
         }
       ]
     },
@@ -131,6 +150,9 @@
         },
         {
           "code": "jiangji"
+        },
+        {
+          "code": "fengshan"
         }
       ]
     },

@@ -6,7 +6,7 @@
 // 同時在 <body> 標出目前分頁的層代號，讓原文的對應標亮（日常講記／廣海明月／止觀初探）只顯示目前看的那一層。
 export function initBarSwitch(tabs) {
   if (!tabs) return;
-  const bars = ['lect-bar', 'gm-lect-bar', 'zr-lect-bar']
+  const bars = ['lect-bar', 'gm-lect-bar', 'zr-lect-bar', 'fs-lect-bar']
     .map((id) => document.getElementById(id))
     .filter((b) => b !== null);
   let layer = tabs.current();

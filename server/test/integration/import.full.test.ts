@@ -42,7 +42,7 @@ const walk = (list: Node[], section: string) => {
 };
 for (const s of kepan.sections) walk(s.tree, s.key);
 const segmentNodes = preorder.filter((x) => x.node.segment && !x.node.outOfScope);
-const LAYERS = ['yuanwen', 'fazun', 'hezhu', 'jiangji', 'ghmy', 'zhenru'];
+const LAYERS = ['yuanwen', 'fazun', 'hezhu', 'jiangji', 'fengshan', 'ghmy', 'zhenru'];
 const items = (f: SegFile, k: string): Item[] => {
   const v = f[k];
   return v === undefined ? [] : Array.isArray(v) ? (v as Item[]) : [v as Item];
@@ -81,7 +81,7 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     expect(await count(db.pool, 'segments')).toBe(segFiles.length);
     expect(await count(db.pool, 'segments')).toBe(segmentNodes.length);
     expect(await count(db.pool, 'kepan_nodes')).toBe(preorder.length);
-    expect(await count(db.pool, 'layers')).toBe(6);
+    expect(await count(db.pool, 'layers')).toBe(7);
     // 規格寫的現況數字（資料更新時請連同規格一起改）
     expect([segFiles.length, preorder.length]).toEqual([411, 621]);
     const per = await q(
@@ -272,6 +272,7 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
     }>('SELECT code, label, notice_url, notice_text, work_ids FROM layers ORDER BY sort_order');
     expect(rows.map((r) => r.code)).toEqual(LAYERS);
     expect(rows.find((r) => r.code === 'jiangji')!.label).toBe('日常老和尚講記（手抄稿）');
+    expect(rows.find((r) => r.code === 'fengshan')!.label).toBe('鳳山寺版講記（手抄稿）');
     expect(rows.find((r) => r.code === 'zhenru')!.label).toBe('真如老師廣論止觀初探');
     for (const r of rows) {
       expect(r.notice_url).toBe('https://amec.amrtf.org/copyright');
@@ -282,9 +283,9 @@ describe('匯入 data/lamrim（M2-1～M2-5、M2-12）', () => {
       'SELECT key, meta FROM sections',
     );
     const layersOf = (k: string) => sec.find((s) => s.key === k)!.meta.layers.map((l) => l.code);
-    expect(layersOf('daoqian')).toEqual(['yuanwen', 'hezhu', 'jiangji', 'ghmy']);
-    expect(layersOf('xiashi')).toEqual(['yuanwen', 'hezhu', 'jiangji']);
-    expect(layersOf('zhongshi')).toEqual(['yuanwen', 'jiangji']);
+    expect(layersOf('daoqian')).toEqual(['yuanwen', 'hezhu', 'jiangji', 'fengshan', 'ghmy']);
+    expect(layersOf('xiashi')).toEqual(['yuanwen', 'hezhu', 'jiangji', 'fengshan']);
+    expect(layersOf('zhongshi')).toEqual(['yuanwen', 'jiangji', 'fengshan']);
     expect(layersOf('shangshi')).toEqual(['yuanwen', 'jiangji']);
     expect(layersOf('zhiguan')).toEqual(['yuanwen', 'fazun', 'hezhu', 'jiangji', 'zhenru']);
     expect(sec.find((s) => s.key === 'zhiguan')!.meta.layers[0]!.label).toBe('原文（校訂本）');

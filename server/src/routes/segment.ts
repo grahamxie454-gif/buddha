@@ -92,7 +92,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
       if (ov.length > 0) yuanwenOut = { ...yuanwen, html: applyLectureOverrides(yuanwen.html, ov) };
     }
     // 廣海明月、止觀初探的人工修正（ADR 0061）：同樣在原文句子上改寫 data-g／data-z
-    for (const code of ['ghmy', 'zhenru'] as const) {
+    for (const code of ['ghmy', 'zhenru', 'fengshan'] as const) {
       if (!layers.others.some((l) => l.kind === 'lecture' && l.code === code)) continue;
       const ov = await loadOverrides(deps.pool, seg.id, code);
       if (ov.length > 0) {
@@ -107,7 +107,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         : [];
 
     // 廣海明月、止觀初探（都有音檔）：原文句子帶 data-g／data-z 才取各講的時間區塊（ADR 0055、0065）
-    const quoteLayer = async (code: string, attr: 'g' | 'z', needAudio: boolean) => {
+    const quoteLayer = async (code: string, attr: 'g' | 'z' | 'f', needAudio: boolean) => {
       const l = layers.others.find((x) => x.kind === 'lecture' && x.code === code);
       if (!l || !yuanwenOut.html.includes(` data-${attr}="`)) return null;
       const tracks = (await loadLectureTracks(deps.pool, seg.id, l.id)).filter(
@@ -118,6 +118,7 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     const quoteLayers = {
       ghmy: await quoteLayer('ghmy', 'g', true),
       zhenru: await quoteLayer('zhenru', 'z', true),
+      fengshan: await quoteLayer('fengshan', 'f', true),
     };
 
     const tabs: PaneTab[] = layers.others.map((l) => {

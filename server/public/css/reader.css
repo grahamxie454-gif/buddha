@@ -1119,17 +1119,21 @@ html.js .js-fallback {
 }
 /* 看廣海明月、止觀初探分頁時，原文只標那一層的單位（目前分頁的層代號在 <body data-view>，barswitch.js） */
 body[data-view='ghmy'] .sn.is-lect-unit,
-body[data-view='zhenru'] .sn.is-lect-unit {
+body[data-view='zhenru'] .sn.is-lect-unit,
+body[data-view='fengshan'] .sn.is-lect-unit {
   background: none;
 }
 body[data-view='ghmy'] .sn.is-g-unit,
 body[data-view='ghmy'] .sn.is-g-sel,
 body[data-view='zhenru'] .sn.is-z-unit,
-body[data-view='zhenru'] .sn.is-z-sel {
+body[data-view='zhenru'] .sn.is-z-sel,
+body[data-view='fengshan'] .sn.is-f-unit,
+body[data-view='fengshan'] .sn.is-f-sel {
   background: var(--sync-bg);
 }
 body[data-view='ghmy'] .sn.is-g-sel,
-body[data-view='zhenru'] .sn.is-z-sel {
+body[data-view='zhenru'] .sn.is-z-sel,
+body[data-view='fengshan'] .sn.is-f-sel {
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-underline-offset: 0.2em;
@@ -1153,7 +1157,8 @@ html.js .lect-bar.js-only[hidden] {
 }
 ::highlight(lect-sel),
 ::highlight(lect-sel-g),
-::highlight(lect-sel-z) {
+::highlight(lect-sel-z),
+::highlight(lect-sel-f) {
   background-color: var(--sync-bg);
 }
 .tc {
