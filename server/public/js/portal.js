@@ -1,14 +1,3 @@
-import { readProgress } from './progress.js';
-
+import './progress.js'; // 順便清掉舊版留在瀏覽器本機的閱讀紀錄
+// 入口頁：繼續閱讀只顯示登入者自己的（由伺服器輸出），不讀瀏覽器本機紀錄（ADR 0069）。
 document.documentElement.classList.add('js');
-
-for (const el of document.querySelectorAll('[data-resume-for]:not([data-server])')) {
-  const code = el.getAttribute('data-resume-for');
-  const p = code ? readProgress(code) : null;
-  const link = el.querySelector('a');
-  if (p && link) {
-    link.href = `/${code}/${p.id}/`;
-    link.textContent = `〈${p.title}〉`;
-    el.hidden = false;
-  }
-}

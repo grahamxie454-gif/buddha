@@ -20,12 +20,10 @@ function scriptureCard(c: ScriptureCard, resume?: ResumeMap): Raw {
     <p>${intro(c)}</p>
     ${
       r
-        ? html`<p class="resume" data-resume-for="${c.code}" data-server="1">
+        ? html`<p class="resume" data-resume-for="${c.code}">
             繼續閱讀：<a href="/${c.code}/${r.segId}/">〈${r.title}〉</a>
           </p>`
-        : html`<p class="resume" data-resume-for="${c.code}" hidden>
-            繼續閱讀：<a href="/${c.code}/"></a>
-          </p>`
+        : ''
     }
   </li>`;
 }
