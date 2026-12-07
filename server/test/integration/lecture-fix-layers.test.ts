@@ -4,7 +4,7 @@ import { EMAILS, startAdminEnv, type AdminEnv, type Session } from '../helpers/a
 
 /**
  * ADR 0061：對應修正與回報延伸到廣海明月（data-g）與止觀初探（data-z）。
- * 迷你經典 1.1 段：3 句原文；日常講記、廣海明月、止觀初探各一講。
+ * 迷你經典 1.1 段：3 句原文；各講記層提供五講，涵蓋超過三講的人工範圍。
  */
 let t: AdminEnv;
 let owner: Session;
@@ -64,7 +64,14 @@ beforeAll(async () => {
        VALUES ($1,$2,$3,$4,$5,$6,'x','{}',$7,$8)`,
       [segId, layerId, ord, title, audio, TAPE, META, `h-${layerId}-${ord}`],
     );
-  await add(jiangji, 0, '001A', 'https://cdn.amec.amrtf.org/volumeMedia/B000027/1/x');
+  for (let ord = 0; ord < 5; ord++) {
+    await add(
+      jiangji,
+      ord,
+      `00${Math.floor(ord / 2) + 1}${ord % 2 === 0 ? 'A' : 'B'}`,
+      'https://cdn.amec.amrtf.org/volumeMedia/B000027/1/x',
+    );
+  }
   for (const [code, label, sort] of [
     ['ghmy', '廣海明月', 8],
     ['zhenru', '止觀初探', 9],
@@ -77,16 +84,18 @@ beforeAll(async () => {
         [scriptureId, code, label, sort],
       )
     )[0]!.id;
-    await add(
-      id,
-      0,
-      `${code}-1`,
-      code === 'ghmy'
-        ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x'
-        : code === 'zhenru'
-          ? 'https://cdn.amec.amrtf.org/volumeMedia/B000036/1/x'
-          : 'https://cdn.amec.amrtf.org/volumeMedia/B000028/1/x',
-    );
+    for (let ord = 0; ord < 5; ord++) {
+      await add(
+        id,
+        ord,
+        `${code}-${ord + 1}`,
+        code === 'ghmy'
+          ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x'
+          : code === 'zhenru'
+            ? 'https://cdn.amec.amrtf.org/volumeMedia/B000036/1/x'
+            : 'https://cdn.amec.amrtf.org/volumeMedia/B000028/1/x',
+      );
+    }
   }
 });
 afterAll(async () => {
@@ -163,14 +172,71 @@ describe('廣海明月、止觀初探的對應修正', () => {
     expect(tag(after, 2)).toContain('data-ja="2"'); // 日常講記的修正還在
   });
 
-  it('廣海明月、止觀初探的起迄段必須在同一講；不支援的層代號 400', async () => {
+  it('同講起迄段可儲存；不存在的講次與不支援的層代號 400', async () => {
     expect((await fix(leaderA, 'zhenru', { block: 1, toItem: 0, toBlock: 2 })).statusCode).toBe(
       200,
     );
-    expect((await fix(leaderA, 'ghmy', { block: 1, toItem: 1, toBlock: 1 })).statusCode).toBe(400);
+    expect((await fix(leaderA, 'ghmy', { block: 1, toItem: 9, toBlock: 1 })).statusCode).toBe(400);
     expect((await fix(leaderA, 'hezhu')).statusCode).toBe(400);
     expect((await fix(leaderA, 'nope')).statusCode).toBe(400);
     expect(await t.q(`SELECT 1 FROM lecture_overrides WHERE layer = 'ghmy'`)).toHaveLength(0);
+  });
+
+  it.each(['ghmy', 'zhenru', 'fengshan'])(
+    '%s：單句跨五講儲存後可重新載入，其他層維持原對應',
+    async (layer) => {
+      const result = await fix(leaderA, layer, { from: 2, to: 2, block: 1, toItem: 4, toBlock: 2 });
+      expect(result.statusCode).toBe(200);
+      expect(
+        await t.q(
+          'SELECT layer, n, item_title, block, to_item_title, to_block FROM lecture_overrides',
+        ),
+      ).toMatchObject([
+        {
+          layer,
+          n: 2,
+          item_title: `${layer}-1`,
+          block: 1,
+          to_item_title: `${layer}-5`,
+          to_block: 2,
+        },
+      ]);
+      const attr = { ghmy: 'g', zhenru: 'z', fengshan: 'f' }[layer]!;
+      const html = await page(null);
+      expect(tag(html, 2)).toContain(`data-${attr}="0.1~4.2" data-${attr}a="2"`);
+      expect(tag(html, 2)).toContain('data-j="0.1" data-ja="0"');
+      expect(tag(html, 1)).toContain(`data-${attr}="0.1" data-${attr}a="0"`);
+      expect(
+        (await t.q("SELECT detail FROM audit_log WHERE action = 'lecture.fix'"))[0]!.detail,
+      ).toMatchObject({
+        layer,
+        from: 2,
+        to: 2,
+        after: { toItem: `${layer}-5`, toBlock: 2 },
+      });
+    },
+  );
+
+  it.each(['ghmy', 'zhenru', 'fengshan'])(
+    '%s：跨講仍驗證順序、端點文字與同段講次',
+    async (layer) => {
+      expect(
+        (await fix(leaderA, layer, { item: 4, block: 1, toItem: 0, toBlock: 2 })).statusCode,
+      ).toBe(400);
+      expect((await fix(leaderA, layer, { block: 1, toItem: 4, toBlock: 0 })).statusCode).toBe(400);
+      expect((await fix(leaderA, layer, { block: 1, toItem: 4, toBlock: 99 })).statusCode).toBe(
+        400,
+      );
+      expect(await t.q('SELECT 1 FROM lecture_overrides')).toHaveLength(0);
+    },
+  );
+
+  it('日常講記也可跨五講，重新載入後保留完整範圍', async () => {
+    expect(
+      (await fix(leaderA, 'jiangji', { from: 2, to: 2, block: 1, toItem: 4, toBlock: 2 }))
+        .statusCode,
+    ).toBe(200);
+    expect(tag(await page(null), 2)).toContain('data-j="0.1~4.2" data-ja="2"');
   });
 
   it('權限同日常講記：一般同學不能修正（403）', async () => {

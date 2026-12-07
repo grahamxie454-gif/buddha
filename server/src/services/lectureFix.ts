@@ -30,8 +30,6 @@ class FixError extends Error {
 }
 
 const MAX_RANGE = 200;
-/** 起迄段最多跨幾講（B 面接下一講 A 面…） */
-const MAX_ITEM_SPAN = 2;
 /** 可以修正的對照層與它在原文句子上的屬性（ADR 0055、0061） */
 export const FIX_LAYERS = { jiangji: 'j', ghmy: 'g', zhenru: 'z', fengshan: 'f' } as const;
 export type FixLayer = keyof typeof FIX_LAYERS;
@@ -147,14 +145,6 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
       if (toItem !== item || toBlock !== block) {
         if (toItem < item || (toItem === item && toBlock < block)) {
           throw new FixError(400, '迄段不可在起段之前，請重新選擇。');
-        }
-        // 廣海明月、止觀初探每講是獨立的一集，起迄段必須在同一講
-        const maxSpan = layerCode === 'jiangji' ? MAX_ITEM_SPAN : 0;
-        if (toItem - item > maxSpan) {
-          throw new FixError(
-            400,
-            maxSpan === 0 ? '起迄段要在同一講裡。' : `起迄段最多跨 ${MAX_ITEM_SPAN + 1} 講。`,
-          );
         }
         const end = toItem === item ? row : await lookup(toItem);
         if (!end.title || !end.blocks[toBlock] || end.blocks[toBlock]![2] !== 1) {
