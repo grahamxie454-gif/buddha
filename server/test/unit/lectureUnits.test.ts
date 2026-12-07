@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildUnits } from '../../public/js/lectureUnits.js';
+import { buildUnits, unitResolver } from '../../public/js/lectureUnits.js';
 
 // 區塊 [起, 終, 有文字, 引文(0 無／1 引文加其他文字／2 純引文)]
 const B = (s: number, e: number | null, text: 0 | 1, q: 0 | 1 | 2 = 0) => [s, e, text, q];
@@ -93,5 +93,24 @@ describe('buildUnits perTrack（廣海明月、止觀初探：每講各自成單
     ]);
     expect(byBlock.get('0.2')).toBe(1);
     expect(byBlock.get('1.0')).toBe(2);
+  });
+});
+
+describe('跨講人工範圍', () => {
+  it('每講獨立切分時，人工範圍仍包含五講，標亮與播放採用相同的區塊及時間', () => {
+    const tracks = Array.from({ length: 5 }, (_, ord) => ({
+      ord,
+      title: `第${ord + 1}講`,
+      blocks: [B(0, 5, 0), B(5, 30, 1), B(30, 60, 1)],
+    }));
+    const { units, byBlock } = buildUnits(tracks, { perTrack: true });
+    const resolve = unitResolver(tracks, units, byBlock);
+    expect(resolve('0.2~4.1')?.unit.parts).toEqual([
+      { ord: 0, from: 2, to: 3, t0: 30, t1: 60 },
+      { ord: 1, from: 1, to: 3, t0: 5, t1: 60 },
+      { ord: 2, from: 1, to: 3, t0: 5, t1: 60 },
+      { ord: 3, from: 1, to: 3, t0: 5, t1: 60 },
+      { ord: 4, from: 1, to: 2, t0: 5, t1: 30 },
+    ]);
   });
 });
