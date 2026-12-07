@@ -1,0 +1,94 @@
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import type { FastifyInstance } from 'fastify';
+import { buildApp } from '../../src/app.js';
+import { loadConfig } from '../../src/config.js';
+import { importScripture } from '../../src/importer/run.js';
+import { Browser } from '../helpers/authEnv.js';
+import { createTestDatabase, testEnv, type TestDatabase } from '../helpers/db.js';
+import { REAL_DATA_DIR } from '../helpers/importer.js';
+
+/** 段落頁：廣海明月、止觀初探的播放列（ADR 0055、0065）。 */
+describe('段落頁輸出：廣海明月、止觀初探', () => {
+  let db: TestDatabase;
+  let app: FastifyInstance;
+
+  beforeAll(async () => {
+    db = await createTestDatabase();
+    const out = await importScripture(db.pool, { dataDir: REAL_DATA_DIR, code: 'lamrim' });
+    if (!out.ok) throw new Error(out.errors.join('\n'));
+    app = await buildApp({
+      config: loadConfig(testEnv(db.url, { BASE_URL: 'https://study.example.ts.net' })),
+      pool: db.pool,
+    });
+    await app.ready();
+  });
+  afterAll(async () => {
+    await app.close();
+    await db.drop();
+  });
+
+  const get = async (seg: string) => (await new Browser(app).get(`/lamrim/${seg}/`)).body;
+  const tracksOf = (body: string, id: string): { ord: number; audioUrl?: string }[] => {
+    const m = new RegExp(`id="${id}"[^>]*?data-tracks="([^"]*)"`).exec(body);
+    expect(m, id).not.toBeNull();
+    return JSON.parse(m![1]!.replace(/&quot;/g, '"').replace(/&amp;/g, '&'));
+  };
+
+  it('廣海明月有對應的段：第二條播放列（前綴 gm-、data-attr=g）帶各講音檔，主播放列不受影響', async () => {
+    const body = await get('1.2.1');
+    expect(body).toContain('id="gm-lect-bar"');
+    expect(body).toMatch(/id="gm-lect-bar"[^>]*data-layer="ghmy"/);
+    expect(body).toMatch(/id="gm-lect-bar"[^>]*data-attr="g"/);
+    expect(body).toContain('id="gm-lb-play"');
+    expect(body).toContain('id="gm-lect-audio"');
+    // 沒有「修正對應」「這句對錯了」（只有日常講記有）
+    const gm = body.slice(body.indexOf('id="gm-lect-bar"'));
+    const gmBar = gm.slice(0, gm.indexOf('id="gm-lb-live"'));
+    expect(gmBar).not.toContain('lb-fix-open');
+    expect(gmBar).not.toContain('lb-report');
+    const tracks = tracksOf(body, 'gm-lect-bar');
+    expect(tracks.length).toBeGreaterThan(0);
+    expect(tracks.every((t) => (t.audioUrl ?? '').startsWith('https://'))).toBe(true);
+    expect(body).toMatch(/<span class="sn" data-n="\d+"[^>]*data-g="[^"]+" data-ga="\d"/);
+  });
+
+  it('日常講記與廣海明月都有對應的段：兩條播放列都在，原文句子同時帶 data-j 與 data-g', async () => {
+    for (const seg of ['0', '1.1', '1.2.1', '1.3.2', '2.1', '2.2', '3.1.1']) {
+      const body = await get(seg);
+      if (!body.includes('id="lect-bar"') || !body.includes('id="gm-lect-bar"')) continue;
+      expect(body).toMatch(/<span class="sn" data-n="\d+"(?=[^>]* data-j=")[^>]* data-g="/);
+      return;
+    }
+    throw new Error('找不到兩層都有對應的段');
+  });
+
+  it('止觀初探有對應的段：第三條播放列（前綴 zr-、data-attr=z）帶各講 mp3，不再有 #zr-data', async () => {
+    const body = await get('Z3');
+    expect(body).toMatch(/id="zr-lect-bar"[^>]*data-layer="zhenru"/);
+    expect(body).toMatch(/id="zr-lect-bar"[^>]*data-attr="z"/);
+    expect(body).toContain('id="zr-lb-play"');
+    expect(body).toContain('id="zr-lect-audio"');
+    expect(body).not.toContain('id="zr-data"');
+    expect(body).toMatch(/<span class="sn" data-n="\d+"[^>]*data-z="[^"]+" data-za="\d"/);
+    const tracks = tracksOf(body, 'zr-lect-bar');
+    expect(tracks.length).toBeGreaterThan(0);
+    expect(
+      tracks.every((t) => (t.audioUrl ?? '').includes('cdn.amec.amrtf.org/volumeMedia/')),
+    ).toBe(true);
+    // 止觀篇沒有廣海明月
+    expect(body).not.toContain('id="gm-lect-bar"');
+  });
+
+  it('沒有這兩層的段落：沒有第二、第三條播放列，原文沒有 data-g／data-z', async () => {
+    const body = await get('4.1.1.1');
+    expect(body).not.toContain('gm-lect-bar');
+    expect(body).not.toContain('zr-lect-bar');
+    expect(body).not.toMatch(/ data-[gz]="/);
+  });
+
+  it('廣海明月分頁的各講音檔條仍在（只有日常講記的原播放條在有播放列時被隱藏）', async () => {
+    const css = await new Browser(app).get('/static/css/reader.css');
+    expect(css.body).toMatch(/\[data-layer='jiangji'\] \.lect-audio\[data-wired\]/);
+    expect(css.body).not.toMatch(/body:has\(#lect-bar\) \.lect-audio\[data-wired\]/);
+  });
+});

@@ -1,0 +1,170 @@
+{
+  "code": "lamrim",
+  "title": "菩提道次第廣論",
+  "shortTitle": "廣論",
+  "public": true,
+  "sortOrder": 1,
+  "notice": {
+    "url": "https://amec.amrtf.org/copyright",
+    "text": "本站文本取自大慈恩月光藏，依其〈智慧財產權聲明〉作非營利使用：內容不增刪修改、不斷章取義，並附上聲明與版本資訊。完整聲明請見連結。"
+  },
+  "layers": [
+    {
+      "code": "yuanwen",
+      "kind": "yuanwen",
+      "label": "原文",
+      "jsonKey": "yuanwen",
+      "shape": "single",
+      "order": 1,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論（道前基礎與三士道取自 B000026；止觀取自校訂本 B000083、B000364）",
+      "workIds": [
+        "B000026",
+        "B000083",
+        "B000364"
+      ]
+    },
+    {
+      "code": "fazun",
+      "kind": "fazun",
+      "label": "法尊法師原譯",
+      "jsonKey": "fazun",
+      "shape": "single",
+      "order": 2,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論（法尊法師原譯，B000026 卷十四至十九）",
+      "workIds": [
+        "B000026"
+      ]
+    },
+    {
+      "code": "hezhu",
+      "kind": "hezhu",
+      "label": "四家合註",
+      "jsonKey": "hezhu",
+      "shape": "single",
+      "order": 3,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論四家合註",
+      "workIds": [
+        "B000029"
+      ]
+    },
+    {
+      "code": "jiangji",
+      "kind": "lecture",
+      "label": "日常老和尚講記（手抄稿）",
+      "jsonKey": "jiangji",
+      "shape": "list",
+      "order": 4,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論手抄稿（南普陀版）",
+      "workIds": [
+        "B000027"
+      ]
+    },
+    {
+      "code": "ghmy",
+      "kind": "lecture",
+      "label": "廣海明月",
+      "jsonKey": "ghmy",
+      "shape": "list",
+      "order": 5,
+      "publicDefault": true,
+      "sourceTitle": "廣海明月",
+      "workIds": [
+        "B000035"
+      ]
+    },
+    {
+      "code": "zhenru",
+      "kind": "lecture",
+      "label": "真如老師廣論止觀初探",
+      "jsonKey": "zhenru",
+      "shape": "list",
+      "order": 6,
+      "publicDefault": true,
+      "sourceTitle": "廣論止觀初探（奢摩他、毗缽舍那）",
+      "workIds": [
+        "B000036",
+        "B000211"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "daoqian",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "hezhu"
+        },
+        {
+          "code": "jiangji"
+        },
+        {
+          "code": "ghmy"
+        }
+      ]
+    },
+    {
+      "key": "xiashi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "hezhu"
+        },
+        {
+          "code": "jiangji"
+        }
+      ]
+    },
+    {
+      "key": "zhongshi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "jiangji"
+        }
+      ]
+    },
+    {
+      "key": "shangshi",
+      "layers": [
+        {
+          "code": "yuanwen"
+        },
+        {
+          "code": "jiangji"
+        }
+      ]
+    },
+    {
+      "key": "zhiguan",
+      "layers": [
+        {
+          "code": "yuanwen",
+          "label": "原文（校訂本）"
+        },
+        {
+          "code": "fazun"
+        },
+        {
+          "code": "hezhu"
+        },
+        {
+          "code": "jiangji"
+        },
+        {
+          "code": "zhenru"
+        }
+      ]
+    }
+  ]
+}

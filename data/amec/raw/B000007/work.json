@@ -1,0 +1,144 @@
+{
+ "id": "work-fd7481fa-0ce0-41b2-b9fb-ee96be137804",
+ "type": "work",
+ "timestamp": "2025-02-05T21:46:20Z",
+ "work": "B000007",
+ "title": "四家合註入門",
+ "fullTitle": "四家合註入門：哈爾瓦・嘉木樣洛周仁波切講記",
+ "lang": "zh-hant",
+ "version": 86,
+ "description": "《四家合註入門》為至尊哈爾瓦・嘉木樣洛周仁波切開示《菩提道次第廣論四家合註》之講記。內容以仁波切針對《四家合註》內文的開示為主體，同時也載有真如老師、口譯法師等現場聽眾，向仁波切請教文字、義理等各方各面疑難的對談筆錄。透由善知識之無礙辯才，以及師徒彼此間深入淺出的問答，使宗喀巴大師密意昭然若揭，堪稱學習《廣論》不可多得之善說。",
+ "translationCommittee": "大慈恩．月光國際譯經院真如老師總監。主譯譯師釋性柏。主校譯師釋如行。初稿譯師釋如悲、釋如祥、釋性凱、釋如者、釋性宣、釋性德、釋性輝、釋性泰、釋性正、釋性璠、釋性謹、釋性揚、釋性恕。第3冊譯場檀越劉冰梅闔家、黃曉薇張尤鋒闔家、林禹丞⋅林賓闔家、黃素芬法親眷屬、張雅雯張震張庭榕、趙翊瑾闔家、釋聞護⋅釋聞愍、三寶弟子、中區傳心委員偕眷、陳淑慧李清秀闔家、張鈞雅⋅張祐榕、黃錦霞闔家、胡睿恩闔家、何宇晶吳子强闔家、陳坤泰闔家、張素惠陳惟真闔家、林吟霞闔家、中區傳心委員、許復華胡敏怡闔家、中傳心會員與親眷、黃陳佑黃品澄闔家、淮元中醫診所。",
+ "originalList": [],
+ "referenceList": [],
+ "respStmt": [
+  {
+   "id": "work-author-496fe0d2-cb85-4e21-b2cc-c95a8244c01c",
+   "resp": "講述",
+   "name": "哈爾瓦・嘉木樣洛周",
+   "name_zh": "哈爾瓦・嘉木樣洛周",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1948,
+   "deathYear": null,
+   "title": "仁波切",
+   "type": "Author"
+  },
+  {
+   "id": "work-author-00a02221-d3ae-456a-a175-859bc5cb3e1d",
+   "resp": "總監",
+   "name": "真如",
+   "name_zh": "真如",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": null,
+   "deathYear": null,
+   "title": "老師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-1b970a04-031f-4b78-a63e-8e288d8a15a6",
+   "resp": "主譯",
+   "name": "性柏",
+   "name_zh": "性柏",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1985,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  },
+  {
+   "id": "work-author-b195a1c4-43b6-4cec-af49-4e8833e596f1",
+   "resp": "主校",
+   "name": "如行",
+   "name_zh": "如行",
+   "name_bo": null,
+   "name_en": null,
+   "name_sa": null,
+   "isApproxBirthYear": false,
+   "isApproxDeathYear": false,
+   "birthYear": 1979,
+   "deathYear": null,
+   "title": "法師",
+   "type": "Translator"
+  }
+ ],
+ "volume": 30,
+ "volumeList": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "volumeStart": 1,
+ "secret": 0,
+ "permission": "PUBLIC",
+ "catalogs": [
+  "修心道次/道次第"
+ ],
+ "catalogs2": [
+  "導師文集",
+  "道次第修心"
+ ],
+ "coverList": [],
+ "meta_data": [
+  {
+   "id": "work-meta-data-406f3ca4-0fdb-4fb2-9e19-ccae785f67cc",
+   "value": "[福田書屋-四家合註經典系列](https://store.bwpublish.com/book?category=%E7%A6%8F%E6%99%BA%E6%96%87%E5%8C%96&subCategory=%E5%9B%9B%E5%AE%B6%E5%90%88%E8%A8%BB%E7%B6%93%E5%85%B8%E7%B3%BB%E5%88%97)",
+   "type": "purchase_link",
+   "label": "請購連結"
+  }
+ ],
+ "_style_sheet": [
+  {
+   "id": "work-theme-1ecc8ee4-e329-4219-94a3-25e1a490924b",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000007/css/dark.css"
+  },
+  {
+   "id": "work-theme-d31abbca-3233-45ff-8e20-4e029d1dd139",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000007/css/main.css"
+  }
+ ]
+}
