@@ -1,4 +1,5 @@
 import type { FastifyInstance } from 'fastify';
+import { DomUtils, parseDocument } from 'htmlparser2';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import type { TestDatabase } from '../helpers/db.js';
 import { BASE_URL, FOOTER, startReaderEnv, textOf, type ReaderEnv } from '../helpers/reader.js';
@@ -29,6 +30,25 @@ const attr = (html: string, re: RegExp) => re.exec(html)?.[1];
 const hrefOf = (html: string, rel: 'prev' | 'next') =>
   attr(html, new RegExp(`<a[^>]*\\brel="${rel}"[^>]*href="([^"]+)"`)) ??
   attr(html, new RegExp(`<a[^>]*href="([^"]+)"[^>]*\\brel="${rel}"`));
+
+function expectOriginalText(body: string, original: string, segId: string) {
+  const left = DomUtils.findOne(
+    (el) => el.attribs.id === 'yuanwen-content',
+    parseDocument(body).children,
+  )!;
+  expect(left, segId).toBeTruthy();
+  // 閱讀時可加科判定位外框；移除外框後，原文的文字、標記與正文編號仍須完整保留。
+  for (const anchor of DomUtils.findAll(
+    (el) => el.attribs['data-outline'] === '1',
+    left.children,
+  )) {
+    for (const child of [...anchor.children]) DomUtils.prepend(anchor, child);
+    DomUtils.removeElement(anchor);
+  }
+  expect(DomUtils.getInnerHTML(left).trim(), segId).toBe(
+    DomUtils.getInnerHTML(parseDocument(original)).trim(),
+  );
+}
 
 beforeAll(async () => {
   env = await startReaderEnv();
@@ -160,7 +180,7 @@ describe('M3-3／M3-4／M3-5 全部段落頁', () => {
           '&amp;',
         ),
       );
-      expect(res.body, s.seg_id).toContain(yuan.get(s.seg_id)!);
+      expectOriginalText(res.body, yuan.get(s.seg_id)!, s.seg_id);
       expect(res.body, s.seg_id).toContain(FOOTER);
       if (s.start_page !== null) expect(res.body, s.seg_id).toContain(`P.${s.start_page}`);
     }
@@ -403,7 +423,7 @@ describe('M3-9 層可見規則', () => {
       expect(res.body).not.toContain(hezhu);
       expect(res.body).not.toContain('data-layer="hezhu"');
       expect(res.body).not.toContain('巴梭法王');
-      expect(res.body).toContain(await distinctive('yuanwen', '1.1'));
+      expectOriginalText(res.body, await distinctive('yuanwen', '1.1'), '1.1');
       expect((await get('/lamrim/1.1/layer/hezhu/?fragment=1')).statusCode).toBe(404);
     } finally {
       await db.pool.query(`UPDATE layers SET is_public_default = true WHERE code = 'hezhu'`);
