@@ -1,0 +1,46 @@
+{
+  "id" : "volume-625191f5-2fe1-4b2d-83f3-0809db519728",
+  "type" : "volume",
+  "volumeType" : "text",
+  "version" : "1.0",
+  "timestamp" : "2022-02-24T04:08:57Z",
+  "volume" : 1,
+  "work" : "B000067",
+  "title" : "前言",
+  "lang" : "zh-hant",
+  "front" : [ ],
+  "media" : [ ],
+  "meta" : {
+    "id" : "volume-meta-data-af39680b-36e1-4d65-ae91-8b0aabe9db5c"
+  },
+  "body" : "<html>\n    <head>\n        <meta name=\"work\" content=\"B000067\"><meta name=\"volume\" content=\"1\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000067\" data-volume=\"1\">\n        <h1 class=\"title1\">菩提道次第略論</h1><p class=\"text-right\">宗喀巴大師　造</p><p class=\"text-right\">大勇法師‧法尊法師　譯</p><span class=\"toc-anchor\" id=\"toc-anchor-5fc75c89-063b-48f9-bb7d-47ea3dcb2d40\" data-toc-ids=\"[&quot;toc-7c364e9d-c04a-4d06-baa2-a50f7c2201b0&quot;]\"></span><h2 class=\"title2\">出版說明</h2><p class=\"no-indent\">一、本書原由大勇法師譯講五卷，及法尊法師於一九四二年補譯止觀章，但僅作略譯，編輯成為第六卷，合前五卷即成一般普遍流通之版本。</p><p class=\"no-indent\">二、一九三九年康定緇素，禮請昂旺朗吉堪布講授菩提道次第略論，即依大勇法師譯本而講，然缺止觀章，故於一九四一年，再請當時駐錫成都之法尊法師補譯止觀，該補譯部分，係依藏文原本全文翻譯，文較詳明，成為六、七、八共三卷，故本書特依此版本而增補之。而將略譯之「卷六」（止觀章）置為附錄。謹此說明。</p><span class=\"toc-anchor\" id=\"toc-anchor-134db974-1f84-4216-a66c-347cb732fa18\" data-toc-ids=\"[&quot;toc-445725ed-ac48-4749-9fbe-9ac8bb182739&quot;]\"></span><h2 class=\"title2\">菩提道次第略論序</h2><p>華夏密乘中興‧暨西藏佛法內流‧大勇實為前矛。勇原籍四川巴縣‧姓李名錦章‧民國八年夏‧與大慈大覺同日從余落髮‧方二十七齡爾。受戒參禪江天寺‧及住靜五台山‧迨十年秋‧余講法華于宛平‧來依座下。時有日本東密老宿覺隨者‧屢以唐代傳日本真言大法還奉華土‧聒余赴日承受‧余悶然未應‧勇喜躍往。卒于十二年冬‧領高野金山穆韶阿闍黎兩界大法歸‧為東密暢傳中國始。十三年夏‧勇學雍和宮白普仁喇嘛金光明法‧起求法西藏意‧創藏文學校。余武昌佛學院畢業僧法尊等‧轉平隨學‧而白喇嘛法會遂風行南北。翌春余在平講經‧班禪國師初自後藏至‧通漢藏蒙僧之郵者‧則白與勇也。春杪多傑覺拔格西突來藏校‧余贈漢僧衣帽披戴之‧不久格西之名大噪‧藏中顯密法亦盛傳內地。而勇組西藏學法團‧率大剛‧法尊‧恆演‧觀空‧嚴定‧超一‧密悟等‧亦於是冬抵康‧然阻滯康定‧刻苦修學。勇竟於十八年冬遽順無常‧纔盈苾芻戒十夏而已。懷達之拉薩‧渴求之悉底‧勢必期之再世。次年果轉生康地‧頃已成求寂‧由大剛導學哲邦‧庶夙願可滿歟。勇出家十載中所遺文筆‧略有散見‧成書者僅譯講之菩提道次第略論。近年繼志精勤者‧顯學密修‧固邁進未已‧而此篳路襤縷之創譯‧尤適機要。惜闕止觀章‧今得法尊補足之‧並由嚴定閱校藏籍‧塵空整治筆錄‧並加以條晰‧勒成六卷‧不惟學院可資為講冊‧而諸欲探究西藏宗喀巴大師之學者‧亦堪獲一簡易門徑。茲由漢藏教理院鋟板流布‧因叙大勇往行‧以諗後昆。至論義則略廣如文‧尋覽者當自得之。</p><p class=\"text-right\">中華民國三十一年六月八日縉雲老人太虛</p>\n    </body>\n</html>",
+  "secret" : 0,
+  "permission" : "PUBLIC",
+  "coverList" : [ ],
+  "imgList" : [ ],
+  "meta_data" : [ ],
+  "pdf" : null,
+  "keywords" : [ ],
+  "_view_count_link" : "https://amec-api.amec.amrtf.org/hits/volume/B000067/1",
+  "_style_sheet" : [ {
+    "id" : "work-theme-dcc28dec-7104-4481-a251-7f6b465fc2a6",
+    "theme" : "main",
+    "label" : "主要",
+    "isDefault" : true,
+    "src" : "https://cdn.amec.amrtf.org/asset/work/B000067/css/main.css"
+  }, {
+    "id" : "work-theme-e42f74d5-d051-46ce-9f77-142b5efe787e",
+    "theme" : "dark",
+    "label" : "深色",
+    "isDefault" : false,
+    "src" : "https://cdn.amec.amrtf.org/asset/work/B000067/css/dark.css"
+  } ],
+  "revisionDesc" : [ {
+    "id" : "fa63716c-6f64-46e7-b7ae-21de2b9afe34",
+    "type" : "revisionDesc",
+    "when" : "2022-02-24T04:08:57Z",
+    "version" : "1.0",
+    "who" : "fabao10",
+    "text" : "初版"
+  } ]
+}
