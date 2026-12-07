@@ -8,7 +8,7 @@ import {
   type SentenceRow,
 } from '../db/queries/weekly.js';
 import { writeAudit } from './audit.js';
-import { INVITE_TTL_DAYS, newInviteToken } from './invites.js';
+import { INVITE_TTL_DAYS, newInviteToken, type InviteRole } from './invites.js';
 import { emailSchema } from './users.js';
 import { parseTypedLine, pointLabel, rangeLabel, type WeeklyRange } from './weekly.js';
 
@@ -27,7 +27,13 @@ export interface Actor {
 }
 
 export type OpResult =
-  | { ok: true; message: string; kind: 'ok' | 'info'; range?: WeeklyRange | null }
+  | {
+      ok: true;
+      message: string;
+      kind: 'ok' | 'info';
+      range?: WeeklyRange | null;
+      inviteRole?: InviteRole;
+    }
   | { ok: false; status: 400 | 403 | 404 | 409; message: string };
 
 export class OpError extends Error {
@@ -39,8 +45,8 @@ export class OpError extends Error {
   }
 }
 
-const done = (message: string): OpResult => ({ ok: true, message, kind: 'ok' });
-const noop = (message: string): OpResult => ({ ok: true, message, kind: 'info' });
+const done = (message: string) => ({ ok: true, message, kind: 'ok' }) as const;
+const noop = (message: string) => ({ ok: true, message, kind: 'info' }) as const;
 
 /** 在交易中執行；OpError 與唯一鍵衝突轉為結果，其餘例外往上丟（500）。 */
 async function run(pool: Pool, fn: (db: TxClient) => Promise<OpResult>): Promise<OpResult> {
@@ -422,11 +428,14 @@ export async function createInvite(
       classId,
       detail: { inviteId: rows[0]!.id, role, replaced: replaced.rowCount ?? 0 },
     });
-    return done(
-      role === 'leader'
-        ? `已產生「${cls.name}」的班長邀請連結（單次使用，${INVITE_TTL_DAYS} 天內有效）。`
-        : `已產生「${cls.name}」的成員邀請連結（${INVITE_TTL_DAYS} 天內有效）。`,
-    );
+    return {
+      ...done(
+        role === 'leader'
+          ? `已產生「${cls.name}」的班長邀請連結（單次使用，${INVITE_TTL_DAYS} 天內有效）。`
+          : `已產生「${cls.name}」的成員邀請連結（${INVITE_TTL_DAYS} 天內有效）。`,
+      ),
+      inviteRole: role,
+    };
   });
 }
 
@@ -438,7 +447,7 @@ export async function revokeInvite(
 ): Promise<OpResult> {
   return run(pool, async (db) => {
     await lockClass(db, classId);
-    const { rows } = await db.query<{ role: 'member' | 'leader'; revoked_at: Date | null }>(
+    const { rows } = await db.query<{ role: InviteRole; revoked_at: Date | null }>(
       `SELECT role, revoked_at FROM class_invites WHERE id = $1 AND class_id = $2 FOR UPDATE`,
       [inviteId, classId],
     );
@@ -447,7 +456,7 @@ export async function revokeInvite(
     if (inv.role === 'leader' && !actor.isOwner) {
       throw new OpError(403, '只有站主可以作廢班長邀請連結。');
     }
-    if (inv.revoked_at) return noop('這條邀請連結已經作廢。');
+    if (inv.revoked_at) return { ...noop('這條邀請連結已經作廢。'), inviteRole: inv.role };
     await db.query(`UPDATE class_invites SET revoked_at = now() WHERE id = $1`, [inviteId]);
     await writeAudit(db, {
       actorId: actor.id,
@@ -458,7 +467,10 @@ export async function revokeInvite(
       classId,
       detail: { inviteId, role: inv.role },
     });
-    return done(inv.role === 'leader' ? '已作廢班長邀請連結。' : '已作廢成員邀請連結。');
+    return {
+      ...done(inv.role === 'leader' ? '已作廢班長邀請連結。' : '已作廢成員邀請連結。'),
+      inviteRole: inv.role,
+    };
   });
 }
 
