@@ -1,6 +1,7 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { AUTH_BASE_URL } from '../helpers/authEnv.js';
 import { EMAILS, startAdminEnv, type AdminEnv, type Session } from '../helpers/adminEnv.js';
+import { HEADING_N_START } from '../../src/services/lectureHeadings.js';
 
 /**
  * ADR 0061：對應修正與回報延伸到廣海明月（data-g）與止觀初探（data-z）。
@@ -47,7 +48,10 @@ beforeAll(async () => {
   await t.q(
     `UPDATE segment_layer_content SET html = $2
       WHERE segment_id = $1 AND layer_id IN (SELECT id FROM layers WHERE kind = 'yuanwen')`,
-    [segId, `<p>${sn(1)}${sn(2)}${sn(3)}</p>`],
+    [
+      segId,
+      `<p><span class="scripture-outline">第一親近善士。</span></p><p>${sn(1)}</p><p><span class="scripture-outline">第二聽聞正法。</span></p><p>${sn(2)}${sn(3)}</p>`,
+    ],
   );
   const scriptureId = (await t.q(`SELECT id FROM scriptures WHERE code = 'mini'`))[0]!.id;
   const jiangji = (
@@ -136,6 +140,74 @@ const tag = (html: string, n: number) =>
   new RegExp(`<span class="sn" data-n="${n}"([^>]*)>`).exec(html)![1]!;
 
 describe('廣海明月、止觀初探的對應修正', () => {
+  it.each(['jiangji', 'ghmy', 'zhenru', 'fengshan'])(
+    '%s：科判可獨立修正與重新載入，正文編號及對應保持原值',
+    async (layer) => {
+      expect(
+        (await fix(leaderA, layer, { from: HEADING_N_START, to: HEADING_N_START, block: 2 }))
+          .statusCode,
+      ).toBe(200);
+      const attr = { jiangji: 'j', ghmy: 'g', zhenru: 'z', fengshan: 'f' }[layer]!;
+      const html = await page(null);
+      expect(tag(html, HEADING_N_START)).toContain(`data-${attr}="0.2" data-${attr}a="2"`);
+      expect(tag(html, 1)).toContain(`data-${attr}="0.1" data-${attr}a="0"`);
+      expect(await t.q('SELECT n, excerpt FROM lecture_overrides')).toMatchObject([
+        { n: HEADING_N_START, excerpt: '第一親近善士。' },
+      ]);
+    },
+  );
+
+  it('科判與正文的混合範圍依閱讀順序選取與還原', async () => {
+    const input = { from: HEADING_N_START, to: 2, block: 2 };
+    expect((await fix(leaderA, 'ghmy', input)).statusCode).toBe(200);
+    expect((await t.q('SELECT n FROM lecture_overrides ORDER BY n')).map((r) => r.n)).toEqual([
+      1,
+      2,
+      HEADING_N_START,
+      HEADING_N_START + 1,
+    ]);
+    expect((await fix(leaderA, 'ghmy', { from: 1, to: HEADING_N_START })).statusCode).toBe(400);
+    const cleared = await call(leaderA, 'DELETE', '/api/lecture-fix', {
+      layer: 'ghmy',
+      scripture: 'mini',
+      segment: '1.1',
+      from: 1,
+      to: HEADING_N_START + 1,
+    });
+    expect(cleared.statusCode).toBe(200);
+    expect((await t.q('SELECT n FROM lecture_overrides ORDER BY n')).map((r) => r.n)).toEqual([
+      2,
+      HEADING_N_START,
+    ]);
+  });
+
+  it('科判改字後忽略舊的修正，避免指到錯誤標題', async () => {
+    expect(
+      (await fix(leaderA, 'ghmy', { from: HEADING_N_START, to: HEADING_N_START, block: 2 }))
+        .statusCode,
+    ).toBe(200);
+    await t.q("UPDATE lecture_overrides SET excerpt = '舊標題' WHERE n = $1", [HEADING_N_START]);
+    expect(tag(await page(null), HEADING_N_START)).toContain('data-ga="1"');
+    expect(tag(await page(null), HEADING_N_START)).not.toContain('data-ga="2"');
+  });
+
+  it('科判也可以回報對應錯誤，修正後回報結案', async () => {
+    expect(
+      (
+        await call(memberA, 'POST', '/api/lecture-report', {
+          layer: 'ghmy',
+          scripture: 'mini',
+          segment: '1.1',
+          n: HEADING_N_START,
+        })
+      ).statusCode,
+    ).toBe(200);
+    expect(
+      (await fix(leaderA, 'ghmy', { from: HEADING_N_START, to: HEADING_N_START })).statusCode,
+    ).toBe(200);
+    expect((await t.q('SELECT status FROM lecture_reports'))[0]!.status).toBe('done');
+  });
+
   it('廣海明月：只改 data-g／data-ga，其他層不動；資料與稽核都記下層', async () => {
     expect((await fix(leaderA, 'ghmy')).statusCode).toBe(200);
     const a = tag(await page(null), 2);

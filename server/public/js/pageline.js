@@ -68,7 +68,12 @@ export function initPageLine() {
   let current = null;
   const setCurrent = (n, { announce = true } = {}) => {
     const info = lineOf(left, n);
-    if (!info) return;
+    if (!info) {
+      current = null;
+      for (const el of left.querySelectorAll('.sn.pl-cur')) el.classList.remove('pl-cur');
+      if (leader) for (const b of leader.querySelectorAll('button')) b.setAttribute('aria-disabled', 'true');
+      return;
+    }
     current = n;
     for (const el of left.querySelectorAll('.sn.pl-cur')) el.classList.remove('pl-cur');
     for (const el of left.querySelectorAll(`.sn[data-n="${n}"]`)) el.classList.add('pl-cur');
