@@ -508,21 +508,21 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
   });
 
   // 邀請連結（成員連結：班長與站主；班長連結只有站主，由服務層檢查）
-  app.post('/admin/classes/:id/invites', classLeader, async (req, reply) => {
-    const role = bodyOf(req).role;
-    const result = await createInvite(deps.pool, actorOf(await me(req)), classId(req), role);
-    const location =
-      role === 'member' || role === 'leader'
-        ? `${here(req)}?invite=${role}#invite-${role}`
-        : here(req);
+  const finishInvite = (req: FastifyRequest, reply: FastifyReply, result: OpResult) => {
+    const role = result.ok ? result.inviteRole : undefined;
+    const location = role ? `${here(req)}?invite=${role}#invite-${role}` : here(req);
     return finish(req, reply, result, location, (f) => renderClass(req, f));
+  };
+  app.post('/admin/classes/:id/invites', classLeader, async (req, reply) => {
+    const r = await createInvite(deps.pool, actorOf(await me(req)), classId(req), bodyOf(req).role);
+    return finishInvite(req, reply, r);
   });
   app.post('/admin/classes/:id/invites/:inviteId/revoke', classLeader, async (req, reply) => {
     const iid = parseId((req.params as { inviteId: string }).inviteId);
     if (iid === null) return notFound(req, reply);
     const r = await revokeInvite(deps.pool, actorOf(await me(req)), classId(req), iid);
     if (!r.ok && r.status === 404) return notFound(req, reply);
-    return finish(req, reply, r, here(req), (f) => renderClass(req, f));
+    return finishInvite(req, reply, r);
   });
 
   // 研讀的經典與層（僅站主）

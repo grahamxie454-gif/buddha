@@ -120,9 +120,17 @@ describe('產生與作廢', () => {
     expect(
       (await lead.post(`/admin/classes/${h.classes.a}/invites/${l!.id}/revoke`)).statusCode,
     ).toBe(403);
-    expect(
-      (await lead.post(`/admin/classes/${h.classes.a}/invites/${m!.id}/revoke`)).statusCode,
-    ).toBe(303);
+    const memberRevokePath = `/admin/classes/${h.classes.a}/invites/${m!.id}/revoke`;
+    const classPath = `/admin/classes/${h.classes.a}`;
+    const memberRevoked = await lead.post(memberRevokePath);
+    expect(memberRevoked.statusCode).toBe(303);
+    expect(memberRevoked.headers.location).toBe(`${classPath}?invite=member#invite-member`);
+    const repeated = await lead.post(memberRevokePath);
+    expect(repeated.statusCode).toBe(303);
+    expect(repeated.headers.location).toBe(memberRevoked.headers.location);
+    const leaderRevoked = await owner.post(`${classPath}/invites/${l!.id}/revoke`);
+    expect(leaderRevoked.statusCode).toBe(303);
+    expect(leaderRevoked.headers.location).toBe(`${classPath}?invite=leader#invite-leader`);
     const anon = h.env.browser();
     expect((await anon.get(`/join/${m!.token}`)).statusCode).toBe(410);
     // 他班班長碰不到
