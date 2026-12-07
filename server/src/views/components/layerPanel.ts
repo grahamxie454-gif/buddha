@@ -69,7 +69,7 @@ export function layerPanelBody(layer: LayerRow, items: ContentRow[]): Raw {
           </div>`
         : ''
     }
-    ${items.map((i) => lectureItem(i, layer.code === 'jiangji' || layer.code === 'fengshan'))}${layerNotice(layer)}`;
+    ${items.map((i) => lectureItem(i, layer.code === 'jiangji' || layer.code === 'fengshan' || layer.code === 'ghmy'))}${layerNotice(layer)}`;
   }
   const item = items[0]!;
   return html`${layer.kind === 'hezhu' ? HEZHU_LEGEND : ''}

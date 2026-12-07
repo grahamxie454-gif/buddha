@@ -224,9 +224,10 @@
   width: 100%;
   margin: 0.3rem 0;
 }
-/* 底部播放列存在時，日常講記、鳳山寺版各則的原播放條重複，隱藏（無 JS 時仍顯示） */
+/* 底部播放列存在時，日常講記、鳳山寺版、廣海明月各則的原播放條重複，隱藏（無 JS 時仍顯示） */
 html.js body:has(#lect-bar) [role='tabpanel'][data-layer='jiangji'] .lect-audio[data-wired],
-html.js body:has(#fs-lect-bar) [role='tabpanel'][data-layer='fengshan'] .lect-audio[data-wired] {
+html.js body:has(#fs-lect-bar) [role='tabpanel'][data-layer='fengshan'] .lect-audio[data-wired],
+html.js body:has(#gm-lect-bar) [role='tabpanel'][data-layer='ghmy'] .lect-audio[data-wired] {
   display: none;
 }
 .lect-media {

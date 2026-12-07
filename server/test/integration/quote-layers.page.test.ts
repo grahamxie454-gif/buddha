@@ -91,12 +91,11 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(tracks.every((t) => (t.audioUrl ?? '').includes('/volumeMedia/B000028/'))).toBe(true);
   });
 
-  it('鳳山寺版分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）；廣海明月沒有', async () => {
+  it('鳳山寺版、廣海明月分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）', async () => {
     const fs = (await new Browser(app).get('/lamrim/2.1/layer/fengshan/?fragment=1')).body;
     expect(fs).toMatch(/<audio[^>]*data-wired="1"/);
     const gm = (await new Browser(app).get('/lamrim/2.1/layer/ghmy/?fragment=1')).body;
-    expect(gm).toMatch(/<audio/);
-    expect(gm).not.toContain('data-wired');
+    expect(gm).toMatch(/<audio[^>]*data-wired="1"/);
   });
 
   it('沒有這幾層的段落：沒有第二、三、四條播放列，原文沒有 data-g／data-z／data-f', async () => {
@@ -107,11 +106,12 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(body).not.toMatch(/ data-[gzf]="/);
   });
 
-  it('廣海明月分頁的各講音檔條仍在（只有日常講記的原播放條在有播放列時被隱藏）', async () => {
+  it('各分頁的底部播放列與各卷原播放條：日常講記、鳳山寺版、廣海明月在有播放列時隱藏原播放條', async () => {
     const css = await new Browser(app).get('/static/css/reader.css');
     expect(css.body).toMatch(/\[data-layer='jiangji'\] \.lect-audio\[data-wired\]/);
     expect(css.body).not.toMatch(/body:has\(#lect-bar\) \.lect-audio\[data-wired\]/);
     // 鳳山寺版（ADR 0067）比照日常講記：有底部播放列就隱藏各則的原播放條
     expect(css.body).toMatch(/\[data-layer='fengshan'\] \.lect-audio\[data-wired\]/);
+    expect(css.body).toMatch(/\[data-layer='ghmy'\] \.lect-audio\[data-wired\]/);
   });
 });
