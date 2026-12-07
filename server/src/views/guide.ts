@@ -18,6 +18,67 @@ const TAG_CLASS: Record<GuideTag, string> = {
   修心量: 'liang',
 };
 
+/** 地圖節點上的位置記號：本週研討（依各班）、上次讀到。 */
+export interface MapMark {
+  kind: 'week' | 'read';
+  text: string;
+}
+
+export interface MapMarks {
+  /** 地圖上要標記的節點（科判編號 → 記號） */
+  marks: Map<string, MapMark[]>;
+  /** 要自動展開的節點（有記號的節點的祖先） */
+  open: Set<string>;
+}
+
+/** 一個班的本週研討範圍：班名與涵蓋的段（科判編號）。 */
+export interface ClassWeek {
+  className: string;
+  segIds: readonly string[];
+}
+
+/** 段所在的、地圖上畫得出來的節點（超過第三層的往上找到第三層）。 */
+function displayedNode(node: TreeNode): TreeNode {
+  const chain: TreeNode[] = [];
+  for (let n: TreeNode | null = node; n; n = n.parent) chain.unshift(n);
+  return chain[Math.min(chain.length, MAP_MAX_DEPTH) - 1]!;
+}
+
+/**
+ * 把各班的「本週研討範圍涵蓋的段」與「上次讀到的段」對到地圖節點，並找出要自動展開的祖先。
+ * 只有一個班有本週範圍時記號寫「本週研討」；兩個以上的班各自標「本週研討・班名」。
+ * 段不在目錄裡（資料更新後被拿掉）時略過。
+ */
+export function markNodes(
+  catalog: ScriptureCatalog,
+  weeks: readonly ClassWeek[],
+  resumeSegId: string | null,
+): MapMarks {
+  const marks = new Map<string, MapMark[]>();
+  const open = new Set<string>();
+  const put = (segId: string, mark: MapMark) => {
+    const seg = catalog.segBySegId.get(segId);
+    if (!seg) return;
+    const shown = displayedNode(seg.node);
+    const list = marks.get(shown.nodeId) ?? [];
+    if (!list.some((x) => x.kind === mark.kind && x.text === mark.text)) list.push(mark);
+    marks.set(shown.nodeId, list);
+    for (let p = shown.parent; p; p = p.parent) open.add(p.nodeId);
+  };
+  for (const w of weeks) {
+    const text = weeks.length > 1 ? `本週研討・${w.className}` : '本週研討';
+    for (const id of w.segIds) put(id, { kind: 'week', text });
+  }
+  if (resumeSegId) put(resumeSegId, { kind: 'read', text: '上次讀到' });
+  return { marks, open };
+}
+
+function markChips(marks: readonly MapMark[] | undefined): Raw | '' {
+  return marks?.length
+    ? html`${marks.map((m) => html`<span class="gbadge gbadge-${m.kind}">${m.text}</span>`)}`
+    : '';
+}
+
 function tagChip(nodeId: string): Raw | '' {
   const t = NODE_TAGS[nodeId];
   return t ? html`<span class="gtag ${TAG_CLASS[t]}">${t}</span>` : '';
@@ -33,20 +94,20 @@ export function firstSegment(node: TreeNode): TreeNode['segment'] {
   return null;
 }
 
-function mapNode(code: string, node: TreeNode, depth: number): Raw {
+function mapNode(code: string, node: TreeNode, depth: number, m: MapMarks): Raw {
   const seg = firstSegment(node);
   const title = seg
     ? html`<a href="/${code}/${seg.segId}/">${node.title}</a>`
     : html`<span class="gt">${node.title}</span>`;
   const head = html`<span class="nid">${node.nodeId}</span>${title}${
       node.startPage !== null ? html`<span class="gpg">P.${node.startPage}</span>` : ''
-    }${tagChip(node.nodeId)}`;
+    }${tagChip(node.nodeId)}${markChips(m.marks.get(node.nodeId))}`;
   if (node.children.length > 0 && depth < MAP_MAX_DEPTH) {
     return html`<li>
-      <details>
+      <details ${m.open.has(node.nodeId) ? html`open` : ''}>
         <summary>${head}</summary>
         <ul>
-          ${node.children.map((c) => mapNode(code, c, depth + 1))}
+          ${node.children.map((c) => mapNode(code, c, depth + 1, m))}
         </ul>
       </details>
     </li>`;
@@ -54,7 +115,7 @@ function mapNode(code: string, node: TreeNode, depth: number): Raw {
   return html`<li class="leaf">${head}</li>`;
 }
 
-function mapBlock(code: string, section: SectionInfo): Raw {
+function mapBlock(code: string, section: SectionInfo, m: MapMarks): Raw {
   const blurb = SECTION_BLURBS[section.key];
   const meta = [
     section.pageRange ? `P.${section.pageRange[0]}–${section.pageRange[1]}` : '',
@@ -71,7 +132,7 @@ function mapBlock(code: string, section: SectionInfo): Raw {
       </summary>
       ${blurb ? html`<p class="gsub">${blurb.summary}</p>` : ''}
       <ul class="gtr">
-        ${section.roots.map((n) => mapNode(code, n, 1))}
+        ${section.roots.map((n) => mapNode(code, n, 1, m))}
       </ul>
     </details>
   </section>`;
@@ -81,6 +142,10 @@ export interface GuidePageData {
   catalog: ScriptureCatalog;
   viewer: Viewer | null;
   weekly: WeeklyRange | null;
+  /** 登入者所屬各班的本週研討範圍（沒有設定的班不列）；訪客為空 */
+  weeks?: readonly ClassWeek[];
+  /** 登入者上次讀到的段（科判編號）；訪客或沒有紀錄為 null */
+  resumeSegId?: string | null;
 }
 
 function measureLink(catalog: ScriptureCatalog, nodeId: string): Raw {
@@ -90,18 +155,24 @@ function measureLink(catalog: ScriptureCatalog, nodeId: string): Raw {
   return html`<a href="/${catalog.scripture.code}/${seg.segId}/">${node.nodeId} ${node.title}</a>`;
 }
 
-const LEGEND = html`<div class="glegend">
-  <span><span class="gtag li">教理</span> 說明道理是什麼、為什麼</span>
-  <span><span class="gtag xiu">修法</span> 直接教你怎麼修、怎麼做</span>
-  <span><span class="gtag both">兼</span> 兩者都有</span>
-  <span><span class="gtag liang">修心量</span> 檢查自己有沒有生起的標準</span>
-</div>`;
+function legend(m: MapMarks): Raw {
+  const kinds = new Set([...m.marks.values()].flat().map((x) => x.kind));
+  return html`<div class="glegend">
+    <span><span class="gtag li">教理</span> 說明道理是什麼、為什麼</span>
+    <span><span class="gtag xiu">修法</span> 直接教你怎麼修、怎麼做</span>
+    <span><span class="gtag both">兼</span> 兩者都有</span>
+    <span><span class="gtag liang">修心量</span> 檢查自己有沒有生起的標準</span>
+    ${kinds.has('week') ? html`<span><span class="gbadge gbadge-week">本週研討</span> 你的班級本週讀到這裡</span>` : ''}
+    ${kinds.has('read') ? html`<span><span class="gbadge gbadge-read">上次讀到</span> 你最近讀到這裡</span>` : ''}
+  </div>`;
+}
 
 /** 「如何學習廣論」導讀頁（ADR 0066）。 */
 export function guidePage(d: GuidePageData): string {
   const { catalog } = d;
   const code = catalog.scripture.code;
   const first = catalog.segments[0];
+  const m = markNodes(catalog, d.weeks ?? [], d.resumeSegId ?? null);
   const body = html`<div class="guide">
     <p class="gcrumb">
       <a href="/${code}/">${catalog.scripture.shortTitle ?? catalog.scripture.title}</a> ›
@@ -123,8 +194,8 @@ export function guidePage(d: GuidePageData): string {
         >科判目錄</a
       >。
     </p>
-    ${LEGEND}
-    <div class="gmap">${catalog.sections.map((s) => mapBlock(code, s))}</div>
+    ${legend(m)}
+    <div class="gmap">${catalog.sections.map((s) => mapBlock(code, s, m))}</div>
 
     <h2 id="g-axes">二、貫穿全書的三個主軸</h2>
     <div class="gaxes">
