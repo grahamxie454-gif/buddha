@@ -127,3 +127,16 @@ describe('工具列的文字變換', () => {
     expect(apply('> 話', toggleQuote('> 話', 0, 3))).toBe('話');
   });
 });
+
+describe('粗斜體 ***（所見即所得編輯器輸出）', () => {
+  it('***x*** 解析成粗體裡的斜體', () => {
+    expect(parseInline('a ***x*** b')).toEqual([
+      { t: 'text', v: 'a ' },
+      { t: 'b', c: [{ t: 'i', c: [{ t: 'text', v: 'x' }] }] },
+      { t: 'text', v: ' b' },
+    ]);
+  });
+  it('沒有收尾的 *** 維持原樣', () => {
+    expect(parseInline('***x')).toEqual([{ t: 'text', v: '***x' }]);
+  });
+});

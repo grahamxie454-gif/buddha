@@ -1437,6 +1437,78 @@ html.lect-fix details.lect .content blockquote:hover {
 .md-tool svg {
   display: block;
 }
+.md-tool.is-on,
+.md-mode.is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.md-mode {
+  margin-inline-start: auto;
+}
+/* 所見即所得編輯區（ADR 0068）：外框沿用 .note-input，內容沿用留言的顯示樣式 */
+.md-edit {
+  position: relative;
+  min-height: calc(var(--md-rows, 4) * 1.7em + 1.2rem);
+  overflow-wrap: anywhere;
+  white-space: normal;
+  resize: none;
+  overflow-y: auto;
+  cursor: text;
+}
+.md-edit[hidden] {
+  display: none;
+}
+.md-edit.is-empty::before {
+  content: attr(data-placeholder);
+  position: absolute;
+  inset: 0.6rem 0.7rem auto;
+  color: var(--soft);
+  pointer-events: none;
+}
+.md-edit > :first-child {
+  margin-top: 0;
+}
+.md-edit > :last-child {
+  margin-bottom: 0;
+}
+.md-edit p,
+.md-edit div,
+.md-edit ul,
+.md-edit ol,
+.md-edit blockquote {
+  margin: 0 0 0.5em;
+}
+.md-edit ul,
+.md-edit ol {
+  padding-inline-start: 1.5em;
+}
+.md-edit li > ul,
+.md-edit li > ol,
+.md-edit ul > ul,
+.md-edit ol > ol,
+.md-edit ul > ol,
+.md-edit ol > ul {
+  margin: 0.15em 0 0;
+}
+.md-edit blockquote {
+  padding: 0.1em 0.8em;
+  border-inline-start: 3px solid var(--kin);
+  color: var(--muted, inherit);
+}
+.md-edit .md-ind-1 {
+  margin-inline-start: 2em;
+}
+.md-edit .md-ind-2 {
+  margin-inline-start: 4em;
+}
+.md-edit .md-ind-3 {
+  margin-inline-start: 6em;
+}
+.md-edit .md-ind-4,
+.md-edit .md-ind-5 {
+  margin-inline-start: 8em;
+}
 
 /* ---------- 手機／平板：回原文（ADR 0058） ---------- */
 .back-strip,

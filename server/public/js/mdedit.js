@@ -1,6 +1,8 @@
 // 留言編輯區的樣式工具列（ADR 0056）。純函式回傳「編輯描述」{from,to,text,selStart,selEnd}：
 // 把原文字的 [from,to) 換成 text，並把選取範圍設成 [selStart,selEnd)。瀏覽器端再用 execCommand
 // 套用（這樣 Ctrl+Z 可以復原），不支援時退回 setRangeText。
+import { createEditor } from './wysiwyg.js';
+
 const LIST_PREFIX = /^([ \t\u3000]*)(?:[-*•]|\d{1,3}[.)])[ \t]+/;
 const BULLET = /^[ \t\u3000]*[-*•][ \t]+/;
 const NUMBER = /^[ \t\u3000]*\d{1,3}[.)][ \t]+/;
@@ -159,13 +161,42 @@ function apply(ta, edit) {
   ta.setSelectionRange(edit.selStart, edit.selEnd);
 }
 
-/** 在 textarea 上方加一列樣式按鈕；回傳工具列元素。 */
+const PLAIN_KEY = 'buddha.cm.plain';
+const readPlain = () => {
+  try {
+    return localStorage.getItem(PLAIN_KEY) === '1';
+  } catch {
+    return false;
+  }
+};
+const savePlain = (on) => {
+  try {
+    localStorage.setItem(PLAIN_KEY, on ? '1' : '0');
+  } catch {
+    // 略過
+  }
+};
+
+/**
+ * 在 textarea 上方加一列樣式按鈕；預設把 textarea 換成所見即所得編輯區（wysiwyg.js），
+ * 「純文字」開關可退回直接編輯 Markdown 標記。回傳工具列元素。
+ */
 export function attachToolbar(ta) {
   const bar = document.createElement('div');
   bar.className = 'md-toolbar';
   bar.setAttribute('role', 'toolbar');
   bar.setAttribute('aria-label', '文字樣式');
-  const run = (tool) => apply(ta, tool.run(ta.value, ta.selectionStart, ta.selectionEnd));
+  let visual = null;
+  try {
+    visual = createEditor(ta);
+  } catch {
+    visual = null; // 瀏覽器不支援就維持純文字
+  }
+  const run = (tool) => {
+    if (visual?.isVisible()) visual.run(tool.id);
+    else apply(ta, tool.run(ta.value, ta.selectionStart, ta.selectionEnd));
+  };
+  const buttons = new Map();
   for (const t of TOOLS) {
     const b = document.createElement('button');
     b.type = 'button';
@@ -175,6 +206,7 @@ export function attachToolbar(ta) {
     b.title = t.title;
     b.addEventListener('mousedown', (e) => e.preventDefault()); // 不搶走輸入框的焦點與選取
     b.addEventListener('click', () => run(t));
+    buttons.set(t.id, b);
     bar.append(b);
   }
   ta.addEventListener('keydown', (e) => {
@@ -185,6 +217,39 @@ export function attachToolbar(ta) {
     e.preventDefault();
     run(tool);
   });
+  if (visual) {
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'btn btn-small md-mode';
+    toggle.title = '切換成純文字：直接看到並編輯 **粗體**、- 項目 等標記';
+    toggle.addEventListener('mousedown', (e) => e.preventDefault());
+    const paint = () => {
+      const plain = !visual.isVisible();
+      toggle.textContent = '純文字';
+      toggle.setAttribute('aria-pressed', String(plain));
+      toggle.classList.toggle('is-on', plain);
+      for (const [id, b] of buttons) {
+        b.classList.remove('is-on');
+        b.removeAttribute('aria-pressed');
+        if (!plain && ['bold', 'italic', 'bullet', 'number', 'quote'].includes(id)) {
+          const on = !!visual.state()[id];
+          b.classList.toggle('is-on', on);
+          b.setAttribute('aria-pressed', String(on));
+        }
+      }
+    };
+    visual.onChange(paint);
+    toggle.addEventListener('click', () => {
+      const plain = visual.isVisible(); // 目前是所見即所得 → 切到純文字
+      visual.setVisible(!plain);
+      savePlain(plain);
+      paint();
+      ta.focus();
+    });
+    bar.append(toggle);
+    visual.setVisible(!readPlain());
+    paint();
+  }
   ta.before(bar);
   return bar;
 }
