@@ -176,7 +176,7 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
     const v = await me(req);
     return classesPage(v, await classList(v), flash);
   };
-  const renderClass = async (req: FastifyRequest, flash?: Flash | null) => {
+  const renderClass = async (req: FastifyRequest, flash?: Flash | null, invite?: string) => {
     const v = await me(req);
     // 重新讀取（可能剛被改名／封存）
     const cls = (await getClass(deps.pool, classOf.get(req)!.id)) ?? classOf.get(req)!;
@@ -205,6 +205,10 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       invites: v.isOwner ? invites : invites.filter((i) => i.role === 'member'),
       baseUrl: deps.baseUrl,
       flash,
+      inviteFlashRole:
+        !cls.archived && (invite === 'member' || (invite === 'leader' && v.isOwner))
+          ? invite
+          : undefined,
     });
   };
 
@@ -450,8 +454,15 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       return finish(req, reply, r, here(req), (f) => renderClass(req, f));
     };
 
-  app.get('/admin/classes/:id', classLeader, async (req, reply) =>
-    page(reply, 200, await renderClass(req, takeFlash(req, reply, deps.baseUrl))),
+  app.get<{ Querystring: { invite?: string } }>(
+    '/admin/classes/:id',
+    classLeader,
+    async (req, reply) =>
+      page(
+        reply,
+        200,
+        await renderClass(req, takeFlash(req, reply, deps.baseUrl), req.query.invite),
+      ),
   );
   app.post(
     '/admin/classes/:id',
@@ -497,11 +508,15 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
   });
 
   // 邀請連結（成員連結：班長與站主；班長連結只有站主，由服務層檢查）
-  app.post(
-    '/admin/classes/:id/invites',
-    classLeader,
-    classAction((req, a, id) => createInvite(deps.pool, a, id, bodyOf(req).role)),
-  );
+  app.post('/admin/classes/:id/invites', classLeader, async (req, reply) => {
+    const role = bodyOf(req).role;
+    const result = await createInvite(deps.pool, actorOf(await me(req)), classId(req), role);
+    const location =
+      role === 'member' || role === 'leader'
+        ? `${here(req)}?invite=${role}#invite-${role}`
+        : here(req);
+    return finish(req, reply, result, location, (f) => renderClass(req, f));
+  });
   app.post('/admin/classes/:id/invites/:inviteId/revoke', classLeader, async (req, reply) => {
     const iid = parseId((req.params as { inviteId: string }).inviteId);
     if (iid === null) return notFound(req, reply);

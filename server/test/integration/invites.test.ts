@@ -60,6 +60,7 @@ describe('產生與作廢', () => {
     const s = await h.login(EMAILS.leaderA);
     const r = await s.post(`/admin/classes/${h.classes.a}/invites`, { role: 'member' });
     expect(r.statusCode).toBe(303);
+    expect(r.headers.location).toBe(`/admin/classes/${h.classes.a}?invite=member#invite-member`);
     const [row] = await h.q(
       `SELECT token, role, round(extract(epoch FROM expires_at - created_at) / 86400)::int AS days, length(token) AS len
          FROM class_invites WHERE class_id = $1`,
@@ -85,9 +86,11 @@ describe('產生與作廢', () => {
     const other = await lead.post(`/admin/classes/${h.classes.b}/invites`, { role: 'member' });
     expect(other.statusCode).toBe(404);
     const owner = await h.login(EMAILS.owner);
-    expect(
-      (await owner.post(`/admin/classes/${h.classes.a}/invites`, { role: 'leader' })).statusCode,
-    ).toBe(303);
+    const created = await owner.post(`/admin/classes/${h.classes.a}/invites`, { role: 'leader' });
+    expect(created.statusCode).toBe(303);
+    expect(created.headers.location).toBe(
+      `/admin/classes/${h.classes.a}?invite=leader#invite-leader`,
+    );
     expect(await activeToken(h.classes.a, 'leader')).toBeDefined();
     // 班長看不到班長連結
     const view = await lead.get(`/admin/classes/${h.classes.a}`);
