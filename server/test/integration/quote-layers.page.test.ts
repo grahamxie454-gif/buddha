@@ -91,11 +91,18 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(tracks.every((t) => (t.audioUrl ?? '').includes('/volumeMedia/B000028/'))).toBe(true);
   });
 
-  it('鳳山寺版、廣海明月分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）', async () => {
+  it('鳳山寺版、廣海明月、止觀初探分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）', async () => {
     const fs = (await new Browser(app).get('/lamrim/2.1/layer/fengshan/?fragment=1')).body;
     expect(fs).toMatch(/<audio[^>]*data-wired="1"/);
     const gm = (await new Browser(app).get('/lamrim/2.1/layer/ghmy/?fragment=1')).body;
     expect(gm).toMatch(/<audio[^>]*data-wired="1"/);
+    const zr = (await new Browser(app).get('/lamrim/Z3/layer/zhenru/?fragment=1')).body;
+    expect(zr).toMatch(/<audio[^>]*data-wired="1"/);
+    // 只有 YouTube 的那一講（0096）仍是連結
+    const yt = (
+      await new Browser(app).get('/lamrim/Z6.2.1.3.2.1.2.1.2.1.3/layer/zhenru/?fragment=1')
+    ).body;
+    expect(yt).toMatch(/<a href="https:\/\/youtu\.be\//);
   });
 
   it('沒有這幾層的段落：沒有第二、三、四條播放列，原文沒有 data-g／data-z／data-f', async () => {
@@ -106,12 +113,13 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(body).not.toMatch(/ data-[gzf]="/);
   });
 
-  it('各分頁的底部播放列與各卷原播放條：日常講記、鳳山寺版、廣海明月在有播放列時隱藏原播放條', async () => {
+  it('各分頁的底部播放列與各卷原播放條：四層在有播放列時都隱藏原播放條（YouTube 連結不是播放條，保留）', async () => {
     const css = await new Browser(app).get('/static/css/reader.css');
     expect(css.body).toMatch(/\[data-layer='jiangji'\] \.lect-audio\[data-wired\]/);
     expect(css.body).not.toMatch(/body:has\(#lect-bar\) \.lect-audio\[data-wired\]/);
     // 鳳山寺版（ADR 0067）比照日常講記：有底部播放列就隱藏各則的原播放條
     expect(css.body).toMatch(/\[data-layer='fengshan'\] \.lect-audio\[data-wired\]/);
     expect(css.body).toMatch(/\[data-layer='ghmy'\] \.lect-audio\[data-wired\]/);
+    expect(css.body).toMatch(/\[data-layer='zhenru'\] \.lect-audio\[data-wired\]/);
   });
 });
