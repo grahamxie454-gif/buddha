@@ -197,25 +197,27 @@ test.describe('經典首頁與科判樹（3.5-2、14）', () => {
     await expect(page.locator(`[id="${id}"]`)).toBeInViewport();
   });
 
-  test('繼續閱讀：讀過某段後回到經典首頁與入口出現橫幅，清除 localStorage 後消失', async ({
+  test('繼續閱讀：訪客讀過某段後，經典首頁與入口都不顯示閱讀點，舊版的本機紀錄也會被清掉（ADR 0069）', async ({
     page,
   }) => {
+    // 舊版留在瀏覽器本機的紀錄（可能是同一台瀏覽器上別人的）
     await page.goto('/lamrim/');
-    await expect(page.locator('#resume')).toBeHidden();
+    await page.evaluate(() =>
+      localStorage.setItem(
+        'buddha:progress:lamrim',
+        JSON.stringify({ id: 'Z1', title: '別人讀的', at: Date.now() }),
+      ),
+    );
+    await page.goto('/lamrim/');
+    await expect(page.locator('#resume')).toHaveCount(0);
+    await page.goto('/');
+    await expect(page.locator('[data-resume-for]')).toHaveCount(0);
     await page.goto('/lamrim/Z1/');
-    const title = await page.locator('h1').innerText();
     await page.goto('/lamrim/');
-    const banner = page.locator('#resume');
-    await expect(banner).toBeVisible();
-    await expect(banner.getByRole('link')).toHaveAttribute('href', '/lamrim/Z1/');
-    await expect(banner).toContainText(title);
+    await expect(page.locator('#resume')).toHaveCount(0);
     await page.goto('/');
-    await expect(page.locator('[data-resume-for="lamrim"]')).toBeVisible();
-    await page.evaluate(() => localStorage.clear());
-    await page.goto('/lamrim/');
-    await expect(page.locator('#resume')).toBeHidden();
-    await page.goto('/');
-    await expect(page.locator('[data-resume-for="lamrim"]')).toBeHidden();
+    await expect(page.locator('[data-resume-for]')).toHaveCount(0);
+    expect(await page.evaluate(() => localStorage.getItem('buddha:progress:lamrim'))).toBeNull();
   });
 });
 

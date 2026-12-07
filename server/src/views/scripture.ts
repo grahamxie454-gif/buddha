@@ -63,14 +63,12 @@ export function scripturePage(d: ScripturePageData): string {
     }
     ${
       d.resume
-        ? html`<p class="resume" id="resume" data-server="1">
+        ? html`<p class="resume" id="resume">
             繼續閱讀上次的段：<a href="/${code}/${d.resume.segId}/" id="resume-link"
               >〈${d.resume.title}〉</a
             >
           </p>`
-        : html`<p class="resume" id="resume" hidden>
-            繼續閱讀上次的段：<a href="/${code}/" id="resume-link"></a>
-          </p>`
+        : ''
     }
     <section aria-labelledby="h-sections">
       <h2 id="h-sections">篇章</h2>

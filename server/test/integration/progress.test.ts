@@ -92,7 +92,7 @@ describe('繼續閱讀存伺服器', () => {
     expect(res.json()).toMatchObject({ scripture: 'mini', segment: '1.2' });
     const dev2 = await anotherDevice('a@example.com');
     const home = await dev2.b.get('/mini/');
-    expect(home.body).toMatch(/id="resume"(?![^>]*\bhidden)[^>]*>/);
+    expect(home.body).toContain('id="resume"');
     expect(home.body).toMatch(
       /id="resume-link"[^>]*href="\/mini\/1\.2\/"|href="\/mini\/1\.2\/"[^>]*id="resume-link"/,
     );
@@ -107,12 +107,15 @@ describe('繼續閱讀存伺服器', () => {
     );
   });
 
-  it('只能寫自己的紀錄：忽略 body 裡的 user_id；B 看不到 A 的進度；訪客沒有橫幅資料', async () => {
+  it('只能寫自己的紀錄：忽略 body 裡的 user_id；B 看不到 A 的進度；訪客沒有橫幅與卡片閱讀點', async () => {
     await put(a, { scripture: 'mini', segment: '1.2', user_id: bob.id, userId: bob.id });
     expect(await q('SELECT user_id FROM reading_progress')).toEqual([{ user_id: String(a.id) }]);
     expect((await bob.b.get('/mini/')).body).not.toContain('href="/mini/1.2/" id="resume-link"');
-    expect((await bob.b.get('/mini/')).body).toMatch(/id="resume"[^>]*\bhidden/);
-    expect((await env.browser().get('/mini/')).body).toMatch(/id="resume"[^>]*\bhidden/);
+    // 沒有自己紀錄的登入者與訪客：根本不輸出橫幅與卡片上的閱讀點（ADR 0069）
+    expect((await bob.b.get('/mini/')).body).not.toContain('id="resume"');
+    expect((await env.browser().get('/mini/')).body).not.toContain('id="resume"');
+    expect((await bob.b.get('/')).body).not.toContain('data-resume-for');
+    expect((await env.browser().get('/')).body).not.toContain('data-resume-for');
   });
 
   it('GET 段落頁不會改動進度（GET 不改資料）', async () => {

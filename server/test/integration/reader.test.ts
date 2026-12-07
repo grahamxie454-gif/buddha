@@ -123,9 +123,9 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
     }
   });
 
-  it('有講記的段標示「有講記」；繼續閱讀橫幅預設隱藏', async () => {
+  it('有講記的段標示「有講記」；訪客沒有繼續閱讀橫幅（ADR 0069）', async () => {
     expect(body).toContain('有講記');
-    expect(body).toMatch(/id="resume"[^>]*hidden/);
+    expect(body).not.toContain('id="resume"');
   });
 
   it('/lamrim 轉址到 /lamrim/；不存在的經典 404', async () => {

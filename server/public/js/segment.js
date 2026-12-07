@@ -18,8 +18,8 @@ initStickyHead();
 
 const reader = document.querySelector('.reader');
 if (reader) {
-  const { scripture, segId, segTitle, defaultLayer, syncLayer, jumpLayer } = reader.dataset;
-  if (scripture && segId && segTitle) saveProgress(scripture, segId, segTitle);
+  const { scripture, segId, defaultLayer, syncLayer, jumpLayer } = reader.dataset;
+  if (scripture && segId) saveProgress(scripture, segId);
   initPageLine();
   const tabs = initTabs(defaultLayer, jumpLayer || syncLayer || undefined);
   if (syncLayer) initSync(tabs, syncLayer, jumpLayer || undefined);
