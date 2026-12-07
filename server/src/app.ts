@@ -17,6 +17,7 @@ import { meRoutes } from './routes/me.js';
 import { progressRoutes } from './routes/progress.js';
 import { lectureFixRoutes } from './routes/lectureFix.js';
 import { weeklyRoutes } from './routes/weekly.js';
+import { guideRoutes } from './routes/guide.js';
 import { healthRoutes } from './routes/health.js';
 import { homeRoutes } from './routes/home.js';
 import { pwaRoutes } from './routes/pwa.js';
@@ -263,6 +264,7 @@ export async function buildApp(deps: AppDeps): Promise<FastifyInstance> {
   await app.register(adminRoutes, routeDeps);
   await app.register(homeRoutes, routeDeps);
   // 書本頁（/:code/、/:code/:segId/）放在固定路徑之後；固定路徑在路由器中優先於參數路徑
+  await app.register(guideRoutes, routeDeps);
   await app.register(scriptureRoutes, routeDeps);
   await app.register(segmentRoutes, routeDeps);
 

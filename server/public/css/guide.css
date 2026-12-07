@@ -1,0 +1,306 @@
+/* 「如何學習廣論」導讀頁與科判總覽圖（ADR 0066）。五個篇章各一色，深淺色各有一組對比足夠的色。 */
+.page-guide {
+  --c-daoqian: #4b5d8f;
+  --c-xiashi: #3f7d5a;
+  --c-zhongshi: #a0702a;
+  --c-shangshi: #a8453f;
+  --c-zhiguan: #6b4a9a;
+  --c-liang: #2f8f5b;
+}
+@media (prefers-color-scheme: dark) {
+  .page-guide {
+    --c-daoqian: #8fa3dc;
+    --c-xiashi: #7fcf9f;
+    --c-zhongshi: #e0b26a;
+    --c-shangshi: #f09a92;
+    --c-zhiguan: #c3a6f0;
+    --c-liang: #7fcf9f;
+  }
+}
+
+.page-guide .site-main {
+  max-width: 74rem;
+}
+.guide h2 {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  margin: 2.2rem 0 0.6rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+.gcrumb {
+  font-size: 0.9rem;
+  color: var(--soft);
+  margin: 0;
+}
+.glead {
+  font-size: 1.1rem;
+  color: var(--soft);
+  margin: 0 0 1.2rem;
+  max-width: 46em;
+}
+.gnote {
+  font-size: 0.85rem;
+  color: var(--soft);
+  border-left: 3px solid var(--kin);
+  padding: 0.2rem 0.8rem;
+  margin: 0 0 1.5rem;
+}
+
+/* 標籤 */
+.gtag {
+  display: inline-block;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.22rem 0.45rem;
+  border-radius: 999px;
+  margin-left: 0.4rem;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid;
+}
+.gtag.li {
+  border-color: var(--soft);
+  color: var(--soft);
+}
+.gtag.xiu {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.gtag.both {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: linear-gradient(90deg, transparent 50%, color-mix(in srgb, var(--accent) 30%, transparent) 50%);
+}
+.gtag.liang {
+  border-color: var(--c-liang);
+  color: var(--c-liang);
+  font-weight: 700;
+}
+.glegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  font-size: 0.9rem;
+  margin: 0.4rem 0 1rem;
+  align-items: center;
+}
+.glegend .gtag {
+  margin-left: 0;
+}
+
+/* 總覽圖：五個篇章色塊 */
+.gmap {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.7rem;
+  align-items: start;
+}
+.gblk {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-top: 6px solid var(--cc);
+  border-radius: 8px;
+  padding: 0.7rem 0.8rem;
+}
+.gblk-daoqian {
+  --cc: var(--c-daoqian);
+}
+.gblk-xiashi {
+  --cc: var(--c-xiashi);
+}
+.gblk-zhongshi {
+  --cc: var(--c-zhongshi);
+}
+.gblk-shangshi {
+  --cc: var(--c-shangshi);
+}
+.gblk-zhiguan {
+  --cc: var(--c-zhiguan);
+}
+.gblk-h {
+  list-style: none;
+  cursor: pointer;
+}
+.gblk-h::-webkit-details-marker {
+  display: none;
+}
+.gblk-h h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--cc);
+}
+.ggoal {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.gmeta {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--soft);
+}
+.gsub {
+  font-size: 0.83rem;
+  color: var(--soft);
+  margin: 0.4rem 0 0.5rem;
+}
+.gtr,
+.gtr ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.gtr ul {
+  margin-left: 0.9rem;
+  border-left: 2px solid color-mix(in srgb, var(--cc) 40%, transparent);
+  padding-left: 0.5rem;
+}
+.gtr li {
+  margin: 0.15rem 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.gtr summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.2rem 0;
+}
+.gtr summary::-webkit-details-marker {
+  display: none;
+}
+.gtr summary::before {
+  content: '▸';
+  display: inline-block;
+  width: 1em;
+  color: var(--cc);
+}
+.gtr details[open] > summary::before {
+  content: '▾';
+}
+.gtr li.leaf {
+  padding: 0.2rem 0 0.2rem 1em;
+}
+.nid {
+  font-size: 0.7rem;
+  color: var(--soft);
+  margin-right: 0.35rem;
+}
+.gpg {
+  font-size: 0.72rem;
+  color: var(--soft);
+  margin-left: 0.35rem;
+}
+.gtr a {
+  color: var(--fg);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--soft);
+}
+.gtr a:hover {
+  border-bottom-style: solid;
+  color: var(--accent);
+}
+
+/* 其餘區塊 */
+.gaxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+.gtwo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+.gcard {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+}
+.gcard h3 {
+  margin: 0 0 0.3rem;
+  font-family: var(--serif);
+}
+.gcard p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+}
+.gtable-wrap {
+  overflow-x: auto;
+}
+.gtable {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper);
+  font-size: 0.95rem;
+}
+.gtable th,
+.gtable td {
+  border: 1px solid var(--rule);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+.gtable thead th,
+.gtable tbody th {
+  background: color-mix(in srgb, var(--kin) 22%, var(--paper));
+}
+.gtips li {
+  margin: 0.5rem 0;
+}
+.gcta {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 1100px) {
+  .gmap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .gmap,
+  .gaxes,
+  .gtwo {
+    grid-template-columns: 1fr;
+  }
+  .gtable {
+    font-size: 0.85rem;
+  }
+  .gtable th,
+  .gtable td {
+    padding: 0.4rem;
+  }
+}
+
+/* 入口卡片（經典首頁） */
+.guide-card {
+  display: block;
+  margin: 0.8rem 0;
+  padding: 0.8rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--accent);
+  border-left-width: 6px;
+  border-radius: 8px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.guide-card:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--kin) 14%, var(--paper));
+}
+.guide-card strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.guide-card span {
+  font-size: 0.9rem;
+  color: var(--soft);
+}

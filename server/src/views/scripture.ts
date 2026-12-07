@@ -10,6 +10,7 @@ import {
 } from '../services/weekly.js';
 import { html, type Raw } from './html.js';
 import { renderPage } from './layout.js';
+import { GUIDE_SCRIPTURE } from '../content/lamrimGuide.js';
 
 function sectionCard(section: SectionInfo): Raw {
   const pages = section.pageRange
@@ -44,6 +45,14 @@ export function scripturePage(d: ScripturePageData): string {
   const body = html`<div class="scripture-home" data-scripture="${code}">
     <h1>${catalog.scripture.title}</h1>
     <p class="lead">逐段對讀原文、四家合註與講記。文本取自大慈恩月光藏，見頁尾聲明。</p>
+    ${
+      code === GUIDE_SCRIPTURE
+        ? html`<a class="guide-card" href="/${code}/guide/"
+            ><strong>如何學習廣論</strong
+            ><span>全書地圖、教理與修法怎麼分、有效率的學法。第一次來，先看這一頁。</span></a
+          >`
+        : ''
+    }
     ${
       d.weekly
         ? html`<p class="weekly-banner">
@@ -80,7 +89,7 @@ export function scripturePage(d: ScripturePageData): string {
     description: `${catalog.scripture.title}：篇章與科判目錄，逐段對讀原文、合註與講記。`,
     viewer: d.viewer,
     path: `/${code}/`,
-    styles: ['reader.css'],
+    styles: code === GUIDE_SCRIPTURE ? ['reader.css', 'guide.css'] : ['reader.css'],
     scripts: ['scripture.js'],
     bodyClass: 'page-scripture',
     body,

@@ -19,6 +19,17 @@ function onPath(node: TreeNode, current: TreeNode | undefined): boolean {
   return false;
 }
 
+/** 抽屜預設展開到第三層（只開第一、二層的節點）；經典首頁維持只展開最上層。 */
+const DRAWER_OPEN_DEPTH = 2;
+function depthOf(node: TreeNode): number {
+  let d = 1;
+  for (let p = node.parent; p; p = p.parent) d++;
+  return d;
+}
+function defaultOpen(node: TreeNode, o: TreeOptions): boolean {
+  return o.mode === 'drawer' && depthOf(node) <= DRAWER_OPEN_DEPTH;
+}
+
 function label(node: TreeNode, extra: Raw | string = ''): Raw {
   return html`<span class="kp-id">${node.nodeId}</span
     ><span class="kp-title">${node.title}</span>${extra}`;
@@ -70,7 +81,7 @@ function renderNode(node: TreeNode, o: TreeOptions): Raw {
   if (node.children.length === 0) {
     return html`<li class="kp-node" id="${id}"><span class="kp-label">${label(node)}</span></li>`;
   }
-  const open = node.parent === null || onPath(node, o.current);
+  const open = node.parent === null || onPath(node, o.current) || defaultOpen(node, o);
   return html`<li class="kp-node" id="${id}">
     <details class="kp-group" data-node="${node.nodeId}" ${open ? html`open` : ''}>
       <summary class="kp-label">${label(node)}</summary>
