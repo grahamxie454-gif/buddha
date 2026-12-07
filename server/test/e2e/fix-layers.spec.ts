@@ -105,6 +105,62 @@ test.describe('止觀初探', () => {
 });
 
 test.describe('廣海明月', () => {
+  test('科判可點選定位、鍵盤選取、修正儲存與還原，正文對應維持原值', async ({ page }) => {
+    await asUser(page, 'owner@example.com', GM_SEG);
+    await page.locator('#tab-ghmy').click();
+    const heading = page.locator('#yuanwen-content .sn[data-outline]').first();
+    await expect(heading).toHaveAttribute('data-ga', '1');
+    const bodyRefs = () =>
+      page
+        .locator('#yuanwen-content .sn:not([data-outline])')
+        .evaluateAll((els) =>
+          els.map((el) => [el.getAttribute('data-n'), el.getAttribute('data-g')]),
+        );
+    const original = await bodyRefs();
+    await heading.click();
+    await expect(heading).toHaveClass(/is-g-sel/);
+    await heading.focus();
+    await heading.press('Enter');
+    await expect(heading).toHaveClass(/is-g-sel/);
+    await page.locator('#gm-lb-fix-open').click();
+    await heading.click();
+    await expect(page.locator('#gm-lb-fix-msg')).toContainText('已選科判');
+    await expect(heading).toHaveClass(/is-fix-range/);
+    // 挑出有文字區塊的段落，避開純時間標記。
+    const index = await page.evaluate(() => {
+      const bar = document.getElementById('gm-lect-bar')!;
+      const tracks = JSON.parse(bar.dataset.tracks!) as { ord: number; blocks: number[][] }[];
+      const paras = [...document.querySelectorAll('#panel-ghmy details.lect .content > p')];
+      return paras.findIndex((p) => {
+        const item = p.closest<HTMLElement>('details.lect')!;
+        const markers = [...item.querySelectorAll('.content span.tc')];
+        const block = markers.filter(
+          (m) => m.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING,
+        ).length;
+        return Boolean(tracks.find((t) => t.ord === Number(item.dataset.ord))?.blocks[block]?.[2]);
+      });
+    });
+    expect(index).toBeGreaterThanOrEqual(0);
+    await page.locator('#panel-ghmy details.lect .content > p').nth(index).click();
+    const saved = page.waitForResponse(
+      (r) => r.url().endsWith('/api/lecture-fix') && r.request().method() === 'PUT',
+    );
+    await page.locator('#gm-lb-fix-save').click();
+    expect((await saved).status()).toBe(200);
+    await expect(heading).toHaveAttribute('data-ga', '2');
+    const ref = await heading.getAttribute('data-g');
+    await page.reload();
+    await page.locator('#gm-lect-bar').waitFor({ state: 'attached' });
+    await expect(heading).toHaveAttribute('data-ga', '2');
+    await expect(heading).toHaveAttribute('data-g', ref!);
+    expect(await bodyRefs()).toEqual(original);
+    await page.locator('#tab-ghmy').click();
+    await page.locator('#gm-lb-fix-open').click();
+    await heading.click();
+    await page.locator('#gm-lb-fix-reset').click();
+    await expect(heading).toHaveAttribute('data-ga', '1');
+  });
+
   test('班長：廣海明月播放列有修正鈕；同學有「這句對錯了」；訪客都沒有', async ({ page }) => {
     await page.goto(GM_SEG);
     await page.locator('#gm-lect-bar').waitFor({ state: 'attached' });

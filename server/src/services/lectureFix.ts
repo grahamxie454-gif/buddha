@@ -2,6 +2,7 @@ import type pg from 'pg';
 import { withTx, type TxClient } from '../db/tx.js';
 import { writeAudit } from './audit.js';
 import { unitStartBlock } from '../importer/alignLecture.js';
+import { HEADING_N_START, loadLectureAnchors, type LectureAnchor } from './lectureHeadings.js';
 
 /**
  * 講記對應的人工修正與回報（ADR 0047）。
@@ -74,11 +75,36 @@ async function findSegment(
 function parseRange(from: unknown, to: unknown): [number, number] {
   const a = toInt(from);
   const b = toInt(to);
-  if (a === null || b === null || a < 1 || b < a) {
+  if (a === null || b === null || a < 1 || b < 1) {
     throw new FixError(400, '請指定要修正的起訖句（起句不可在迄句之後）。');
   }
-  if (b - a + 1 > MAX_RANGE) throw new FixError(400, `一次最多修正 ${MAX_RANGE} 句。`);
+  if (a < HEADING_N_START && b < HEADING_N_START) {
+    if (b < a) throw new FixError(400, '請指定要修正的起訖句（起句不可在迄句之後）。');
+    if (b - a + 1 > MAX_RANGE) throw new FixError(400, `一次最多修正 ${MAX_RANGE} 句。`);
+  }
   return [a, b];
+}
+
+async function fixSentences(db: Pick<pg.Pool, 'query'>, segmentId: number, a: number, b: number) {
+  const { rows } = await db.query<LectureAnchor>(
+    'SELECT n, excerpt FROM segment_sentences WHERE segment_id = $1 ORDER BY n',
+    [segmentId],
+  );
+  const { anchors } = await loadLectureAnchors(db, segmentId);
+  const excerpts = new Map(rows.map((s) => [s.n, s.excerpt]));
+  const ordered =
+    anchors.length > 0
+      ? anchors
+          .filter((s) => s.n >= HEADING_N_START || excerpts.has(s.n))
+          .map((s) => ({ n: s.n, excerpt: excerpts.get(s.n) ?? s.excerpt }))
+      : rows;
+  const start = ordered.findIndex((s) => s.n === a);
+  const end = ordered.findIndex((s) => s.n === b);
+  if (start < 0 || end < 0) throw new FixError(400, '找不到指定的句子，請重新整理頁面後再試。');
+  if (end < start) throw new FixError(400, '請指定要修正的起訖句（起句不可在迄句之後）。');
+  const selected = ordered.slice(start, end + 1);
+  if (selected.length > MAX_RANGE) throw new FixError(400, `一次最多修正 ${MAX_RANGE} 句。`);
+  return selected;
 }
 
 export interface FixInput {
@@ -110,12 +136,8 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
     const [a, b] = parseRange(input.from, input.to);
     const segmentId = await findSegment(db, code, segId);
 
-    const sents = await db.query<{ n: number; excerpt: string }>(
-      `SELECT n, excerpt FROM segment_sentences WHERE segment_id = $1 AND n BETWEEN $2 AND $3 ORDER BY n`,
-      [segmentId, a, b],
-    );
-    if (sents.rows.length !== b - a + 1)
-      throw new FixError(400, '找不到指定的句子，請重新整理頁面後再試。');
+    const sents = await fixSentences(db, segmentId, a, b);
+    const numbers = sents.map((s) => s.n);
 
     const lookup = async (ord: number) => {
       const it = await db.query<{ title: string | null; blocks: unknown }>(
@@ -161,8 +183,8 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
       to_item_title: string | null;
       to_block: number | null;
     }>(
-      `SELECT n, item_title, block, to_item_title, to_block FROM lecture_overrides WHERE segment_id = $1 AND layer = $4 AND n BETWEEN $2 AND $3 ORDER BY n`,
-      [segmentId, a, b, layerCode],
+      `SELECT n, item_title, block, to_item_title, to_block FROM lecture_overrides WHERE segment_id = $1 AND layer = $3 AND n = ANY($2::int[]) ORDER BY n`,
+      [segmentId, numbers, layerCode],
     );
     await db.query(
       `INSERT INTO lecture_overrides
@@ -174,8 +196,8 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
              excerpt = EXCLUDED.excerpt, set_by = EXCLUDED.set_by, set_at = now()`,
       [
         segmentId,
-        sents.rows.map((s) => s.n),
-        sents.rows.map((s) => s.excerpt),
+        numbers,
+        sents.map((s) => s.excerpt),
         row.title,
         block,
         actor.id,
@@ -187,8 +209,8 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
     // 這些句子的回報視為已處理
     await db.query(
       `UPDATE lecture_reports SET status = 'done', handled_by = $2, handled_at = now()
-        WHERE segment_id = $1 AND layer = $5 AND n BETWEEN $3 AND $4 AND status = 'open'`,
-      [segmentId, actor.id, a, b, layerCode],
+        WHERE segment_id = $1 AND layer = $4 AND n = ANY($3::int[]) AND status = 'open'`,
+      [segmentId, actor.id, numbers, layerCode],
     );
     await writeAudit(db, {
       actorId: actor.id,
@@ -212,7 +234,12 @@ export function setLectureOverride(pool: Pool, actor: FixActor, input: FixInput)
     });
     return {
       ok: true as const,
-      message: a === b ? `已修正第 ${a} 句。` : `已修正第 ${a}～${b} 句。`,
+      message:
+        a >= HEADING_N_START || b >= HEADING_N_START
+          ? `已修正所選的 ${sents.length} 個科判或原文句子。`
+          : a === b
+            ? `已修正第 ${a} 句。`
+            : `已修正第 ${a}～${b} 句。`,
     };
   });
 }
@@ -230,6 +257,7 @@ export function clearLectureOverride(
     if (!code || !segId) throw new FixError(400, '請指定經典與段。');
     const [a, b] = parseRange(input.from, input.to);
     const segmentId = await findSegment(db, code, segId);
+    const sents = await fixSentences(db, segmentId, a, b);
     const del = await db.query<{
       n: number;
       item_title: string;
@@ -237,9 +265,9 @@ export function clearLectureOverride(
       to_item_title: string | null;
       to_block: number | null;
     }>(
-      `DELETE FROM lecture_overrides WHERE segment_id = $1 AND layer = $4 AND n BETWEEN $2 AND $3
+      `DELETE FROM lecture_overrides WHERE segment_id = $1 AND layer = $3 AND n = ANY($2::int[])
        RETURNING n, item_title, block, to_item_title, to_block`,
-      [segmentId, a, b, layerCode],
+      [segmentId, sents.map((s) => s.n), layerCode],
     );
     if (del.rows.length === 0) {
       return { ok: true as const, message: '這些句子沒有人工修正，維持自動對應。' };
@@ -281,9 +309,11 @@ export async function loadOverrides(
   db: Pick<pg.Pool, 'query'>,
   segmentId: number,
   layer: FixLayer = 'jiangji',
+  anchors?: LectureAnchor[],
 ): Promise<OverrideRow[]> {
   const { rows } = await db.query<{
     n: number;
+    excerpt: string;
     ord: number;
     block: number;
     blocks: unknown;
@@ -292,21 +322,32 @@ export async function loadOverrides(
     to_title: string | null;
     to_blocks: unknown;
   }>(
-    `SELECT o.n, c.ord, o.block, c.meta->'blocks' AS blocks,
+    `SELECT o.n, o.excerpt, c.ord, o.block, c.meta->'blocks' AS blocks,
             c2.ord AS to_ord, o.to_block, o.to_item_title AS to_title, c2.meta->'blocks' AS to_blocks
        FROM lecture_overrides o
-       JOIN segment_sentences s ON s.segment_id = o.segment_id AND s.n = o.n AND s.excerpt = o.excerpt
+       LEFT JOIN segment_sentences s ON s.segment_id = o.segment_id AND s.n = o.n AND s.excerpt = o.excerpt
        JOIN layers l ON l.code = $2
        JOIN segment_layer_content c
          ON c.segment_id = o.segment_id AND c.layer_id = l.id AND c.title = o.item_title
        LEFT JOIN segment_layer_content c2
          ON c2.segment_id = o.segment_id AND c2.layer_id = l.id AND c2.title = o.to_item_title
-      WHERE o.segment_id = $1 AND o.layer = $2
+      WHERE o.segment_id = $1 AND o.layer = $2 AND (s.n IS NOT NULL OR o.n >= $3)
       ORDER BY o.n`,
-    [segmentId, layer],
+    [segmentId, layer, HEADING_N_START],
+  );
+  const headingExcerpts = new Map(
+    (
+      anchors ??
+      (rows.some((r) => r.n >= HEADING_N_START)
+        ? (await loadLectureAnchors(db, segmentId)).anchors
+        : [])
+    )
+      .filter((s) => s.n >= HEADING_N_START)
+      .map((s) => [s.n, s.excerpt]),
   );
   const out: OverrideRow[] = [];
   for (const r of rows) {
+    if (r.n >= HEADING_N_START && headingExcerpts.get(r.n) !== r.excerpt) continue;
     if (!Array.isArray(r.blocks) || (r.blocks as unknown[])[r.block] === undefined) continue;
     if (r.to_title !== null) {
       // 迄段的講次或區塊不見了：這筆修正失效
@@ -377,16 +418,12 @@ export function reportLecture(
     if (!code || !segId || n === null || n < 1) throw new FixError(400, '請先點選一句原文。');
     const note = clean(input.note).slice(0, 500) || null;
     const segmentId = await findSegment(db, code, segId);
-    const s = await db.query<{ excerpt: string }>(
-      `SELECT excerpt FROM segment_sentences WHERE segment_id = $1 AND n = $2`,
-      [segmentId, n],
-    );
-    if (!s.rows[0]) throw new FixError(400, '找不到這一句，請重新整理頁面後再試。');
+    const [sentence] = await fixSentences(db, segmentId, n, n);
     const ins = await db.query(
       `INSERT INTO lecture_reports (segment_id, layer, n, excerpt, reporter_id, class_id, note)
        VALUES ($1, $7, $2, $3, $4, $5, $6)
        ON CONFLICT (reporter_id, segment_id, layer, n) WHERE status = 'open' DO NOTHING`,
-      [segmentId, n, s.rows[0].excerpt, reporter.id, reporter.classId, note, layerCode],
+      [segmentId, n, sentence!.excerpt, reporter.id, reporter.classId, note, layerCode],
     );
     return {
       ok: true as const,

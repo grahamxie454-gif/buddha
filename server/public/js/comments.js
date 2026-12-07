@@ -403,6 +403,11 @@ export function initComments() {
   function track(e) {
     const t = e.target instanceof Element ? e.target.closest('.sn[data-n]') : null;
     if (!t) return;
+    if (t.dataset.outline) {
+      focus = null;
+      render();
+      return;
+    }
     const sel = getSelection();
     if (sel && !sel.isCollapsed && sel.toString().trim() !== '') return;
     const prev = focus;

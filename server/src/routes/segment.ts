@@ -1,6 +1,7 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { applyLectureOverrides, loadOverrides } from '../services/lectureFix.js';
 import { canFixLecture } from './lectureFix.js';
+import { markLectureHeadings } from '../services/lectureHeadings.js';
 import {
   layerSizes,
   loadContent,
@@ -80,21 +81,25 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     if (!rawYuanwen) throw new Error(`段 ${seg.segId} 缺少原文內容`);
     // 本週研討範圍涵蓋本段時，在原文的句子標記上加標示（只加屬性與標籤，不改文字）
     const band = bandOf(weekly, seg.segId);
-    const yuanwen = band
-      ? { ...rawYuanwen, html: markWeeklyBand(rawYuanwen.html, band) }
-      : rawYuanwen;
+    const marked = markLectureHeadings(
+      band ? markWeeklyBand(rawYuanwen.html, band) : rawYuanwen.html,
+    );
+    const yuanwen = {
+      ...rawYuanwen,
+      html: marked.html,
+    };
 
     // 日常老和尚講記：套用站主／班長的人工修正（ADR 0047）；原文有句子對到講記時，頁面底部加音檔播放列（ADR 0046）
     const lecLayer = layers.others.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
     let yuanwenOut = yuanwen;
     if (lecLayer) {
-      const ov = await loadOverrides(deps.pool, seg.id);
+      const ov = await loadOverrides(deps.pool, seg.id, 'jiangji', marked.anchors);
       if (ov.length > 0) yuanwenOut = { ...yuanwen, html: applyLectureOverrides(yuanwen.html, ov) };
     }
     // 廣海明月、止觀初探的人工修正（ADR 0061）：同樣在原文句子上改寫 data-g／data-z
     for (const code of ['ghmy', 'zhenru', 'fengshan'] as const) {
       if (!layers.others.some((l) => l.kind === 'lecture' && l.code === code)) continue;
-      const ov = await loadOverrides(deps.pool, seg.id, code);
+      const ov = await loadOverrides(deps.pool, seg.id, code, marked.anchors);
       if (ov.length > 0) {
         yuanwenOut = { ...yuanwenOut, html: applyLectureOverrides(yuanwenOut.html, ov, code) };
       }

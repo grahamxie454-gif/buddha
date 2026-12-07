@@ -19,6 +19,13 @@ export function initFix(o) {
   const attrA = `${attr}a`;
   const $ = (id) => document.getElementById(P + id);
   const byOrd = new Map(tracks.map((t) => [t.ord, t]));
+  const sentenceNumbers = [...frags.keys()];
+  const sentenceOrder = new Map(sentenceNumbers.map((n, i) => [n, i]));
+  const selectedNumbers = (from, to) =>
+    sentenceNumbers.slice(sentenceOrder.get(from), sentenceOrder.get(to) + 1);
+  const sentenceLabel = (n) => frags.get(n)?.[0]?.dataset.outline
+    ? `科判「${frags.get(n)[0].textContent.trim().slice(0, 30)}」`
+    : `第 ${n} 句`;
   const blocksOf = (ord) => byOrd.get(ord)?.blocks ?? [];
   /** 有文字的區塊序號（修正模式顯示「第幾段」用）。 */
   const textBlocks = (ord) =>
@@ -57,9 +64,9 @@ export function initFix(o) {
   }
 
   function markFixRange() {
+    const selected = new Set(fix?.from !== null && fix ? selectedNumbers(fix.from, fix.to ?? fix.from) : []);
     for (const [k, list] of frags) {
-      const on = fix && fix.from !== null && k >= fix.from && k <= (fix.to ?? fix.from);
-      for (const el of list) el.classList.toggle('is-fix-range', Boolean(on));
+      for (const el of list) el.classList.toggle('is-fix-range', selected.has(k));
     }
   }
 
@@ -68,8 +75,8 @@ export function initFix(o) {
     markFixRange();
     const parts = [];
     if (fix.from === null) parts.push('① 在原文點要修正的起句');
-    else if (fix.awaitEnd) parts.push(`已選第 ${fix.from} 句；再點迄句（只修這一句就按下一步）`);
-    else parts.push(fix.from === fix.to ? `已選第 ${fix.from} 句` : `已選第 ${fix.from}～${fix.to} 句`);
+    else if (fix.awaitEnd) parts.push(`已選${sentenceLabel(fix.from)}；再點迄句（只修這一句就按下一步）`);
+    else parts.push(fix.from === fix.to ? `已選${sentenceLabel(fix.from)}` : `已選${sentenceLabel(fix.from)}到${sentenceLabel(fix.to)}`);
     if (fix.from !== null) {
       const describe = (x) =>
         `${byOrd.get(x.ord)?.title ?? ''} 第 ${textBlocks(x.ord).indexOf(x.block) + 1} 段`;
@@ -114,8 +121,8 @@ export function initFix(o) {
       fix.to = n;
       fix.awaitEnd = true;
     } else {
-      fix.to = Math.max(fix.from, n);
-      fix.from = Math.min(fix.from, n);
+      [fix.from, fix.to] = sentenceOrder.get(fix.from) <= sentenceOrder.get(n)
+        ? [fix.from, n] : [n, fix.from];
       fix.awaitEnd = false;
     }
     updateFix();
@@ -188,7 +195,7 @@ export function initFix(o) {
     const key = targetEnd
       ? `${target.ord}.${target.block}~${targetEnd.ord}.${targetEnd.block}`
       : unitKey(target.ord, target.block);
-    for (let k = from; k <= to; k++) {
+    for (const k of selectedNumbers(from, to)) {
       for (const el of frags.get(k) ?? []) {
         el.dataset[attr] = key;
         el.dataset[attrA] = '2';

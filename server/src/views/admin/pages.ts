@@ -14,6 +14,7 @@ import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
 import type { InviteRole, InviteRow } from '../../services/invites.js';
 import type { FixLayer, ReportRow } from '../../services/lectureFix.js';
+import { HEADING_N_START } from '../../services/lectureHeadings.js';
 
 const FIX_LAYER_NAME: Record<FixLayer, string> = {
   jiangji: '日常講記',
@@ -1073,6 +1074,8 @@ export function auditPage(d: AuditPageData): string {
 // ---------- 講記回報（ADR 0047） ----------
 
 export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Flash | null) {
+  const location = (r: ReportRow) =>
+    `${r.segTitle} ${r.n >= HEADING_N_START ? '科判' : `第 ${r.n} 句`}`;
   const open = rows.filter((r) => r.status === 'open');
   const done = rows.filter((r) => r.status === 'done');
   const table = (list: ReportRow[], withAction: boolean) =>
@@ -1101,7 +1104,7 @@ export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Fl
                   <td>
                     <a
                       href="/${r.scripture}/${r.segId}/#${r.layer === 'jiangji' ? '' : `layer=${r.layer}&`}s=${r.n}"
-                      >${r.segTitle} 第 ${r.n} 句</a
+                      >${location(r)}</a
                     ><br /><span class="muted">${r.excerpt}…</span>
                   </td>
                   <td>${r.note ?? '—'}</td>
@@ -1115,9 +1118,7 @@ export function lectureReportsPage(viewer: Viewer, rows: ReportRow[], flash?: Fl
                           >
                             ${csrfField(viewer)}
                             <button class="btn btn-small" type="submit">
-                              標為已處理<span class="visually-hidden"
-                                >：${r.segTitle} 第 ${r.n} 句</span
-                              >
+                              標為已處理<span class="visually-hidden">：${location(r)}</span>
                             </button>
                           </form>
                         </td>`
