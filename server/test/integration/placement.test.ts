@@ -56,6 +56,10 @@ describe('applyArrangements（純函式）', () => {
     expect(out.warnings.join('\n')).toContain('B000211#999');
     expect(out.warnings.join('\n')).toContain('nope');
     expect(out.warnings.join('\n')).toContain('hezhu');
+    // 0067 在來源資料裡、卻不在任何自訂清單：警告「新講次沒顯示」；0049 只是被移去另一段，不警告
+    const newItem = out.warnings.filter((w) => w.includes('有新講次'));
+    expect(newItem.join('\n')).toContain('B000211#67');
+    expect(newItem.join('\n')).not.toContain('B000211#49');
     // 原始資料不被改動
     expect(titles(data, A)).toEqual(['0047', '0048', '0049', '0067']);
   });
