@@ -1,0 +1,51 @@
+{
+ "id": "volume-18308b5d-4f20-4474-aad4-b19b07da675c",
+ "type": "volume",
+ "volumeType": "text",
+ "version": "1.0",
+ "timestamp": "2021-07-21T05:28:31Z",
+ "volume": 0,
+ "work": "B000028",
+ "title": "前言",
+ "lang": "zh-hant",
+ "front": [],
+ "media": [],
+ "meta": {
+  "id": "volume-meta-data-3812dba0-e4c8-44c3-b493-eb7af1ca6d83"
+ },
+ "body": "<html>\n    <head>\n        <meta name=\"work\" content=\"B000028\"><meta name=\"volume\" content=\"0\">\n    </head>\n\n    <body class=\"amrtf-amec\" data-work=\"B000028\" data-volume=\"0\">\n        <h1 class=\"title1\">菩提道次第廣論手抄稿鳳山寺版</h1><span class=\"toc-anchor\" id=\"toc-anchor-154c4509-14e3-4272-b795-69e482d65bba\" data-toc-ids=\"[&quot;toc-dab63069-89ce-4cdd-8cf8-7b026b88ec42&quot;]\"></span><h2 class=\"title2\">出版說明</h2><p>《菩提道次第廣論》是由至尊宗喀巴大師（西元1357-1419），1402年於西藏熱振寺所造。本論源自彌勒菩薩所傳之《現觀莊嚴論》教授，並依循往昔印度智者頂嚴阿底峽尊者（西元982-1054）所造《菩提道炬論》中三士道之次第，詳盡闡述了從凡夫至成佛圓滿無謬之道次，故能總攝一切佛語扼要，兼以共下士、共中士、上士之調心次第引導，能令學者易於趣入諸佛密意，實為希欲成辦佛陀果位者最佳的實修教授寶典。</p><p>《菩提道次第廣論》最初是在康藏、甘肅、青海、蒙古等地區普遍弘傳，1931年法尊法師（西元1902-1980）遠赴拉薩求法，在大善知識安東格西座下學習此論，之後歷經三年分別在拉薩、仰光及重慶漢藏教理院，陸續翻譯校改，於1935年冬完成漢譯，為本論在漢地流傳之始。</p><p>日常老和尚一生親近佛教各宗派諸多大德耆宿，博通三藏，持戒精嚴，以多年的學修詳審觀察，深感此論之殊勝圓滿，誓願生生世世修學弘揚。之後從美國宣講乃至台灣，歷經種種困難，終於1988年在南普陀佛學院講述圓滿。　老和尚善觀現時漢地之緣起，以平實親切、深入淺出的講說，使欲學修者易於理解、受持，並推展研討共學模式，配合集資淨障，將所學之知見在平時生活中能夠付諸實踐，成辦生生增上的善淨之業。至今已推廣到世界各地，啟迪了無數迷茫的心靈。</p><p>老和尚於南普陀佛學院正式宣講之《菩提道次第廣論》，共一百六十卷錄音帶，至今廣為流傳，由弟子將文字稿彙集成《菩提道次第廣論手抄稿》南普陀版，共二十冊。後於1996年，　老和尚駐錫新竹鳳山寺期間，再度宣講本論至中士道，共七十二堂課，增補諸多對於文義的精要消釋，及持續精勤依師聞思修行的深刻體驗。其後亦由弟子恭錄成此《菩提道次第廣論手抄稿》鳳山寺版，共九冊。書內之卷數及時間是依原音檔作標記。音檔下載：台北市福智佛教基金會網站 http://www.buddhism.blisswisdom.org/。</p><p>此書由眾多僧俗弟子共同努力，歷時多年謄稿、校潤而成，儘可能完全地保留　老和尚說法時之語句，然以管窺天，錯漏之處仍屬難免，敬祈諸方大德不吝賜教。願此甘露法音遍傳，普潤一切有情。並祈願　老和尚早日乘願再來，引領群萌直至成就無上菩提！</p><p class=\"text-right\">月稱光明寺編輯群　謹識</p><p class=\"text-right\">二○一七年五月三日</p>\n    </body>\n</html>",
+ "secret": 0,
+ "permission": "PUBLIC",
+ "coverList": [],
+ "imgList": [],
+ "meta_data": [],
+ "pdf": null,
+ "keywords": [],
+ "_view_count_link": "https://amec-api.amec.amrtf.org/hits/volume/B000028/0",
+ "_style_sheet": [
+  {
+   "id": "work-theme-47cdfaeb-efc1-4465-9a42-86a2fa0f4ebe",
+   "theme": "main",
+   "label": "主要",
+   "isDefault": true,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000028/css/main.css"
+  },
+  {
+   "id": "work-theme-d33a0ebe-0296-4788-8f26-9279fe849f52",
+   "theme": "dark",
+   "label": "深色",
+   "isDefault": false,
+   "src": "https://cdn.amec.amrtf.org/asset/work/B000028/css/dark.css"
+  }
+ ],
+ "revisionDesc": [
+  {
+   "id": "4bafd104-bb64-4e69-bc77-5d96de96d339",
+   "type": "revisionDesc",
+   "when": "2021-07-21T05:28:31Z",
+   "version": "1.0",
+   "who": "fabao10",
+   "text": "初版"
+  }
+ ]
+}

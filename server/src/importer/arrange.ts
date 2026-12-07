@@ -56,6 +56,14 @@ export function applyArrangements(
     return p;
   };
 
+  // 站主清單裡出現過的講次（同一層）：來源有、但完全沒出現在任何清單的，是新加進資料的講次
+  const listedByLayer = new Map<string, Set<string>>();
+  for (const a of arrangements) {
+    let set = listedByLayer.get(a.layerCode);
+    if (!set) listedByLayer.set(a.layerCode, (set = new Set()));
+    for (const k of a.items) set.add(itemKey(k));
+  }
+
   const replaced = new Map<string, SegmentFileData>();
   for (const a of arrangements) {
     const layer = layerByCode.get(a.layerCode);
@@ -90,6 +98,13 @@ export function applyArrangements(
         continue;
       }
       out.push({ ...moved, range: MOVED_IN_NOTE });
+    }
+    for (const key of own.keys()) {
+      if (!seen.has(key) && !listedByLayer.get(a.layerCode)?.has(key)) {
+        warnings.push(
+          `講次排列：段 ${a.segId} 的來源資料有新講次「${key}」，但不在站主自訂的清單裡，所以沒有顯示；請到後台「講次歸段」加入`,
+        );
+      }
     }
     const base = replaced.get(a.segId) ?? file;
     const content = new Map(base.content);

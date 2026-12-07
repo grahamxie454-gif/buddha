@@ -222,8 +222,8 @@ export function buildPlan(data: ScriptureData): Plan {
   const content: PlannedContent[] = [];
   const sync = { segments: 0, total: 0, matched: 0 };
   const lecture = { segments: 0, total: 0, matched: 0, exact: 0 };
-  // 廣海明月、止觀初探：講稿用楷體引原文，據此逐句對應（ADR 0055）
-  const quoteAttr: Record<string, RefAttr> = { ghmy: 'g', zhenru: 'z' };
+  // 廣海明月、止觀初探、鳳山寺版手抄稿：講稿用楷體引原文，據此逐句對應（ADR 0055、0067）
+  const quoteAttr: Record<string, RefAttr> = { ghmy: 'g', zhenru: 'z', fengshan: 'f' };
   const quoteLayerCfgs = config.layers.filter(
     (l) => l.kind === 'lecture' && quoteAttr[l.code] !== undefined,
   );

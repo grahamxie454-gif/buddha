@@ -73,8 +73,8 @@ describe('plainText', () => {
 
 describe('全部段檔：淨化前後純文字逐字相同（M2-6、ADR 0010）', () => {
   const files = readdirSync(SEGMENTS).filter((f) => f.endsWith('.json'));
-  it('有 411 個段檔', () => {
-    expect(files.length).toBe(411);
+  it('有 426 個段檔', () => {
+    expect(files.length).toBe(426);
   });
   it('每個層每筆內容的文字不變，class 不丟', () => {
     let checked = 0;

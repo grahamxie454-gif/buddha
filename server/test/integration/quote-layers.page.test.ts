@@ -79,16 +79,47 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(body).not.toContain('id="gm-lect-bar"');
   });
 
-  it('沒有這兩層的段落：沒有第二、第三條播放列，原文沒有 data-g／data-z', async () => {
-    const body = await get('4.1.1.1');
-    expect(body).not.toContain('gm-lect-bar');
-    expect(body).not.toContain('zr-lect-bar');
-    expect(body).not.toMatch(/ data-[gz]="/);
+  it('鳳山寺版有對應的段：第四條播放列（前綴 fs-、data-attr=f）帶各卷 mp3；原文句帶 data-f', async () => {
+    const body = await get('2.1');
+    expect(body).toMatch(/id="fs-lect-bar"[^>]*data-layer="fengshan"/);
+    expect(body).toMatch(/id="fs-lect-bar"[^>]*data-attr="f"/);
+    expect(body).toContain('id="fs-lb-play"');
+    expect(body).toContain('id="fs-lect-audio"');
+    expect(body).toMatch(/<span class="sn" data-n="\d+"[^>]*data-f="[^"]+" data-fa="\d"/);
+    const tracks = tracksOf(body, 'fs-lect-bar');
+    expect(tracks.length).toBeGreaterThan(0);
+    expect(tracks.every((t) => (t.audioUrl ?? '').includes('/volumeMedia/B000028/'))).toBe(true);
   });
 
-  it('廣海明月分頁的各講音檔條仍在（只有日常講記的原播放條在有播放列時被隱藏）', async () => {
+  it('鳳山寺版、廣海明月、止觀初探分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）', async () => {
+    const fs = (await new Browser(app).get('/lamrim/2.1/layer/fengshan/?fragment=1')).body;
+    expect(fs).toMatch(/<audio[^>]*data-wired="1"/);
+    const gm = (await new Browser(app).get('/lamrim/2.1/layer/ghmy/?fragment=1')).body;
+    expect(gm).toMatch(/<audio[^>]*data-wired="1"/);
+    const zr = (await new Browser(app).get('/lamrim/Z3/layer/zhenru/?fragment=1')).body;
+    expect(zr).toMatch(/<audio[^>]*data-wired="1"/);
+    // 只有 YouTube 的那一講（0096）仍是連結
+    const yt = (
+      await new Browser(app).get('/lamrim/Z6.2.1.3.2.1.2.1.2.1.3/layer/zhenru/?fragment=1')
+    ).body;
+    expect(yt).toMatch(/<a href="https:\/\/youtu\.be\//);
+  });
+
+  it('沒有這幾層的段落：沒有第二、三、四條播放列，原文沒有 data-g／data-z／data-f', async () => {
+    const body = await get('S1'); // 上士道
+    expect(body).not.toContain('gm-lect-bar');
+    expect(body).not.toContain('zr-lect-bar');
+    expect(body).not.toContain('fs-lect-bar');
+    expect(body).not.toMatch(/ data-[gzf]="/);
+  });
+
+  it('各分頁的底部播放列與各卷原播放條：四層在有播放列時都隱藏原播放條（YouTube 連結不是播放條，保留）', async () => {
     const css = await new Browser(app).get('/static/css/reader.css');
     expect(css.body).toMatch(/\[data-layer='jiangji'\] \.lect-audio\[data-wired\]/);
     expect(css.body).not.toMatch(/body:has\(#lect-bar\) \.lect-audio\[data-wired\]/);
+    // 鳳山寺版（ADR 0067）比照日常講記：有底部播放列就隱藏各則的原播放條
+    expect(css.body).toMatch(/\[data-layer='fengshan'\] \.lect-audio\[data-wired\]/);
+    expect(css.body).toMatch(/\[data-layer='ghmy'\] \.lect-audio\[data-wired\]/);
+    expect(css.body).toMatch(/\[data-layer='zhenru'\] \.lect-audio\[data-wired\]/);
   });
 });

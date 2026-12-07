@@ -115,7 +115,7 @@ export function initSync(tabs, syncLayer, jumpLayer) {
     const hasLecture = jumpLayer && tabs.usable(jumpLayer) && left.querySelector(`.sn[data-n="${n}"][data-j]`);
     const jump = hasLecture ? jumpLayer : syncLayer;
     const stay =
-      ['lect-bar', 'gm-lect-bar', 'zr-lect-bar'].some(
+      ['lect-bar', 'gm-lect-bar', 'zr-lect-bar', 'fs-lect-bar'].some(
         (id) => document.getElementById(id)?.dataset.layer === tabs.current(),
       ) ||
       tabs.current() === 'comments' ||

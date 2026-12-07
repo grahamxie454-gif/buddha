@@ -28,6 +28,28 @@ export function parseInline(s) {
       i += 2;
       continue;
     }
+    // ***粗斜體***（所見即所得編輯器會輸出這種寫法）
+    if (s.startsWith('***', i) && s[i + 3] !== undefined && !/\s/.test(s[i + 3])) {
+      let j = i + 3;
+      let end = -1;
+      while (j < s.length) {
+        if (s[j] === '\\') {
+          j += 2;
+          continue;
+        }
+        if (s.startsWith('***', j) && j > i + 3 && !/\s/.test(s[j - 1])) {
+          end = j;
+          break;
+        }
+        j++;
+      }
+      if (end > 0) {
+        flush();
+        out.push({ t: 'b', c: [{ t: 'i', c: parseInline(s.slice(i + 3, end)) }] });
+        i = end + 3;
+        continue;
+      }
+    }
     if (ch === '*') {
       const bold = s[i + 1] === '*';
       const mark = bold ? '**' : '*';

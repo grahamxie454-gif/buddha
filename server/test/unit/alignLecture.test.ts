@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   alignLecture,
+  edgeOverlap,
   hanOnly,
   KAI_MIN_FRAGMENT,
   parseKaiLecture,
@@ -246,5 +247,45 @@ describe('parseKaiLecture（廣海明月、止觀初探：楷體引原文）', (
 describe('hanOnly', () => {
   it('只留漢字', () => {
     expect(hanOnly('「甲 乙」，ab1。丙…')).toBe('甲乙丙');
+  });
+});
+
+describe('引文橫跨相鄰兩段（edgeOverlap）', () => {
+  const quote =
+    '成就定學分二共者謂由奢摩他門得堪能心不共定學者謂具極穩生起次第此復三年或六年中修明禁行';
+  it('這一段整段都在引文裡', () => {
+    const full = '共者謂由奢摩他門得堪能心';
+    expect(edgeOverlap(full, quote)).toEqual({ start: 0, end: full.length });
+  });
+  it('引文的結尾就是這一段的開頭', () => {
+    const full = '不共定學者謂具極穩生起次第此復三年或六年中修明禁行成就慧學中';
+    expect(edgeOverlap(full, quote)).toEqual({ start: 0, end: full.length - 5 });
+  });
+  it('引文的開頭就是這一段的結尾', () => {
+    const full = '前面別的文字很多很多然後成就定學分二共者謂由奢摩他門';
+    const e = edgeOverlap(full, quote);
+    expect(e?.end).toBe(full.length);
+    expect(full.slice(e!.start)).toBe('成就定學分二共者謂由奢摩他門');
+  });
+  it('重疊太短不採用', () => {
+    expect(edgeOverlap('完全不相干的原文內容很長很長很長', quote)).toBeNull();
+    expect(edgeOverlap('修明禁行', quote)).toBeNull();
+  });
+  it('alignLecture：跨段引文的兩段各自對到', () => {
+    const lec = (html: string) => [{ ord: 0, html, durationSec: 100 }];
+    const html = `<p><span class="tc" data-t="1"></span></p><blockquote><p>${quote.replace('成就定學分二', '成就定學分二。')}</p></blockquote><p>講解</p>`;
+    const first = alignLecture(['共者謂由奢摩他門得堪能心。'], lec(html));
+    expect(first[0]).toMatchObject({ ord: 0 });
+    const second = alignLecture(
+      ['不共定學者謂具極穩生起次第。', '此復三年或六年中修明禁行。'],
+      lec(html),
+    );
+    expect(second[0]).toMatchObject({ ord: 0 });
+  });
+});
+
+describe('hanOnly 異體字', () => {
+  it('毘／毗 視為同一字', () => {
+    expect(hanOnly('毘缽舍那')).toBe(hanOnly('毗缽舍那'));
   });
 });

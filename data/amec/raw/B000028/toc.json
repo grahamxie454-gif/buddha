@@ -1,0 +1,1223 @@
+{
+ "toc": [
+  {
+   "id": "toc-dab63069-89ce-4cdd-8cf8-7b026b88ec42",
+   "nodeType": "node",
+   "label": "出版說明",
+   "work": "B000028",
+   "volume": 0,
+   "anchor": "toc-anchor-154c4509-14e3-4272-b795-69e482d65bba",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T05:28:31Z"
+   }
+  },
+  {
+   "id": "toc-41f4ed93-a959-409a-96bb-99f0f268daed",
+   "nodeType": "node",
+   "label": "重講廣論因緣",
+   "work": "B000028",
+   "volume": 1,
+   "anchor": "toc-anchor-007f2f5e-610a-4aa5-8bbe-42ce66aa5020",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:53:15Z"
+   }
+  },
+  {
+   "id": "toc-743acf11-cd36-488e-90b4-869e1be8a348",
+   "nodeType": "node",
+   "label": "宗喀巴大師簡介",
+   "work": "B000028",
+   "volume": 1,
+   "anchor": "toc-anchor-825d7ada-03d5-4469-8580-713d324e6498",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:53:15Z"
+   }
+  },
+  {
+   "id": "toc-7cff3d9b-67a8-417a-b8c6-ca6bf6118fd4",
+   "nodeType": "node",
+   "label": "皈敬頌",
+   "work": "B000028",
+   "volume": 1,
+   "anchor": "toc-anchor-ad322600-adb7-415e-b428-d4a16c035d85",
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:53:15Z"
+   }
+  },
+  {
+   "id": "toc-a5f351f6-1e1c-4ea2-88c6-f7fbb98bd653",
+   "nodeType": "folder",
+   "label": "道前基礎",
+   "work": "B000028",
+   "volume": 3,
+   "anchor": "toc-anchor-a00fae9a-6e8b-4e8d-93d1-2e2ffac075d1",
+   "children": [
+    {
+     "id": "toc-f63fcebe-26b6-472c-8624-f57f5f9a06b9",
+     "nodeType": "node",
+     "label": "造者殊勝",
+     "work": "B000028",
+     "volume": 3,
+     "anchor": "toc-anchor-a00fae9a-6e8b-4e8d-93d1-2e2ffac075d1",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:33:21Z"
+     }
+    },
+    {
+     "id": "toc-19e6a8ac-7a76-4906-84a0-d9d5af2a8eed",
+     "nodeType": "node",
+     "label": "教授殊勝",
+     "work": "B000028",
+     "volume": 5,
+     "anchor": "toc-anchor-c01cfe4d-8aa9-4edd-94a8-b7d47eca0b95",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:38:33Z"
+     }
+    },
+    {
+     "id": "toc-bb65265a-8c0a-4917-8cc2-8d37b094837e",
+     "nodeType": "node",
+     "label": "聽聞軌理",
+     "work": "B000028",
+     "volume": 8,
+     "anchor": "toc-anchor-519e3784-78ae-4f5b-948b-9ed56578ced0",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:43:31Z"
+     }
+    },
+    {
+     "id": "toc-d7732d53-af50-4bc8-8b45-44279465e5a2",
+     "nodeType": "node",
+     "label": "說法軌理",
+     "work": "B000028",
+     "volume": 11,
+     "anchor": "toc-anchor-b6088772-f55c-4ab7-8da3-2bb88cea45a9",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:46:06Z"
+     }
+    },
+    {
+     "id": "toc-08a5487e-9a82-48d6-aa8f-8192b7db0fb4",
+     "nodeType": "node",
+     "label": "完結軌理",
+     "work": "B000028",
+     "volume": 12,
+     "anchor": "toc-anchor-3c7a7661-930e-45ea-8fc2-7b79da39a4b4",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:47:59Z"
+     }
+    },
+    {
+     "id": "toc-a2327208-829b-4063-aa7a-864eecdbcc97",
+     "nodeType": "node",
+     "label": "親近善士",
+     "work": "B000028",
+     "volume": 13,
+     "anchor": "toc-anchor-d6fada1a-302d-4ee5-8f83-1da4a40d1888",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:48:52Z"
+     }
+    },
+    {
+     "id": "toc-1dec57c8-ee89-48dd-8c76-fee301006e39",
+     "nodeType": "node",
+     "label": "修習軌理",
+     "work": "B000028",
+     "volume": 19,
+     "anchor": "toc-anchor-bf763df4-6e79-483d-841c-cb8fd1623fb2",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T07:32:06Z"
+     }
+    },
+    {
+     "id": "toc-89a09a22-6dea-424e-98e2-65d72f938d5d",
+     "nodeType": "node",
+     "label": "暇滿",
+     "work": "B000028",
+     "volume": 25,
+     "anchor": "toc-anchor-f3b3198a-44d5-4175-8f71-26af0e131cfc",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T07:51:58Z"
+     }
+    },
+    {
+     "id": "toc-87e47854-d3b2-45d6-9437-22162b170383",
+     "nodeType": "node",
+     "label": "道次引導",
+     "work": "B000028",
+     "volume": 28,
+     "anchor": "toc-anchor-bd9e694e-10a4-4a58-87e2-2f130d2a8e28",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:12:43Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:33:21Z"
+   }
+  },
+  {
+   "id": "toc-93fc1f9f-9f8a-460c-9958-06064fc7b9b1",
+   "nodeType": "folder",
+   "label": "下士道",
+   "work": "B000028",
+   "volume": 33,
+   "anchor": "toc-anchor-04188e64-62c6-44b4-898d-cd7970a0fe9b",
+   "children": [
+    {
+     "id": "toc-232fd51f-d8e3-4d0c-ae50-0d7b2964fdd7",
+     "nodeType": "node",
+     "label": "念死無常",
+     "work": "B000028",
+     "volume": 33,
+     "anchor": "toc-anchor-2698bc56-c211-4799-9496-912438a38579",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:18:15Z"
+     }
+    },
+    {
+     "id": "toc-50c08971-05ac-4029-843a-0a8d18e699a3",
+     "nodeType": "node",
+     "label": "三惡趣苦",
+     "work": "B000028",
+     "volume": 36,
+     "anchor": "toc-anchor-0502a125-4706-4d8c-a8ed-60abc0e92910",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:23:27Z"
+     }
+    },
+    {
+     "id": "toc-7fccfd0a-60cf-4058-bf39-e8ed4c772461",
+     "nodeType": "node",
+     "label": "皈依三寶",
+     "work": "B000028",
+     "volume": 39,
+     "anchor": "toc-anchor-541ffe34-7778-43bf-8484-8473987318fa",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:25:03Z"
+     }
+    },
+    {
+     "id": "toc-0844cdfd-4169-4c70-b022-97beb6a48ca6",
+     "nodeType": "node",
+     "label": "深信業果",
+     "work": "B000028",
+     "volume": 46,
+     "anchor": "toc-anchor-6961cef6-f8a0-4839-9713-7141a19be0d7",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:29:46Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:18:15Z"
+   }
+  },
+  {
+   "id": "toc-eacb1dbf-4f97-4e03-912c-e6a2b02575f9",
+   "nodeType": "folder",
+   "label": "中士道",
+   "work": "B000028",
+   "volume": 55,
+   "anchor": "toc-anchor-257c089c-834b-483e-beab-c07797df25f1",
+   "children": [
+    {
+     "id": "toc-312ab9d7-bb47-4f7c-8eae-c606f815f586",
+     "nodeType": "node",
+     "label": "希求解脫",
+     "work": "B000028",
+     "volume": 55,
+     "anchor": "toc-anchor-ee28ff62-fbb9-4c8b-b507-80065c33fa1b",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:35:44Z"
+     }
+    },
+    {
+     "id": "toc-dc85598c-6292-4972-b006-0e52a7e9b37c",
+     "nodeType": "node",
+     "label": "思惟苦諦",
+     "work": "B000028",
+     "volume": 56,
+     "anchor": "toc-anchor-4737115b-ac1b-4dd3-9219-e9f71c66a2f1",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:34:39Z"
+     }
+    },
+    {
+     "id": "toc-cb6664d7-4707-46d5-9230-ead89b504ca0",
+     "nodeType": "node",
+     "label": "思惟集諦",
+     "work": "B000028",
+     "volume": 59,
+     "anchor": "toc-anchor-f2fb40a2-3adf-4d0e-81e2-1b026c25fb6d",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T08:37:14Z"
+     }
+    },
+    {
+     "id": "toc-7180a941-52e7-4636-98da-c37b8b53e706",
+     "nodeType": "node",
+     "label": "十二緣起",
+     "work": "B000028",
+     "volume": 63,
+     "anchor": "toc-anchor-383e3fe6-9fd1-4e8c-a2f6-ac2d6a862987",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T02:20:19Z"
+     }
+    },
+    {
+     "id": "toc-ca74cad8-d2fd-4665-a2b8-d1a09d9f5c47",
+     "nodeType": "node",
+     "label": "除邪分別",
+     "work": "B000028",
+     "volume": 68,
+     "anchor": "toc-anchor-90ba80dc-da73-4d04-aa74-02a2ed58a962",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:41:24Z"
+     }
+    },
+    {
+     "id": "toc-7822231b-7023-4384-9a0d-ee5e70099125",
+     "nodeType": "node",
+     "label": "解脫正道",
+     "work": "B000028",
+     "volume": 68,
+     "anchor": "toc-anchor-9a490cf2-c6df-409a-9c76-4c132c424bea",
+     "children": [],
+     "meta": {
+      "version": "1.0",
+      "timestamp": "2021-06-22T05:41:24Z"
+     }
+    }
+   ],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:35:44Z"
+   }
+  }
+ ],
+ "volume": [
+  {
+   "id": "toc-f6165dbf-eb74-4fb6-94b1-ef7af6f19b39",
+   "nodeType": "node",
+   "label": "前言",
+   "work": "B000028",
+   "volume": 0,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T05:28:31Z"
+   }
+  },
+  {
+   "id": "toc-012db04c-ffc7-440b-a14a-c5392a5095a8",
+   "nodeType": "node",
+   "label": "01",
+   "work": "B000028",
+   "volume": 1,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-07-21T04:53:15Z"
+   }
+  },
+  {
+   "id": "toc-8445dfb2-1cc6-4993-aea1-033bc623834a",
+   "nodeType": "node",
+   "label": "02",
+   "work": "B000028",
+   "volume": 2,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:32:13Z"
+   }
+  },
+  {
+   "id": "toc-83bd4f1d-f92f-4d44-8fda-8dd021138190",
+   "nodeType": "node",
+   "label": "03",
+   "work": "B000028",
+   "volume": 3,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:33:21Z"
+   }
+  },
+  {
+   "id": "toc-ea281ff6-9ba6-4cbe-bed4-a5fe8ad34d70",
+   "nodeType": "node",
+   "label": "04",
+   "work": "B000028",
+   "volume": 4,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:36:32Z"
+   }
+  },
+  {
+   "id": "toc-cc67faa5-cb6d-4394-ac19-cceb33691199",
+   "nodeType": "node",
+   "label": "05",
+   "work": "B000028",
+   "volume": 5,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:38:33Z"
+   }
+  },
+  {
+   "id": "toc-1dbe0966-d1e6-4911-8af7-8a1dc02597eb",
+   "nodeType": "node",
+   "label": "06",
+   "work": "B000028",
+   "volume": 6,
+   "children": [],
+   "meta": {
+    "version": "1.1.1",
+    "timestamp": "2025-12-27T16:40:14Z"
+   }
+  },
+  {
+   "id": "toc-1e3c717c-bafb-4ce3-94dc-1d9442d817ee",
+   "nodeType": "node",
+   "label": "07",
+   "work": "B000028",
+   "volume": 7,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:42:30Z"
+   }
+  },
+  {
+   "id": "toc-b313fdcd-7bb8-4627-97f2-00575867abb5",
+   "nodeType": "node",
+   "label": "08",
+   "work": "B000028",
+   "volume": 8,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:43:31Z"
+   }
+  },
+  {
+   "id": "toc-22047c85-6852-4f62-8d23-884b9bc4c192",
+   "nodeType": "node",
+   "label": "09",
+   "work": "B000028",
+   "volume": 9,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:44:26Z"
+   }
+  },
+  {
+   "id": "toc-96888feb-5ac1-4784-a751-8456f653c072",
+   "nodeType": "node",
+   "label": "10",
+   "work": "B000028",
+   "volume": 10,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:44:59Z"
+   }
+  },
+  {
+   "id": "toc-d1339c50-60b2-4457-b2cb-e9203b6588da",
+   "nodeType": "node",
+   "label": "11",
+   "work": "B000028",
+   "volume": 11,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:46:06Z"
+   }
+  },
+  {
+   "id": "toc-0d0f6c1b-1f6d-490e-b9d9-533e26b458ea",
+   "nodeType": "node",
+   "label": "12",
+   "work": "B000028",
+   "volume": 12,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:47:59Z"
+   }
+  },
+  {
+   "id": "toc-99b76653-c207-48ac-9a9c-c3a160342b48",
+   "nodeType": "node",
+   "label": "13",
+   "work": "B000028",
+   "volume": 13,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:48:52Z"
+   }
+  },
+  {
+   "id": "toc-9711b2ae-6b5f-4de7-aa1d-7573f12bdb4c",
+   "nodeType": "node",
+   "label": "14",
+   "work": "B000028",
+   "volume": 14,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:50:48Z"
+   }
+  },
+  {
+   "id": "toc-e320246e-a047-4a3c-9e1a-828beebbd19c",
+   "nodeType": "node",
+   "label": "15",
+   "work": "B000028",
+   "volume": 15,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:51:31Z"
+   }
+  },
+  {
+   "id": "toc-182e40a4-4537-42a4-8dc6-cb35ac99d7a7",
+   "nodeType": "node",
+   "label": "16",
+   "work": "B000028",
+   "volume": 16,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:28:40Z"
+   }
+  },
+  {
+   "id": "toc-a9cff6a0-4753-4eb1-a949-e9aeec5b4489",
+   "nodeType": "node",
+   "label": "17",
+   "work": "B000028",
+   "volume": 17,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:29:47Z"
+   }
+  },
+  {
+   "id": "toc-ddd6a61a-b751-461b-9831-0b2ac00823ac",
+   "nodeType": "node",
+   "label": "18",
+   "work": "B000028",
+   "volume": 18,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:30:41Z"
+   }
+  },
+  {
+   "id": "toc-3842129c-02b6-4160-b8c6-7b3c0c69d57b",
+   "nodeType": "node",
+   "label": "19",
+   "work": "B000028",
+   "volume": 19,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:32:06Z"
+   }
+  },
+  {
+   "id": "toc-fd21663c-2ae3-44c4-a437-d5cd249bcc44",
+   "nodeType": "node",
+   "label": "20",
+   "work": "B000028",
+   "volume": 20,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:33:15Z"
+   }
+  },
+  {
+   "id": "toc-98b61e78-5396-46a3-858c-9bfd65705bbf",
+   "nodeType": "node",
+   "label": "21",
+   "work": "B000028",
+   "volume": 21,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:42:22Z"
+   }
+  },
+  {
+   "id": "toc-9e5e629c-7a17-441b-bd9f-b92b28e6fcb8",
+   "nodeType": "node",
+   "label": "22",
+   "work": "B000028",
+   "volume": 22,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:48:24Z"
+   }
+  },
+  {
+   "id": "toc-371f3c99-7fdb-4362-a6ef-d7e69e0e902a",
+   "nodeType": "node",
+   "label": "23",
+   "work": "B000028",
+   "volume": 23,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:49:57Z"
+   }
+  },
+  {
+   "id": "toc-c97613a0-0d1b-447e-b777-f64dffe6c71b",
+   "nodeType": "node",
+   "label": "24",
+   "work": "B000028",
+   "volume": 24,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:51:04Z"
+   }
+  },
+  {
+   "id": "toc-7c10b7aa-f692-47bc-8624-cfd5ab73d4e5",
+   "nodeType": "node",
+   "label": "25",
+   "work": "B000028",
+   "volume": 25,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:51:58Z"
+   }
+  },
+  {
+   "id": "toc-d9099875-b7c2-49af-aa29-4d85ebb41c89",
+   "nodeType": "node",
+   "label": "26",
+   "work": "B000028",
+   "volume": 26,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T07:52:58Z"
+   }
+  },
+  {
+   "id": "toc-f16bf543-1158-4c2f-835c-92c44d0ca5b2",
+   "nodeType": "node",
+   "label": "27",
+   "work": "B000028",
+   "volume": 27,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:11:42Z"
+   }
+  },
+  {
+   "id": "toc-b51bbcfa-f9a0-49a4-b5c0-666627644448",
+   "nodeType": "node",
+   "label": "28",
+   "work": "B000028",
+   "volume": 28,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:12:43Z"
+   }
+  },
+  {
+   "id": "toc-71462f7b-b7b3-41bb-a22f-9383ceb5430e",
+   "nodeType": "node",
+   "label": "29",
+   "work": "B000028",
+   "volume": 29,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:13:39Z"
+   }
+  },
+  {
+   "id": "toc-29dd94e1-3c44-436e-a97c-7aab8251afb6",
+   "nodeType": "node",
+   "label": "30",
+   "work": "B000028",
+   "volume": 30,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:14:52Z"
+   }
+  },
+  {
+   "id": "toc-00f03282-0092-4c79-9986-d8d5774a50c1",
+   "nodeType": "node",
+   "label": "31",
+   "work": "B000028",
+   "volume": 31,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:15:33Z"
+   }
+  },
+  {
+   "id": "toc-b90601d7-5e08-4944-8e0f-861f9952790d",
+   "nodeType": "node",
+   "label": "32",
+   "work": "B000028",
+   "volume": 32,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:17:56Z"
+   }
+  },
+  {
+   "id": "toc-ee6116cd-0829-4a19-9ca0-c550e26699e4",
+   "nodeType": "node",
+   "label": "33",
+   "work": "B000028",
+   "volume": 33,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:18:15Z"
+   }
+  },
+  {
+   "id": "toc-d89f2996-e68c-4e3a-b0ae-328b38527bcd",
+   "nodeType": "node",
+   "label": "34",
+   "work": "B000028",
+   "volume": 34,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:20:06Z"
+   }
+  },
+  {
+   "id": "toc-ace68c2a-f3e3-4a9a-8785-52c4cef4a0f3",
+   "nodeType": "node",
+   "label": "35",
+   "work": "B000028",
+   "volume": 35,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:20:52Z"
+   }
+  },
+  {
+   "id": "toc-38b4f37f-8cdf-4497-97e1-684a73fd0b80",
+   "nodeType": "node",
+   "label": "36",
+   "work": "B000028",
+   "volume": 36,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:23:27Z"
+   }
+  },
+  {
+   "id": "toc-2653a3ec-3d68-4de3-85ba-cdb3efce168b",
+   "nodeType": "node",
+   "label": "37",
+   "work": "B000028",
+   "volume": 37,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:24:15Z"
+   }
+  },
+  {
+   "id": "toc-7c7aeaaa-8d7b-4ca8-8e62-9eb88696c681",
+   "nodeType": "node",
+   "label": "38",
+   "work": "B000028",
+   "volume": 38,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:24:06Z"
+   }
+  },
+  {
+   "id": "toc-36c68c15-9c21-4f4a-86c7-7e8cf74090a2",
+   "nodeType": "node",
+   "label": "39",
+   "work": "B000028",
+   "volume": 39,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:25:03Z"
+   }
+  },
+  {
+   "id": "toc-39d474a9-70cb-44c6-8d0d-ebe567f9f69f",
+   "nodeType": "node",
+   "label": "40",
+   "work": "B000028",
+   "volume": 40,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:24:58Z"
+   }
+  },
+  {
+   "id": "toc-0caa56b7-476b-4f66-a5ad-21f19bddbe44",
+   "nodeType": "node",
+   "label": "41",
+   "work": "B000028",
+   "volume": 41,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:26:13Z"
+   }
+  },
+  {
+   "id": "toc-23a84ec9-b7bc-49f2-bcf9-605c1c02fe15",
+   "nodeType": "node",
+   "label": "42",
+   "work": "B000028",
+   "volume": 42,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:26:11Z"
+   }
+  },
+  {
+   "id": "toc-996b016f-1d21-41ba-877c-f8a27b522822",
+   "nodeType": "node",
+   "label": "43",
+   "work": "B000028",
+   "volume": 43,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:27:18Z"
+   }
+  },
+  {
+   "id": "toc-ecda7aea-72af-4fee-a11b-eda0c66bbaca",
+   "nodeType": "node",
+   "label": "44",
+   "work": "B000028",
+   "volume": 44,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:26:38Z"
+   }
+  },
+  {
+   "id": "toc-9e007a46-82f1-4201-a291-abc783c8b3a3",
+   "nodeType": "node",
+   "label": "45",
+   "work": "B000028",
+   "volume": 45,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:27:22Z"
+   }
+  },
+  {
+   "id": "toc-f38cca56-026e-4915-a51c-86e446e7da8d",
+   "nodeType": "node",
+   "label": "46",
+   "work": "B000028",
+   "volume": 46,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:29:46Z"
+   }
+  },
+  {
+   "id": "toc-68815954-98fe-4178-951d-e8afd823894d",
+   "nodeType": "node",
+   "label": "47",
+   "work": "B000028",
+   "volume": 47,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:27:46Z"
+   }
+  },
+  {
+   "id": "toc-3542d34b-6b99-448d-943b-1702abc3fd64",
+   "nodeType": "node",
+   "label": "48",
+   "work": "B000028",
+   "volume": 48,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:29:58Z"
+   }
+  },
+  {
+   "id": "toc-7124d3fe-bc1c-463c-a622-0657bd49fc06",
+   "nodeType": "node",
+   "label": "49",
+   "work": "B000028",
+   "volume": 49,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:31:25Z"
+   }
+  },
+  {
+   "id": "toc-723ad75b-9079-4eed-9ef8-99b7fb395991",
+   "nodeType": "node",
+   "label": "50",
+   "work": "B000028",
+   "volume": 50,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:30:20Z"
+   }
+  },
+  {
+   "id": "toc-b51b8e70-c88e-4965-b949-9b2515b04461",
+   "nodeType": "node",
+   "label": "51",
+   "work": "B000028",
+   "volume": 51,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:33:23Z"
+   }
+  },
+  {
+   "id": "toc-8a7fa9a4-a5f4-487f-818d-0b2f43c2ce53",
+   "nodeType": "node",
+   "label": "52",
+   "work": "B000028",
+   "volume": 52,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:34:15Z"
+   }
+  },
+  {
+   "id": "toc-c38dc087-1c89-4a69-9e0d-fbd80c59b438",
+   "nodeType": "node",
+   "label": "53",
+   "work": "B000028",
+   "volume": 53,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:33:45Z"
+   }
+  },
+  {
+   "id": "toc-1512b19b-3a4a-4ce4-b06f-677c5d06e7c9",
+   "nodeType": "node",
+   "label": "54",
+   "work": "B000028",
+   "volume": 54,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:34:20Z"
+   }
+  },
+  {
+   "id": "toc-460f9890-9e77-4c1b-b3d1-575329dbe6ae",
+   "nodeType": "node",
+   "label": "55",
+   "work": "B000028",
+   "volume": 55,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:35:44Z"
+   }
+  },
+  {
+   "id": "toc-d7caa1ba-1a6e-47d7-83e4-49e5bb3c452a",
+   "nodeType": "node",
+   "label": "56",
+   "work": "B000028",
+   "volume": 56,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:34:39Z"
+   }
+  },
+  {
+   "id": "toc-d6c18b11-a936-45bb-b00f-9e7525d473f8",
+   "nodeType": "node",
+   "label": "57",
+   "work": "B000028",
+   "volume": 57,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:35:12Z"
+   }
+  },
+  {
+   "id": "toc-e1a3c321-0471-4899-8d90-da6b33f58461",
+   "nodeType": "node",
+   "label": "58",
+   "work": "B000028",
+   "volume": 58,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:36:51Z"
+   }
+  },
+  {
+   "id": "toc-149e9cb1-6169-40d6-906e-705629f9909e",
+   "nodeType": "node",
+   "label": "59",
+   "work": "B000028",
+   "volume": 59,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:37:14Z"
+   }
+  },
+  {
+   "id": "toc-f4299a55-8dd6-4ea0-ab78-7c2f9adff7b3",
+   "nodeType": "node",
+   "label": "60",
+   "work": "B000028",
+   "volume": 60,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:37:59Z"
+   }
+  },
+  {
+   "id": "toc-13e1276b-5e1c-4bb6-b2c3-5f88ed4179a7",
+   "nodeType": "node",
+   "label": "61",
+   "work": "B000028",
+   "volume": 61,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:37:36Z"
+   }
+  },
+  {
+   "id": "toc-e1600ee8-0dae-48b7-86ad-4538ce144d45",
+   "nodeType": "node",
+   "label": "62",
+   "work": "B000028",
+   "volume": 62,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T08:38:08Z"
+   }
+  },
+  {
+   "id": "toc-ed0ac847-e1b9-4f6b-a5bd-2812c6798d67",
+   "nodeType": "node",
+   "label": "63",
+   "work": "B000028",
+   "volume": 63,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T02:20:19Z"
+   }
+  },
+  {
+   "id": "toc-1a95b7c2-be27-4d4f-907c-9d098e9a6cca",
+   "nodeType": "node",
+   "label": "64",
+   "work": "B000028",
+   "volume": 64,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T02:25:53Z"
+   }
+  },
+  {
+   "id": "toc-3d7dd188-47ce-4cb3-a3fe-72a9da2d546f",
+   "nodeType": "node",
+   "label": "65",
+   "work": "B000028",
+   "volume": 65,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T02:32:36Z"
+   }
+  },
+  {
+   "id": "toc-2119e1ae-892b-4aa8-986f-3c54c3a98245",
+   "nodeType": "node",
+   "label": "66",
+   "work": "B000028",
+   "volume": 66,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T04:38:05Z"
+   }
+  },
+  {
+   "id": "toc-1a3cd2fc-b8bb-4d99-ad3f-1763a8595f25",
+   "nodeType": "node",
+   "label": "67",
+   "work": "B000028",
+   "volume": 67,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T04:41:41Z"
+   }
+  },
+  {
+   "id": "toc-c9cf31c1-b9b6-4b9a-9756-2a2cc8ac340c",
+   "nodeType": "node",
+   "label": "68",
+   "work": "B000028",
+   "volume": 68,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:41:24Z"
+   }
+  },
+  {
+   "id": "toc-c160db78-792d-492f-af1b-9a689a43bf63",
+   "nodeType": "node",
+   "label": "69",
+   "work": "B000028",
+   "volume": 69,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T04:58:41Z"
+   }
+  },
+  {
+   "id": "toc-2317f3a1-16f8-47b2-bc80-8d17e0f6c6f7",
+   "nodeType": "node",
+   "label": "70",
+   "work": "B000028",
+   "volume": 70,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:09:20Z"
+   }
+  },
+  {
+   "id": "toc-0295c743-f18a-4d9b-92b6-3a905bea2461",
+   "nodeType": "node",
+   "label": "71",
+   "work": "B000028",
+   "volume": 71,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:14:43Z"
+   }
+  },
+  {
+   "id": "toc-5777b6b0-f338-4385-9066-11a782c8aeac",
+   "nodeType": "node",
+   "label": "72",
+   "work": "B000028",
+   "volume": 72,
+   "children": [],
+   "meta": {
+    "version": "1.0",
+    "timestamp": "2021-06-22T05:17:39Z"
+   }
+  }
+ ]
+}

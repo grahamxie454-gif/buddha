@@ -13,7 +13,7 @@ let memberA: Session;
 
 const SENT = ['甲乙丙丁戊己。', '庚辛壬癸子丑。', '寅卯辰巳午未。'];
 const sn = (n: number) =>
-  `<span class="sn" data-n="${n}" data-j="0.1" data-ja="0" data-g="0.1" data-ga="0" data-z="0.1" data-za="0" data-p="1" data-l="${n}" data-a="1"><span class="sent" data-s="${n}">${SENT[n - 1]}</span></span>`;
+  `<span class="sn" data-n="${n}" data-j="0.1" data-ja="0" data-g="0.1" data-ga="0" data-z="0.1" data-za="0" data-f="0.1" data-fa="0" data-p="1" data-l="${n}" data-a="1"><span class="sent" data-s="${n}">${SENT[n - 1]}</span></span>`;
 const TAPE =
   '<p class="no-indent"><span class="tc" data-t="5"></span></p><blockquote><p>甲乙丙丁戊己</p></blockquote><p>解說一。<span class="tc" data-t="60"></span></p><p>解說二。<span class="tc" data-t="120"></span></p>';
 const META = JSON.stringify({
@@ -68,6 +68,7 @@ beforeAll(async () => {
   for (const [code, label, sort] of [
     ['ghmy', '廣海明月', 8],
     ['zhenru', '止觀初探', 9],
+    ['fengshan', '鳳山寺版', 10],
   ] as const) {
     const id = (
       await t.q(
@@ -82,7 +83,9 @@ beforeAll(async () => {
       `${code}-1`,
       code === 'ghmy'
         ? 'https://cdn.amec.amrtf.org/volumeMedia/B000035/1/x'
-        : 'https://cdn.amec.amrtf.org/volumeMedia/B000036/1/x',
+        : code === 'zhenru'
+          ? 'https://cdn.amec.amrtf.org/volumeMedia/B000036/1/x'
+          : 'https://cdn.amec.amrtf.org/volumeMedia/B000028/1/x',
     );
   }
 });
@@ -208,6 +211,23 @@ describe('廣海明月、止觀初探的對應修正', () => {
   });
 });
 
+describe('鳳山寺版的對應修正（ADR 0067）', () => {
+  it('只改 data-f／data-fa；與其他層互不影響，稽核記下層', async () => {
+    expect((await fix(leaderA, 'fengshan', { block: 1 })).statusCode).toBe(200);
+    const a = tag(await page(null), 2);
+    expect(a).toContain('data-f="0.1" data-fa="2"');
+    expect(a).toContain('data-g="0.1" data-ga="0"');
+    expect(a).toContain('data-j="0.1" data-ja="0"');
+    expect(
+      (await t.q('SELECT layer, n FROM lecture_overrides ORDER BY n')).map((r) => [r.layer, r.n]),
+    ).toEqual([
+      ['fengshan', 2],
+      ['fengshan', 3],
+    ]);
+    expect((await fix(memberA, 'fengshan')).statusCode).toBe(403);
+  });
+});
+
 describe('頁面上的修正／回報入口', () => {
   it('班長：廣海明月、止觀初探的播放列都有修正鈕；訪客都沒有', async () => {
     const lead = await page(leaderA);
@@ -215,6 +235,7 @@ describe('頁面上的修正／回報入口', () => {
     expect(lead).toContain('id="gm-lb-fix-save"');
     expect(lead).toContain('id="zr-lect-bar"');
     expect(lead).toContain('id="zr-lb-fix-save"');
+    expect(lead).toContain('id="fs-lb-fix-save"');
     expect(lead).toContain('id="zr-lb-fix-open"');
     const guest = await page(null);
     expect(guest).not.toContain('gm-lb-fix-open');

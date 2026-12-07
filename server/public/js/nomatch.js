@@ -12,6 +12,7 @@ export function initNoMatch(syncLayer) {
     ['lect-bar', 'j'],
     ['gm-lect-bar', 'g'],
     ['zr-lect-bar', 'z'],
+    ['fs-lect-bar', 'f'],
   ]
     .map(([id, attr]) => [document.getElementById(id)?.dataset.layer, attr])
     .filter(([layer]) => Boolean(layer));

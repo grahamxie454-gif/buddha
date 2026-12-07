@@ -224,8 +224,11 @@
   width: 100%;
   margin: 0.3rem 0;
 }
-/* 底部播放列存在時，日常講記各則的原播放條重複，隱藏（無 JS 時仍顯示） */
-html.js body:has(#lect-bar) [role='tabpanel'][data-layer='jiangji'] .lect-audio[data-wired] {
+/* 底部播放列存在時，日常講記、鳳山寺版、廣海明月、止觀初探各則的原播放條重複，隱藏（無 JS 時仍顯示） */
+html.js body:has(#lect-bar) [role='tabpanel'][data-layer='jiangji'] .lect-audio[data-wired],
+html.js body:has(#fs-lect-bar) [role='tabpanel'][data-layer='fengshan'] .lect-audio[data-wired],
+html.js body:has(#gm-lect-bar) [role='tabpanel'][data-layer='ghmy'] .lect-audio[data-wired],
+html.js body:has(#zr-lect-bar) [role='tabpanel'][data-layer='zhenru'] .lect-audio[data-wired] {
   display: none;
 }
 .lect-media {
@@ -1119,17 +1122,21 @@ html.js .js-fallback {
 }
 /* 看廣海明月、止觀初探分頁時，原文只標那一層的單位（目前分頁的層代號在 <body data-view>，barswitch.js） */
 body[data-view='ghmy'] .sn.is-lect-unit,
-body[data-view='zhenru'] .sn.is-lect-unit {
+body[data-view='zhenru'] .sn.is-lect-unit,
+body[data-view='fengshan'] .sn.is-lect-unit {
   background: none;
 }
 body[data-view='ghmy'] .sn.is-g-unit,
 body[data-view='ghmy'] .sn.is-g-sel,
 body[data-view='zhenru'] .sn.is-z-unit,
-body[data-view='zhenru'] .sn.is-z-sel {
+body[data-view='zhenru'] .sn.is-z-sel,
+body[data-view='fengshan'] .sn.is-f-unit,
+body[data-view='fengshan'] .sn.is-f-sel {
   background: var(--sync-bg);
 }
 body[data-view='ghmy'] .sn.is-g-sel,
-body[data-view='zhenru'] .sn.is-z-sel {
+body[data-view='zhenru'] .sn.is-z-sel,
+body[data-view='fengshan'] .sn.is-f-sel {
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-underline-offset: 0.2em;
@@ -1153,7 +1160,8 @@ html.js .lect-bar.js-only[hidden] {
 }
 ::highlight(lect-sel),
 ::highlight(lect-sel-g),
-::highlight(lect-sel-z) {
+::highlight(lect-sel-z),
+::highlight(lect-sel-f) {
   background-color: var(--sync-bg);
 }
 .tc {
@@ -1428,6 +1436,78 @@ html.lect-fix details.lect .content blockquote:hover {
 }
 .md-tool svg {
   display: block;
+}
+.md-tool.is-on,
+.md-mode.is-on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.md-mode {
+  margin-inline-start: auto;
+}
+/* 所見即所得編輯區（ADR 0069）：外框沿用 .note-input，內容沿用留言的顯示樣式 */
+.md-edit {
+  position: relative;
+  min-height: calc(var(--md-rows, 4) * 1.7em + 1.2rem);
+  overflow-wrap: anywhere;
+  white-space: normal;
+  resize: none;
+  overflow-y: auto;
+  cursor: text;
+}
+.md-edit[hidden] {
+  display: none;
+}
+.md-edit.is-empty::before {
+  content: attr(data-placeholder);
+  position: absolute;
+  inset: 0.6rem 0.7rem auto;
+  color: var(--soft);
+  pointer-events: none;
+}
+.md-edit > :first-child {
+  margin-top: 0;
+}
+.md-edit > :last-child {
+  margin-bottom: 0;
+}
+.md-edit p,
+.md-edit div,
+.md-edit ul,
+.md-edit ol,
+.md-edit blockquote {
+  margin: 0 0 0.5em;
+}
+.md-edit ul,
+.md-edit ol {
+  padding-inline-start: 1.5em;
+}
+.md-edit li > ul,
+.md-edit li > ol,
+.md-edit ul > ul,
+.md-edit ol > ol,
+.md-edit ul > ol,
+.md-edit ol > ul {
+  margin: 0.15em 0 0;
+}
+.md-edit blockquote {
+  padding: 0.1em 0.8em;
+  border-inline-start: 3px solid var(--kin);
+  color: var(--muted, inherit);
+}
+.md-edit .md-ind-1 {
+  margin-inline-start: 2em;
+}
+.md-edit .md-ind-2 {
+  margin-inline-start: 4em;
+}
+.md-edit .md-ind-3 {
+  margin-inline-start: 6em;
+}
+.md-edit .md-ind-4,
+.md-edit .md-ind-5 {
+  margin-inline-start: 8em;
 }
 
 /* ---------- 手機／平板：回原文（ADR 0058） ---------- */

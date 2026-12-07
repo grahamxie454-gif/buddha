@@ -421,7 +421,7 @@ export function initComments() {
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || focus === null) return;
     const t = e.target;
-    if (t instanceof Element && t.closest('input, textarea, select')) return;
+    if (t instanceof Element && t.closest('input, textarea, select, [contenteditable="true"]')) return;
     setTimeout(() => {
       if (!/[#&]s=\d+/.test(location.hash)) {
         focus = null;

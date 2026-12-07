@@ -24,7 +24,7 @@ const MIN_COVERAGE = 0.9;
 function locsOf(y: string): (SentLoc | null)[] {
   const out: SentLoc[] = [];
   for (const m of y.matchAll(
-    /<span class="sn" data-n="(\d+)"(?: data-[jgz]a?="[^"]*")* data-p="(\d+)" data-l="(\d+)" data-a="([012])">/g,
+    /<span class="sn" data-n="(\d+)"(?: data-[jgzf]a?="[^"]*")* data-p="(\d+)" data-l="(\d+)" data-a="([012])">/g,
   )) {
     out[Number(m[1]) - 1] = {
       page: Number(m[2]),
@@ -37,7 +37,7 @@ function locsOf(y: string): (SentLoc | null)[] {
 }
 
 describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
-  it('411 段：有合註的段落整體 ≥ 90% 的句子對到，且不改任何文字', async () => {
+  it('426 段：有合註的段落整體 ≥ 90% 的句子對到，且不改任何文字', async () => {
     const read = await readScripture(REAL_DATA_DIR, 'lamrim');
     expect(read.errors).toEqual([]);
     const plan = buildPlan(read.data!);
@@ -49,7 +49,7 @@ describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
       else r.h = c.html;
       rows.set(c.segId, r);
     }
-    expect(plan.segments.length).toBe(411);
+    expect(plan.segments.length).toBe(426);
 
     let total = 0;
     let matched = 0;
@@ -69,7 +69,7 @@ describe('真實資料的逐句對應涵蓋率（匯入計畫）', () => {
       // 頁行標記（sn）屬輸入的一部分：以同樣的頁行重算，結果必須完全相同
       // （data-j／g／z 與 -a 是之後才加的講記時間點，不在 alignSentences 的輸出裡）
       const again = alignSentences(y, h, locsOf(y));
-      expect(again.yuanwen).toBe(y.replace(/ data-[jgz]a?="[^"]*"/g, ''));
+      expect(again.yuanwen).toBe(y.replace(/ data-[jgzf]a?="[^"]*"/g, ''));
       expect(again.hezhu).toBe(h);
       // 去掉標記就是原本淨化後的 HTML（文字與其他標記完全不變）
       const src = read.data!.segments.find((s) => s.fileId === segId)!;

@@ -7,6 +7,8 @@ const SEG = '/lamrim/4.1.1.1/';
 const EVIL = '<script>alert(1)</script><b>粗體</b>';
 
 async function login(page: Page, email: string) {
+  // 這支測試用 fill() 直接寫標記文字：先切到純文字編輯（所見即所得另有 comments-wysiwyg.spec.ts）
+  await page.addInitScript(() => localStorage.setItem('buddha.cm.plain', '1'));
   const res = await page.request.post('/auth/test-login', { data: { email } });
   expect(res.ok()).toBe(true);
   await page.goto(SEG);

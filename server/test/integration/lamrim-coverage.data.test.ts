@@ -23,7 +23,10 @@ const walk = (ns: KNode[]) => {
   }
 };
 for (const s of kepan.sections) walk(s.tree);
-const segs = flat.filter((n) => n.segment);
+const allSegs = flat.filter((n) => n.segment);
+// 附錄（P.561–585，ADR 0071）另測；這裡是廣論本文
+const segs = allSegs.filter((n) => !n.id.startsWith('F'));
+const fulu = allSegs.filter((n) => n.id.startsWith('F'));
 const seg = (id: string) =>
   JSON.parse(readFileSync(join(REAL_DATA_DIR, 'lamrim', 'segments', `${id}.json`), 'utf8')) as {
     startPage: number | null;
@@ -100,5 +103,34 @@ describe('原文涵蓋 P.1–560', () => {
       }
     }
     expect(missing).toBeLessThanOrEqual(8); // 只有一行以內的極短段可以沒有行起點
+  });
+});
+
+describe('附錄：略論止觀章 P.561–585（ADR 0071）', () => {
+  it('15 段，頁碼從 561 接續到 585，段與段銜接', () => {
+    expect(fulu.length).toBe(15);
+    let prevEnd = 560;
+    for (const s of fulu) {
+      const f = seg(s.id);
+      expect(f.startPage, s.id).toBeGreaterThanOrEqual(prevEnd);
+      expect(f.startPage, s.id).toBeLessThanOrEqual(prevEnd + 1);
+      expect(f.endPage, s.id).toBeGreaterThanOrEqual(f.startPage as number);
+      prevEnd = f.endPage;
+    }
+    expect(seg(fulu[0]!.id).startPage).toBe(561);
+    expect(prevEnd).toBe(585);
+  });
+
+  it('143A 以後的講記歸進附錄各段（143A–152A 共 19 卷都找得到）', () => {
+    const titles = new Set<string>();
+    for (const s of fulu) {
+      const f = JSON.parse(
+        readFileSync(join(REAL_DATA_DIR, 'lamrim', 'segments', `${s.id}.json`), 'utf8'),
+      ) as { jiangji?: { title: string }[] };
+      for (const it of f.jiangji ?? []) titles.add(it.title);
+    }
+    for (const t of ['143A', '143B', '144A', '145B', '148B', '150B', '151B', '152A']) {
+      expect(titles.has(t), t).toBe(true);
+    }
   });
 });

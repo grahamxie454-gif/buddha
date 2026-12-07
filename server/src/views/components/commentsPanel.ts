@@ -45,7 +45,8 @@ export function commentsPanel(d: {
         aria-describedby="cm-counter"
       ></textarea>
       <p class="cm-md-hint">
-        上方按鈕可設定樣式；也可直接輸入 **粗體**、*斜體*、「- 」項目、「1. 」編號、「&gt; 」引用。
+        所見即所得：用上方按鈕設定粗體、斜體、項目、編號、縮排、引用；行首輸入「- 」「1. 」「&gt;
+        」再按空白也會自動轉換。想直接編輯標記請按「純文字」。
       </p>
       <fieldset class="cm-vis">
         <legend>誰看得到</legend>

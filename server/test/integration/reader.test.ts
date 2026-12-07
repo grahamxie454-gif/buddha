@@ -75,9 +75,9 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
     body = (await get('/lamrim/')).body;
   });
 
-  it('200、<title>、五個篇章卡片', async () => {
+  it('200、<title>、六個篇章卡片', async () => {
     expect(body).toContain('<title>菩提道次第廣論｜福智研討班</title>');
-    expect(body.match(/class="section-card"/g)).toHaveLength(5);
+    expect(body.match(/class="section-card"/g)).toHaveLength(6);
     expect(body).toContain('展開科判');
     expect(body).toContain(FOOTER);
   });
@@ -138,7 +138,7 @@ describe('M3-2 經典首頁 GET /lamrim/', () => {
 });
 
 describe('M3-3／M3-4／M3-5 全部段落頁', () => {
-  it('411 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
+  it('426 段（依資料庫）全部 200，左欄含原文，標題與頁碼正確', async () => {
     expect(segs.length).toBeGreaterThanOrEqual(100);
     const yuan = new Map(
       (

@@ -17,11 +17,12 @@
       "shape": "single",
       "order": 1,
       "publicDefault": true,
-      "sourceTitle": "菩提道次第廣論（道前基礎與三士道取自 B000026；止觀取自校訂本 B000083、B000364）",
+      "sourceTitle": "菩提道次第廣論（道前基礎與三士道取自 B000026；止觀取自校訂本 B000083、B000364；附錄 P.561–585 為《菩提道次第略論》止觀章，取自 B000067 卷 10）",
       "workIds": [
         "B000026",
         "B000083",
-        "B000364"
+        "B000364",
+        "B000067"
       ]
     },
     {
@@ -64,12 +65,25 @@
       ]
     },
     {
+      "code": "fengshan",
+      "kind": "lecture",
+      "label": "鳳山寺版講記（手抄稿）",
+      "jsonKey": "fengshan",
+      "shape": "list",
+      "order": 5,
+      "publicDefault": true,
+      "sourceTitle": "菩提道次第廣論手抄稿（鳳山寺版）",
+      "workIds": [
+        "B000028"
+      ]
+    },
+    {
       "code": "ghmy",
       "kind": "lecture",
       "label": "廣海明月",
       "jsonKey": "ghmy",
       "shape": "list",
-      "order": 5,
+      "order": 6,
       "publicDefault": true,
       "sourceTitle": "廣海明月",
       "workIds": [
@@ -82,7 +96,7 @@
       "label": "真如老師廣論止觀初探",
       "jsonKey": "zhenru",
       "shape": "list",
-      "order": 6,
+      "order": 7,
       "publicDefault": true,
       "sourceTitle": "廣論止觀初探（奢摩他、毗缽舍那）",
       "workIds": [
@@ -105,6 +119,9 @@
           "code": "jiangji"
         },
         {
+          "code": "fengshan"
+        },
+        {
           "code": "ghmy"
         }
       ]
@@ -120,6 +137,9 @@
         },
         {
           "code": "jiangji"
+        },
+        {
+          "code": "fengshan"
         }
       ]
     },
@@ -131,6 +151,9 @@
         },
         {
           "code": "jiangji"
+        },
+        {
+          "code": "fengshan"
         }
       ]
     },
@@ -163,6 +186,18 @@
         },
         {
           "code": "zhenru"
+        }
+      ]
+    },
+    {
+      "key": "fulu",
+      "layers": [
+        {
+          "code": "yuanwen",
+          "label": "原文（略論止觀章）"
+        },
+        {
+          "code": "jiangji"
         }
       ]
     }
