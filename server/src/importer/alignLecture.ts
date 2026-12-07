@@ -42,10 +42,20 @@ export interface LectureParse {
 
 const HAN = /\p{Script=Han}/u;
 
-/** 只留漢字。 */
+/** 原文與講稿用字不同的異體字（比對前先統一）。 */
+const VARIANT: Record<string, string> = {
+  毘: '毗',
+  説: '說',
+  衆: '眾',
+  着: '著',
+  爲: '為',
+  裏: '裡',
+};
+
+/** 只留漢字（異體字統一）。 */
 export function hanOnly(s: string): string {
   let out = '';
-  for (const ch of s) if (HAN.test(ch)) out += ch;
+  for (const ch of s) if (HAN.test(ch)) out += VARIANT[ch] ?? ch;
   return out;
 }
 
@@ -159,6 +169,28 @@ const MIN_FRAGMENT = 5;
 /** 廣海明月、止觀初探的楷體引文常是短語，片段至少要這麼長才採用（避免誤配）。 */
 export const KAI_MIN_FRAGMENT = 8;
 
+/** 引文跨段時，這一段原文與引文至少要重疊這麼多漢字才採用。 */
+export const EDGE_MIN_OVERLAP = 10;
+
+/**
+ * 引文 frag 找不到完整出現在 full 裡時，看它是否「橫跨段界」：
+ *  - full 整段都在引文裡（引文頭尾各在前後段）；
+ *  - 引文的結尾 = 這一段的開頭（引文從前一段開始）；
+ *  - 引文的開頭 = 這一段的結尾（引文延伸到下一段）。
+ * 回傳 full 中對應的 [start,end)；找不到為 null。
+ */
+export function edgeOverlap(full: string, frag: string): { start: number; end: number } | null {
+  const min = EDGE_MIN_OVERLAP;
+  if (full.length >= min && frag.includes(full)) return { start: 0, end: full.length };
+  const max = Math.min(full.length, frag.length);
+  for (let k = max; k >= min; k--) {
+    if (frag.endsWith(full.slice(0, k))) return { start: 0, end: k };
+    if (frag.startsWith(full.slice(full.length - k)))
+      return { start: full.length - k, end: full.length };
+  }
+  return null;
+}
+
 export interface AlignOptions {
   /** 解析一講（預設：日常講記，引文＝blockquote） */
   parse?: (html: string, durationSec: number | null) => LectureParse;
@@ -221,8 +253,17 @@ export function alignLecture(
         const first = full.indexOf(frags[0]!);
         if (first >= 0 && full.indexOf(frags[0]!, first + 1) < 0) p = first;
       }
+      let edgeEnd = -1;
+      if (p < 0 && frags.length === 1) {
+        // 引文橫跨相鄰兩段（這一段只有它的頭或尾）：用重疊的部分對應
+        const e = edgeOverlap(full, frags[0]!);
+        if (e && e.start >= cursor) {
+          p = e.start;
+          edgeEnd = e.end;
+        }
+      }
       if (p < 0) continue;
-      let end = p + frags[0]!.length;
+      let end = edgeEnd >= 0 ? edgeEnd : p + frags[0]!.length;
       let ok = true;
       for (const f of frags.slice(1)) {
         const x = full.indexOf(f, end);
