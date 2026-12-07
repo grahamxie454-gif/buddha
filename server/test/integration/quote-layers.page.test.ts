@@ -91,6 +91,14 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     expect(tracks.every((t) => (t.audioUrl ?? '').includes('/volumeMedia/B000028/'))).toBe(true);
   });
 
+  it('鳳山寺版分頁各卷的原播放條有 data-wired（有底部播放列時由 CSS 隱藏）；廣海明月沒有', async () => {
+    const fs = (await new Browser(app).get('/lamrim/2.1/layer/fengshan/?fragment=1')).body;
+    expect(fs).toMatch(/<audio[^>]*data-wired="1"/);
+    const gm = (await new Browser(app).get('/lamrim/2.1/layer/ghmy/?fragment=1')).body;
+    expect(gm).toMatch(/<audio/);
+    expect(gm).not.toContain('data-wired');
+  });
+
   it('沒有這幾層的段落：沒有第二、三、四條播放列，原文沒有 data-g／data-z／data-f', async () => {
     const body = await get('S1'); // 上士道
     expect(body).not.toContain('gm-lect-bar');
@@ -103,5 +111,7 @@ describe('段落頁輸出：廣海明月、止觀初探', () => {
     const css = await new Browser(app).get('/static/css/reader.css');
     expect(css.body).toMatch(/\[data-layer='jiangji'\] \.lect-audio\[data-wired\]/);
     expect(css.body).not.toMatch(/body:has\(#lect-bar\) \.lect-audio\[data-wired\]/);
+    // 鳳山寺版（ADR 0067）比照日常講記：有底部播放列就隱藏各則的原播放條
+    expect(css.body).toMatch(/\[data-layer='fengshan'\] \.lect-audio\[data-wired\]/);
   });
 });
