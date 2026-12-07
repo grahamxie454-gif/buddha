@@ -1446,7 +1446,7 @@ html.lect-fix details.lect .content blockquote:hover {
 .md-mode {
   margin-inline-start: auto;
 }
-/* 所見即所得編輯區（ADR 0068）：外框沿用 .note-input，內容沿用留言的顯示樣式 */
+/* 所見即所得編輯區（ADR 0069）：外框沿用 .note-input，內容沿用留言的顯示樣式 */
 .md-edit {
   position: relative;
   min-height: calc(var(--md-rows, 4) * 1.7em + 1.2rem);

@@ -1,4 +1,4 @@
-// 留言的所見即所得編輯區（ADR 0068）。儲存格式不變：仍是 md.js 的簡易 Markdown 文字。
+// 留言的所見即所得編輯區（ADR 0069）。儲存格式不變：仍是 md.js 的簡易 Markdown 文字。
 //  - 編輯區是一個 contenteditable；畫面用 md.js 的 mdToDom 產生（與留言顯示同一套 DOM）。
 //  - 每次輸入都把編輯區 DOM 轉回簡易 Markdown（domToMd），寫進原本那個 textarea（隱藏），
 //    所以 comments.js 照常讀 textarea.value、聽 input 事件，不必改。

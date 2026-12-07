@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-/** 留言所見即所得編輯區（ADR 0068）端到端。 */
+/** 留言所見即所得編輯區（ADR 0069）端到端。 */
 
 const SEG = '/lamrim/4.1.1.1/';
 
