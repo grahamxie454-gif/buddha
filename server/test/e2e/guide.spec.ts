@@ -1,6 +1,6 @@
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, test } from '@playwright/test';
+import { expect, test, type Browser } from '@playwright/test';
 
 /** 「如何學習廣論」導讀頁、首頁入口卡片、目錄抽屜預設展開三層（ADR 0066）。 */
 const shots = process.env.SHOTS_DIR;
@@ -40,6 +40,72 @@ test('段落頁目錄抽屜預設展開到第三層，目前所在那一支展�
   // 不在目前這一支、且是第三層的節點（1.2.2）維持收合
   await expect(drawer.locator('details[data-node="1.2.2"]')).not.toHaveAttribute('open', '');
   await expect(drawer.locator('[aria-current="page"]')).toBeVisible();
+});
+
+async function loginAs(browser: Browser, email: string) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  const page = await ctx.newPage();
+  const res = await page.request.post('/auth/test-login', { data: { email } });
+  expect(res.ok()).toBe(true);
+  return page;
+}
+
+test('登入者的地圖標出本週研討與上次讀到，並展開該支；訪客沒有記號', async ({
+  browser,
+  page: visitor,
+}) => {
+  const leader = await loginAs(browser, 'pl-leader@example.com');
+  await leader.goto('/lamrim/');
+  const csrf = await leader.locator('meta[name="csrf-token"]').getAttribute('content');
+  expect(csrf).toBeTruthy();
+  const origin = new URL(leader.url()).origin;
+  const headers = { 'x-csrf-token': csrf!, origin };
+  // 班長把本週起點設在第五層的段（4.2.1.1.1），地圖要把記號標在畫得出來的第三層祖先 4.2.1
+  const set = await leader.request.put('/api/weekly', {
+    headers,
+    data: { scripture: 'lamrim', segment: '4.2.1.1.1', n: 1, which: 'start' },
+  });
+  expect(set.ok(), await set.text()).toBe(true);
+  // 成員（同班）上次讀到 2.1
+  const member = await loginAs(browser, 'pl-member@example.com');
+  await member.goto('/lamrim/');
+  const mcsrf = await member.locator('meta[name="csrf-token"]').getAttribute('content');
+  const prog = await member.request.put('/api/progress', {
+    headers: { 'x-csrf-token': mcsrf!, origin },
+    data: { scripture: 'lamrim', segment: '2.1' },
+  });
+  expect(prog.ok()).toBe(true);
+
+  await member.goto('/lamrim/guide/');
+  const week = member.locator('.gtr .gbadge-week');
+  await expect(week).toHaveCount(1);
+  await expect(week).toHaveText('本週研討');
+  await expect(week.locator('xpath=ancestor::li[1]')).toContainText('於有暇身勸取心要');
+  // 記號所在的那一支自動展開：4 與 4.2 都是 open，記號看得到
+  await expect(week).toBeVisible();
+  await expect(member.locator('.gtr .gbadge-read')).toHaveText(/上次讀到/);
+  await expect(member.locator('.gtr .gbadge-read').locator('xpath=ancestor::li[1]')).toContainText(
+    '通達一切聖教無違殊勝',
+  );
+  await expect(member.locator('.glegend .gbadge-week')).toBeVisible();
+  if (shots) {
+    mkdirSync(shots, { recursive: true });
+    await member.screenshot({ path: join(shots, 'guide-marks-desktop.png'), fullPage: true });
+  }
+
+  await visitor.goto('/lamrim/guide/');
+  await expect(visitor.locator('.gbadge')).toHaveCount(0);
+
+  // 收尾：清除這個班的本週範圍，免得影響其他測試
+  await leader.goto('/admin');
+  const href = await leader.getByRole('link', { name: '頁行班' }).first().getAttribute('href');
+  const classId = /\/admin\/classes\/(\d+)/.exec(href ?? '')?.[1];
+  expect(classId).toBeTruthy();
+  const clear = await leader.request.post(`/admin/classes/${classId}/weekly/clear`, {
+    form: { _csrf: csrf!, scripture: 'lamrim' },
+    headers: { origin },
+  });
+  expect(clear.ok(), `${clear.status()} ${(await clear.text()).slice(0, 300)}`).toBe(true);
 });
 
 test.describe('截圖', () => {

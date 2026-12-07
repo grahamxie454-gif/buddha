@@ -9,7 +9,7 @@ import {
   type SegmentRowData,
 } from '../../src/services/catalog.js';
 import { kepanTree } from '../../src/views/components/kepanTree.js';
-import { guidePage } from '../../src/views/guide.js';
+import { guidePage, markNodes } from '../../src/views/guide.js';
 import { REAL_DATA_DIR } from '../helpers/importer.js';
 
 interface KNode {
@@ -143,5 +143,62 @@ describe('目錄抽屜預設展開到第三層', () => {
   it('經典首頁維持只展開最上層', () => {
     expect(home).toMatch(/data-node="1" open/);
     expect(home).not.toMatch(/data-node="1\.2" open/);
+  });
+});
+
+describe('markNodes：地圖上的位置記號', () => {
+  const catalog = buildCatalog(realRows());
+
+  it('第五層的段，記號標在畫得出來的第三層祖先，並展開它的祖先', () => {
+    const { marks, open } = markNodes(
+      catalog,
+      [{ className: '甲班', segIds: ['4.2.1.1.1', '4.2.1.1.2.1'] }],
+      null,
+    );
+    expect([...marks.keys()]).toEqual(['4.2.1']); // 兩段合併成同一個節點、同一個記號
+    expect(marks.get('4.2.1')).toEqual([{ kind: 'week', text: '本週研討' }]);
+    expect([...open].sort()).toEqual(['4', '4.2']);
+  });
+
+  it('只有第一層就畫出來的段，標在自己身上（沒有祖先要展開）', () => {
+    const { marks, open } = markNodes(catalog, [], '0');
+    expect(marks.get('0')).toEqual([{ kind: 'read', text: '上次讀到' }]);
+    expect(open.size).toBe(0);
+  });
+
+  it('屬於多個班時各自標示班名；同一節點可同時有本週與上次讀到', () => {
+    const { marks } = markNodes(
+      catalog,
+      [
+        { className: '甲班', segIds: ['2.1'] },
+        { className: '乙班', segIds: ['2.1', 'X2'] },
+      ],
+      '2.1',
+    );
+    expect(marks.get('2.1')).toEqual([
+      { kind: 'week', text: '本週研討・甲班' },
+      { kind: 'week', text: '本週研討・乙班' },
+      { kind: 'read', text: '上次讀到' },
+    ]);
+    expect(marks.get('X2')).toEqual([{ kind: 'week', text: '本週研討・乙班' }]);
+  });
+
+  it('目錄裡找不到的段略過，不丟錯', () => {
+    const { marks, open } = markNodes(catalog, [{ className: '甲', segIds: ['nope'] }], 'nope');
+    expect(marks.size).toBe(0);
+    expect(open.size).toBe(0);
+  });
+
+  it('渲染：有記號的節點帶徽章與 open，圖例只列出現的記號', () => {
+    const page = guidePage({
+      catalog,
+      viewer: null,
+      weekly: null,
+      weeks: [{ className: '甲班', segIds: ['4.2.1.1.1'] }],
+      resumeSegId: null,
+    });
+    expect(page).toContain('<span class="gbadge gbadge-week">本週研討</span>');
+    expect(page).not.toContain('gbadge-read');
+    expect(page).toMatch(/<details open>\s*<summary>[^]*?4\.2<\/span>/);
   });
 });

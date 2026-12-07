@@ -7,6 +7,7 @@
   --c-zhiguan: #6b4a9a;
   --c-fulu: #8a6d2f;
   --c-liang: #2f8f5b;
+  --c-week: #b83a22;
 }
 @media (prefers-color-scheme: dark) {
   .page-guide {
@@ -17,6 +18,7 @@
     --c-zhiguan: #c3a6f0;
     --c-fulu: #d9bb78;
     --c-liang: #7fcf9f;
+    --c-week: #f09a92;
   }
 }
 
@@ -89,6 +91,39 @@
   align-items: center;
 }
 .glegend .gtag {
+  margin-left: 0;
+}
+
+/* 位置記號：本週研討（依各班）、上次讀到 */
+.gbadge {
+  display: inline-block;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.22rem 0.5rem;
+  border-radius: 4px;
+  margin-left: 0.4rem;
+  white-space: nowrap;
+  vertical-align: middle;
+  font-weight: 700;
+  border: 1px solid var(--c-week);
+}
+.gbadge-week {
+  background: var(--c-week);
+  color: #fff;
+}
+.gbadge-read {
+  color: var(--c-week);
+  border-style: dashed;
+}
+.gbadge-read::before {
+  content: '▶ ';
+}
+@media (prefers-color-scheme: dark) {
+  .gbadge-week {
+    color: #0a0f2e;
+  }
+}
+.glegend .gbadge {
   margin-left: 0;
 }
 
