@@ -333,3 +333,7 @@ html:has(.placement-local) {
 .placement-ops select {
   min-width: 0;
 }
+
+.placement-sort-icon {
+  display: block;
+}

@@ -19,6 +19,25 @@ export interface PlacementPageData {
 const href = (code: string, seg: string) =>
   `/admin/placement?scripture=${encodeURIComponent(code)}&seg=${encodeURIComponent(seg)}`;
 
+const edgeIcon = (edge: 'first' | 'last') =>
+  html`<svg
+    class="placement-sort-icon"
+    viewBox="0 0 24 24"
+    width="18"
+    height="18"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <path
+      d="${edge === 'first' ? 'M4 4h16M12 20V8m-5 5 5-5 5 5' : 'M4 20h16M12 4v12m-5-5 5 5 5-5'}"
+    />
+  </svg>`;
+
 export function placementLayer(d: PlacementPageData, l: SegmentPlacement['layers'][number]): Raw {
   const { viewer, scripture: sc, placement: p } = d;
   const hidden = (layer: string, w: string, v: number): Raw =>
@@ -31,11 +50,20 @@ export function placementLayer(d: PlacementPageData, l: SegmentPlacement['layers
         name="work"
         value="${w}"
       /><input type="hidden" name="volume" value="${String(v)}" />`;
-  const op = (layer: string, w: string, v: number, name: string, label: string, aria: string) =>
+  const op = (
+    layer: string,
+    w: string,
+    v: number,
+    name: string,
+    label: string | Raw,
+    aria: string,
+  ) =>
     html`<form method="post" action="/admin/placement/edit" class="inline-form">
       ${csrfField(viewer)} ${hidden(layer, w, v)}
       <input type="hidden" name="op" value="${name}" />
-      <button class="btn btn-small" type="submit" aria-label="${aria}">${label}</button>
+      <button class="btn btn-small" type="submit" aria-label="${aria}" title="${aria}">
+        ${label}
+      </button>
     </form>`;
   const segOptions = (exclude: string) =>
     d.groups.map(
@@ -74,8 +102,8 @@ export function placementLayer(d: PlacementPageData, l: SegmentPlacement['layers
                   <div class="placement-ops">
                     ${op(l.code, it.work, it.volume, 'up', '↑', `上移：${it.title}`)}
                     ${op(l.code, it.work, it.volume, 'down', '↓', `下移：${it.title}`)}
-                    ${op(l.code, it.work, it.volume, 'first', '移至頂端', `移至頂端：${it.title}`)}
-                    ${op(l.code, it.work, it.volume, 'last', '移至底端', `移至底端：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'first', edgeIcon('first'), `移至頂端：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'last', edgeIcon('last'), `移至底端：${it.title}`)}
                     ${op(l.code, it.work, it.volume, 'remove', '移除', `從這一段移除：${it.title}`)}
                     <form method="post" action="/admin/placement/edit" class="inline-form">
                       ${csrfField(viewer)} ${hidden(l.code, it.work, it.volume)}

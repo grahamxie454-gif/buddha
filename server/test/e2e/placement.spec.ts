@@ -5,7 +5,7 @@ test('講次排序只更新卡片、保留位置焦點，套用後才重新載�
     (await page.request.post('/auth/test-login', { data: { email: 'owner@example.com' } })).ok(),
   ).toBe(true);
   await page.goto('/admin/placement?scripture=lamrim&seg=Z6.2.1.3.2.1.1');
-  const document = await page.evaluateHandle(() => window.document);
+  const originalDocument = await page.evaluateHandle(() => window.document);
   const otherLayer = await page.locator('[data-placement-layer=jiangji]').elementHandle();
   const section = page.locator('section[aria-labelledby="h-lay-zhenru"]');
   const rows = section.locator('.placement-list > li');
@@ -49,7 +49,7 @@ test('講次排序只更新卡片、保留位置焦點，套用後才重新載�
   await selected.getByRole('button', { name: /^上移：/ }).click();
   await followed();
   await expect(rows.first()).toHaveAttribute('id', id);
-  expect(await document.evaluate((doc) => doc === window.document)).toBe(true);
+  expect(await originalDocument.evaluate((doc) => doc === window.document)).toBe(true);
   expect(await otherLayer!.evaluate((el) => el.isConnected)).toBe(true);
   await expect(page.locator('#admin-toast')).toBeVisible();
   await expect(page.locator('.flash-ok')).toHaveCount(0);
@@ -67,7 +67,7 @@ test('加入、移除、移動與還原均局部更新；失敗保留原畫面�
   const section = page.locator('[data-placement-layer=zhenru]');
   const rows = section.locator('.placement-list > li');
   const count = await rows.count();
-  const document = await page.evaluateHandle(() => window.document);
+  const originalDocument = await page.evaluateHandle(() => window.document);
   const add = section.locator('form').filter({ has: page.locator('input[name=op][value=add]') });
   const value = (await add.locator('select option').nth(1).getAttribute('value'))!;
   const id = 'placement-zhenru-' + value.replace('#', '-');
@@ -103,7 +103,7 @@ test('加入、移除、移動與還原均局部更新；失敗保留原畫面�
   await page.unroute('**/admin/placement/edit');
   await section.getByRole('button', { name: '還原為原始歸段' }).click();
   await expect(section.locator('.tag')).toHaveCount(0);
-  expect(await document.evaluate((doc) => doc === window.document)).toBe(true);
+  expect(await originalDocument.evaluate((doc) => doc === window.document)).toBe(true);
   await page.locator('#admin-toast').getByRole('button', { name: '關閉提示' }).click();
   await expect(page.locator('#admin-toast')).toBeHidden();
 });
@@ -112,7 +112,7 @@ test('手機排序保持卡片可見，不重新載入整頁', async ({ page }) 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.request.post('/auth/test-login', { data: { email: 'owner@example.com' } });
   await page.goto('/admin/placement?scripture=lamrim&seg=Z6.2.1.3.2.1.1');
-  const document = await page.evaluateHandle(() => window.document);
+  const originalDocument = await page.evaluateHandle(() => window.document);
   const rows = page.locator('[data-placement-layer=zhenru] .placement-list > li');
   const id = (await rows.first().getAttribute('id'))!;
   const selected = page.locator('#' + id);
@@ -128,7 +128,7 @@ test('手機排序保持卡片可見，不重新載入整頁', async ({ page }) 
     .toBe(true);
   await selected.getByRole('button', { name: /^移至頂端：/ }).click();
   await expect(rows.first()).toHaveAttribute('id', id);
-  expect(await document.evaluate((doc) => doc === window.document)).toBe(true);
+  expect(await originalDocument.evaluate((doc) => doc === window.document)).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: 'test-results/placement-mobile.png' });
 });
