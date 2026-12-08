@@ -1,9 +1,11 @@
 import { Parser } from 'htmlparser2';
 import type pg from 'pg';
-import { html as escapeHtml } from '../views/html.js';
+import { html as escapeHtml, raw } from '../views/html.js';
 
 // 科判使用獨立編號區間，正文既有的句序號與引用維持原值。
 export const HEADING_N_START = 1_000_000;
+// 本段科判標題不取用既有科判序號，切段與舊人工修正均保持原值。
+export const SEGMENT_TITLE_N = 2_000_000;
 
 export interface LectureAnchor {
   n: number;
@@ -11,7 +13,10 @@ export interface LectureAnchor {
 }
 
 /** 閱讀時補上科判定位點，既有的匯入資料也可以使用。 */
-export function markLectureHeadings(source: string): { html: string; anchors: LectureAnchor[] } {
+export function markLectureHeadings(
+  source: string,
+  title = '',
+): { html: string; anchors: LectureAnchor[] } {
   const entries: { at: number; n: number; excerpt: string; attrs: Record<string, string> }[] = [];
   const headings: { start: number; end: number; text: string; n: number }[] = [];
   let active: (typeof headings)[number] | null = null;
@@ -59,10 +64,12 @@ export function markLectureHeadings(source: string): { html: string; anchors: Le
   for (const h of headings) {
     const text = h.text.trim();
     if (!text || h.end < h.start) continue;
-    const next = bodyEntries.find((e) => e.at >= h.end);
-    const previous = bodyEntries.filter((e) => e.at < h.start).at(-1);
     const refs = ['j', 'g', 'z', 'f']
       .map((attr) => {
+        const next = bodyEntries.find((e) => e.at >= h.end && e.attrs[`data-${attr}`]);
+        const previous = bodyEntries
+          .filter((e) => e.at < h.start && e.attrs[`data-${attr}`])
+          .at(-1);
         const ref = next?.attrs[`data-${attr}`] ?? previous?.attrs[`data-${attr}`];
         return ref ? escapeHtml` data-${attr}="${ref}" data-${attr}a="1"`.value : '';
       })
@@ -85,14 +92,27 @@ export function markLectureHeadings(source: string): { html: string; anchors: Le
   for (const edit of edits.sort((a, b) => b.at - a.at)) {
     html = html.slice(0, edit.at) + edit.text + html.slice(edit.at);
   }
+  if (title.trim()) {
+    const refs = ['j', 'g', 'z', 'f']
+      .map((attr) => {
+        const ref = bodyEntries.find((e) => e.attrs[`data-${attr}`])?.attrs[`data-${attr}`];
+        return ref ? escapeHtml` data-${attr}="${ref}" data-${attr}a="1"`.value : '';
+      })
+      .join('');
+    html =
+      escapeHtml`<h2 class="segment-heading" data-segment-heading><span class="sn" data-n="${SEGMENT_TITLE_N}" data-outline="1"${raw(refs)}>${title}</span></h2>`
+        .value + html;
+    anchors.unshift({ n: SEGMENT_TITLE_N, excerpt: [...title.trim()].slice(0, 40).join('') });
+  }
   return { html, anchors };
 }
 
 export async function loadLectureAnchors(db: Pick<pg.Pool, 'query'>, segmentId: number) {
-  const { rows } = await db.query<{ html: string }>(
-    `SELECT c.html FROM segment_layer_content c JOIN layers l ON l.id = c.layer_id
+  const { rows } = await db.query<{ html: string; title: string }>(
+    `SELECT c.html, g.title FROM segment_layer_content c JOIN layers l ON l.id = c.layer_id
+       JOIN segments g ON g.id = c.segment_id
        WHERE c.segment_id = $1 AND l.kind = 'yuanwen' ORDER BY c.ord LIMIT 1`,
     [segmentId],
   );
-  return markLectureHeadings(rows[0]?.html ?? '');
+  return markLectureHeadings(rows[0]?.html ?? '', rows[0]?.title ?? '');
 }

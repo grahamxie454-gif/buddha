@@ -48,7 +48,8 @@ export function initBackToText() {
     toggle.textContent = collapsed ? '展開' : '收合';
     toggle.setAttribute('aria-expanded', String(!collapsed));
     if (has) {
-      jump.textContent = collapsed ? `第 ${n} 句` : `第 ${n} 句：「${sentenceText(n)}」`;
+      const label = fragments(n)[0]?.dataset.outline ? '科判' : `第 ${n} 句`;
+      jump.textContent = collapsed ? label : `${label}：「${sentenceText(n)}」`;
       jump.title = '回到原文這一句';
     }
     const back = savedY !== null;

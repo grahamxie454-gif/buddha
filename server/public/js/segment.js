@@ -4,6 +4,7 @@ import { initBackToText } from './backtotext.js';
 import { initBarSwitch } from './barswitch.js';
 import { initDrawer } from './drawer.js';
 import { initHelp } from './help.js';
+import { initHeadingNavigation } from './headingnav.js';
 import { initStickyHead } from './stickyhead.js';
 import { initLecture } from './lecture.js';
 import { initNoMatch } from './nomatch.js';
@@ -22,6 +23,7 @@ if (reader) {
   if (scripture && segId) saveProgress(scripture, segId);
   initPageLine();
   const tabs = initTabs(defaultLayer, jumpLayer || syncLayer || undefined);
+  initHeadingNavigation(tabs);
   if (syncLayer) initSync(tabs, syncLayer, jumpLayer || undefined);
   initLecture(tabs);
   initLecture(tabs, 'gm-lect-bar');
