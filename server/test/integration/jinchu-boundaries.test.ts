@@ -5,6 +5,7 @@ import { readScripture } from '../../src/importer/reader.js';
 import { markLectureHeadings, MOVED_HEADING_N_START } from '../../src/services/lectureHeadings.js';
 import { setLectureOverride, loadOverrides, reportLecture } from '../../src/services/lectureFix.js';
 import { createTestDatabase, type TestDatabase } from '../helpers/db.js';
+import { loadLectureTracks, loadContent } from '../../src/db/queries/books.js';
 import {
   copyScripture,
   FIXTURE_DIR,
@@ -14,6 +15,86 @@ import {
 } from '../helpers/importer.js';
 
 describe('今初之前的科判引導段', () => {
+  it('跨五講的人工範圍保留全部中間講次，目的段既有講次順序不變；再次匯入維持一致', async () => {
+    const files = copyScripture(FIXTURE_DIR, 'mini');
+    const db = await createTestDatabase();
+    try {
+      const donor = files.readJson('segments', '1.1.json'),
+        target = files.readJson('segments', '1.2.json');
+      donor.yuanwen.html =
+        '<p>甲乙丙丁。</p><p><span class="scripture-outline">跨講科判。</span></p>';
+      donor.jiangji = Array.from({ length: 5 }, (_, i) => ({
+        ...donor.jiangji[0],
+        title: `範圍講記${i}`,
+        source: { ...donor.jiangji[0].source, volume: i + 1 },
+        html: '<p>解說。<span class="tc" data-t="10"></span></p><p>續文。</p>',
+      }));
+      target.yuanwen.html = '<p><span class="scripture-outline">今初</span></p><p>戊己庚辛。</p>';
+      target.jiangji = [donor.jiangji[2]];
+      files.writeJson('segments/1.1.json', donor);
+      files.writeJson('segments/1.2.json', target);
+      expect((await importScripture(db.pool, { dataDir: files.dataDir, code: 'mini' })).ok).toBe(
+        true,
+      );
+      const user = (
+        await db.pool.query<{ id: string }>(
+          `INSERT INTO users(email,display_name,is_owner) VALUES('range@example.com','站主',true) RETURNING id`,
+        )
+      ).rows[0]!;
+      expect(
+        (
+          await setLectureOverride(
+            db.pool,
+            { id: Number(user.id), label: '站主' },
+            {
+              scripture: 'mini',
+              segment: '1.1',
+              from: 1000000,
+              to: 1000000,
+              item: 0,
+              block: 0,
+              toItem: 4,
+              toBlock: 1,
+            },
+          )
+        ).ok,
+      ).toBe(true);
+      execFileSync('python', [REPO_ROOT + '/tools/fix_jinchu_boundaries.py', files.path()]);
+      const result = await importScripture(db.pool, { dataDir: files.dataDir, code: 'mini' });
+      expect(result.ok && result.report.outlineTransfers).toEqual({
+        corrections: 1,
+        reports: 0,
+        lectures: 5,
+      });
+      const segment = Number(
+        (await db.pool.query(`SELECT id FROM segments WHERE seg_id='1.2'`)).rows[0]!.id,
+      );
+      const layer = Number(
+        (await db.pool.query(`SELECT id FROM layers WHERE code='jiangji'`)).rows[0]!.id,
+      );
+      expect(await loadOverrides(db.pool, segment)).toEqual([
+        { n: 3000000, ord: 1, block: 0, toOrd: 5, toBlock: 1 },
+      ]);
+      const tracks = await loadLectureTracks(db.pool, segment, layer);
+      expect(tracks.map((t) => t.title)).toEqual([
+        '範圍講記2',
+        ...Array.from({ length: 5 }, (_, i) => `範圍講記${i}`),
+      ]);
+      expect((await loadContent(db.pool, segment, [layer])).map((t) => t.title)).toEqual(
+        tracks.map((t) => t.title),
+      );
+      const again = await importScripture(db.pool, { dataDir: files.dataDir, code: 'mini' });
+      expect(again.ok && again.report.tables.segment_layer_content.updated).toBe(0);
+      expect(again.ok && again.report.tables.segment_layer_content.added).toBe(0);
+      expect(await loadOverrides(db.pool, segment)).toEqual([
+        { n: 3000000, ord: 1, block: 0, toOrd: 5, toBlock: 1 },
+      ]);
+    } finally {
+      await db.drop();
+      files.cleanup();
+    }
+  });
+
   it('真實資料 11 段的引導段已歸入本段，107 個科判可定位且不與既有編號衝突', async () => {
     const data = (await readScripture(REAL_DATA_DIR, 'lamrim')).data!;
     const changed = data.segments.filter(

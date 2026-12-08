@@ -235,7 +235,7 @@ export async function loadContent(
     html: string;
     source: unknown;
   }>(
-    `SELECT id, layer_id, ord, title, range_text, audio_url, html, source
+    `SELECT id, layer_id, ord, coalesce(meta->>'outlineOriginalTitle',title) AS title, range_text, audio_url, html, source
        FROM segment_layer_content
       WHERE segment_id = $1 AND layer_id = ANY($2::bigint[])
       ORDER BY layer_id, ord`,
@@ -273,7 +273,7 @@ export async function loadLectureTracks(
     audio_url: string | null;
     blocks: unknown;
   }>(
-    `SELECT ord, title, audio_url, meta->'blocks' AS blocks
+    `SELECT ord, coalesce(meta->>'outlineOriginalTitle',title) AS title, audio_url, meta->'blocks' AS blocks
        FROM segment_layer_content
       WHERE segment_id = $1 AND layer_id = $2
       ORDER BY ord`,

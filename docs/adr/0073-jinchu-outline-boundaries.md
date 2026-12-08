@@ -27,6 +27,7 @@
 - 原有科判以 `data-outline-n` 保存編號；移入的科判使用 `3000000` 起的獨立區間，本段既有的「今初」及其他科判不重新編號。
 - `outlineTransfers` 記錄來源段、來源編號、新編號與摘錄。重新匯入時，在同一交易中移轉人工修正及回報，保留作者、時間、狀態及講記起訖位置。
 - 人工修正引用的講記若不在新段，保留必要講記；再次匯入也會保留。若新位置已有較新的修正，以較新的為準。
+- 跨講次範圍保留起訖之間的每一講。若與目的段既有講次重疊，以獨立連續副本保留原範圍，維持既有講次順序及自動對應；畫面仍顯示原講名。
 - 移轉與修正共用匯入鎖；試跑會回滾全部變更。來源不一致或回報衝突時取消整次匯入，不默默遺失資料。
 - 雲端資料庫與新匯入計畫逐一比較：8,008 個正文句子的段、編號、摘錄、頁碼及行碼均未變，因此正文留言、本週範圍與正文人工對應仍使用原位置。
 
@@ -53,6 +54,8 @@ docker compose exec -T app node dist/cli/import.js --scripture lamrim
 if ($LASTEXITCODE -ne 0) { throw "匯入失敗" }
 docker compose restart app
 if ($LASTEXITCODE -ne 0) { throw "重啟失敗" }
+docker compose up --no-deps --wait app
+if ($LASTEXITCODE -ne 0) { throw "服務尚未就緒" }
 curl.exe -fsS https://desktop-u0u29s0.tail90b6ab.ts.net:10000/healthz
 ```
 

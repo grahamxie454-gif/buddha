@@ -93,11 +93,11 @@ async function load(db: Pick<pg.Pool, 'query'>, code: string): Promise<Loaded> {
       work: string | null;
       volume: string | null;
     }>(
-      `SELECT g.seg_id, l.code AS layer, c.title, c.source->>'work' AS work, c.source->>'volume' AS volume
+      `SELECT g.seg_id, l.code AS layer, coalesce(c.meta->>'outlineOriginalTitle',c.title) AS title, c.source->>'work' AS work, c.source->>'volume' AS volume
          FROM segment_layer_content c
          JOIN segments g ON g.id = c.segment_id
          JOIN layers l ON l.id = c.layer_id
-        WHERE g.scripture_id = $1 AND l.kind = 'lecture'
+        WHERE g.scripture_id = $1 AND l.kind = 'lecture' AND NOT (c.meta ? 'outlineOriginalTitle')
         ORDER BY g.seq, l.sort_order, c.ord`,
       [scriptureId],
     )
