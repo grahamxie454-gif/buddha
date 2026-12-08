@@ -7,6 +7,14 @@ import {
 import { plainText } from '../../src/importer/sanitize.js';
 
 describe('科判講記定位', () => {
+  it('移入的科判與本段原有科判使用各自編號，不因新增前綴改號', () => {
+    const source =
+      '<p><span class="scripture-outline" data-outline-n="3000004">引導分二。</span></p><p><span class="scripture-outline" data-outline-n="1000000">今初</span></p><p><span class="sn" data-n="1">正文。</span></p>';
+    expect(markLectureHeadings(source).anchors.map((a) => a.n)).toEqual([3000004, 1000000, 1]);
+    expect(() =>
+      markLectureHeadings('<span class="scripture-outline" data-outline-n="2000000">非法</span>'),
+    ).toThrow('科判定位編號不合法');
+  });
   it('本科判標題有獨立定位，保留既有科判及正文編號；標題文字必須跳脫', () => {
     const source =
       '<span class="scripture-outline">今初</span><span class="sn" data-n="1">甲。</span><span class="sn" data-n="2" data-g="3.4">乙。</span>';

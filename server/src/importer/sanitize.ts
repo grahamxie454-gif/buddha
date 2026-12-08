@@ -12,7 +12,7 @@ const OPTIONS: sanitize.IOptions = {
     ...['sup', 'sub', 'strong', 'em', 'b', 'i', 'u', 'a', 'img'],
   ],
   allowedAttributes: {
-    '*': ['class', 'title'],
+    '*': ['class', 'title', 'data-outline-n'],
     // data-t：講記音檔時間點標記 span.tc（秒，ADR 0046）
     // 逐句對應與頁行標記（alignSentences）：span.sent / span.hz-anchor 的句序號、span.sn 的句序號與頁行
     span: ['data-s', 'data-n', 'data-p', 'data-l', 'data-a', 'data-t'],
