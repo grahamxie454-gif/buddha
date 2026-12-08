@@ -42,8 +42,13 @@ test('1.1：本科判完整標題可見；今初從鳳山寺版跳到可對應�
   await page.locator('#yuanwen-content .sent').first().click();
   await expect(page.locator('#yuanwen-content .sent.is-selected')).not.toHaveCount(0);
   await page.locator('#tab-fengshan').click();
-  const first = page.locator('#yuanwen-content .scripture-outline .sn').first();
+  await expect(page.locator('#yuanwen-content')).toContainText('其殊勝分三');
+  const first = page
+    .locator('#yuanwen-content .scripture-outline .sn')
+    .filter({ hasText: /^今初$/ })
+    .first();
   await expect(first).toHaveText('今初');
+  await expect(first).toHaveAttribute('data-n', '1000000');
   await first.click();
   await expect(page.locator('#tab-ghmy')).toHaveAttribute('aria-selected', 'true');
   await expect(first).toHaveClass(/is-g-sel/);
@@ -61,6 +66,20 @@ test('1.1：本科判完整標題可見；今初從鳳山寺版跳到可對應�
   await title(page).focus();
   await title(page).press('Space');
   await expect(title(page)).toHaveClass(/is-g-sel/);
+});
+
+test('1.1 的科判引導段已從 0 移入，搬移的標題仍可點選定位', async ({ page }) => {
+  await open(page, '/lamrim/1.1/');
+  const heading = page
+    .locator('#yuanwen-content .scripture-outline .sn')
+    .filter({ hasText: /^圓滿種中受生事理/ })
+    .first();
+  await expect(heading).toHaveAttribute('data-n', '3000012');
+  await heading.click();
+  await expect(page.locator('#tab-ghmy')).toHaveAttribute('aria-selected', 'true');
+  await expect(heading).toHaveClass(/is-g-sel/);
+  await page.goto('/lamrim/0/');
+  await expect(page.locator('#yuanwen-content')).not.toContainText('其殊勝分三');
 });
 
 test('整段沒有內建對應，仍可指定科判到鳳山寺版、重新載入與還原', async ({ page }) => {

@@ -790,3 +790,6 @@ def clean_lecture(body):
 
 if __name__ == "__main__":
     main()
+    from fix_jinchu_boundaries import repair
+    changes = repair(os.path.join(ROOT, "data", "lamrim"))
+    print(f"已將 {len(changes)} 段今初前的科判引導段移入本段")

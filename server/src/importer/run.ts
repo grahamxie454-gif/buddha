@@ -5,6 +5,7 @@ import { readScripture } from './reader.js';
 import { layerCoverage, type ImportReport } from './report.js';
 import { ImportBlockedError, ImportWeeklyRangeError, upsertPlan } from './upsert.js';
 import { validate } from './validate.js';
+import { prepareOutlineTransfers, OutlineTransferError } from './outlineTransfers.js';
 
 /** 資料庫裡這部經典的講次排列（站主調整的）。 */
 export async function loadArrangements(
@@ -57,7 +58,9 @@ export async function importScripture(
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
+    const transfers = await prepareOutlineTransfers(client, plan);
     const result = await upsertPlan(client, plan);
+    await transfers.apply();
     const report: ImportReport = {
       code: plan.scripture.code,
       dryRun,
@@ -68,6 +71,7 @@ export async function importScripture(
       quoteLayers: plan.quoteLayers,
       pageLines: plan.pageLines,
       warnings,
+      outlineTransfers: transfers.stats,
     };
     if (!dryRun) {
       await client.query('UPDATE scriptures SET imported_at = now() WHERE id = $1', [
@@ -86,6 +90,7 @@ export async function importScripture(
             lecture: plan.lecture,
             quoteLayers: plan.quoteLayers,
             pageLines: plan.pageLines,
+            outlineTransfers: transfers.stats,
             warnings,
           },
         ],
@@ -95,7 +100,11 @@ export async function importScripture(
     return { ok: true, report };
   } catch (err) {
     await client.query('ROLLBACK').catch(() => {});
-    if (err instanceof ImportBlockedError || err instanceof ImportWeeklyRangeError) {
+    if (
+      err instanceof ImportBlockedError ||
+      err instanceof ImportWeeklyRangeError ||
+      err instanceof OutlineTransferError
+    ) {
       return { ok: false, errors: [err.message], warnings };
     }
     throw err;

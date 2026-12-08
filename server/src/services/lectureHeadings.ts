@@ -6,6 +6,7 @@ import { html as escapeHtml, raw } from '../views/html.js';
 export const HEADING_N_START = 1_000_000;
 // 本段科判標題不取用既有科判序號，切段與舊人工修正均保持原值。
 export const SEGMENT_TITLE_N = 2_000_000;
+export const MOVED_HEADING_N_START = 3_000_000;
 
 export interface LectureAnchor {
   n: number;
@@ -22,17 +23,38 @@ export function markLectureHeadings(
   let active: (typeof headings)[number] | null = null;
   let depth = 0;
   let headingDepth = 0;
+  const reserved = new Set(
+    [...source.matchAll(/data-outline-n="(\d+)"/g)].map((m) => Number(m[1])),
+  );
+  const assigned = new Set<number>();
+  let nextN = HEADING_N_START;
   const parser = new Parser(
     {
       onopentag(name, attrs) {
         if (['br', 'hr', 'img', 'input', 'meta', 'link', 'wbr'].includes(name)) return;
         depth++;
         if (!active && /\bscripture-outline\b/.test(attrs.class ?? '')) {
+          let n = attrs['data-outline-n'] === undefined ? null : Number(attrs['data-outline-n']);
+          if (
+            n !== null &&
+            (!Number.isInteger(n) ||
+              !(
+                (n >= HEADING_N_START && n < SEGMENT_TITLE_N) ||
+                (n >= MOVED_HEADING_N_START && n < 4_000_000)
+              ))
+          )
+            throw new Error('科判定位編號不合法');
+          if (n === null) {
+            while (reserved.has(nextN)) nextN++;
+            n = nextN++;
+          }
+          if (assigned.has(n)) throw new Error('科判定位編號重複');
+          assigned.add(n);
           active = {
             start: parser.endIndex + 1,
             end: 0,
             text: '',
-            n: HEADING_N_START + headings.length,
+            n,
           };
           headings.push(active);
           headingDepth = depth;

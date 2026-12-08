@@ -1,6 +1,7 @@
 import type { Plan } from './plan.js';
 import type { PageLineStats } from './pageLines.js';
 import { TABLES, type TableName, type TableStats } from './upsert.js';
+import type { OutlineTransferStats } from './outlineTransfers.js';
 
 export interface LayerCoverage {
   code: string;
@@ -24,6 +25,7 @@ export interface ImportReport {
   /** 原文每句頁行（ADR 0045）統計 */
   pageLines?: PageLineStats;
   warnings: string[];
+  outlineTransfers?: OutlineTransferStats;
 }
 
 export function layerCoverage(plan: Plan): LayerCoverage[] {
@@ -61,6 +63,10 @@ export function formatReport(r: ImportReport): string {
   const lines: string[] = [];
   lines.push(r.dryRun ? `【試跑，資料庫未變動】匯入報告：${r.code}` : `匯入報告：${r.code}`);
   lines.push('');
+  if (r.outlineTransfers && Object.values(r.outlineTransfers).some((n) => n > 0))
+    lines.push(
+      `科判移轉：人工修正 ${r.outlineTransfers.corrections} 筆、回報 ${r.outlineTransfers.reports} 筆、保留講記 ${r.outlineTransfers.lectures} 筆`,
+    );
   for (const t of TABLES) {
     const s = r.tables[t];
     lines.push(

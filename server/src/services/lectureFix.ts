@@ -51,7 +51,10 @@ async function run<T>(
   fn: (db: TxClient) => Promise<FixResult<T>>,
 ): Promise<FixResult<T>> {
   try {
-    return await withTx(pool, fn);
+    return await withTx(pool, async (db) => {
+      await db.query('SELECT pg_advisory_xact_lock(7203002)');
+      return fn(db);
+    });
   } catch (err) {
     if (err instanceof FixError) return { ok: false, status: err.status, message: err.message };
     throw err;
