@@ -45,6 +45,22 @@ describe('講次歸段頁', () => {
 });
 
 describe('調整與套用', () => {
+  it('四種排序操作成功後，都回到被調整講次的新位置', async () => {
+    const owner = await h.login(EMAILS.owner);
+    await h.q(
+      `UPDATE segment_layer_content c SET source=jsonb_set(c.source,'{volume}',to_jsonb(c.ord+1)) FROM layers l,segments g WHERE l.id=c.layer_id AND g.id=c.segment_id AND l.code='jiangji' AND g.seg_id='1.1'`,
+    );
+    const body = (await owner.get(URL)).body;
+    expect(body).toContain('移至頂端');
+    expect(body).toContain('移至底端');
+    for (const op of ['first', 'last', 'up', 'down']) {
+      const r = await owner.post('/admin/placement/edit', form({ op, work: 'W3', volume: '2' }));
+      expect(r.statusCode).toBe(303);
+      expect(r.headers.location).toBe(URL + '#placement-jiangji-W3-2');
+      expect((await owner.get(URL)).body).toContain('id="placement-jiangji-W3-2"');
+    }
+  });
+
   it('沒有 CSRF 或班長操作都被擋，資料不變', async () => {
     const owner = await h.login(EMAILS.owner);
     const noCsrf = await owner.post('/admin/placement/edit', form({ op: 'reset' }), {
