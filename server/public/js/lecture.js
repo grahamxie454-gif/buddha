@@ -92,6 +92,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
   let raf = 0;
   let lastTarget = null;
   let currentSrc = null;
+  let scrollAfterLoad = false;
 
   const settings = {
     get cont() {
@@ -223,7 +224,6 @@ export function initLecture(tabs, barId = 'lect-bar') {
     const body = item?.querySelector('.content');
     if (!item || !body) return null;
     const marks = [...body.querySelectorAll('span.tc')];
-    if (marks.length === 0) return null;
     const range = document.createRange();
     if (part.from === 0) range.setStart(body, 0);
     else if (marks[part.from - 1]) range.setStartAfter(marks[part.from - 1]);
@@ -241,7 +241,10 @@ export function initLecture(tabs, barId = 'lect-bar') {
     if (!cur) return;
     // 單位跨 A、B 兩面時，兩段一起標亮
     const parts = curUnit().parts.map(rangeOf).filter(Boolean);
-    if (parts.length === 0) return;
+    if (parts.length === 0) {
+      if (scroll && panelEl()?.dataset.src && panelEl()?.dataset.loaded !== '1') scrollAfterLoad = true;
+      return;
+    }
     const els = parts.flatMap((p) => p.els);
     if (hasHighlightApi()) {
       CSS.highlights.set(HL_NAME, new Highlight(...parts.map((p) => p.range)));
@@ -506,7 +509,10 @@ export function initLecture(tabs, barId = 'lect-bar') {
   document.addEventListener('layerloaded', (e) => {
     const p = e.target instanceof Element ? e.target.closest('[role="tabpanel"]') : null;
     if (p && p.dataset.layer === layer) fixer.onLayerLoaded();
-    if (p && p.dataset.layer === layer && cur) paintHl({ scroll: false });
+    if (p && p.dataset.layer === layer && cur) {
+      paintHl({ scroll: scrollAfterLoad && tabs.current() === layer });
+      scrollAfterLoad = false;
+    }
   });
   // 分頁切換到講記：標亮並捲到對應段落（用 hashchange 以外的點擊事件偵測）
   document.addEventListener('click', (e) => {

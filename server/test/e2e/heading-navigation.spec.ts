@@ -47,6 +47,11 @@ test('1.1：本科判完整標題可見；今初從鳳山寺版跳到可對應�
   await first.click();
   await expect(page.locator('#tab-ghmy')).toHaveAttribute('aria-selected', 'true');
   await expect(first).toHaveClass(/is-g-sel/);
+  const ord = (await first.getAttribute('data-g'))!.split('.')[0];
+  await expect(page.locator(`#panel-ghmy details.lect[data-ord="${ord}"]`)).toHaveAttribute('open');
+  await expect
+    .poll(() => page.locator('#right-scroll').evaluate((el) => el.scrollTop))
+    .toBeGreaterThan(0);
   await expect(page.locator('#yuanwen-content .sent.is-selected')).toHaveCount(0);
   await expect(page.locator('#heading-message')).toBeHidden();
   await page.locator('#tab-fengshan').click();
@@ -112,4 +117,27 @@ test('沒有音檔的講記仍可選段修正並定位文字，播放按鈕停�
   await title(page).click();
   await page.locator('#fs-lb-fix-reset').click();
   await expect(title(page)).not.toHaveAttribute('data-f');
+});
+
+test('純文字講記沒有時間標記，仍可建立第一筆人工對應並標亮文字', async ({ page }) => {
+  await open(page, '/lamrim/F2/');
+  await page.locator('#tab-jiangji').click();
+  await page.locator('#lb-fix-open').click();
+  await title(page).click();
+  await pickTarget(page, 'jiangji', '', true);
+  await page.locator('#lb-fix-save').click();
+  await expect(title(page)).toHaveAttribute('data-ja', '2');
+  await page.locator('#lb-fix-exit').click();
+  await page.reload();
+  await expect(title(page)).toHaveAttribute('data-ja', '2');
+  await title(page).click();
+  await expect(page.locator('#panel-jiangji details.lect[open] .content')).toHaveText(
+    '沒有時間標記的純文字解說。',
+  );
+  await expect(page.locator('#lb-label')).toContainText('本講無音檔');
+  await expect(page.locator('#lb-play')).toBeDisabled();
+  await page.locator('#lb-fix-open').click();
+  await title(page).click();
+  await page.locator('#lb-fix-reset').click();
+  await expect(title(page)).not.toHaveAttribute('data-j');
 });
