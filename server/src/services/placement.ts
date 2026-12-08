@@ -192,7 +192,10 @@ export async function getSegmentPlacement(
   return { segId: seg.segId, title: seg.title, layers };
 }
 
-export type PlacementOp = 'up' | 'down' | 'remove' | 'move' | 'add' | 'reset';
+export type PlacementOp = 'up' | 'down' | 'first' | 'last' | 'remove' | 'move' | 'add' | 'reset';
+
+export const placementItemId = (layer: string, work: string, volume: number) =>
+  `placement-${encodeURIComponent(layer)}-${encodeURIComponent(work)}-${volume}`;
 
 export interface PlacementInput {
   scripture: unknown;
@@ -205,7 +208,16 @@ export interface PlacementInput {
   target?: unknown;
 }
 
-const OPS: ReadonlySet<string> = new Set(['up', 'down', 'remove', 'move', 'add', 'reset']);
+const OPS: ReadonlySet<string> = new Set([
+  'up',
+  'down',
+  'first',
+  'last',
+  'remove',
+  'move',
+  'add',
+  'reset',
+]);
 
 async function run<T extends object>(
   pool: Pool,
@@ -284,12 +296,14 @@ export function editPlacement(pool: Pool, actor: PlacementActor, input: Placemen
         message = `已加入「${titleOf(l, layerCode, item)}」。`;
       } else {
         if (at < 0) throw new PlacementError(404, '這一段沒有這一講，請重新整理頁面。');
-        if (op === 'up' || op === 'down') {
-          const to = op === 'up' ? at - 1 : at + 1;
-          if (to < 0 || to >= items.length) {
-            message = op === 'up' ? '已經在最前面。' : '已經在最後面。';
+        if (op === 'up' || op === 'down' || op === 'first' || op === 'last') {
+          const to =
+            op === 'first' ? 0 : op === 'last' ? items.length - 1 : op === 'up' ? at - 1 : at + 1;
+          if (to < 0 || to >= items.length || to === at) {
+            message = op === 'up' || op === 'first' ? '已經在最前面。' : '已經在最後面。';
           } else {
-            [items[at], items[to]] = [items[to]!, items[at]!];
+            const moved = items.splice(at, 1)[0]!;
+            items.splice(to, 0, moved);
             await save(segId, items);
             message = '已調整順序。';
           }

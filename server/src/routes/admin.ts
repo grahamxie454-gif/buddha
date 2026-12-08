@@ -57,6 +57,7 @@ import {
   editPlacement,
   getSegmentPlacement,
   pendingPlacement,
+  placementItemId,
 } from '../services/placement.js';
 import { placementPage } from '../views/admin/placement.js';
 import type { RouteDeps } from './deps.js';
@@ -301,11 +302,18 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       target: b.target,
     });
     if (!r.ok && r.status === 404 && r.message === '找不到這部經書。') return notFound(req, reply);
+    const rowAnchor =
+      r.ok &&
+      ['up', 'down', 'first', 'last'].includes(String(b.op)) &&
+      typeof b.layer === 'string' &&
+      typeof work === 'string'
+        ? `#${encodeURIComponent(placementItemId(b.layer, work, Number(volume)))}`
+        : '';
     return finish(
       req,
       reply,
       r.ok ? { ok: true, kind: 'ok', message: r.message } : r,
-      placementUrl(code, seg),
+      placementUrl(code, seg) + rowAnchor,
       (f) => renderPlacement(req, { scripture: code, seg }, f),
     );
   });

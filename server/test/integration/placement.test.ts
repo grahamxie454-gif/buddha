@@ -136,6 +136,19 @@ describe('後台調整與套用', () => {
     expect(await titlesOf(A)).toEqual(['0047', '0048', '0049', '0067']);
   });
 
+  it('移至底端／頂端會保留其他講次相對順序，重複移到同一端不變動清單', async () => {
+    expect((await edit(A, 'last')).ok).toBe(true);
+    expect(await titlesOf(A)).toEqual(['0048', '0049', '0067', '0047']);
+    expect((await edit(A, 'last')).ok).toBe(true);
+    expect(await titlesOf(A)).toEqual(['0048', '0049', '0067', '0047']);
+    expect((await edit(A, 'first')).ok).toBe(true);
+    expect(await titlesOf(A)).toEqual(['0047', '0048', '0049', '0067']);
+    expect((await edit(A, 'first')).ok).toBe(true);
+    expect(await titlesOf(A)).toEqual(['0047', '0048', '0049', '0067']);
+    expect(await dbTitles(A)).toEqual(['0047', '0048', '0049', '0067']);
+    await edit(A, 'reset');
+  });
+
   it('只剩一段有的講次不能直接移除（會找不回來）；複習那種多段都有的可以；整筆回滾', async () => {
     const r = await edit(A, 'remove');
     expect(r).toMatchObject({ ok: false, status: 409 });

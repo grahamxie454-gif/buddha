@@ -1,6 +1,6 @@
 import type { Flash } from '../../auth/flash.js';
 import type { Viewer } from '../../services/access.js';
-import type { SegmentPlacement } from '../../services/placement.js';
+import { placementItemId, type SegmentPlacement } from '../../services/placement.js';
 import { html, type Raw } from '../html.js';
 import { adminPage, csrfField } from './layout.js';
 
@@ -95,7 +95,7 @@ export function placementPage(d: PlacementPageData): string {
           : html`<ol class="placement-list">
               ${l.items.map(
                 (it) =>
-                  html`<li>
+                  html`<li id="${placementItemId(l.code, it.work, it.volume)}" tabindex="-1">
                     <div class="placement-title">
                       <strong>${it.title}</strong>
                       <span class="muted mono">${it.work}#${it.volume}</span>
@@ -108,6 +108,8 @@ export function placementPage(d: PlacementPageData): string {
                     <div class="placement-ops">
                       ${op(l.code, it.work, it.volume, 'up', '↑', `上移：${it.title}`)}
                       ${op(l.code, it.work, it.volume, 'down', '↓', `下移：${it.title}`)}
+                      ${op(l.code, it.work, it.volume, 'first', '移至頂端', `移至頂端：${it.title}`)}
+                      ${op(l.code, it.work, it.volume, 'last', '移至底端', `移至底端：${it.title}`)}
                       ${op(l.code, it.work, it.volume, 'remove', '移除', `從這一段移除：${it.title}`)}
                       <form method="post" action="/admin/placement/edit" class="inline-form">
                         ${csrfField(viewer)} ${hidden(l.code, it.work, it.volume)}
