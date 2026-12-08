@@ -19,7 +19,7 @@ export interface PlacementPageData {
 const href = (code: string, seg: string) =>
   `/admin/placement?scripture=${encodeURIComponent(code)}&seg=${encodeURIComponent(seg)}`;
 
-export function placementPage(d: PlacementPageData): string {
+export function placementLayer(d: PlacementPageData, l: SegmentPlacement['layers'][number]): Raw {
   const { viewer, scripture: sc, placement: p } = d;
   const hidden = (layer: string, w: string, v: number): Raw =>
     html`<input type="hidden" name="scripture" value="${sc.code}" /><input
@@ -47,6 +47,91 @@ export function placementPage(d: PlacementPageData): string {
         </optgroup>`,
     );
 
+  return html`<section
+    data-placement-layer="${l.code}"
+    aria-labelledby="h-lay-${l.code}"
+    tabindex="-1"
+  >
+    <h2 id="h-lay-${l.code}">
+      ${l.label}（${l.items.length}）${l.arranged ? html` <span class="tag">已調整</span>` : ''}
+    </h2>
+    ${
+      l.items.length === 0
+        ? html`<p class="muted">這一段沒有${l.label}的講次。</p>`
+        : html`<ol class="placement-list">
+            ${l.items.map(
+              (it) =>
+                html`<li id="${placementItemId(l.code, it.work, it.volume)}" tabindex="-1">
+                  <div class="placement-title">
+                    <strong>${it.title}</strong>
+                    <span class="muted mono">${it.work}#${it.volume}</span>
+                    ${
+                      it.elsewhere.length > 0
+                        ? html`<span class="muted">也在：${it.elsewhere.join('、')}</span>`
+                        : ''
+                    }
+                  </div>
+                  <div class="placement-ops">
+                    ${op(l.code, it.work, it.volume, 'up', '↑', `上移：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'down', '↓', `下移：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'first', '移至頂端', `移至頂端：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'last', '移至底端', `移至底端：${it.title}`)}
+                    ${op(l.code, it.work, it.volume, 'remove', '移除', `從這一段移除：${it.title}`)}
+                    <form method="post" action="/admin/placement/edit" class="inline-form">
+                      ${csrfField(viewer)} ${hidden(l.code, it.work, it.volume)}
+                      <input type="hidden" name="op" value="move" />
+                      <label class="visually-hidden" for="mv-${l.code}-${it.work}-${it.volume}"
+                        >移到哪一段：${it.title}</label
+                      >
+                      <select id="mv-${l.code}-${it.work}-${it.volume}" name="target" required>
+                        <option value="">移到…</option>
+                        ${segOptions(p!.segId)}
+                      </select>
+                      <button class="btn btn-small" type="submit">移動</button>
+                    </form>
+                  </div>
+                </li>`,
+            )}
+          </ol>`
+    }
+    ${
+      l.candidates.length > 0
+        ? html`<form method="post" action="/admin/placement/edit" class="admin-form">
+            ${csrfField(viewer)}
+            <input type="hidden" name="scripture" value="${sc.code}" />
+            <input type="hidden" name="seg" value="${p!.segId}" />
+            <input type="hidden" name="layer" value="${l.code}" />
+            <input type="hidden" name="op" value="add" />
+            <p>
+              <label for="add-${l.code}">從其他段加入一講</label>
+              <select id="add-${l.code}" name="item" required>
+                <option value="">選一講…</option>
+                ${l.candidates.map(
+                  (c) => html`<option value="${c.work}#${c.volume}">${c.title}</option>`,
+                )}
+              </select>
+              <button class="btn btn-small" type="submit">加入</button>
+            </p>
+          </form>`
+        : ''
+    }
+    ${
+      l.arranged
+        ? html`<form method="post" action="/admin/placement/edit" class="inline-form">
+            ${csrfField(viewer)}
+            <input type="hidden" name="scripture" value="${sc.code}" />
+            <input type="hidden" name="seg" value="${p!.segId}" />
+            <input type="hidden" name="layer" value="${l.code}" />
+            <input type="hidden" name="op" value="reset" />
+            <button class="btn btn-small" type="submit">還原為原始歸段</button>
+          </form>`
+        : ''
+    }
+  </section>`;
+}
+
+export function placementPage(d: PlacementPageData): string {
+  const { viewer, scripture: sc, placement: p } = d;
   const picker = html`<form method="get" action="/admin/placement" class="admin-form">
     <input type="hidden" name="scripture" value="${sc.code}" />
     <p>
@@ -70,98 +155,16 @@ export function placementPage(d: PlacementPageData): string {
     </p>
   </form>`;
 
-  const pendingBox = d.pending
-    ? html`<div class="notice" role="status">
-        <p>
-          有調整還沒套用。網站上的講次歸段與逐句對應要按「套用」重新計算後才會改變（約數秒到十幾秒）。
-        </p>
-        <form method="post" action="/admin/placement/apply" class="inline-form">
-          ${csrfField(viewer)}
-          <input type="hidden" name="scripture" value="${sc.code}" />
-          <input type="hidden" name="seg" value="${p?.segId ?? ''}" />
-          <button class="btn" type="submit">套用調整</button>
-        </form>
-      </div>`
-    : '';
-
-  const layerBlock = (l: SegmentPlacement['layers'][number]) =>
-    html`<section aria-labelledby="h-lay-${l.code}">
-      <h2 id="h-lay-${l.code}">
-        ${l.label}（${l.items.length}）${l.arranged ? html` <span class="tag">已調整</span>` : ''}
-      </h2>
-      ${
-        l.items.length === 0
-          ? html`<p class="muted">這一段沒有${l.label}的講次。</p>`
-          : html`<ol class="placement-list">
-              ${l.items.map(
-                (it) =>
-                  html`<li id="${placementItemId(l.code, it.work, it.volume)}" tabindex="-1">
-                    <div class="placement-title">
-                      <strong>${it.title}</strong>
-                      <span class="muted mono">${it.work}#${it.volume}</span>
-                      ${
-                        it.elsewhere.length > 0
-                          ? html`<span class="muted">也在：${it.elsewhere.join('、')}</span>`
-                          : ''
-                      }
-                    </div>
-                    <div class="placement-ops">
-                      ${op(l.code, it.work, it.volume, 'up', '↑', `上移：${it.title}`)}
-                      ${op(l.code, it.work, it.volume, 'down', '↓', `下移：${it.title}`)}
-                      ${op(l.code, it.work, it.volume, 'first', '移至頂端', `移至頂端：${it.title}`)}
-                      ${op(l.code, it.work, it.volume, 'last', '移至底端', `移至底端：${it.title}`)}
-                      ${op(l.code, it.work, it.volume, 'remove', '移除', `從這一段移除：${it.title}`)}
-                      <form method="post" action="/admin/placement/edit" class="inline-form">
-                        ${csrfField(viewer)} ${hidden(l.code, it.work, it.volume)}
-                        <input type="hidden" name="op" value="move" />
-                        <label class="visually-hidden" for="mv-${l.code}-${it.work}-${it.volume}"
-                          >移到哪一段：${it.title}</label
-                        >
-                        <select id="mv-${l.code}-${it.work}-${it.volume}" name="target" required>
-                          <option value="">移到…</option>
-                          ${segOptions(p!.segId)}
-                        </select>
-                        <button class="btn btn-small" type="submit">移動</button>
-                      </form>
-                    </div>
-                  </li>`,
-              )}
-            </ol>`
-      }
-      ${
-        l.candidates.length > 0
-          ? html`<form method="post" action="/admin/placement/edit" class="admin-form">
-              ${csrfField(viewer)}
-              <input type="hidden" name="scripture" value="${sc.code}" />
-              <input type="hidden" name="seg" value="${p!.segId}" />
-              <input type="hidden" name="layer" value="${l.code}" />
-              <input type="hidden" name="op" value="add" />
-              <p>
-                <label for="add-${l.code}">從其他段加入一講</label>
-                <select id="add-${l.code}" name="item" required>
-                  <option value="">選一講…</option>
-                  ${l.candidates.map(
-                    (c) => html`<option value="${c.work}#${c.volume}">${c.title}</option>`,
-                  )}
-                </select>
-                <button class="btn btn-small" type="submit">加入</button>
-              </p>
-            </form>`
-          : ''
-      }
-      ${
-        l.arranged
-          ? html`<form method="post" action="/admin/placement/edit" class="inline-form">
-              ${csrfField(viewer)}
-              <input type="hidden" name="scripture" value="${sc.code}" />
-              <input type="hidden" name="seg" value="${p!.segId}" />
-              <input type="hidden" name="layer" value="${l.code}" />
-              <input type="hidden" name="op" value="reset" />
-              <button class="btn btn-small" type="submit">還原為原始歸段</button>
-            </form>`
-          : ''
-      }
-    </section>`;
+  const pendingBox = html`<div class="notice placement-apply" id="placement-apply">
+    <p data-placement-pending>${d.pending ? '有調整還沒套用。' : '目前沒有待套用的調整。'}</p>
+    <p>按「套用調整」後，網站上的講次歸段與逐句對應才會更新（約數秒到十幾秒）。</p>
+    <form method="post" action="/admin/placement/apply" class="inline-form">
+      ${csrfField(viewer)}
+      <input type="hidden" name="scripture" value="${sc.code}" />
+      <input type="hidden" name="seg" value="${p?.segId ?? ''}" />
+      <button class="btn" type="submit" ${!d.pending ? html`disabled` : ''}>套用調整</button>
+    </form>
+  </div>`;
 
   const body = html`<h1>講次歸段</h1>
     <p class="lead">
@@ -172,7 +175,7 @@ export function placementPage(d: PlacementPageData): string {
     ${
       p
         ? html`<h2 class="placement-seg">${p.segId} ${p.title}</h2>
-            ${p.layers.map(layerBlock)}`
+            <div id="placement-layers">${p.layers.map((l) => placementLayer(d, l))}</div>`
         : html`<p class="muted">請先選一段。</p>`
     }`;
   return adminPage({
@@ -181,6 +184,7 @@ export function placementPage(d: PlacementPageData): string {
     section: 'placement',
     path: '/admin/placement',
     flash: d.flash,
+    scripts: ['placement.js'],
     body,
   });
 }

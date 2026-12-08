@@ -47,6 +47,7 @@ await pool.query(`INSERT INTO segment_layer_content
 const config = loadConfig({
   NODE_ENV: 'test',
   DATABASE_URL: u.toString(),
+  DATA_DIR: REAL_DATA_DIR,
   BASE_URL: `http://127.0.0.1:${port}`,
   SESSION_SECRET: 'e'.repeat(40),
   LOG_LEVEL: 'warn',

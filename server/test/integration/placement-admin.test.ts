@@ -61,6 +61,45 @@ describe('調整與套用', () => {
     }
   });
 
+  it('局部儲存回傳目前類別的片段；錯誤、權限與 CSRF 檢查仍生效', async () => {
+    const owner = await h.login(EMAILS.owner);
+    const edit = (payload: Record<string, string>, csrf = owner.csrf) =>
+      owner.b.req({
+        method: 'POST',
+        url: '/admin/placement/edit',
+        headers: {
+          accept: 'application/json',
+          'content-type': 'application/json',
+          'x-csrf-token': csrf,
+        },
+        payload: form(payload),
+      });
+    const result = await edit({ op: 'reset' });
+    expect(result.statusCode).toBe(200);
+    expect(result.headers['cache-control']).toBe('no-store');
+    expect(result.headers.location).toBeUndefined();
+    expect(result.headers['set-cookie']).toBeUndefined();
+    expect(result.json()).toMatchObject({ layer: 'jiangji', pending: true });
+    expect(result.json().html).toContain('data-placement-layer="jiangji"');
+    expect(result.json().html).not.toContain('<html');
+    expect(result.json().html).not.toContain('data-placement-layer="zhenru"');
+    const invalid = await edit({ op: 'explode' });
+    expect(invalid.statusCode).toBe(400);
+    expect(invalid.json().error).toBeTruthy();
+    expect((await edit({ op: 'reset' }, 'wrong-token')).statusCode).toBe(403);
+    const leader = await h.login(EMAILS.leaderA);
+    expect(
+      (
+        await leader.b.req({
+          method: 'POST',
+          url: '/admin/placement/edit',
+          headers: { accept: 'application/json', 'x-csrf-token': leader.csrf },
+          payload: form({ op: 'reset' }),
+        })
+      ).statusCode,
+    ).toBe(403);
+  });
+
   it('沒有 CSRF 或班長操作都被擋，資料不變', async () => {
     const owner = await h.login(EMAILS.owner);
     const noCsrf = await owner.post('/admin/placement/edit', form({ op: 'reset' }), {

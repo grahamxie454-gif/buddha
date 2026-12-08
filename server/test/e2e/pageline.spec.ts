@@ -274,7 +274,7 @@ test.describe.serial('班長設定本週研討範圍', () => {
     await form.getByLabel(/起點/).fill(`${a.page}-${a.line}`);
     await form.getByLabel(/終點/).fill(`${b.page}-${b.line}`);
     await form.getByRole('button', { name: '設定本週研討範圍' }).click();
-    const flash = leader.locator('.flash-ok');
+    const flash = leader.locator('#admin-toast');
     await expect(flash).toContainText('解析為');
     await expect(flash).toContainText('本週研討');
     await expect(leader.locator('.weekly-now')).toContainText('~');
