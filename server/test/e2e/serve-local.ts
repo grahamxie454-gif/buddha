@@ -35,6 +35,14 @@ pool.on('error', () => {});
 await migrate(pool, MIGRATIONS_DIR);
 const out = await importScripture(pool, { dataDir: REAL_DATA_DIR, code: 'lamrim' });
 if (!out.ok) throw new Error(out.errors.join('\n'));
+// 純文字、沒有音檔或時間標記，也沒有原文自動對應的講記；只存在於臨時測試資料庫。
+await pool.query(`INSERT INTO segment_layer_content
+  (segment_id,layer_id,ord,title,audio_url,html,plain_text,source,meta,content_hash)
+  SELECT g.id,l.id,0,'測試純文字講記',NULL,'<p>沒有時間標記的純文字解說。</p>',
+    '沒有時間標記的純文字解說。','{}','{"blocks":[[0,null,1,0]]}','e2e-text-only'
+  FROM segments g JOIN scriptures s ON s.id=g.scripture_id
+  JOIN layers l ON l.scripture_id=s.id AND l.code='jiangji'
+  WHERE s.code='lamrim' AND g.seg_id='F2'`);
 
 const config = loadConfig({
   NODE_ENV: 'test',

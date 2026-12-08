@@ -2,13 +2,17 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { applyArrangements } from '../../src/importer/arrange.js';
 import { readScripture } from '../../src/importer/reader.js';
 import { importScripture } from '../../src/importer/run.js';
+import { buildApp } from '../../src/app.js';
+import { loadConfig } from '../../src/config.js';
+import { setLectureOverride } from '../../src/services/lectureFix.js';
+import { SEGMENT_TITLE_N } from '../../src/services/lectureHeadings.js';
 import {
   applyPlacement,
   editPlacement,
   getSegmentPlacement,
   pendingPlacement,
 } from '../../src/services/placement.js';
-import { createTestDatabase, type TestDatabase } from '../helpers/db.js';
+import { createTestDatabase, testEnv, type TestDatabase } from '../helpers/db.js';
 import { REAL_DATA_DIR } from '../helpers/importer.js';
 
 /** ADR 0063：講次歸段與排序（站主在後台調整）。用真實的 lamrim 資料。 */
@@ -183,6 +187,47 @@ describe('後台調整與套用', () => {
     expect((await applyPlacement(db.pool, actor, 'lamrim', REAL_DATA_DIR)).ok).toBe(true);
     expect(await dbTitles(A)).toEqual(['0047', '0048', '0049', '0067']);
     expect((await dbTitles(B)).includes('0047')).toBe(false);
+  }, 120_000);
+
+  it('人工加入講記並套用後，即使沒有自動對應也能修正本科判標題', async () => {
+    expect((await edit('1.1', 'add')).ok).toBe(true);
+    expect((await applyPlacement(db.pool, actor, 'lamrim', REAL_DATA_DIR)).ok).toBe(true);
+    const app = await buildApp({ config: loadConfig(testEnv(db.url)), pool: db.pool });
+    try {
+      const initial = await app.inject({ method: 'GET', url: '/lamrim/1.1/' });
+      expect(initial.statusCode).toBe(200);
+      expect(initial.body).toContain('id="zr-lect-bar"');
+      const row = (
+        await db.pool.query<{ ord: number; blocks: number[][] }>(
+          `SELECT c.ord,c.meta->'blocks' AS blocks FROM segment_layer_content c JOIN layers l ON l.id=c.layer_id JOIN segments g ON g.id=c.segment_id WHERE g.seg_id='1.1' AND l.code='zhenru' ORDER BY c.ord`,
+        )
+      ).rows[0]!;
+      const block = row.blocks.findIndex((b) => b[2] === 1);
+      expect(block).toBeGreaterThanOrEqual(0);
+      expect(
+        (
+          await setLectureOverride(db.pool, actor, {
+            scripture: 'lamrim',
+            segment: '1.1',
+            layer: 'zhenru',
+            from: SEGMENT_TITLE_N,
+            to: SEGMENT_TITLE_N,
+            item: row.ord,
+            block,
+          })
+        ).ok,
+      ).toBe(true);
+      const reloaded = await app.inject({ method: 'GET', url: '/lamrim/1.1/' });
+      const heading = new RegExp(`<span class="sn" data-n="${SEGMENT_TITLE_N}"([^>]*)>`).exec(
+        reloaded.body,
+      )![1]!;
+      expect(heading).toContain('data-za="2"');
+      expect(heading).toContain('data-z="');
+    } finally {
+      await app.close();
+      await edit('1.1', 'reset');
+      expect((await applyPlacement(db.pool, actor, 'lamrim', REAL_DATA_DIR)).ok).toBe(true);
+    }
   }, 120_000);
 
   it('稽核紀錄寫下每次調整與套用', async () => {

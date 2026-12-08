@@ -64,15 +64,6 @@ export function initLecture(tabs, barId = 'lect-bar') {
     if (!frags.has(n)) frags.set(n, []);
     frags.get(n).push(el);
   }
-  for (const list of frags.values()) {
-    const first = list[0];
-    if (!primary || !first.dataset[attr]) continue;
-    // 沒有「合註」可跳的句子（沒有 .sent）由這裡負責鍵盤操作
-    if (!first.querySelector('.sent[data-s]') && !first.closest('.sent[data-s]')) {
-      first.setAttribute('role', 'button');
-      first.tabIndex = 0;
-    }
-  }
 
   // 單位：把這一段所有講次接成一條，再依讀誦切開
   const { units, byBlock } = buildUnits(tracks, { perTrack: !primary });
@@ -101,6 +92,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
   let raf = 0;
   let lastTarget = null;
   let currentSrc = null;
+  let scrollAfterLoad = false;
 
   const settings = {
     get cont() {
@@ -138,7 +130,10 @@ export function initLecture(tabs, barId = 'lect-bar') {
     const r = partRange(part);
     const nextT = unit.parts[cur.pi + 1] ? byOrd.get(unit.parts[cur.pi + 1].ord) : null;
     const prevT = cur.pi > 0 ? byOrd.get(unit.parts[cur.pi - 1].ord) : null;
-    label.textContent =
+    mediaControls(Boolean(t?.audioUrl));
+    label.textContent = !t?.audioUrl
+      ? `${name} ${t?.title ?? ''}（本講無音檔，可定位文字與修正對應${cur.fixed ? '，人工修正' : ''}）`
+      :
       `${name} ${t?.title ?? ''}\u3000${fmt(r.start)} – ${r.end !== null ? fmt(r.end) : '結尾'}` +
       `\u3000（${cur.unit.custom ? '指定範圍' : `第 ${cur.u + 1}／${units.length} 單位`}${cur.approx ? '，解說中，位置約略' : ''}${cur.fixed ? '，人工修正' : ''}` +
       `${prevT ? `，接續 ${prevT.title ?? '上一面'} 結尾` : ''}` +
@@ -147,6 +142,14 @@ export function initLecture(tabs, barId = 'lect-bar') {
     $('lb-next').disabled = cur.u === null || cur.u >= units.length - 1;
     updateProgress();
   }
+
+  function mediaControls(enabled) {
+    for (const id of ['lb-play', 'lb-back', 'lb-fwd', 'lb-replay', 'lb-seek', 'lb-rate', 'lb-cont']) {
+      const el = $(id);
+      if (el) el.disabled = !enabled;
+    }
+  }
+  mediaControls(tracks.some((t) => t.audioUrl));
 
   function updateProgress() {
     if (!cur) return;
@@ -182,7 +185,17 @@ export function initLecture(tabs, barId = 'lect-bar') {
 
   function loadTrack(ord) {
     const t = byOrd.get(ord);
-    if (!t?.audioUrl) return false;
+    if (!t) return false;
+    if (!t.audioUrl) {
+      audio.pause();
+      currentSrc = null;
+      pending = null;
+      if (audio.hasAttribute('src')) {
+        audio.removeAttribute('src');
+        audio.load();
+      }
+      return true;
+    }
     if (currentSrc !== t.audioUrl) {
       audio.pause();
       currentSrc = t.audioUrl;
@@ -211,7 +224,6 @@ export function initLecture(tabs, barId = 'lect-bar') {
     const body = item?.querySelector('.content');
     if (!item || !body) return null;
     const marks = [...body.querySelectorAll('span.tc')];
-    if (marks.length === 0) return null;
     const range = document.createRange();
     if (part.from === 0) range.setStart(body, 0);
     else if (marks[part.from - 1]) range.setStartAfter(marks[part.from - 1]);
@@ -229,7 +241,10 @@ export function initLecture(tabs, barId = 'lect-bar') {
     if (!cur) return;
     // 單位跨 A、B 兩面時，兩段一起標亮
     const parts = curUnit().parts.map(rangeOf).filter(Boolean);
-    if (parts.length === 0) return;
+    if (parts.length === 0) {
+      if (scroll && panelEl()?.dataset.src && panelEl()?.dataset.loaded !== '1') scrollAfterLoad = true;
+      return;
+    }
     const els = parts.flatMap((p) => p.els);
     if (hasHighlightApi()) {
       CSS.highlights.set(HL_NAME, new Highlight(...parts.map((p) => p.range)));
@@ -279,11 +294,13 @@ export function initLecture(tabs, barId = 'lect-bar') {
     playAfterLoad = false;
     cur = { unit: r.unit, u: r.idx, pi: 0, approx, fixed, n };
     audio.pause();
-    seekTo(part0.t0);
+    if (byOrd.get(part0.ord)?.audioUrl) seekTo(part0.t0);
     render();
     paintHl({ scroll });
     markLeft(n);
-    if (announce) say(`${name}音檔已定位到 ${fmt(part0.t0)}，按播放開始`);
+    if (announce) say(byOrd.get(part0.ord)?.audioUrl
+      ? `${name}音檔已定位到 ${fmt(part0.t0)}，按播放開始`
+      : `已定位到${name}文字，本講沒有音檔`);
   }
 
   /** 換到這個單位的第 pi 段音檔（可能是另一面）；wantPlay 時載入完成就播。u 是自動單位序號（指定範圍可為 null）。 */
@@ -370,7 +387,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
   }
 
   function play() {
-    if (!cur) return;
+    if (!cur || !byOrd.get(curPart().ord)?.audioUrl) return;
     // 片段已播完停在結尾：接著聽下一面（或下一個單位）
     const r = partRange(curPart());
     if (r.end !== null && audio.currentTime >= r.end - 0.05 && !settings.cont) {
@@ -424,6 +441,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
     }
   });
   audio.addEventListener('error', () => {
+    if (cur && !byOrd.get(curPart().ord)?.audioUrl) return;
     playAfterLoad = false;
     label.textContent = `${name}音檔載入失敗，請稍後再試。`;
     setPlayingUi(false);
@@ -491,7 +509,10 @@ export function initLecture(tabs, barId = 'lect-bar') {
   document.addEventListener('layerloaded', (e) => {
     const p = e.target instanceof Element ? e.target.closest('[role="tabpanel"]') : null;
     if (p && p.dataset.layer === layer) fixer.onLayerLoaded();
-    if (p && p.dataset.layer === layer && cur) paintHl({ scroll: false });
+    if (p && p.dataset.layer === layer && cur) {
+      paintHl({ scroll: scrollAfterLoad && tabs.current() === layer });
+      scrollAfterLoad = false;
+    }
   });
   // 分頁切換到講記：標亮並捲到對應段落（用 hashchange 以外的點擊事件偵測）
   document.addEventListener('click', (e) => {
@@ -517,6 +538,7 @@ export function initLecture(tabs, barId = 'lect-bar') {
 
   // ───── 點原文一句 ─────
   function pick(el) {
+    if (document.documentElement.classList.contains('lect-fix') && !fixer.active) return;
     const n = Number(el.dataset.n);
     fixer.noteSentence(n);
     if (fixer.active) {

@@ -254,6 +254,7 @@ function lectureBar(
   o: BarOpts = { ...MAIN_BAR, canFix: false, canReport: false },
 ): Raw {
   const P = o.prefix;
+  const hasAudio = lec.tracks.some((t) => classifyMedia(t.audioUrl)?.kind === 'audio');
   const tracks = JSON.stringify(
     lec.tracks.map((t) => ({
       ord: t.ord,
@@ -266,7 +267,7 @@ function lectureBar(
     class="lect-bar js-only"
     id="${P}lect-bar"
     role="region"
-    aria-label="${o.name}音檔播放列"
+    aria-label="${o.name}${hasAudio ? '音檔播放列' : '對應工具列'}"
     data-layer="${lec.layer}"
     data-prefix="${P}"
     data-attr="${o.attr}"
@@ -277,7 +278,7 @@ function lectureBar(
   >
     <audio id="${P}lect-audio" class="lb-audio" preload="none"></audio>
     <p class="lb-label" id="${P}lb-label">
-      點選一句原文，${o.name}音檔會定位到對應處，按「播放」開始。
+      ${hasAudio ? html`點選一句原文，${o.name}音檔會定位到對應處，按「播放」開始。` : html`點選原文或科判標題，可定位${o.name}文字與修正對應。`}
     </p>
     <div class="lb-row">
       <div class="lb-ctl" role="group" aria-label="播放控制">
@@ -523,6 +524,7 @@ export function segmentPage(d: SegmentPageData): string {
             }
           </div>
           ${helpHtml ? html`<div class="help-pop" id="yw-help" role="note" hidden>${helpHtml}</div>` : ''}
+          <p class="pane-foot" id="heading-message" role="status" hidden></p>
           ${hasLines ? pageLineBar(d) : ''}
           <div class="pane-scroll" tabindex="0">
             <div class="content prose scripture-kai-block layer-yuanwen" id="yuanwen-content">

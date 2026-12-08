@@ -400,7 +400,7 @@ test.describe('沒有對應的頁籤淡化變灰（ADR 0047）', () => {
     await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
     await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
     // 改點有對應的句子：不變灰
-    await page.locator('#yuanwen-content .sn[data-j]').first().click();
+    await page.locator('#yuanwen-content .sn[data-j]:has(.sent[data-s])').first().click();
     await expect(page.locator('#tab-jiangji')).not.toHaveClass(/is-nomatch/);
     await expect(page.locator('#tab-hezhu')).not.toHaveClass(/is-nomatch/);
   });

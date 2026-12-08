@@ -37,6 +37,9 @@ function expectOriginalText(body: string, original: string, segId: string) {
     parseDocument(body).children,
   )!;
   expect(left, segId).toBeTruthy();
+  const heading = DomUtils.findOne((el) => 'data-segment-heading' in el.attribs, left.children)!;
+  expect(heading, segId).toBeTruthy();
+  DomUtils.removeElement(heading);
   // 閱讀時可加科判定位外框；移除外框後，原文的文字、標記與正文編號仍須完整保留。
   for (const anchor of DomUtils.findAll(
     (el) => el.attribs['data-outline'] === '1',

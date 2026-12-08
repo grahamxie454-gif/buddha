@@ -1116,6 +1116,15 @@ html.js .js-fallback {
   border-radius: 0.3rem;
 }
 /* 原文：點選後的講記對應（與合註的 is-selected 相同底色） */
+.segment-heading {
+  font-size: 1.2rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--mist);
+}
+.sn[role='button'] {
+  cursor: pointer;
+}
 .sn.is-lect-sel,
 .sn.is-lect-unit {
   background: var(--sync-bg);

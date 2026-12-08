@@ -83,13 +83,14 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
     const band = bandOf(weekly, seg.segId);
     const marked = markLectureHeadings(
       band ? markWeeklyBand(rawYuanwen.html, band) : rawYuanwen.html,
+      seg.title,
     );
     const yuanwen = {
       ...rawYuanwen,
       html: marked.html,
     };
 
-    // 日常老和尚講記：套用站主／班長的人工修正（ADR 0047）；原文有句子對到講記時，頁面底部加音檔播放列（ADR 0046）
+    // 套用人工修正；工具列依講記內容建立，整段沒有自動對應時也能人工指定。
     const lecLayer = layers.others.find((l) => l.kind === 'lecture' && l.code === 'jiangji');
     let yuanwenOut = yuanwen;
     if (lecLayer) {
@@ -104,26 +105,23 @@ export const segmentRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) =>
         yuanwenOut = { ...yuanwenOut, html: applyLectureOverrides(yuanwenOut.html, ov, code) };
       }
     }
-    const lecTracks =
-      lecLayer && yuanwenOut.html.includes('data-j="')
-        ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter(
-            (t) => t.audioUrl && t.blocks.length > 0,
-          )
-        : [];
+    const lecTracks = lecLayer
+      ? (await loadLectureTracks(deps.pool, seg.id, lecLayer.id)).filter((t) => t.blocks.length > 0)
+      : [];
 
-    // 廣海明月、止觀初探（都有音檔）：原文句子帶 data-g／data-z 才取各講的時間區塊（ADR 0055、0065）
-    const quoteLayer = async (code: string, attr: 'g' | 'z' | 'f', needAudio: boolean) => {
+    // 各講記只要有可選取的文字區塊，就提供定位與修正；音檔不是必要條件。
+    const quoteLayer = async (code: string) => {
       const l = layers.others.find((x) => x.kind === 'lecture' && x.code === code);
-      if (!l || !yuanwenOut.html.includes(` data-${attr}="`)) return null;
+      if (!l) return null;
       const tracks = (await loadLectureTracks(deps.pool, seg.id, l.id)).filter(
-        (t) => t.blocks.length > 0 && (!needAudio || t.audioUrl),
+        (t) => t.blocks.length > 0,
       );
       return tracks.length > 0 ? { layer: l.code, tracks } : null;
     };
     const quoteLayers = {
-      ghmy: await quoteLayer('ghmy', 'g', true),
-      zhenru: await quoteLayer('zhenru', 'z', true),
-      fengshan: await quoteLayer('fengshan', 'f', true),
+      ghmy: await quoteLayer('ghmy'),
+      zhenru: await quoteLayer('zhenru'),
+      fengshan: await quoteLayer('fengshan'),
     };
 
     const tabs: PaneTab[] = layers.others.map((l) => {

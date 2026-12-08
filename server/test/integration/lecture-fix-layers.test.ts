@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { AUTH_BASE_URL } from '../helpers/authEnv.js';
 import { EMAILS, startAdminEnv, type AdminEnv, type Session } from '../helpers/adminEnv.js';
-import { HEADING_N_START } from '../../src/services/lectureHeadings.js';
+import { HEADING_N_START, SEGMENT_TITLE_N } from '../../src/services/lectureHeadings.js';
 
 /**
  * ADR 0061：對應修正與回報延伸到廣海明月（data-g）與止觀初探（data-z）。
@@ -140,6 +140,72 @@ const tag = (html: string, n: number) =>
   new RegExp(`<span class="sn" data-n="${n}"([^>]*)>`).exec(html)![1]!;
 
 describe('廣海明月、止觀初探的對應修正', () => {
+  it.each(['jiangji', 'ghmy', 'zhenru', 'fengshan'])(
+    '%s：整段沒有自動對應且講記沒有音檔，仍可開啟工具、修正本科判標題及還原',
+    async (layer) => {
+      const original = (
+        await t.q(
+          `SELECT c.html FROM segment_layer_content c JOIN layers l ON l.id=c.layer_id WHERE c.segment_id=$1 AND l.kind='yuanwen'`,
+          [segId],
+        )
+      )[0]!.html as string;
+      const tracks = await t.q(
+        `SELECT c.id,c.audio_url FROM segment_layer_content c JOIN layers l ON l.id=c.layer_id WHERE c.segment_id=$1 AND l.code=$2`,
+        [segId, layer],
+      );
+      try {
+        await t.q(
+          `UPDATE segment_layer_content SET html=$2 WHERE segment_id=$1 AND layer_id IN (SELECT id FROM layers WHERE kind='yuanwen')`,
+          [segId, original.replace(/ data-[jgzf]a?="[^"]*"/g, '')],
+        );
+        await t.q(`UPDATE segment_layer_content SET audio_url=NULL WHERE id=ANY($1::bigint[])`, [
+          tracks.map((r) => r.id),
+        ]);
+        const prefix = { jiangji: '', ghmy: 'gm-', zhenru: 'zr-', fengshan: 'fs-' }[layer]!;
+        const initial = await page(owner);
+        expect(initial).toContain(`id="${prefix}lect-bar"`);
+        expect(initial).toContain(`id="${prefix}lb-fix-open"`);
+        expect(
+          (
+            await fix(owner, layer, {
+              from: SEGMENT_TITLE_N,
+              to: SEGMENT_TITLE_N,
+              item: 4,
+              block: 2,
+            })
+          ).statusCode,
+        ).toBe(200);
+        const attr = { jiangji: 'j', ghmy: 'g', zhenru: 'z', fengshan: 'f' }[layer]!;
+        expect(tag(await page(owner), SEGMENT_TITLE_N)).toContain(
+          `data-${attr}="4.2" data-${attr}a="2"`,
+        );
+        expect(tag(await page(owner), 1)).not.toContain(`data-${attr}=`);
+        expect(
+          (
+            await call(owner, 'DELETE', '/api/lecture-fix', {
+              layer,
+              scripture: 'mini',
+              segment: '1.1',
+              from: SEGMENT_TITLE_N,
+              to: SEGMENT_TITLE_N,
+            })
+          ).statusCode,
+        ).toBe(200);
+        expect(tag(await page(owner), SEGMENT_TITLE_N)).not.toContain(`data-${attr}=`);
+      } finally {
+        await t.q(
+          `UPDATE segment_layer_content SET html=$2 WHERE segment_id=$1 AND layer_id IN (SELECT id FROM layers WHERE kind='yuanwen')`,
+          [segId, original],
+        );
+        for (const r of tracks)
+          await t.q('UPDATE segment_layer_content SET audio_url=$2 WHERE id=$1', [
+            r.id,
+            r.audio_url,
+          ]);
+      }
+    },
+  );
+
   it.each(['jiangji', 'ghmy', 'zhenru', 'fengshan'])(
     '%s：科判可獨立修正與重新載入，正文編號及對應保持原值',
     async (layer) => {

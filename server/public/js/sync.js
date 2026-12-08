@@ -54,7 +54,7 @@ export function initSync(tabs, syncLayer, jumpLayer) {
   function unitRange(n) {
     const el = left.querySelector(`.sn[data-n="${n}"][data-j]`);
     if (!el) return [n, n];
-    const ns = [...left.querySelectorAll('.sn[data-j]')]
+    const ns = [...left.querySelectorAll('.sn[data-j]:not([data-outline])')]
       .filter((e) => e.dataset.j === el.dataset.j)
       .map((e) => Number(e.dataset.n));
     return [Math.min(n, ...ns), Math.max(n, ...ns)];
@@ -130,14 +130,15 @@ export function initSync(tabs, syncLayer, jumpLayer) {
     if (!fromHash && !stay) say(`已對應到${tabs.label(jump) || '四家合註'}`);
   }
 
-  function clear({ announce = true } = {}) {
+  function clear({ announce = true, hash = true } = {}) {
     if (selected === null) return;
     selected = null;
     markLeft(null);
     clearRight();
-    setHash({ s: null });
+    if (hash) setHash({ s: null });
     if (announce) say('已取消對應');
   }
+  document.addEventListener('headingselect', () => clear({ announce: false, hash: false }));
 
   left.addEventListener('click', (e) => {
     // 講記「修正對應」模式：點句子只是選修正範圍，不跳合註

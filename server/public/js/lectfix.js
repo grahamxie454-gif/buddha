@@ -100,6 +100,11 @@ export function initFix(o) {
   }
 
   function setFixMode(on) {
+    if (on) document.dispatchEvent(new CustomEvent('lecturefixchange', { detail: { layer } }));
+    if (on) {
+      const message = document.getElementById('heading-message');
+      if (message) message.hidden = true;
+    }
     fix = on
       ? { from: null, to: null, awaitEnd: false, target: null, targetEnd: null, awaitTargetEnd: false }
       : null;
@@ -113,6 +118,12 @@ export function initFix(o) {
     }
     say(on ? '已進入修正模式' : '已離開修正模式');
   }
+  document.addEventListener('lecturefixchange', (e) => {
+    if (fix && e.detail?.layer !== layer) setFixMode(false);
+  });
+  document.addEventListener('layerchange', (e) => {
+    if (fix && e.detail?.layer !== layer) setFixMode(false);
+  });
 
   function pickSentence(n) {
     if (!fix) return;
