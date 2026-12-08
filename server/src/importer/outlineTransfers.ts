@@ -35,6 +35,15 @@ export interface OutlineTransferStats {
   lectures: number;
 }
 export class OutlineTransferError extends Error {}
+interface SavedLecture {
+  title: string;
+  range_text: string | null;
+  audio_url: string | null;
+  html: string;
+  plain_text: string;
+  source: Record<string, unknown>;
+  meta: Record<string, unknown>;
+}
 
 /** 先保留移動科判所引用的講記；upsert 與移轉由呼叫端放在同一交易。 */
 export async function prepareOutlineTransfers(db: pg.PoolClient, plan: Plan) {
@@ -101,6 +110,7 @@ export async function prepareOutlineTransfers(db: pg.PoolClient, plan: Plan) {
   ).rows;
   const oldCorrections: { move: Move; row: Correction }[] = [];
   const oldReports: { move: Move; row: Report }[] = [];
+  const renamed = new Map<Correction, { start: string; end: string }>();
   for (const move of moves) {
     if (!ids.has(move.fromSegment) || !ids.has(move.toSegment)) continue;
     const references = corrections.filter(
@@ -122,6 +132,58 @@ export async function prepareOutlineTransfers(db: pg.PoolClient, plan: Plan) {
         )
       )
         continue;
+      if (row.to_item_title && row.to_item_title !== row.item_title) {
+        // 範圍必須連同中間所有講次保留。使用獨立副本，避免改動目的段既有順序及自動對應。
+        const range = (
+          await db.query<SavedLecture>(
+            `SELECT c.title,c.range_text,c.audio_url,c.html,c.plain_text,c.source,c.meta
+          FROM segment_layer_content c JOIN layers l ON l.id=c.layer_id
+          WHERE c.segment_id=$1 AND l.code=$2 AND c.ord BETWEEN
+            (SELECT ord FROM segment_layer_content WHERE segment_id=$1 AND layer_id=l.id AND title=$3 LIMIT 1) AND
+            (SELECT ord FROM segment_layer_content WHERE segment_id=$1 AND layer_id=l.id AND title=$4 LIMIT 1)
+          ORDER BY c.ord`,
+            [row.segment_id, row.layer, row.item_title, row.to_item_title],
+          )
+        ).rows;
+        if (
+          !range.length ||
+          range[0]!.title !== row.item_title ||
+          range.at(-1)!.title !== row.to_item_title
+        )
+          throw new OutlineTransferError('跨講次的科判修正範圍不完整，匯入已取消。');
+        const current = plan.content
+          .filter((c) => c.segId === move.toSegment && c.layerCode === row.layer)
+          .sort((a, b) => a.ord - b.ord);
+        const start = current.findIndex((c) => c.title === row.item_title);
+        if (start >= 0 && range.every((r, i) => current[start + i]?.title === r.title)) continue;
+        const group = `${move.fromSegment}:${move.fromN}:${row.layer}`;
+        const names: string[] = [];
+        let ord = 1 + Math.max(-1, ...current.map((c) => c.ord));
+        for (const saved of range) {
+          const original =
+            typeof saved.meta.outlineOriginalTitle === 'string'
+              ? saved.meta.outlineOriginalTitle
+              : saved.title;
+          const title = `${original} [outline:${group}]`;
+          const content: Omit<PlannedContent, 'contentHash'> = {
+            segId: move.toSegment,
+            layerCode: row.layer,
+            ord: ord++,
+            title,
+            rangeText: saved.range_text,
+            audioUrl: saved.audio_url,
+            html: saved.html,
+            plainText: saved.plain_text,
+            source: saved.source,
+            meta: { ...saved.meta, outlineOriginalTitle: original },
+          };
+          plan.content.push({ ...content, contentHash: contentHash(content) });
+          names.push(title);
+          stats.lectures++;
+        }
+        renamed.set(row, { start: names[0]!, end: names.at(-1)! });
+        continue;
+      }
       for (const title of [row.item_title, row.to_item_title]) {
         if (
           !title ||
@@ -201,17 +263,35 @@ export async function prepareOutlineTransfers(db: pg.PoolClient, plan: Plan) {
     stats,
     apply: async () => {
       for (const { move, row } of oldCorrections) {
+        const names = renamed.get(row);
         await db.query(
           `INSERT INTO lecture_overrides (segment_id,layer,n,item_title,block,to_item_title,to_block,excerpt,set_by,set_at)
-        SELECT $1,layer,$2,item_title,block,to_item_title,to_block,excerpt,set_by,set_at FROM lecture_overrides WHERE segment_id=$3 AND layer=$4 AND n=$5 AND excerpt=$6
+        SELECT $1,layer,$2,$7::text,block,$8::text,to_block,excerpt,set_by,set_at FROM lecture_overrides WHERE segment_id=$3 AND layer=$4 AND n=$5 AND excerpt=$6
         ON CONFLICT(segment_id,layer,n) DO UPDATE SET item_title=EXCLUDED.item_title,block=EXCLUDED.block,to_item_title=EXCLUDED.to_item_title,to_block=EXCLUDED.to_block,excerpt=EXCLUDED.excerpt,set_by=EXCLUDED.set_by,set_at=EXCLUDED.set_at WHERE lecture_overrides.set_at<EXCLUDED.set_at`,
-          [ids.get(move.toSegment), move.toN, row.segment_id, row.layer, row.n, move.excerpt],
+          [
+            ids.get(move.toSegment),
+            move.toN,
+            row.segment_id,
+            row.layer,
+            row.n,
+            move.excerpt,
+            names?.start ?? row.item_title,
+            names?.end ?? row.to_item_title,
+          ],
         );
         await db.query(
           'DELETE FROM lecture_overrides WHERE segment_id=$1 AND layer=$2 AND n=$3 AND excerpt=$4',
           [row.segment_id, row.layer, row.n, move.excerpt],
         );
         stats.corrections++;
+      }
+      for (const [row, names] of renamed) {
+        if (oldCorrections.some((x) => x.row === row)) continue;
+        if (row.item_title !== names.start || row.to_item_title !== names.end)
+          await db.query(
+            'UPDATE lecture_overrides SET item_title=$1,to_item_title=$2 WHERE segment_id=$3 AND layer=$4 AND n=$5',
+            [names.start, names.end, row.segment_id, row.layer, row.n],
+          );
       }
       for (const { move, row } of oldReports) {
         await db.query('UPDATE lecture_reports SET segment_id=$1,n=$2 WHERE id=$3', [
