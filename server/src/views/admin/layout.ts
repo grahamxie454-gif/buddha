@@ -51,7 +51,7 @@ export function adminPage(o: AdminPageOptions): string {
     title: o.title,
     viewer: o.viewer,
     path: o.path,
-    scripts: o.scripts ?? [],
+    scripts: ['admin-toast.js', ...(o.scripts ?? [])],
     styles: ['admin.css'],
     bodyClass: 'page-admin',
     body: html`<div class="admin">
@@ -67,7 +67,20 @@ export function adminPage(o: AdminPageOptions): string {
           ${o.viewer.isOwner ? link('audit', '/admin/audit', '操作紀錄') : ''}
         </ul>
       </nav>
-      ${flashBox(o.flash)} ${o.body}
+      ${o.flash?.kind === 'error' ? flashBox(o.flash) : html`<noscript>${flashBox(o.flash)}</noscript>`}
+      <div
+        class="admin-toast"
+        id="admin-toast"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        data-message="${o.flash?.kind !== 'error' ? (o.flash?.message ?? '') : ''}"
+        hidden
+      >
+        <span data-toast-message></span>
+        <button type="button" class="btn btn-small" aria-label="關閉提示">關閉</button>
+      </div>
+      ${o.body}
     </div>`,
   });
 }

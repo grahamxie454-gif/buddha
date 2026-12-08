@@ -243,8 +243,10 @@
   margin-top: 1.5rem;
 }
 .placement-list {
-  list-style: decimal;
-  padding-inline-start: 1.6rem;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
 }
 .placement-list li {
   display: flex;
@@ -252,10 +254,13 @@
   gap: 0.4rem 1rem;
   align-items: center;
   justify-content: space-between;
-  padding: 0.35rem 0;
-  border-bottom: 1px solid var(--rule);
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.5rem;
+  background: var(--paper);
 }
-.placement-list li:target {
+.placement-list li:target,
+.placement-list li.is-selected {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
   background: var(--paper);
@@ -272,4 +277,63 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   align-items: center;
+}
+
+/* 局部更新自行維持卡片位置，不與瀏覽器的捲動錨定互相補償。 */
+html:has(.placement-local) {
+  overflow-anchor: none;
+  scroll-behavior: auto;
+}
+.placement-list .placement-title {
+  flex-basis: 100%;
+}
+.admin-toast {
+  position: fixed;
+  z-index: 100;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  inset-inline: 1rem;
+  width: fit-content;
+  max-width: min(40rem, calc(100% - 2rem));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--fg);
+  box-shadow: 0 0.3rem 1rem #0003;
+}
+.admin-toast[hidden] {
+  display: none;
+}
+.admin-toast.is-error {
+  border-color: #b42318;
+}
+.admin-toast button {
+  flex-shrink: 0;
+}
+.placement-list > li,
+.placement-title,
+.placement-ops {
+  min-width: 0;
+}
+.placement-title > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.placement-ops,
+.placement-ops .inline-form {
+  max-width: 100%;
+}
+.placement-ops .inline-form {
+  flex-wrap: wrap;
+}
+.placement-ops select {
+  min-width: 0;
+}
+
+.placement-sort-icon {
+  display: block;
 }

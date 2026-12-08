@@ -59,7 +59,7 @@ import {
   pendingPlacement,
   placementItemId,
 } from '../services/placement.js';
-import { placementPage } from '../views/admin/placement.js';
+import { placementPage, placementLayer, type PlacementPageData } from '../views/admin/placement.js';
 import type { RouteDeps } from './deps.js';
 
 type Body = Record<string, unknown>;
@@ -247,11 +247,11 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
   // ---- 講次歸段與排序（ADR 0063，站主）----
   const placementUrl = (code: string, seg: string) =>
     `/admin/placement?scripture=${encodeURIComponent(code)}&seg=${encodeURIComponent(seg)}`;
-  const renderPlacement = async (
+  const placementData = async (
     req: FastifyRequest,
     q: { scripture?: unknown; seg?: unknown },
     flash?: Flash | null,
-  ) => {
+  ): Promise<PlacementPageData> => {
     const v = await me(req);
     const code = typeof q.scripture === 'string' && q.scripture ? q.scripture : 'lamrim';
     const catalog = await deps.catalog.get(code);
@@ -266,7 +266,7 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
         : (all[0]?.segId ?? '');
     const placement = segId ? await getSegmentPlacement(deps.pool, code, segId) : null;
     const at = all.findIndex((g) => g.segId === segId);
-    return placementPage({
+    return {
       viewer: v,
       scripture: { code, title: catalog?.scripture.title ?? code },
       groups,
@@ -275,8 +275,13 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       next: at >= 0 && at < all.length - 1 ? all[at + 1]!.segId : null,
       pending: await pendingPlacement(deps.pool, code),
       flash,
-    });
+    };
   };
+  const renderPlacement = async (
+    req: FastifyRequest,
+    q: { scripture?: unknown; seg?: unknown },
+    flash?: Flash | null,
+  ) => placementPage(await placementData(req, q, flash));
   app.get('/admin/placement', ownerOnly, async (req, reply) => {
     const q = req.query as { scripture?: unknown; seg?: unknown };
     const code = typeof q.scripture === 'string' && q.scripture ? q.scripture : 'lamrim';
@@ -301,6 +306,19 @@ export const adminRoutes: FastifyPluginAsync<RouteDeps> = async (app, deps) => {
       volume,
       target: b.target,
     });
+    if (req.headers.accept?.includes('application/json')) {
+      reply.header('cache-control', 'no-store');
+      if (!r.ok) return reply.code(r.status).send({ error: r.message });
+      const data = await placementData(req, { scripture: code, seg });
+      const layer = data.placement?.layers.find((l) => l.code === b.layer);
+      if (!layer) return reply.code(404).send({ error: '找不到這個講記類別，請重新整理頁面。' });
+      return {
+        message: r.message,
+        layer: layer.code,
+        html: placementLayer(data, layer).value,
+        pending: data.pending,
+      };
+    }
     if (!r.ok && r.status === 404 && r.message === '找不到這部經書。') return notFound(req, reply);
     const rowAnchor =
       r.ok &&

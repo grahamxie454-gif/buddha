@@ -47,7 +47,7 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
     await owner.getByLabel('Email').fill(email);
     await owner.getByLabel('顯示名稱', { exact: true }).first().fill(name);
     await owner.getByRole('button', { name: '新增', exact: true }).click();
-    await expect(owner.locator('.flash-ok')).toContainText(name);
+    await expect(owner.locator('#admin-toast')).toContainText(name);
   }
   await shot(owner, '02-users');
 
@@ -55,7 +55,7 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
   await nav(owner, '班級').click();
   await owner.getByLabel('班級名稱').fill('週三晚間班');
   await owner.getByRole('button', { name: '建立' }).click();
-  await expect(owner.locator('.flash-ok')).toContainText('週三晚間班');
+  await expect(owner.locator('#admin-toast')).toContainText('週三晚間班');
   await owner.getByRole('link', { name: '週三晚間班' }).click();
   await expect(owner.getByRole('heading', { name: /週三晚間班/, level: 1 })).toBeVisible();
 
@@ -66,19 +66,19 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
   await books.getByRole('checkbox', { name: '四家合註' }).check();
   await shot(owner, '03-class-books');
   await books.getByRole('button', { name: '儲存' }).click();
-  await expect(owner.locator('.flash-ok')).toBeVisible();
+  await expect(owner.locator('#admin-toast')).toBeVisible();
 
   // 加入兩位同學，其中一位指定為班長
   for (const email of [LEADER, FRIEND]) {
     await owner.getByLabel('以 email 加入成員').fill(email);
     await owner.getByRole('button', { name: '加入', exact: true }).click();
-    await expect(owner.locator('.flash-ok')).toBeVisible();
+    await expect(owner.locator('#admin-toast')).toBeVisible();
   }
   await owner
     .getByRole('row', { name: new RegExp(LEADER) })
     .getByRole('button', { name: /指定為班長/ })
     .click();
-  await expect(owner.locator('.flash-ok')).toContainText('班長');
+  await expect(owner.locator('#admin-toast')).toContainText('班長');
   await shot(owner, '04-class-members-owner');
 
   // ---- 班長 ----
@@ -98,7 +98,7 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
   const select = leader.locator('select[name="segment"]');
   await select.selectOption('Z1');
   await leader.getByRole('button', { name: '設定為本週研討段（整段）' }).click();
-  await expect(leader.locator('.flash-ok')).toContainText('本週研討段');
+  await expect(leader.locator('#admin-toast')).toContainText('本週研討段');
   await expect(leader.locator('.weekly-now')).toContainText('整段');
 
   await leader.getByLabel('以 email 加入成員').fill('nobody@example.com');
@@ -108,7 +108,7 @@ test('站主建班與指定班長 → 班長設本週研討段並加同學 → �
 
   await leader.getByLabel('以 email 加入成員').fill(LATE);
   await leader.getByRole('button', { name: '加入', exact: true }).click();
-  await expect(leader.locator('.flash-ok')).toContainText('王同學');
+  await expect(leader.locator('#admin-toast')).toContainText('王同學');
   await shot(leader, '07-class-page-leader');
 
   // 班長不能進站主頁面
